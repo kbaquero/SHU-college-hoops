@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 14:29 EST",
- "scores_updated": "2:29 PM",
+ "updated": "2026-11-28 14:39 EST",
+ "scores_updated": "2:39 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17393,7 +17393,7 @@
      "opp_id": "2142",
      "seed": null,
      "record": "3-5",
-     "live": 46
+     "live": 54
     },
     "home": {
      "team": "Colgate",
@@ -17418,8 +17418,8 @@
     "time": "1:00 PM",
     "line": "COLG -3.5",
     "live": {
-     "detail": "6:26 2nd",
-     "as_of": "2:27 PM"
+     "detail": "2:21 2nd",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17449,7 +17449,7 @@
      "opp_id": "2460",
      "seed": null,
      "record": "2-5",
-     "live": 40
+     "live": 50
     },
     "home": {
      "team": "Northern Iowa",
@@ -17461,13 +17461,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 60
+     "live": 64
     },
     "time": "1:00 PM",
     "line": "UNI -6.5",
     "live": {
-     "detail": "7:50 2nd",
-     "as_of": "2:29 PM"
+     "detail": "4:03 2nd",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17497,7 +17497,7 @@
      "opp_id": "2870",
      "seed": null,
      "record": "5-3",
-     "live": 60
+     "live": 66
     },
     "home": {
      "team": "Purdue Fort Wayne",
@@ -17509,13 +17509,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 62
+     "live": 71
     },
     "time": "1:00 PM",
     "line": "PFW -1.5",
     "live": {
-     "detail": "9:16 2nd",
-     "as_of": "2:29 PM"
+     "detail": "5:36 2nd",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17545,7 +17545,7 @@
      "opp_id": "2492",
      "seed": null,
      "record": "4-4",
-     "live": 35
+     "live": 44
     },
     "home": {
      "team": "Pepperdine",
@@ -17557,13 +17557,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 47
+     "live": 53
     },
     "time": "1:30 PM",
     "line": "PEPP -10.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:27 PM"
+     "detail": "16:37 2nd",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17606,13 +17606,13 @@
      "opp_id": "2643",
      "seed": null,
      "record": "7-0",
-     "live": 25
+     "live": 33
     },
     "time": "2:00 PM",
     "line": "HPU -25.5",
     "live": {
-     "detail": "6:38 1st",
-     "as_of": "2:29 PM"
+     "detail": "3:26 1st",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17636,7 +17636,7 @@
      "final": null,
      "won": null,
      "record": "2-5",
-     "live": 14
+     "live": 16
     },
     "home": {
      "team": "Iowa",
@@ -17654,13 +17654,13 @@
      "opp_id": "2504",
      "seed": null,
      "record": "4-2",
-     "live": 28
+     "live": 34
     },
     "time": "2:00 PM",
     "line": "IOWA -32.5",
     "live": {
-     "detail": "7:08 1st",
-     "as_of": "2:29 PM"
+     "detail": "2:35 1st",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17690,7 +17690,7 @@
      "opp_id": "315",
      "seed": null,
      "record": "3-5",
-     "live": 21
+     "live": 25
     },
     "home": {
      "team": "Niagara",
@@ -17702,13 +17702,13 @@
      "final": null,
      "won": null,
      "record": "1-5",
-     "live": 16
+     "live": 23
     },
     "time": "2:00 PM",
     "line": "LEM -1.5",
     "live": {
-     "detail": "9:54 1st",
-     "as_of": "2:27 PM"
+     "detail": "6:58 1st",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17740,7 +17740,7 @@
      "opp_id": "2244",
      "seed": null,
      "record": "3-3",
-     "live": 8
+     "live": 12
     },
     "home": {
      "team": "George Mason",
@@ -17752,13 +17752,13 @@
      "final": null,
      "won": null,
      "record": "6-1",
-     "live": 20
+     "live": 24
     },
     "time": "2:00 PM",
     "line": "GMU -22.5",
     "live": {
-     "detail": "7:23 1st",
-     "as_of": "2:27 PM"
+     "detail": "4:11 1st",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17782,7 +17782,7 @@
      "final": null,
      "won": null,
      "record": "2-5",
-     "live": 28
+     "live": 36
     },
     "home": {
      "team": "Morgan St.",
@@ -17800,13 +17800,13 @@
      "opp_id": "2363",
      "seed": null,
      "record": "4-4",
-     "live": 17
+     "live": 24
     },
     "time": "2:00 PM",
     "line": "MORG -1.5",
     "live": {
-     "detail": "6:55 1st",
-     "as_of": "2:29 PM"
+     "detail": "2:28 1st",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17830,7 +17830,7 @@
      "final": null,
      "won": null,
      "record": "4-2",
-     "live": 17
+     "live": 19
     },
     "home": {
      "team": "Navy",
@@ -17848,13 +17848,13 @@
      "opp_id": "2115",
      "seed": null,
      "record": "5-4",
-     "live": 16
+     "live": 18
     },
     "time": "2:00 PM",
     "line": "NAVY -1.5",
     "live": {
-     "detail": "6:42 1st",
-     "as_of": "2:27 PM"
+     "detail": "3:00 1st",
+     "as_of": "2:39 PM"
     }
    },
    {
@@ -17878,7 +17878,7 @@
      "final": null,
      "won": null,
      "record": "1-3",
-     "live": 22
+     "live": 29
     },
     "home": {
      "team": "Presbyterian",
@@ -17897,13 +17897,13 @@
      "opp_id": "16",
      "seed": null,
      "record": "2-4",
-     "live": 12
+     "live": 25
     },
     "time": "2:00 PM",
     "line": "PRES -2.5",
     "live": {
-     "detail": "8:15 1st",
-     "as_of": "2:27 PM"
+     "detail": "3:45 1st",
+     "as_of": "2:39 PM"
     }
    },
    {
