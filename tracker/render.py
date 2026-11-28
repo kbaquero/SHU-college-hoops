@@ -662,6 +662,7 @@ let sortCol = COLS.findIndex(c => c.label === 'Total'), sortDir = -1;
 // the viewer's teams sit on top until they sort by a column themselves
 let teamsMe = '', userSorted = false;
 headRow.innerHTML = COLS.map((c, k) => `<th${c.num === false ? '' : ' class="n"'}><button type="button" data-k="${k}">${c.label}<span class="arr"></span></button></th>`).join('');
+const pct = b => { const [w, l] = wl(b); return w + l ? w / (w + l) : -1; };   // hidden tiebreak: win %, then name
 function sortTeams() {
   const c = COLS[sortCol], tot = COLS.find(x => x.label === 'Total');
   const mineFirst = (x, y) => userSorted || !teamsMe ? 0 : y.i.owners.includes(teamsMe) - x.i.owners.includes(teamsMe);
@@ -670,7 +671,7 @@ function sortTeams() {
     const a = c.val(x.t, x.b, x.i), b = c.val(y.t, y.b, y.i);
     if ((a == null) !== (b == null)) return a == null ? 1 : -1;   // blanks (e.g. no seed yet) always last
     const d = a == null ? 0 : typeof a === 'string' ? a.localeCompare(b) : a - b;
-    return d * sortDir || (tot.val(y.t, y.b, y.i) - tot.val(x.t, x.b, x.i)) || x.t.localeCompare(y.t);
+    return d * sortDir || (tot.val(y.t, y.b, y.i) - tot.val(x.t, x.b, x.i)) || pct(y.b) - pct(x.b) || x.t.localeCompare(y.t);
   });
   rows.forEach(r => tb.append(r.tr, r.dr));   // moving nodes keeps any expanded rows open
   headRow.querySelectorAll('th').forEach((th, k) => {
