@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 16:49 EST",
- "scores_updated": "4:49 PM",
+ "updated": "2026-11-28 16:59 EST",
+ "scores_updated": "4:59 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17867,7 +17867,7 @@
      "opp_id": "140",
      "seed": null,
      "record": "3-4",
-     "live": 68
+     "live": 74
     },
     "home": {
      "team": "Kansas City",
@@ -17879,13 +17879,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 69
+     "live": 80
     },
     "time": "3:00 PM",
     "line": "KC -1.5",
     "live": {
-     "detail": "7:35 2nd",
-     "as_of": "4:49 PM"
+     "detail": "3:57 2nd",
+     "as_of": "4:59 PM"
     }
    },
    {
@@ -17909,7 +17909,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 68
+     "live": 75
     },
     "home": {
      "team": "UNC Wilmington",
@@ -17927,13 +17927,13 @@
      "opp_id": "2335",
      "seed": null,
      "record": "7-1",
-     "live": 70
+     "live": 74
     },
     "time": "3:00 PM",
     "line": "UNCW -4.5",
     "live": {
-     "detail": "6:33 2nd",
-     "as_of": "4:49 PM"
+     "detail": "3:24 2nd",
+     "as_of": "4:59 PM"
     }
    },
    {
@@ -17957,7 +17957,7 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 44
+     "live": 48
     },
     "home": {
      "team": "Buffalo",
@@ -17975,13 +17975,13 @@
      "opp_id": "119",
      "seed": null,
      "record": "3-3",
-     "live": 38
+     "live": 46
     },
     "time": "3:30 PM",
     "line": "TOW -5.5",
     "live": {
-     "detail": "11:57 2nd",
-     "as_of": "4:49 PM"
+     "detail": "9:34 2nd",
+     "as_of": "4:59 PM"
     }
    },
    {
@@ -18012,7 +18012,7 @@
      "opp_id": "309",
      "seed": null,
      "record": "2-2",
-     "live": 19
+     "live": 24
     },
     "home": {
      "team": "Louisiana",
@@ -18024,13 +18024,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 16
+     "live": 17
     },
     "time": "4:00 PM",
     "line": "MCN -7.5",
     "live": {
-     "detail": "11:08 1st",
-     "as_of": "4:49 PM"
+     "detail": "Halftime",
+     "as_of": "4:59 PM"
     }
    },
    {
