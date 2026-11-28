@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 13:47 EST",
- "scores_updated": "1:47 PM",
+ "updated": "2026-11-28 13:48 EST",
+ "scores_updated": "1:48 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17291,7 +17291,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 60
+     "live": 62
     },
     "home": {
      "team": "N.C. State",
@@ -17314,8 +17314,8 @@
     "time": "12:00 PM",
     "line": "NCSU -20.5",
     "live": {
-     "detail": "7:27 2nd",
-     "as_of": "1:47 PM"
+     "detail": "6:49 2nd",
+     "as_of": "1:48 PM"
     }
    },
    {
@@ -17509,7 +17509,7 @@
      "opp_id": "2870",
      "seed": null,
      "record": "5-3",
-     "live": 32
+     "live": 34
     },
     "home": {
      "team": "Purdue Fort Wayne",
@@ -17526,8 +17526,8 @@
     "time": "1:00 PM",
     "line": "PFW -1.5",
     "live": {
-     "detail": "0:59 1st",
-     "as_of": "1:47 PM"
+     "detail": "0:55 1st",
+     "as_of": "1:48 PM"
     }
    },
    {
@@ -17574,8 +17574,8 @@
     "time": "1:30 PM",
     "line": "PEPP -10.5",
     "live": {
-     "detail": "11:03 1st",
-     "as_of": "1:47 PM"
+     "detail": "10:47 1st",
+     "as_of": "1:48 PM"
     }
    },
    {
