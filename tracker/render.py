@@ -216,6 +216,12 @@ td .ptsb{font-size:14px;padding:1px 7px}
 .sm{display:none}.xs{display:none}
 @media (max-width:360px){.xw{display:none}.xs{display:inline}#standings>thead th:nth-child(3),#standings>thead th:nth-child(5){width:auto}}
 @media (max-width:520px){.lg{display:none}.sm{display:inline}#standings th,#standings>thead th,#standings>tbody>tr.entry-row>td{padding:9px 6px}#standings>thead th:first-child,#standings>tbody>tr.entry-row>td:first-child{padding-left:10px}#standings .rank{width:auto;padding-right:0!important;white-space:nowrap}#standings>tbody>tr.entry-row>td:nth-child(2),#standings>thead th:nth-child(2){padding-left:6px;padding-right:2px}#standings>thead th:nth-child(3){width:48px}#standings>thead th:nth-child(4){width:44px}#standings td .ptsb{font-size:13px;padding:1px 5px}#standings>thead th:nth-child(5){width:50px}#standings>tbody>tr.entry-row>td:nth-child(2){white-space:normal}.game{grid-template-columns:5.6em 1fr}}
+/* phones: short headers and tight number columns, so the entry column gets the room and most names fit on one line */
+@media (max-width:520px){.xw{display:none}.xs{display:inline}
+#standings .rank,#standings>thead th:nth-child(n+3){width:1%!important;white-space:nowrap}
+#standings>thead th{letter-spacing:.04em}
+#standings>tbody>tr.entry-row>td:nth-child(n+3){padding-left:4px;padding-right:4px}
+#standings .mvc{width:auto}#standings .mvc:empty{display:none}}   /* the rank column only makes room for movement arrows when a row has one */
 .rank{width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
 .tot{font-weight:700;font-size:16px}
 .up{color:var(--good)}.down{color:var(--bad)}
