@@ -221,7 +221,7 @@ td .ptsb{font-size:14px;padding:1px 7px}
 #standings .rank,#standings>thead th:nth-child(n+3){width:1%!important;white-space:nowrap}
 #standings>thead th{letter-spacing:.04em}
 #standings>tbody>tr.entry-row>td:nth-child(n+3){padding-left:4px;padding-right:4px}
-#standings .mvc{width:auto}#standings .mvc:empty{display:none}}   /* the rank column only makes room for movement arrows when a row has one */
+#standings .mvc{width:auto}#standings .mvc:empty::before{content:'▲1';visibility:hidden}}   /* the rank column always keeps room for a one-digit arrow */
 .rank{width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
 .tot{font-weight:700;font-size:16px}
 .up{color:var(--good)}.down{color:var(--bad)}
