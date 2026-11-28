@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 17:19 EST",
- "scores_updated": "5:19 PM",
+ "updated": "2026-11-28 17:29 EST",
+ "scores_updated": "5:29 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17888,7 +17888,7 @@
     "tbd": false,
     "tv": "FloSports",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -17900,10 +17900,9 @@
      "owners": [],
      "id": "2335",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 80
+     "final": 80,
+     "won": false,
+     "record": "5-4"
     },
     "home": {
      "team": "UNC Wilmington",
@@ -17912,23 +17911,18 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Liberty",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 83,
      "opp_final": null,
      "opp_id": "2335",
      "seed": null,
-     "record": "7-1",
-     "live": 81
+     "record": "8-1"
     },
     "time": "3:00 PM",
-    "line": "UNCW -4.5",
-    "live": {
-     "detail": "0:02 2nd",
-     "as_of": "5:19 PM"
-    }
+    "line": "UNCW -4.5"
    },
    {
     "id": "401911032",
@@ -17951,7 +17945,7 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 68
+     "live": 73
     },
     "home": {
      "team": "Buffalo",
@@ -17969,13 +17963,13 @@
      "opp_id": "119",
      "seed": null,
      "record": "3-3",
-     "live": 61
+     "live": 69
     },
     "time": "3:30 PM",
     "line": "TOW -5.5",
     "live": {
-     "detail": "1:39 2nd",
-     "as_of": "5:19 PM"
+     "detail": "0:02 2nd",
+     "as_of": "5:29 PM"
     }
    },
    {
@@ -18006,7 +18000,7 @@
      "opp_id": "309",
      "seed": null,
      "record": "2-2",
-     "live": 30
+     "live": 33
     },
     "home": {
      "team": "Louisiana",
@@ -18018,13 +18012,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 17
+     "live": 18
     },
     "time": "4:00 PM",
     "line": "MCN -7.5",
     "live": {
-     "detail": "17:32 2nd",
-     "as_of": "5:19 PM"
+     "detail": "14:16 2nd",
+     "as_of": "5:29 PM"
     }
    },
    {
@@ -18054,7 +18048,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "3-3",
-     "live": 12
+     "live": 18
     },
     "home": {
      "team": "Seattle",
@@ -18066,13 +18060,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 11
+     "live": 14
     },
     "time": "5:00 PM",
     "line": "SEA -5.5",
     "live": {
-     "detail": "11:42 1st",
-     "as_of": "5:19 PM"
+     "detail": "7:59 1st",
+     "as_of": "5:29 PM"
     }
    },
    {
@@ -18102,7 +18096,7 @@
      "opp_id": "2239",
      "seed": null,
      "record": "2-5",
-     "live": 28
+     "live": 35
     },
     "home": {
      "team": "Cal St. Fullerton",
@@ -18114,13 +18108,13 @@
      "final": null,
      "won": null,
      "record": "3-2",
-     "live": 15
+     "live": 29
     },
     "time": "5:00 PM",
     "line": "CSUF -10.5",
     "live": {
-     "detail": "10:57 1st",
-     "as_of": "5:19 PM"
+     "detail": "5:44 1st",
+     "as_of": "5:29 PM"
     }
    },
    {
@@ -18248,7 +18242,7 @@
      "record": "4-4"
     },
     "time": "6:00 PM",
-    "line": "PENN -14.5"
+    "line": "PENN -13.5"
    },
    {
     "id": "401911381",
