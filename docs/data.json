@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 17:53 EST",
- "scores_updated": "5:53 PM",
+ "updated": "2026-11-28 18:03 EST",
+ "scores_updated": "6:03 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17994,7 +17994,7 @@
      "opp_id": "309",
      "seed": null,
      "record": "2-2",
-     "live": 37
+     "live": 42
     },
     "home": {
      "team": "Louisiana",
@@ -18006,13 +18006,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 33
+     "live": 39
     },
     "time": "4:00 PM",
     "line": "MCN -7.5",
     "live": {
-     "detail": "7:46 2nd",
-     "as_of": "5:53 PM"
+     "detail": "3:24 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -18059,8 +18059,8 @@
     "time": "5:00 PM",
     "line": "SEA -5.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:49 PM"
+     "detail": "19:13 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -18090,7 +18090,7 @@
      "opp_id": "2239",
      "seed": null,
      "record": "2-5",
-     "live": 45
+     "live": 47
     },
     "home": {
      "team": "Cal St. Fullerton",
@@ -18102,13 +18102,13 @@
      "final": null,
      "won": null,
      "record": "3-2",
-     "live": 45
+     "live": 52
     },
     "time": "5:00 PM",
     "line": "CSUF -10.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:49 PM"
+     "detail": "17:08 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -18132,7 +18132,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "Jacksonville",
@@ -18149,10 +18150,15 @@
      "opp_final": null,
      "opp_id": "3174",
      "seed": null,
-     "record": "2-5"
+     "record": "2-5",
+     "live": 4
     },
     "time": "6:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:03 1st",
+     "as_of": "6:03 PM"
+    }
    },
    {
     "id": "401927367",
