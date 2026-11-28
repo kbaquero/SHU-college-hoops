@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 16:09 EST",
- "scores_updated": "4:09 PM",
+ "updated": "2026-11-28 16:19 EST",
+ "scores_updated": "4:19 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17633,7 +17633,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -17645,16 +17645,15 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Niagara",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 83,
      "opp_final": null,
      "opp_id": "315",
      "seed": null,
-     "record": "3-5",
-     "live": 81
+     "record": "4-5"
     },
     "home": {
      "team": "Niagara",
@@ -17663,17 +17662,12 @@
      "owners": [],
      "id": "315",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "1-5",
-     "live": 69
+     "final": 75,
+     "won": false,
+     "record": "1-6"
     },
     "time": "2:00 PM",
-    "line": "LEM -1.5",
-    "live": {
-     "detail": "0:22 2nd",
-     "as_of": "4:09 PM"
-    }
+    "line": "LEM -1.5"
    },
    {
     "id": "401920077",
@@ -17873,7 +17867,7 @@
      "opp_id": "140",
      "seed": null,
      "record": "3-4",
-     "live": 37
+     "live": 43
     },
     "home": {
      "team": "Kansas City",
@@ -17885,13 +17879,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 40
+     "live": 44
     },
     "time": "3:00 PM",
     "line": "KC -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "3:59 PM"
+     "detail": "16:22 2nd",
+     "as_of": "4:19 PM"
     }
    },
    {
@@ -17915,7 +17909,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 41
+     "live": 44
     },
     "home": {
      "team": "UNC Wilmington",
@@ -17933,13 +17927,13 @@
      "opp_id": "2335",
      "seed": null,
      "record": "7-1",
-     "live": 39
+     "live": 44
     },
     "time": "3:00 PM",
     "line": "UNCW -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "3:59 PM"
+     "detail": "18:32 2nd",
+     "as_of": "4:19 PM"
     }
    },
    {
@@ -17963,7 +17957,7 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 24
+     "live": 27
     },
     "home": {
      "team": "Buffalo",
@@ -17981,13 +17975,13 @@
      "opp_id": "119",
      "seed": null,
      "record": "3-3",
-     "live": 20
+     "live": 26
     },
     "time": "3:30 PM",
     "line": "TOW -5.5",
     "live": {
-     "detail": "3:28 1st",
-     "as_of": "4:09 PM"
+     "detail": "Halftime",
+     "as_of": "4:19 PM"
     }
    },
    {
@@ -18030,13 +18024,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 5
+     "live": 8
     },
     "time": "4:00 PM",
     "line": "MCN -7.5",
     "live": {
-     "detail": "16:38 1st",
-     "as_of": "4:09 PM"
+     "detail": "13:37 1st",
+     "as_of": "4:19 PM"
     }
    },
    {
