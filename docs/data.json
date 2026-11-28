@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 18:43 EST",
- "scores_updated": "6:43 PM",
+ "updated": "2026-11-28 18:53 EST",
+ "scores_updated": "6:53 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18036,7 +18036,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "3-3",
-     "live": 61
+     "live": 67
     },
     "home": {
      "team": "Seattle",
@@ -18048,13 +18048,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 57
+     "live": 64
     },
     "time": "5:00 PM",
     "line": "SEA -5.5",
     "live": {
-     "detail": "5:58 2nd",
-     "as_of": "6:43 PM"
+     "detail": "2:31 2nd",
+     "as_of": "6:53 PM"
     }
    },
    {
@@ -18063,7 +18063,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18075,16 +18075,15 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Cal St. Fullerton",
      "pts": 0,
-     "final": null,
+     "final": 92,
      "opp_final": null,
      "opp_id": "2239",
      "seed": null,
-     "record": "2-5",
-     "live": 87
+     "record": "2-6"
     },
     "home": {
      "team": "Cal St. Fullerton",
@@ -18093,17 +18092,12 @@
      "owners": [],
      "id": "2239",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-2",
-     "live": 96
+     "final": 102,
+     "won": true,
+     "record": "4-2"
     },
     "time": "5:00 PM",
-    "line": "CSUF -10.5",
-    "live": {
-     "detail": "0:41 2nd",
-     "as_of": "6:43 PM"
-    }
+    "line": "CSUF -10.5"
    },
    {
     "id": "401920879",
@@ -18127,7 +18121,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 27
+     "live": 29
     },
     "home": {
      "team": "Jacksonville",
@@ -18145,13 +18139,13 @@
      "opp_id": "3174",
      "seed": null,
      "record": "2-5",
-     "live": 44
+     "live": 48
     },
     "time": "6:00 PM",
     "line": "",
     "live": {
-     "detail": "1:31 1st",
-     "as_of": "6:43 PM"
+     "detail": "Halftime",
+     "as_of": "6:53 PM"
     }
    },
    {
@@ -18175,7 +18169,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 21
+     "live": 33
     },
     "home": {
      "team": "North Dakota St.",
@@ -18193,13 +18187,13 @@
      "opp_id": "2181",
      "seed": null,
      "record": "3-6",
-     "live": 19
+     "live": 27
     },
     "time": "6:00 PM",
     "line": "DRKE -4.5",
     "live": {
-     "detail": "9:24 1st",
-     "as_of": "6:43 PM"
+     "detail": "4:08 1st",
+     "as_of": "6:53 PM"
     }
    },
    {
@@ -18223,7 +18217,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 29
+     "live": 31
     },
     "home": {
      "team": "Penn",
@@ -18241,13 +18235,13 @@
      "opp_id": "2083",
      "seed": null,
      "record": "4-4",
-     "live": 35
+     "live": 41
     },
     "time": "6:00 PM",
     "line": "PENN -13.5",
     "live": {
-     "detail": "2:44 1st",
-     "as_of": "6:43 PM"
+     "detail": "Halftime",
+     "as_of": "6:53 PM"
     }
    },
    {
