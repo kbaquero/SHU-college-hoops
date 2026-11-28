@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 13:48 EST",
- "scores_updated": "1:48 PM",
+ "updated": "2026-11-28 13:57 EST",
+ "scores_updated": "1:57 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17291,7 +17291,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 62
+     "live": 69
     },
     "home": {
      "team": "N.C. State",
@@ -17309,13 +17309,13 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-1",
-     "live": 81
+     "live": 96
     },
     "time": "12:00 PM",
     "line": "NCSU -20.5",
     "live": {
-     "detail": "6:49 2nd",
-     "as_of": "1:48 PM"
+     "detail": "3:40 2nd",
+     "as_of": "1:57 PM"
     }
    },
    {
@@ -17346,7 +17346,7 @@
      "opp_id": "2550",
      "seed": null,
      "record": "5-2",
-     "live": 82
+     "live": 83
     },
     "home": {
      "team": "Seton Hall",
@@ -17364,13 +17364,13 @@
      "opp_id": "2561",
      "seed": null,
      "record": "6-1",
-     "live": 78
+     "live": 85
     },
     "time": "12:00 PM",
     "line": "HALL -17.5",
     "live": {
-     "detail": "3:47 2nd",
-     "as_of": "1:47 PM"
+     "detail": "1:17 2nd",
+     "as_of": "1:57 PM"
     }
    },
    {
@@ -17431,7 +17431,7 @@
     "line": "COLG -3.5",
     "live": {
      "detail": "Halftime",
-     "as_of": "1:47 PM"
+     "as_of": "1:57 PM"
     }
    },
    {
@@ -17479,7 +17479,7 @@
     "line": "UNI -6.5",
     "live": {
      "detail": "Halftime",
-     "as_of": "1:47 PM"
+     "as_of": "1:57 PM"
     }
    },
    {
@@ -17526,8 +17526,8 @@
     "time": "1:00 PM",
     "line": "PFW -1.5",
     "live": {
-     "detail": "0:55 1st",
-     "as_of": "1:48 PM"
+     "detail": "Halftime",
+     "as_of": "1:57 PM"
     }
    },
    {
@@ -17557,7 +17557,7 @@
      "opp_id": "2492",
      "seed": null,
      "record": "4-4",
-     "live": 13
+     "live": 17
     },
     "home": {
      "team": "Pepperdine",
@@ -17569,13 +17569,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 23
+     "live": 28
     },
     "time": "1:30 PM",
     "line": "PEPP -10.5",
     "live": {
-     "detail": "10:47 1st",
-     "as_of": "1:48 PM"
+     "detail": "7:22 1st",
+     "as_of": "1:57 PM"
     }
    },
    {
@@ -17789,7 +17789,7 @@
      "record": "4-4"
     },
     "time": "2:00 PM",
-    "line": "MORG -2.5"
+    "line": "MORG -1.5"
    },
    {
     "id": "401921245",
