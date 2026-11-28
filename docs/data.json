@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 12:28 EST",
+ "updated": "2026-11-28 12:38 EST",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17290,7 +17290,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 20
+     "live": 29
     },
     "home": {
      "team": "N.C. State",
@@ -17308,13 +17308,13 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-1",
-     "live": 25
+     "live": 36
     },
     "time": "12:00 PM",
     "line": "NCSU -20.5",
     "live": {
-     "detail": "9:14 1st",
-     "as_of": "12:28 PM"
+     "detail": "4:30 1st",
+     "as_of": "12:38 PM"
     }
    },
    {
@@ -17345,7 +17345,7 @@
      "opp_id": "2550",
      "seed": null,
      "record": "5-2",
-     "live": 23
+     "live": 35
     },
     "home": {
      "team": "Seton Hall",
@@ -17363,13 +17363,13 @@
      "opp_id": "2561",
      "seed": null,
      "record": "6-1",
-     "live": 30
+     "live": 43
     },
     "time": "12:00 PM",
     "line": "HALL -17.5",
     "live": {
-     "detail": "7:11 1st",
-     "as_of": "12:28 PM"
+     "detail": "3:26 1st",
+     "as_of": "12:38 PM"
     }
    },
    {
@@ -17509,7 +17509,7 @@
      "record": "5-2"
     },
     "time": "1:00 PM",
-    "line": "PFW -2.5"
+    "line": "PFW -1.5"
    },
    {
     "id": "401926757",
@@ -17933,7 +17933,7 @@
      "record": "7-1"
     },
     "time": "3:00 PM",
-    "line": "UNCW -4.5"
+    "line": "UNCW -3.5"
    },
    {
     "id": "401911032",
@@ -19434,5 +19434,5 @@
   "date": "2026-11-28",
   "id": "401920775"
  },
- "scores_updated": "12:28 PM"
+ "scores_updated": "12:38 PM"
 }
