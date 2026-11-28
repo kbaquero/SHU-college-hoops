@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 16:19 EST",
- "scores_updated": "4:19 PM",
+ "updated": "2026-11-28 16:29 EST",
+ "scores_updated": "4:29 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17867,7 +17867,7 @@
      "opp_id": "140",
      "seed": null,
      "record": "3-4",
-     "live": 43
+     "live": 50
     },
     "home": {
      "team": "Kansas City",
@@ -17879,13 +17879,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 44
+     "live": 52
     },
     "time": "3:00 PM",
     "line": "KC -1.5",
     "live": {
-     "detail": "16:22 2nd",
-     "as_of": "4:19 PM"
+     "detail": "13:23 2nd",
+     "as_of": "4:29 PM"
     }
    },
    {
@@ -17909,7 +17909,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 44
+     "live": 50
     },
     "home": {
      "team": "UNC Wilmington",
@@ -17927,13 +17927,13 @@
      "opp_id": "2335",
      "seed": null,
      "record": "7-1",
-     "live": 44
+     "live": 53
     },
     "time": "3:00 PM",
     "line": "UNCW -4.5",
     "live": {
-     "detail": "18:32 2nd",
-     "as_of": "4:19 PM"
+     "detail": "14:10 2nd",
+     "as_of": "4:29 PM"
     }
    },
    {
@@ -18012,7 +18012,7 @@
      "opp_id": "309",
      "seed": null,
      "record": "2-2",
-     "live": 2
+     "live": 7
     },
     "home": {
      "team": "Louisiana",
@@ -18029,8 +18029,8 @@
     "time": "4:00 PM",
     "line": "MCN -7.5",
     "live": {
-     "detail": "13:37 1st",
-     "as_of": "4:19 PM"
+     "detail": "10:59 1st",
+     "as_of": "4:29 PM"
     }
    },
    {
