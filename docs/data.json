@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 14:27 EST",
- "scores_updated": "2:27 PM",
+ "updated": "2026-11-28 14:29 EST",
+ "scores_updated": "2:29 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17466,8 +17466,8 @@
     "time": "1:00 PM",
     "line": "UNI -6.5",
     "live": {
-     "detail": "8:00 2nd",
-     "as_of": "2:27 PM"
+     "detail": "7:50 2nd",
+     "as_of": "2:29 PM"
     }
    },
    {
@@ -17509,13 +17509,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 60
+     "live": 62
     },
     "time": "1:00 PM",
     "line": "PFW -1.5",
     "live": {
-     "detail": "9:23 2nd",
-     "as_of": "2:27 PM"
+     "detail": "9:16 2nd",
+     "as_of": "2:29 PM"
     }
    },
    {
@@ -17606,13 +17606,13 @@
      "opp_id": "2643",
      "seed": null,
      "record": "7-0",
-     "live": 23
+     "live": 25
     },
     "time": "2:00 PM",
     "line": "HPU -25.5",
     "live": {
-     "detail": "6:39 1st",
-     "as_of": "2:27 PM"
+     "detail": "6:38 1st",
+     "as_of": "2:29 PM"
     }
    },
    {
@@ -17659,8 +17659,8 @@
     "time": "2:00 PM",
     "line": "IOWA -32.5",
     "live": {
-     "detail": "7:35 1st",
-     "as_of": "2:27 PM"
+     "detail": "7:08 1st",
+     "as_of": "2:29 PM"
     }
    },
    {
@@ -17805,8 +17805,8 @@
     "time": "2:00 PM",
     "line": "MORG -1.5",
     "live": {
-     "detail": "7:12 1st",
-     "as_of": "2:27 PM"
+     "detail": "6:55 1st",
+     "as_of": "2:29 PM"
     }
    },
    {
