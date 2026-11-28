@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 15:29 EST",
- "scores_updated": "3:29 PM",
+ "updated": "2026-11-28 15:39 EST",
+ "scores_updated": "3:39 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17506,7 +17506,7 @@
     "tbd": false,
     "tv": "YouTube",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -17518,16 +17518,15 @@
      "owners": [
       "Chris C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Pepperdine",
      "pts": 0,
-     "final": null,
+     "final": 82,
      "opp_final": null,
      "opp_id": "2492",
      "seed": null,
-     "record": "4-4",
-     "live": 82
+     "record": "4-5"
     },
     "home": {
      "team": "Pepperdine",
@@ -17536,17 +17535,12 @@
      "owners": [],
      "id": "2492",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 88
+     "final": 88,
+     "won": true,
+     "record": "6-3"
     },
     "time": "1:30 PM",
-    "line": "PEPP -10.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "3:29 PM"
-    }
+    "line": "PEPP -10.5"
    },
    {
     "id": "401920415",
@@ -17569,7 +17563,7 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 61
+     "live": 70
     },
     "home": {
      "team": "High Point",
@@ -17588,13 +17582,13 @@
      "opp_id": "2643",
      "seed": null,
      "record": "7-0",
-     "live": 76
+     "live": 79
     },
     "time": "2:00 PM",
     "line": "HPU -25.5",
     "live": {
-     "detail": "7:39 2nd",
-     "as_of": "3:29 PM"
+     "detail": "4:17 2nd",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17618,7 +17612,7 @@
      "final": null,
      "won": null,
      "record": "2-5",
-     "live": 28
+     "live": 35
     },
     "home": {
      "team": "Iowa",
@@ -17636,13 +17630,13 @@
      "opp_id": "2504",
      "seed": null,
      "record": "4-2",
-     "live": 69
+     "live": 77
     },
     "time": "2:00 PM",
     "line": "IOWA -32.5",
     "live": {
-     "detail": "7:33 2nd",
-     "as_of": "3:29 PM"
+     "detail": "4:12 2nd",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17672,7 +17666,7 @@
      "opp_id": "315",
      "seed": null,
      "record": "3-5",
-     "live": 54
+     "live": 57
     },
     "home": {
      "team": "Niagara",
@@ -17684,13 +17678,13 @@
      "final": null,
      "won": null,
      "record": "1-5",
-     "live": 46
+     "live": 52
     },
     "time": "2:00 PM",
     "line": "LEM -1.5",
     "live": {
-     "detail": "12:17 2nd",
-     "as_of": "3:29 PM"
+     "detail": "9:25 2nd",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17722,7 +17716,7 @@
      "opp_id": "2244",
      "seed": null,
      "record": "3-3",
-     "live": 25
+     "live": 30
     },
     "home": {
      "team": "George Mason",
@@ -17734,13 +17728,13 @@
      "final": null,
      "won": null,
      "record": "6-1",
-     "live": 46
+     "live": 58
     },
     "time": "2:00 PM",
     "line": "GMU -22.5",
     "live": {
-     "detail": "11:43 2nd",
-     "as_of": "3:29 PM"
+     "detail": "8:09 2nd",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17764,7 +17758,7 @@
      "final": null,
      "won": null,
      "record": "2-5",
-     "live": 70
+     "live": 73
     },
     "home": {
      "team": "Morgan St.",
@@ -17782,13 +17776,13 @@
      "opp_id": "2363",
      "seed": null,
      "record": "4-4",
-     "live": 45
+     "live": 54
     },
     "time": "2:00 PM",
     "line": "MORG -1.5",
     "live": {
-     "detail": "7:56 2nd",
-     "as_of": "3:29 PM"
+     "detail": "4:32 2nd",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17812,7 +17806,7 @@
      "final": null,
      "won": null,
      "record": "4-2",
-     "live": 42
+     "live": 44
     },
     "home": {
      "team": "Navy",
@@ -17830,13 +17824,13 @@
      "opp_id": "2115",
      "seed": null,
      "record": "5-4",
-     "live": 34
+     "live": 42
     },
     "time": "2:00 PM",
     "line": "NAVY -1.5",
     "live": {
-     "detail": "7:27 2nd",
-     "as_of": "3:29 PM"
+     "detail": "3:39 2nd",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17860,7 +17854,7 @@
      "final": null,
      "won": null,
      "record": "1-3",
-     "live": 55
+     "live": 62
     },
     "home": {
      "team": "Presbyterian",
@@ -17879,13 +17873,13 @@
      "opp_id": "16",
      "seed": null,
      "record": "2-4",
-     "live": 44
+     "live": 55
     },
     "time": "2:00 PM",
     "line": "PRES -2.5",
     "live": {
-     "detail": "11:32 2nd",
-     "as_of": "3:29 PM"
+     "detail": "6:46 2nd",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17915,7 +17909,7 @@
      "opp_id": "140",
      "seed": null,
      "record": "3-4",
-     "live": 19
+     "live": 24
     },
     "home": {
      "team": "Kansas City",
@@ -17927,13 +17921,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 19
+     "live": 26
     },
     "time": "3:00 PM",
     "line": "KC -1.5",
     "live": {
-     "detail": "9:57 1st",
-     "as_of": "3:29 PM"
+     "detail": "7:11 1st",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -17957,7 +17951,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 21
+     "live": 28
     },
     "home": {
      "team": "UNC Wilmington",
@@ -17975,13 +17969,13 @@
      "opp_id": "2335",
      "seed": null,
      "record": "7-1",
-     "live": 15
+     "live": 26
     },
     "time": "3:00 PM",
     "line": "UNCW -4.5",
     "live": {
-     "detail": "11:22 1st",
-     "as_of": "3:29 PM"
+     "detail": "8:00 1st",
+     "as_of": "3:39 PM"
     }
    },
    {
@@ -18004,7 +17998,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-4"
+     "record": "4-4",
+     "live": 2
     },
     "home": {
      "team": "Buffalo",
@@ -18021,10 +18016,15 @@
      "opp_final": null,
      "opp_id": "119",
      "seed": null,
-     "record": "3-3"
+     "record": "3-3",
+     "live": 5
     },
     "time": "3:30 PM",
-    "line": "TOW -5.5"
+    "line": "TOW -5.5",
+    "live": {
+     "detail": "15:49 1st",
+     "as_of": "3:39 PM"
+    }
    },
    {
     "id": "401925033",
