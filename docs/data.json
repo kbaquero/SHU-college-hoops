@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 14:49 EST",
- "scores_updated": "2:49 PM",
+ "updated": "2026-11-28 14:59 EST",
+ "scores_updated": "2:59 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17367,7 +17367,7 @@
     "tbd": false,
     "tv": "FloSports",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -17384,16 +17384,15 @@
       "Sean P.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Colgate",
      "pts": 0,
-     "final": null,
+     "final": 58,
      "opp_final": null,
      "opp_id": "2142",
      "seed": null,
-     "record": "3-5",
-     "live": 58
+     "record": "3-6"
     },
     "home": {
      "team": "Colgate",
@@ -17404,23 +17403,18 @@
       "Jason H.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Vermont",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 63,
      "opp_final": null,
      "opp_id": "261",
      "seed": null,
-     "record": "3-4",
-     "live": 63
+     "record": "4-4"
     },
     "time": "1:00 PM",
-    "line": "COLG -3.5",
-    "live": {
-     "detail": "0:22 2nd",
-     "as_of": "2:49 PM"
-    }
+    "line": "COLG -3.5"
    },
    {
     "id": "401927389",
@@ -17449,7 +17443,7 @@
      "opp_id": "2460",
      "seed": null,
      "record": "2-5",
-     "live": 53
+     "live": 60
     },
     "home": {
      "team": "Northern Iowa",
@@ -17461,13 +17455,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 66
+     "live": 71
     },
     "time": "1:00 PM",
     "line": "UNI -6.5",
     "live": {
-     "detail": "0:50 2nd",
-     "as_of": "2:49 PM"
+     "detail": "End of 2nd",
+     "as_of": "2:59 PM"
     }
    },
    {
@@ -17497,7 +17491,7 @@
      "opp_id": "2870",
      "seed": null,
      "record": "5-3",
-     "live": 76
+     "live": 82
     },
     "home": {
      "team": "Purdue Fort Wayne",
@@ -17509,13 +17503,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 79
+     "live": 86
     },
     "time": "1:00 PM",
     "line": "PFW -1.5",
     "live": {
-     "detail": "2:19 2nd",
-     "as_of": "2:49 PM"
+     "detail": "0:22 2nd",
+     "as_of": "2:59 PM"
     }
    },
    {
@@ -17545,7 +17539,7 @@
      "opp_id": "2492",
      "seed": null,
      "record": "4-4",
-     "live": 51
+     "live": 61
     },
     "home": {
      "team": "Pepperdine",
@@ -17557,13 +17551,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 59
+     "live": 64
     },
     "time": "1:30 PM",
     "line": "PEPP -10.5",
     "live": {
-     "detail": "12:14 2nd",
-     "as_of": "2:49 PM"
+     "detail": "8:47 2nd",
+     "as_of": "2:59 PM"
     }
    },
    {
@@ -17690,7 +17684,7 @@
      "opp_id": "315",
      "seed": null,
      "record": "3-5",
-     "live": 36
+     "live": 42
     },
     "home": {
      "team": "Niagara",
@@ -17702,13 +17696,13 @@
      "final": null,
      "won": null,
      "record": "1-5",
-     "live": 32
+     "live": 34
     },
     "time": "2:00 PM",
     "line": "LEM -1.5",
     "live": {
-     "detail": "2:02 1st",
-     "as_of": "2:49 PM"
+     "detail": "Halftime",
+     "as_of": "2:59 PM"
     }
    },
    {
@@ -17805,8 +17799,8 @@
     "time": "2:00 PM",
     "line": "MORG -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:49 PM"
+     "detail": "20:00 2nd",
+     "as_of": "2:59 PM"
     }
    },
    {
@@ -17902,8 +17896,8 @@
     "time": "2:00 PM",
     "line": "PRES -2.5",
     "live": {
-     "detail": "0:25 1st",
-     "as_of": "2:49 PM"
+     "detail": "Halftime",
+     "as_of": "2:59 PM"
     }
    },
    {
