@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 16:59 EST",
- "scores_updated": "4:59 PM",
+ "updated": "2026-11-28 17:09 EST",
+ "scores_updated": "5:09 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17867,7 +17867,7 @@
      "opp_id": "140",
      "seed": null,
      "record": "3-4",
-     "live": 74
+     "live": 80
     },
     "home": {
      "team": "Kansas City",
@@ -17879,13 +17879,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 80
+     "live": 88
     },
     "time": "3:00 PM",
     "line": "KC -1.5",
     "live": {
-     "detail": "3:57 2nd",
-     "as_of": "4:59 PM"
+     "detail": "0:56 2nd",
+     "as_of": "5:09 PM"
     }
    },
    {
@@ -17909,7 +17909,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 75
+     "live": 78
     },
     "home": {
      "team": "UNC Wilmington",
@@ -17927,13 +17927,13 @@
      "opp_id": "2335",
      "seed": null,
      "record": "7-1",
-     "live": 74
+     "live": 76
     },
     "time": "3:00 PM",
     "line": "UNCW -4.5",
     "live": {
-     "detail": "3:24 2nd",
-     "as_of": "4:59 PM"
+     "detail": "0:28 2nd",
+     "as_of": "5:09 PM"
     }
    },
    {
@@ -17957,7 +17957,7 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 48
+     "live": 60
     },
     "home": {
      "team": "Buffalo",
@@ -17975,13 +17975,13 @@
      "opp_id": "119",
      "seed": null,
      "record": "3-3",
-     "live": 46
+     "live": 54
     },
     "time": "3:30 PM",
     "line": "TOW -5.5",
     "live": {
-     "detail": "9:34 2nd",
-     "as_of": "4:59 PM"
+     "detail": "4:26 2nd",
+     "as_of": "5:09 PM"
     }
    },
    {
@@ -18059,7 +18059,8 @@
      "opp_final": null,
      "opp_id": "2547",
      "seed": null,
-     "record": "3-3"
+     "record": "3-3",
+     "live": 4
     },
     "home": {
      "team": "Seattle",
@@ -18070,10 +18071,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-2"
+     "record": "5-2",
+     "live": 2
     },
     "time": "5:00 PM",
-    "line": "SEA -5.5"
+    "line": "SEA -5.5",
+    "live": {
+     "detail": "15:54 1st",
+     "as_of": "5:09 PM"
+    }
    },
    {
     "id": "401920160",
@@ -18101,7 +18107,8 @@
      "opp_final": null,
      "opp_id": "2239",
      "seed": null,
-     "record": "2-5"
+     "record": "2-5",
+     "live": 15
     },
     "home": {
      "team": "Cal St. Fullerton",
@@ -18112,10 +18119,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-2"
+     "record": "3-2",
+     "live": 7
     },
     "time": "5:00 PM",
-    "line": "CSUF -10.5"
+    "line": "CSUF -10.5",
+    "live": {
+     "detail": "15:25 1st",
+     "as_of": "5:09 PM"
+    }
    },
    {
     "id": "401920879",
@@ -18284,7 +18296,7 @@
      "record": "3-5"
     },
     "time": "7:00 PM",
-    "line": "CHSO -2.5"
+    "line": "CHSO -3.5"
    },
    {
     "id": "401920536",
