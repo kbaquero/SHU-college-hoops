@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 05:45 EST",
+ "updated": "2026-11-28 12:03 EST",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17289,7 +17289,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 0
     },
     "home": {
      "team": "N.C. State",
@@ -17306,10 +17307,15 @@
      "opp_final": null,
      "opp_id": "2210",
      "seed": null,
-     "record": "6-1"
+     "record": "6-1",
+     "live": 0
     },
     "time": "12:00 PM",
-    "line": "NCSU -20.5"
+    "line": "NCSU -20.5",
+    "live": {
+     "detail": "18:52 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401920890",
@@ -17338,7 +17344,8 @@
      "opp_final": null,
      "opp_id": "2550",
      "seed": null,
-     "record": "5-2"
+     "record": "5-2",
+     "live": 0
     },
     "home": {
      "team": "Seton Hall",
@@ -17355,10 +17362,15 @@
      "opp_final": null,
      "opp_id": "2561",
      "seed": null,
-     "record": "6-1"
+     "record": "6-1",
+     "live": 0
     },
     "time": "12:00 PM",
-    "line": "HALL -17.5"
+    "line": "HALL -17.5",
+    "live": {
+     "detail": "19:35 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401920775",
@@ -17413,7 +17425,7 @@
      "record": "3-4"
     },
     "time": "1:00 PM",
-    "line": "COLG -2.5"
+    "line": "COLG -3.5"
    },
    {
     "id": "401927389",
@@ -17539,7 +17551,7 @@
      "record": "5-3"
     },
     "time": "1:30 PM",
-    "line": "PEPP -9.5"
+    "line": "PEPP -10.5"
    },
    {
     "id": "401920415",
@@ -17582,7 +17594,7 @@
      "record": "7-0"
     },
     "time": "2:00 PM",
-    "line": "HPU -26.5"
+    "line": "HPU -25.5"
    },
    {
     "id": "401920728",
@@ -17710,7 +17722,7 @@
      "record": "6-1"
     },
     "time": "2:00 PM",
-    "line": "GMU -20.5"
+    "line": "GMU -21.5"
    },
    {
     "id": "401924779",
@@ -17837,7 +17849,7 @@
      "record": "2-4"
     },
     "time": "2:00 PM",
-    "line": "PRES -1.5"
+    "line": "PRES -2.5"
    },
    {
     "id": "401921009",
@@ -17879,7 +17891,7 @@
      "record": "3-5"
     },
     "time": "3:00 PM",
-    "line": "KC -2.5"
+    "line": "KC -1.5"
    },
    {
     "id": "401926796",
@@ -17921,7 +17933,7 @@
      "record": "7-1"
     },
     "time": "3:00 PM",
-    "line": "UNCW -5.5"
+    "line": "UNCW -4.5"
    },
    {
     "id": "401911032",
@@ -18048,7 +18060,7 @@
      "record": "5-2"
     },
     "time": "5:00 PM",
-    "line": "SEA -4.5"
+    "line": "SEA -5.5"
    },
    {
     "id": "401920160",
@@ -18090,7 +18102,7 @@
      "record": "3-2"
     },
     "time": "5:00 PM",
-    "line": "CSUF -11.5"
+    "line": "CSUF -10.5"
    },
    {
     "id": "401920879",
@@ -18175,7 +18187,7 @@
      "record": "3-6"
     },
     "time": "6:00 PM",
-    "line": "DRKE -5.5"
+    "line": "DRKE -4.5"
    },
    {
     "id": "401921186",
@@ -18217,7 +18229,7 @@
      "record": "4-4"
     },
     "time": "6:00 PM",
-    "line": "PENN -15.5"
+    "line": "PENN -14.5"
    },
    {
     "id": "401911381",
@@ -18302,7 +18314,7 @@
      "record": "6-1"
     },
     "time": "10:30 PM",
-    "line": "LOU -4.5"
+    "line": "LOU -6.5"
    }
   ]
  },
@@ -19421,5 +19433,6 @@
  "gotd": {
   "date": "2026-11-28",
   "id": "401920775"
- }
+ },
+ "scores_updated": "12:03 PM"
 }
