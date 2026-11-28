@@ -1,5 +1,6 @@
 {
- "updated": "2026-11-28 13:38 EST",
+ "updated": "2026-11-28 13:47 EST",
+ "scores_updated": "1:47 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17290,7 +17291,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 56
+     "live": 60
     },
     "home": {
      "team": "N.C. State",
@@ -17308,13 +17309,13 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-1",
-     "live": 72
+     "live": 81
     },
     "time": "12:00 PM",
     "line": "NCSU -20.5",
     "live": {
-     "detail": "9:28 2nd",
-     "as_of": "1:38 PM"
+     "detail": "7:27 2nd",
+     "as_of": "1:47 PM"
     }
    },
    {
@@ -17345,7 +17346,7 @@
      "opp_id": "2550",
      "seed": null,
      "record": "5-2",
-     "live": 76
+     "live": 82
     },
     "home": {
      "team": "Seton Hall",
@@ -17363,13 +17364,13 @@
      "opp_id": "2561",
      "seed": null,
      "record": "6-1",
-     "live": 74
+     "live": 78
     },
     "time": "12:00 PM",
     "line": "HALL -17.5",
     "live": {
-     "detail": "7:03 2nd",
-     "as_of": "1:38 PM"
+     "detail": "3:47 2nd",
+     "as_of": "1:47 PM"
     }
    },
    {
@@ -17404,7 +17405,7 @@
      "opp_id": "2142",
      "seed": null,
      "record": "3-5",
-     "live": 31
+     "live": 33
     },
     "home": {
      "team": "Colgate",
@@ -17424,13 +17425,13 @@
      "opp_id": "261",
      "seed": null,
      "record": "3-4",
-     "live": 33
+     "live": 38
     },
     "time": "1:00 PM",
     "line": "COLG -3.5",
     "live": {
-     "detail": "1:08 1st",
-     "as_of": "1:38 PM"
+     "detail": "Halftime",
+     "as_of": "1:47 PM"
     }
    },
    {
@@ -17460,7 +17461,7 @@
      "opp_id": "2460",
      "seed": null,
      "record": "2-5",
-     "live": 21
+     "live": 25
     },
     "home": {
      "team": "Northern Iowa",
@@ -17472,13 +17473,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 36
+     "live": 40
     },
     "time": "1:00 PM",
     "line": "UNI -6.5",
     "live": {
-     "detail": "2:22 1st",
-     "as_of": "1:38 PM"
+     "detail": "Halftime",
+     "as_of": "1:47 PM"
     }
    },
    {
@@ -17508,7 +17509,7 @@
      "opp_id": "2870",
      "seed": null,
      "record": "5-3",
-     "live": 22
+     "live": 32
     },
     "home": {
      "team": "Purdue Fort Wayne",
@@ -17520,20 +17521,20 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 19
+     "live": 31
     },
     "time": "1:00 PM",
     "line": "PFW -1.5",
     "live": {
-     "detail": "5:16 1st",
-     "as_of": "1:38 PM"
+     "detail": "0:59 1st",
+     "as_of": "1:47 PM"
     }
    },
    {
     "id": "401926757",
     "start": "2026-11-28T13:30:00-05:00",
     "tbd": false,
-    "tv": "",
+    "tv": "YouTube",
     "neutral": true,
     "completed": false,
     "kind": "nonconf",
@@ -17556,7 +17557,7 @@
      "opp_id": "2492",
      "seed": null,
      "record": "4-4",
-     "live": 5
+     "live": 13
     },
     "home": {
      "team": "Pepperdine",
@@ -17568,13 +17569,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 9
+     "live": 23
     },
     "time": "1:30 PM",
     "line": "PEPP -10.5",
     "live": {
-     "detail": "15:31 1st",
-     "as_of": "1:38 PM"
+     "detail": "11:03 1st",
+     "as_of": "1:47 PM"
     }
    },
    {
@@ -17971,9 +17972,20 @@
     "final_label": "Final",
     "event": "Cathedral Classic",
     "away": {
+     "team": "Towson",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "119",
+     "seed": null,
+     "final": null,
+     "won": null,
+     "record": "4-4"
+    },
+    "home": {
      "team": "Buffalo",
      "pool": true,
-     "home": false,
+     "home": true,
      "owners": [
       "Marty C."
      ],
@@ -17987,19 +17999,8 @@
      "seed": null,
      "record": "3-3"
     },
-    "home": {
-     "team": "Towson",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "119",
-     "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-4"
-    },
     "time": "3:30 PM",
-    "line": "TOW -3.5"
+    "line": "TOW -4.5"
    },
    {
     "id": "401925033",
@@ -18309,20 +18310,9 @@
     "final_label": "Final",
     "event": "Players Era 16 \u00b7 Championship",
     "away": {
-     "team": "Creighton",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "156",
-     "seed": null,
-     "final": null,
-     "won": null,
-     "record": "7-1"
-    },
-    "home": {
      "team": "Louisville",
      "pool": true,
-     "home": true,
+     "home": false,
      "owners": [
       "Chris C.",
       "Connor C. & Conor G."
@@ -18336,6 +18326,17 @@
      "opp_id": "156",
      "seed": null,
      "record": "6-1"
+    },
+    "home": {
+     "team": "Creighton",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "156",
+     "seed": null,
+     "final": null,
+     "won": null,
+     "record": "7-1"
     },
     "time": "10:30 PM",
     "line": "LOU -6.5"
@@ -19457,6 +19458,5 @@
  "gotd": {
   "date": "2026-11-28",
   "id": "401920775"
- },
- "scores_updated": "1:38 PM"
+ }
 }
