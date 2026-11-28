@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 18:03 EST",
- "scores_updated": "6:03 PM",
+ "updated": "2026-11-28 18:13 EST",
+ "scores_updated": "6:13 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17994,7 +17994,7 @@
      "opp_id": "309",
      "seed": null,
      "record": "2-2",
-     "live": 42
+     "live": 52
     },
     "home": {
      "team": "Louisiana",
@@ -18006,13 +18006,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 39
+     "live": 46
     },
     "time": "4:00 PM",
     "line": "MCN -7.5",
     "live": {
-     "detail": "3:24 2nd",
-     "as_of": "6:03 PM"
+     "detail": "0:16 2nd",
+     "as_of": "6:13 PM"
     }
    },
    {
@@ -18042,7 +18042,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "3-3",
-     "live": 35
+     "live": 43
     },
     "home": {
      "team": "Seattle",
@@ -18054,13 +18054,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 31
+     "live": 36
     },
     "time": "5:00 PM",
     "line": "SEA -5.5",
     "live": {
-     "detail": "19:13 2nd",
-     "as_of": "6:03 PM"
+     "detail": "15:16 2nd",
+     "as_of": "6:13 PM"
     }
    },
    {
@@ -18090,7 +18090,7 @@
      "opp_id": "2239",
      "seed": null,
      "record": "2-5",
-     "live": 47
+     "live": 57
     },
     "home": {
      "team": "Cal St. Fullerton",
@@ -18102,13 +18102,13 @@
      "final": null,
      "won": null,
      "record": "3-2",
-     "live": 52
+     "live": 67
     },
     "time": "5:00 PM",
     "line": "CSUF -10.5",
     "live": {
-     "detail": "17:08 2nd",
-     "as_of": "6:03 PM"
+     "detail": "13:06 2nd",
+     "as_of": "6:13 PM"
     }
    },
    {
@@ -18133,7 +18133,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 0
+     "live": 10
     },
     "home": {
      "team": "Jacksonville",
@@ -18151,13 +18151,13 @@
      "opp_id": "3174",
      "seed": null,
      "record": "2-5",
-     "live": 4
+     "live": 14
     },
     "time": "6:00 PM",
     "line": "",
     "live": {
-     "detail": "19:03 1st",
-     "as_of": "6:03 PM"
+     "detail": "13:43 1st",
+     "as_of": "6:13 PM"
     }
    },
    {
@@ -18222,7 +18222,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "1-7"
+     "record": "1-7",
+     "live": 5
     },
     "home": {
      "team": "Penn",
@@ -18239,10 +18240,15 @@
      "opp_final": null,
      "opp_id": "2083",
      "seed": null,
-     "record": "4-4"
+     "record": "4-4",
+     "live": 2
     },
     "time": "6:00 PM",
-    "line": "PENN -13.5"
+    "line": "PENN -13.5",
+    "live": {
+     "detail": "17:18 1st",
+     "as_of": "6:13 PM"
+    }
    },
    {
     "id": "401911381",
