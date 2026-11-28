@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 13:28 EST",
+ "updated": "2026-11-28 13:38 EST",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -17290,7 +17290,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 53
+     "live": 56
     },
     "home": {
      "team": "N.C. State",
@@ -17308,13 +17308,13 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-1",
-     "live": 70
+     "live": 72
     },
     "time": "12:00 PM",
     "line": "NCSU -20.5",
     "live": {
-     "detail": "12:45 2nd",
-     "as_of": "1:28 PM"
+     "detail": "9:28 2nd",
+     "as_of": "1:38 PM"
     }
    },
    {
@@ -17345,7 +17345,7 @@
      "opp_id": "2550",
      "seed": null,
      "record": "5-2",
-     "live": 69
+     "live": 76
     },
     "home": {
      "team": "Seton Hall",
@@ -17363,13 +17363,13 @@
      "opp_id": "2561",
      "seed": null,
      "record": "6-1",
-     "live": 68
+     "live": 74
     },
     "time": "12:00 PM",
     "line": "HALL -17.5",
     "live": {
-     "detail": "10:28 2nd",
-     "as_of": "1:28 PM"
+     "detail": "7:03 2nd",
+     "as_of": "1:38 PM"
     }
    },
    {
@@ -17404,7 +17404,7 @@
      "opp_id": "2142",
      "seed": null,
      "record": "3-5",
-     "live": 18
+     "live": 31
     },
     "home": {
      "team": "Colgate",
@@ -17424,13 +17424,13 @@
      "opp_id": "261",
      "seed": null,
      "record": "3-4",
-     "live": 20
+     "live": 33
     },
     "time": "1:00 PM",
     "line": "COLG -3.5",
     "live": {
-     "detail": "6:38 1st",
-     "as_of": "1:28 PM"
+     "detail": "1:08 1st",
+     "as_of": "1:38 PM"
     }
    },
    {
@@ -17460,7 +17460,7 @@
      "opp_id": "2460",
      "seed": null,
      "record": "2-5",
-     "live": 17
+     "live": 21
     },
     "home": {
      "team": "Northern Iowa",
@@ -17472,13 +17472,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 26
+     "live": 36
     },
     "time": "1:00 PM",
     "line": "UNI -6.5",
     "live": {
-     "detail": "7:49 1st",
-     "as_of": "1:28 PM"
+     "detail": "2:22 1st",
+     "as_of": "1:38 PM"
     }
    },
    {
@@ -17508,7 +17508,7 @@
      "opp_id": "2870",
      "seed": null,
      "record": "5-3",
-     "live": 17
+     "live": 22
     },
     "home": {
      "team": "Purdue Fort Wayne",
@@ -17520,13 +17520,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 18
+     "live": 19
     },
     "time": "1:00 PM",
     "line": "PFW -1.5",
     "live": {
-     "detail": "8:41 1st",
-     "as_of": "1:28 PM"
+     "detail": "5:16 1st",
+     "as_of": "1:38 PM"
     }
    },
    {
@@ -17555,7 +17555,8 @@
      "opp_final": null,
      "opp_id": "2492",
      "seed": null,
-     "record": "4-4"
+     "record": "4-4",
+     "live": 5
     },
     "home": {
      "team": "Pepperdine",
@@ -17566,10 +17567,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 9
     },
     "time": "1:30 PM",
-    "line": "PEPP -10.5"
+    "line": "PEPP -10.5",
+    "live": {
+     "detail": "15:31 1st",
+     "as_of": "1:38 PM"
+    }
    },
    {
     "id": "401920415",
@@ -19452,5 +19458,5 @@
   "date": "2026-11-28",
   "id": "401920775"
  },
- "scores_updated": "1:28 PM"
+ "scores_updated": "1:38 PM"
 }
