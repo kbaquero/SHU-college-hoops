@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 18:23 EST",
- "scores_updated": "6:23 PM",
+ "updated": "2026-11-28 18:33 EST",
+ "scores_updated": "6:33 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18036,7 +18036,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "3-3",
-     "live": 48
+     "live": 54
     },
     "home": {
      "team": "Seattle",
@@ -18048,13 +18048,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 43
+     "live": 50
     },
     "time": "5:00 PM",
     "line": "SEA -5.5",
     "live": {
-     "detail": "12:50 2nd",
-     "as_of": "6:23 PM"
+     "detail": "9:29 2nd",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -18084,7 +18084,7 @@
      "opp_id": "2239",
      "seed": null,
      "record": "2-5",
-     "live": 63
+     "live": 74
     },
     "home": {
      "team": "Cal St. Fullerton",
@@ -18096,13 +18096,13 @@
      "final": null,
      "won": null,
      "record": "3-2",
-     "live": 73
+     "live": 85
     },
     "time": "5:00 PM",
     "line": "CSUF -10.5",
     "live": {
-     "detail": "9:55 2nd",
-     "as_of": "6:23 PM"
+     "detail": "4:58 2nd",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -18127,7 +18127,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 13
+     "live": 20
     },
     "home": {
      "team": "Jacksonville",
@@ -18145,13 +18145,13 @@
      "opp_id": "3174",
      "seed": null,
      "record": "2-5",
-     "live": 23
+     "live": 34
     },
     "time": "6:00 PM",
     "line": "",
     "live": {
-     "detail": "10:06 1st",
-     "as_of": "6:23 PM"
+     "detail": "5:17 1st",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -18174,7 +18174,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-3"
+     "record": "4-3",
+     "live": 10
     },
     "home": {
      "team": "North Dakota St.",
@@ -18191,10 +18192,15 @@
      "opp_final": null,
      "opp_id": "2181",
      "seed": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 11
     },
     "time": "6:00 PM",
-    "line": "DRKE -4.5"
+    "line": "DRKE -4.5",
+    "live": {
+     "detail": "14:09 1st",
+     "as_of": "6:33 PM"
+    }
    },
    {
     "id": "401921186",
@@ -18217,7 +18223,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 13
+     "live": 18
     },
     "home": {
      "team": "Penn",
@@ -18235,13 +18241,13 @@
      "opp_id": "2083",
      "seed": null,
      "record": "4-4",
-     "live": 16
+     "live": 27
     },
     "time": "6:00 PM",
     "line": "PENN -13.5",
     "live": {
-     "detail": "11:30 1st",
-     "as_of": "6:23 PM"
+     "detail": "6:25 1st",
+     "as_of": "6:33 PM"
     }
    },
    {
