@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 13:53 EST",
+ "updated": "2026-11-29 14:03 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -17918,7 +17918,7 @@
     "tbd": false,
     "tv": "FloSports",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -17930,10 +17930,9 @@
      "owners": [],
      "id": "2771",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-4",
-     "live": 52
+     "final": 54,
+     "won": false,
+     "record": "3-5"
     },
     "home": {
      "team": "Colgate",
@@ -17944,23 +17943,18 @@
       "Jason H.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Merrimack",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 61,
      "opp_final": null,
      "opp_id": "2771",
      "seed": null,
-     "record": "4-4",
-     "live": 56
+     "record": "5-4"
     },
     "time": "12:00 PM",
-    "line": "MRMK -1.5",
-    "live": {
-     "detail": "1:07 2nd",
-     "as_of": "1:53 PM"
-    }
+    "line": "MRMK -1.5"
    },
    {
     "id": "401926815",
@@ -17990,7 +17984,8 @@
      "opp_final": null,
      "opp_id": "232",
      "seed": null,
-     "record": "4-3"
+     "record": "4-3",
+     "live": 0
     },
     "home": {
      "team": "Charleston",
@@ -18001,10 +17996,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-2"
+     "record": "5-2",
+     "live": 0
     },
     "time": "2:00 PM",
-    "line": "COFC -8.5"
+    "line": "COFC -8.5",
+    "live": {
+     "detail": "19:36 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401920869",
@@ -19742,5 +19742,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "1:53 PM"
+ "scores_updated": "2:03 PM"
 }
