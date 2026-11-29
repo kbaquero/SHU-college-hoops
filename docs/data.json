@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 23:48 EST",
- "scores_updated": "11:48 PM",
+ "updated": "2026-11-28 23:58 EST",
+ "scores_updated": "11:58 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18290,7 +18290,7 @@
      "opp_id": "156",
      "seed": null,
      "record": "6-1",
-     "live": 56
+     "live": 65
     },
     "home": {
      "team": "Creighton",
@@ -18302,13 +18302,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 33
+     "live": 39
     },
     "time": "10:30 PM",
     "line": "LOU -6.5",
     "live": {
-     "detail": "18:13 2nd",
-     "as_of": "11:48 PM"
+     "detail": "14:20 2nd",
+     "as_of": "11:58 PM"
     }
    }
   ]
