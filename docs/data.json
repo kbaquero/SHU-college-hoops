@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 20:34 EST",
- "scores_updated": "8:34 PM",
+ "updated": "2026-11-28 20:44 EST",
+ "scores_updated": "8:44 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18247,7 +18247,7 @@
      "opp_id": "2127",
      "seed": null,
      "record": "3-4",
-     "live": 70
+     "live": 76
     },
     "home": {
      "team": "Charleston Southern",
@@ -18259,13 +18259,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 69
+     "live": 77
     },
     "time": "7:00 PM",
     "line": "CHSO -3.5",
     "live": {
-     "detail": "6:31 2nd",
-     "as_of": "8:34 PM"
+     "detail": "2:45 2nd",
+     "as_of": "8:44 PM"
     }
    },
    {
