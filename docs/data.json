@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 19:54 EST",
- "scores_updated": "7:54 PM",
+ "updated": "2026-11-28 20:04 EST",
+ "scores_updated": "8:04 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18157,7 +18157,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 75
+     "live": 77
     },
     "home": {
      "team": "North Dakota St.",
@@ -18175,13 +18175,13 @@
      "opp_id": "2181",
      "seed": null,
      "record": "3-6",
-     "live": 57
+     "live": 66
     },
     "time": "6:00 PM",
     "line": "DRKE -4.5",
     "live": {
-     "detail": "6:16 2nd",
-     "as_of": "7:54 PM"
+     "detail": "1:50 2nd",
+     "as_of": "8:04 PM"
     }
    },
    {
@@ -18190,7 +18190,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18202,10 +18202,9 @@
      "owners": [],
      "id": "2083",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "1-7",
-     "live": 64
+     "final": 68,
+     "won": false,
+     "record": "1-8"
     },
     "home": {
      "team": "Penn",
@@ -18214,23 +18213,18 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Bucknell",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 83,
      "opp_final": null,
      "opp_id": "2083",
      "seed": null,
-     "record": "4-4",
-     "live": 78
+     "record": "5-4"
     },
     "time": "6:00 PM",
-    "line": "PENN -13.5",
-    "live": {
-     "detail": "1:30 2nd",
-     "as_of": "7:54 PM"
-    }
+    "line": "PENN -13.5"
    },
    {
     "id": "401911381",
