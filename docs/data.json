@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 13:33 EST",
+ "updated": "2026-11-29 13:43 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -17933,7 +17933,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 47
+     "live": 48
     },
     "home": {
      "team": "Colgate",
@@ -17953,13 +17953,13 @@
      "opp_id": "2771",
      "seed": null,
      "record": "4-4",
-     "live": 41
+     "live": 47
     },
     "time": "12:00 PM",
     "line": "MRMK -1.5",
     "live": {
-     "detail": "7:28 2nd",
-     "as_of": "1:33 PM"
+     "detail": "4:22 2nd",
+     "as_of": "1:43 PM"
     }
    },
    {
@@ -19742,5 +19742,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "1:33 PM"
+ "scores_updated": "1:43 PM"
 }
