@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:23 EST",
+ "updated": "2026-11-29 14:33 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -17985,7 +17985,7 @@
      "opp_id": "232",
      "seed": null,
      "record": "4-3",
-     "live": 15
+     "live": 24
     },
     "home": {
      "team": "Charleston",
@@ -17997,13 +17997,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 18
+     "live": 25
     },
     "time": "2:00 PM",
     "line": "COFC -8.5",
     "live": {
-     "detail": "9:37 1st",
-     "as_of": "2:23 PM"
+     "detail": "5:32 1st",
+     "as_of": "2:33 PM"
     }
    },
    {
@@ -18033,7 +18033,7 @@
      "opp_id": "2529",
      "seed": null,
      "record": "1-8",
-     "live": 24
+     "live": 31
     },
     "home": {
      "team": "Sacred Heart",
@@ -18045,13 +18045,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 28
+     "live": 37
     },
     "time": "2:00 PM",
     "line": "SHU -6.5",
     "live": {
-     "detail": "8:42 1st",
-     "as_of": "2:23 PM"
+     "detail": "4:33 1st",
+     "as_of": "2:33 PM"
     }
    },
    {
@@ -18183,7 +18183,7 @@
      "record": "4-3"
     },
     "time": "3:30 PM",
-    "line": "SLU -5.5"
+    "line": "SLU -6.5"
    },
    {
     "id": "401925665",
@@ -18524,7 +18524,7 @@
      "record": "3-3"
     },
     "time": "5:00 PM",
-    "line": "FGCU -3.5"
+    "line": "FGCU -2.5"
    },
    {
     "id": "401926754",
@@ -19748,5 +19748,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "2:23 PM"
+ "scores_updated": "2:33 PM"
 }
