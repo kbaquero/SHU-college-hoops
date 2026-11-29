@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 18:44 EST",
+ "updated": "2026-11-29 18:54 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18499,7 +18499,7 @@
      "opp_id": "2443",
      "seed": null,
      "record": "3-5",
-     "live": 84
+     "live": 90
     },
     "home": {
      "team": "LSU New Orleans",
@@ -18511,13 +18511,13 @@
      "final": null,
      "won": null,
      "record": "3-3",
-     "live": 76
+     "live": 84
     },
     "time": "5:00 PM",
     "line": "FGCU -3.5",
     "live": {
-     "detail": "2:56 2nd",
-     "as_of": "6:44 PM"
+     "detail": "0:21 2nd",
+     "as_of": "6:54 PM"
     }
    },
    {
@@ -18590,7 +18590,7 @@
      "opp_id": "194",
      "seed": null,
      "record": "4-5",
-     "live": 37
+     "live": 45
     },
     "home": {
      "team": "Ohio St.",
@@ -18602,13 +18602,13 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 53
+     "live": 63
     },
     "time": "5:30 PM",
     "line": "OSU -25.5",
     "live": {
-     "detail": "15:57 2nd",
-     "as_of": "6:44 PM"
+     "detail": "11:47 2nd",
+     "as_of": "6:54 PM"
     }
    },
    {
@@ -19748,5 +19748,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "6:44 PM"
+ "scores_updated": "6:54 PM"
 }
