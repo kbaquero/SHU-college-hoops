@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:43 EST",
+ "updated": "2026-11-29 14:53 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18002,8 +18002,8 @@
     "time": "2:00 PM",
     "line": "COFC -8.5",
     "live": {
-     "detail": "1:02 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -18033,7 +18033,7 @@
      "opp_id": "2529",
      "seed": null,
      "record": "1-8",
-     "live": 40
+     "live": 43
     },
     "home": {
      "team": "Sacred Heart",
@@ -18045,13 +18045,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 50
+     "live": 52
     },
     "time": "2:00 PM",
     "line": "SHU -6.5",
     "live": {
-     "detail": "1:01 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -18081,7 +18081,7 @@
      "opp_id": "322",
      "seed": null,
      "record": "4-5",
-     "live": 0
+     "live": 8
     },
     "home": {
      "team": "Lafayette",
@@ -18093,13 +18093,13 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 0
+     "live": 12
     },
     "time": "2:30 PM",
     "line": "LAF -6.5",
     "live": {
-     "detail": "18:31 1st",
-     "as_of": "2:43 PM"
+     "detail": "13:14 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -18134,7 +18134,7 @@
      "opp_id": "2275",
      "seed": null,
      "record": "3-6",
-     "live": 9
+     "live": 16
     },
     "home": {
      "team": "Hofstra",
@@ -18146,13 +18146,13 @@
      "final": null,
      "won": null,
      "record": "2-5",
-     "live": 9
+     "live": 24
     },
     "time": "2:30 PM",
     "line": "HOF -1.5",
     "live": {
-     "detail": "15:32 1st",
-     "as_of": "2:43 PM"
+     "detail": "9:33 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -18451,7 +18451,7 @@
      "record": "7-0"
     },
     "time": "4:00 PM",
-    "line": "HOU -35.5"
+    "line": "HOU -36.5"
    },
    {
     "id": "401926145",
@@ -18536,7 +18536,7 @@
      "record": "3-3"
     },
     "time": "5:00 PM",
-    "line": "FGCU -2.5"
+    "line": "FGCU -3.5"
    },
    {
     "id": "401926754",
@@ -19760,5 +19760,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "2:43 PM"
+ "scores_updated": "2:53 PM"
 }
