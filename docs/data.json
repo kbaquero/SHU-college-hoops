@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 19:03 EST",
- "scores_updated": "7:03 PM",
+ "updated": "2026-11-28 19:14 EST",
+ "scores_updated": "7:14 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18036,7 +18036,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "3-3",
-     "live": 69
+     "live": 73
     },
     "home": {
      "team": "Seattle",
@@ -18048,13 +18048,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 67
+     "live": 73
     },
     "time": "5:00 PM",
     "line": "SEA -5.5",
     "live": {
-     "detail": "0:23 2nd",
-     "as_of": "7:03 PM"
+     "detail": "4:22 OT",
+     "as_of": "7:14 PM"
     }
    },
    {
@@ -18121,7 +18121,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 31
+     "live": 35
     },
     "home": {
      "team": "Jacksonville",
@@ -18139,13 +18139,13 @@
      "opp_id": "3174",
      "seed": null,
      "record": "2-5",
-     "live": 50
+     "live": 63
     },
     "time": "6:00 PM",
     "line": "",
     "live": {
-     "detail": "18:08 2nd",
-     "as_of": "7:03 PM"
+     "detail": "14:00 2nd",
+     "as_of": "7:14 PM"
     }
    },
    {
@@ -18169,7 +18169,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 41
+     "live": 44
     },
     "home": {
      "team": "North Dakota St.",
@@ -18192,8 +18192,8 @@
     "time": "6:00 PM",
     "line": "DRKE -4.5",
     "live": {
-     "detail": "0:08 1st",
-     "as_of": "7:03 PM"
+     "detail": "Halftime",
+     "as_of": "7:14 PM"
     }
    },
    {
@@ -18217,7 +18217,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 31
+     "live": 37
     },
     "home": {
      "team": "Penn",
@@ -18235,13 +18235,13 @@
      "opp_id": "2083",
      "seed": null,
      "record": "4-4",
-     "live": 41
+     "live": 57
     },
     "time": "6:00 PM",
     "line": "PENN -13.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:53 PM"
+     "detail": "15:28 2nd",
+     "as_of": "7:14 PM"
     }
    },
    {
@@ -18271,7 +18271,7 @@
      "opp_id": "2127",
      "seed": null,
      "record": "3-4",
-     "live": 1
+     "live": 12
     },
     "home": {
      "team": "Charleston Southern",
@@ -18283,13 +18283,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 0
+     "live": 9
     },
     "time": "7:00 PM",
     "line": "CHSO -3.5",
     "live": {
-     "detail": "18:54 1st",
-     "as_of": "7:03 PM"
+     "detail": "13:42 1st",
+     "as_of": "7:14 PM"
     }
    },
    {
