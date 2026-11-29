@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 18:53 EST",
- "scores_updated": "6:53 PM",
+ "updated": "2026-11-28 19:03 EST",
+ "scores_updated": "7:03 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18036,7 +18036,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "3-3",
-     "live": 67
+     "live": 69
     },
     "home": {
      "team": "Seattle",
@@ -18048,13 +18048,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 64
+     "live": 67
     },
     "time": "5:00 PM",
     "line": "SEA -5.5",
     "live": {
-     "detail": "2:31 2nd",
-     "as_of": "6:53 PM"
+     "detail": "0:23 2nd",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -18121,7 +18121,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 29
+     "live": 31
     },
     "home": {
      "team": "Jacksonville",
@@ -18139,13 +18139,13 @@
      "opp_id": "3174",
      "seed": null,
      "record": "2-5",
-     "live": 48
+     "live": 50
     },
     "time": "6:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:53 PM"
+     "detail": "18:08 2nd",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -18169,7 +18169,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 33
+     "live": 41
     },
     "home": {
      "team": "North Dakota St.",
@@ -18187,13 +18187,13 @@
      "opp_id": "2181",
      "seed": null,
      "record": "3-6",
-     "live": 27
+     "live": 35
     },
     "time": "6:00 PM",
     "line": "DRKE -4.5",
     "live": {
-     "detail": "4:08 1st",
-     "as_of": "6:53 PM"
+     "detail": "0:08 1st",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -18270,7 +18270,8 @@
      "opp_final": null,
      "opp_id": "2127",
      "seed": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 1
     },
     "home": {
      "team": "Charleston Southern",
@@ -18281,10 +18282,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "CHSO -3.5"
+    "line": "CHSO -3.5",
+    "live": {
+     "detail": "18:54 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401920536",
