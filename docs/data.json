@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 18:24 EST",
+ "updated": "2026-11-29 18:34 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18195,7 +18195,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 36
+     "live": 48
     },
     "home": {
      "team": "Alabama St.",
@@ -18215,13 +18215,13 @@
      "opp_id": "2028",
      "seed": null,
      "record": "2-5",
-     "live": 54
+     "live": 66
     },
     "time": "4:00 PM",
     "line": "",
     "live": {
-     "detail": "7:59 2nd",
-     "as_of": "6:24 PM"
+     "detail": "4:22 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -18505,7 +18505,7 @@
      "opp_id": "2443",
      "seed": null,
      "record": "3-5",
-     "live": 60
+     "live": 73
     },
     "home": {
      "team": "LSU New Orleans",
@@ -18517,13 +18517,13 @@
      "final": null,
      "won": null,
      "record": "3-3",
-     "live": 65
+     "live": 74
     },
     "time": "5:00 PM",
     "line": "FGCU -3.5",
     "live": {
-     "detail": "10:21 2nd",
-     "as_of": "6:24 PM"
+     "detail": "6:22 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -18548,7 +18548,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 52
+     "live": 58
     },
     "home": {
      "team": "Samford",
@@ -18566,13 +18566,13 @@
      "opp_id": "2932",
      "seed": null,
      "record": "4-2",
-     "live": 91
+     "live": 100
     },
     "time": "5:00 PM",
     "line": "",
     "live": {
-     "detail": "7:56 2nd",
-     "as_of": "6:24 PM"
+     "detail": "3:48 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -19760,5 +19760,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "6:24 PM"
+ "scores_updated": "6:34 PM"
 }
