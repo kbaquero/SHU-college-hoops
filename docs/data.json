@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 20:04 EST",
- "scores_updated": "8:04 PM",
+ "updated": "2026-11-28 20:14 EST",
+ "scores_updated": "8:14 PM",
  "through": "Fri, Nov 27",
  "season": 2027,
  "standings": [
@@ -18142,7 +18142,7 @@
     "tbd": false,
     "tv": "YouTube",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18154,10 +18154,9 @@
      "owners": [],
      "id": "2181",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-3",
-     "live": 77
+     "final": 82,
+     "won": true,
+     "record": "5-3"
     },
     "home": {
      "team": "North Dakota St.",
@@ -18166,23 +18165,18 @@
      "owners": [
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Drake",
      "pts": 0,
-     "final": null,
+     "final": 70,
      "opp_final": null,
      "opp_id": "2181",
      "seed": null,
-     "record": "3-6",
-     "live": 66
+     "record": "3-7"
     },
     "time": "6:00 PM",
-    "line": "DRKE -4.5",
-    "live": {
-     "detail": "1:50 2nd",
-     "as_of": "8:04 PM"
-    }
+    "line": "DRKE -4.5"
    },
    {
     "id": "401921186",
@@ -18253,7 +18247,7 @@
      "opp_id": "2127",
      "seed": null,
      "record": "3-4",
-     "live": 46
+     "live": 54
     },
     "home": {
      "team": "Charleston Southern",
@@ -18265,13 +18259,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 38
+     "live": 52
     },
     "time": "7:00 PM",
     "line": "CHSO -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:54 PM"
+     "detail": "15:54 2nd",
+     "as_of": "8:14 PM"
     }
    },
    {
