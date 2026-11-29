@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:33 EST",
+ "updated": "2026-11-29 14:43 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -17985,7 +17985,7 @@
      "opp_id": "232",
      "seed": null,
      "record": "4-3",
-     "live": 24
+     "live": 33
     },
     "home": {
      "team": "Charleston",
@@ -17997,13 +17997,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 25
+     "live": 33
     },
     "time": "2:00 PM",
     "line": "COFC -8.5",
     "live": {
-     "detail": "5:32 1st",
-     "as_of": "2:33 PM"
+     "detail": "1:02 1st",
+     "as_of": "2:43 PM"
     }
    },
    {
@@ -18033,7 +18033,7 @@
      "opp_id": "2529",
      "seed": null,
      "record": "1-8",
-     "live": 31
+     "live": 40
     },
     "home": {
      "team": "Sacred Heart",
@@ -18045,13 +18045,13 @@
      "final": null,
      "won": null,
      "record": "2-4",
-     "live": 37
+     "live": 50
     },
     "time": "2:00 PM",
     "line": "SHU -6.5",
     "live": {
-     "detail": "4:33 1st",
-     "as_of": "2:33 PM"
+     "detail": "1:01 1st",
+     "as_of": "2:43 PM"
     }
    },
    {
@@ -18080,7 +18080,8 @@
      "opp_final": null,
      "opp_id": "322",
      "seed": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 0
     },
     "home": {
      "team": "Lafayette",
@@ -18091,10 +18092,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 0
     },
     "time": "2:30 PM",
-    "line": "LAF -6.5"
+    "line": "LAF -6.5",
+    "live": {
+     "detail": "18:31 1st",
+     "as_of": "2:43 PM"
+    }
    },
    {
     "id": "401924823",
@@ -18127,7 +18133,8 @@
      "opp_final": null,
      "opp_id": "2275",
      "seed": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 9
     },
     "home": {
      "team": "Hofstra",
@@ -18138,10 +18145,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "2-5"
+     "record": "2-5",
+     "live": 9
     },
     "time": "2:30 PM",
-    "line": "HOF -1.5"
+    "line": "HOF -1.5",
+    "live": {
+     "detail": "15:32 1st",
+     "as_of": "2:43 PM"
+    }
    },
    {
     "id": "401911255",
@@ -18439,7 +18451,7 @@
      "record": "7-0"
     },
     "time": "4:00 PM",
-    "line": "HOU -36.5"
+    "line": "HOU -35.5"
    },
    {
     "id": "401926145",
@@ -19748,5 +19760,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "2:33 PM"
+ "scores_updated": "2:43 PM"
 }
