@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 18:34 EST",
+ "updated": "2026-11-29 18:44 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18179,7 +18179,7 @@
     "tbd": false,
     "tv": "SWAC TV, Hornets Sports Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18191,11 +18191,10 @@
      "owners": [],
      "id": "2028",
      "seed": null,
-     "final": null,
-     "won": null,
+     "final": 60,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 48
+     "record": ""
     },
     "home": {
      "team": "Alabama St.",
@@ -18206,23 +18205,18 @@
       "Jason H.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Arkansas Monticello",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 72,
      "opp_final": null,
      "opp_id": "2028",
      "seed": null,
-     "record": "2-5",
-     "live": 66
+     "record": "3-5"
     },
     "time": "4:00 PM",
-    "line": "",
-    "live": {
-     "detail": "4:22 2nd",
-     "as_of": "6:34 PM"
-    }
+    "line": ""
    },
    {
     "id": "401921192",
@@ -18505,7 +18499,7 @@
      "opp_id": "2443",
      "seed": null,
      "record": "3-5",
-     "live": 73
+     "live": 84
     },
     "home": {
      "team": "LSU New Orleans",
@@ -18517,13 +18511,13 @@
      "final": null,
      "won": null,
      "record": "3-3",
-     "live": 74
+     "live": 76
     },
     "time": "5:00 PM",
     "line": "FGCU -3.5",
     "live": {
-     "detail": "6:22 2nd",
-     "as_of": "6:34 PM"
+     "detail": "2:56 2nd",
+     "as_of": "6:44 PM"
     }
    },
    {
@@ -18532,7 +18526,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18544,11 +18538,10 @@
      "owners": [],
      "id": "2932",
      "seed": null,
-     "final": null,
-     "won": null,
+     "final": 63,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 58
+     "record": ""
     },
     "home": {
      "team": "Samford",
@@ -18557,23 +18550,18 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Point",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 108,
      "opp_final": null,
      "opp_id": "2932",
      "seed": null,
-     "record": "4-2",
-     "live": 100
+     "record": "5-2"
     },
     "time": "5:00 PM",
-    "line": "",
-    "live": {
-     "detail": "3:48 2nd",
-     "as_of": "6:34 PM"
-    }
+    "line": ""
    },
    {
     "id": "401916320",
@@ -18602,7 +18590,7 @@
      "opp_id": "194",
      "seed": null,
      "record": "4-5",
-     "live": 34
+     "live": 37
     },
     "home": {
      "team": "Ohio St.",
@@ -18614,13 +18602,13 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 43
+     "live": 53
     },
     "time": "5:30 PM",
     "line": "OSU -25.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:24 PM"
+     "detail": "15:57 2nd",
+     "as_of": "6:44 PM"
     }
    },
    {
@@ -19760,5 +19748,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "6:34 PM"
+ "scores_updated": "6:44 PM"
 }
