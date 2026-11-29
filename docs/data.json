@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 16:44 EST",
+ "updated": "2026-11-29 16:54 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18152,7 +18152,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 37
+     "live": 41
     },
     "home": {
      "team": "Saint Louis",
@@ -18170,13 +18170,13 @@
      "opp_id": "58",
      "seed": null,
      "record": "4-3",
-     "live": 44
+     "live": 48
     },
     "time": "3:30 PM",
     "line": "SLU -6.5",
     "live": {
-     "detail": "2:21 1st",
-     "as_of": "4:44 PM"
+     "detail": "Halftime",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -18294,7 +18294,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 35
+     "live": 44
     },
     "home": {
      "team": "James Madison",
@@ -18312,13 +18312,13 @@
      "opp_id": "2729",
      "seed": null,
      "record": "5-2",
-     "live": 38
+     "live": 46
     },
     "time": "4:00 PM",
     "line": "JMU -5.5",
     "live": {
-     "detail": "2:43 1st",
-     "as_of": "4:44 PM"
+     "detail": "Halftime",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -18348,7 +18348,7 @@
      "opp_id": "2193",
      "seed": null,
      "record": "3-5",
-     "live": 39
+     "live": 47
     },
     "home": {
      "team": "East Tennessee St.",
@@ -18360,13 +18360,13 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 32
+     "live": 39
     },
     "time": "4:00 PM",
     "line": "ETSU -13.5",
     "live": {
-     "detail": "3:42 1st",
-     "as_of": "4:44 PM"
+     "detail": "0:00 1st",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -18396,7 +18396,7 @@
      "opp_id": "68",
      "seed": null,
      "record": "3-7",
-     "live": 24
+     "live": 28
     },
     "home": {
      "team": "Boise St.",
@@ -18408,13 +18408,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 29
+     "live": 40
     },
     "time": "4:00 PM",
     "line": "BOIS -13.5",
     "live": {
-     "detail": "6:53 1st",
-     "as_of": "4:44 PM"
+     "detail": "3:31 1st",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -18444,7 +18444,7 @@
      "opp_id": "248",
      "seed": null,
      "record": "3-4",
-     "live": 33
+     "live": 34
     },
     "home": {
      "team": "Houston",
@@ -18456,13 +18456,13 @@
      "final": null,
      "won": null,
      "record": "7-0",
-     "live": 41
+     "live": 45
     },
     "time": "4:00 PM",
     "line": "HOU -35.5",
     "live": {
-     "detail": "3:11 1st",
-     "as_of": "4:44 PM"
+     "detail": "Halftime",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -18486,7 +18486,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 32
+     "live": 39
     },
     "home": {
      "team": "SIUE",
@@ -18505,13 +18505,13 @@
      "opp_id": "2636",
      "seed": null,
      "record": "3-5",
-     "live": 31
+     "live": 38
     },
     "time": "4:00 PM",
     "line": "UTSA -1.5",
     "live": {
-     "detail": "2:26 1st",
-     "as_of": "4:44 PM"
+     "detail": "Halftime",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -18554,7 +18554,7 @@
      "record": "3-3"
     },
     "time": "5:00 PM",
-    "line": "FGCU -3.5"
+    "line": "FGCU -2.5"
    },
    {
     "id": "401926754",
@@ -19778,5 +19778,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "4:44 PM"
+ "scores_updated": "4:54 PM"
 }
