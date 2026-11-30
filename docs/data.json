@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 19:14 EST",
+ "updated": "2026-11-29 19:24 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18584,7 +18584,7 @@
      "opp_id": "194",
      "seed": null,
      "record": "4-5",
-     "live": 63
+     "live": 71
     },
     "home": {
      "team": "Ohio St.",
@@ -18596,13 +18596,13 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 89
+     "live": 93
     },
     "time": "5:30 PM",
     "line": "OSU -25.5",
     "live": {
-     "detail": "3:15 2nd",
-     "as_of": "7:14 PM"
+     "detail": "End of 2nd",
+     "as_of": "7:24 PM"
     }
    },
    {
@@ -19742,5 +19742,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "7:14 PM"
+ "scores_updated": "7:24 PM"
 }
