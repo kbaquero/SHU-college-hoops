@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 21:55 EST",
+ "updated": "2026-11-29 22:05 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18647,7 +18647,7 @@
     "tbd": false,
     "tv": "MW+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18659,16 +18659,15 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Grand Canyon",
      "pts": 0,
-     "final": null,
+     "final": 71,
      "opp_final": null,
      "opp_id": "2253",
      "seed": null,
-     "record": "1-6",
-     "live": 60
+     "record": "1-7"
     },
     "home": {
      "team": "Grand Canyon",
@@ -18677,23 +18676,18 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Incarnate Word",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 91,
      "opp_final": null,
      "opp_id": "2916",
      "seed": null,
-     "record": "6-0",
-     "live": 81
+     "record": "7-0"
     },
     "time": "8:00 PM",
-    "line": "GCU -30.5",
-    "live": {
-     "detail": "4:00 2nd",
-     "as_of": "9:55 PM"
-    }
+    "line": "GCU -30.5"
    }
   ]
  },
@@ -19742,5 +19736,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "9:55 PM"
+ "scores_updated": "10:05 PM"
 }
