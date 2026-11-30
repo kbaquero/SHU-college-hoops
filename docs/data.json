@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 19:45 EST",
+ "updated": "2026-11-29 19:55 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18626,7 +18626,7 @@
      "opp_id": "264",
      "seed": null,
      "record": "2-6",
-     "live": 5
+     "live": 10
     },
     "home": {
      "team": "Washington",
@@ -18638,13 +18638,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 7
+     "live": 11
     },
     "time": "7:30 PM",
     "line": "WASH -21.5",
     "live": {
-     "detail": "14:00 1st",
-     "as_of": "7:45 PM"
+     "detail": "10:06 1st",
+     "as_of": "7:55 PM"
     }
    },
    {
@@ -19742,5 +19742,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "7:45 PM"
+ "scores_updated": "7:55 PM"
 }
