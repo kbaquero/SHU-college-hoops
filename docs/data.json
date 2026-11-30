@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 21:25 EST",
+ "updated": "2026-11-29 21:35 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18605,7 +18605,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18617,16 +18617,15 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Washington",
      "pts": 0,
-     "final": null,
+     "final": 59,
      "opp_final": null,
      "opp_id": "264",
      "seed": null,
-     "record": "2-6",
-     "live": 52
+     "record": "2-7"
     },
     "home": {
      "team": "Washington",
@@ -18635,17 +18634,12 @@
      "owners": [],
      "id": "264",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-2",
-     "live": 63
+     "final": 68,
+     "won": true,
+     "record": "6-2"
     },
     "time": "7:30 PM",
-    "line": "WASH -21.5",
-    "live": {
-     "detail": "3:06 2nd",
-     "as_of": "9:25 PM"
-    }
+    "line": "WASH -21.5"
    },
    {
     "id": "401911348",
@@ -18674,7 +18668,7 @@
      "opp_id": "2253",
      "seed": null,
      "record": "1-6",
-     "live": 40
+     "live": 48
     },
     "home": {
      "team": "Grand Canyon",
@@ -18692,13 +18686,13 @@
      "opp_id": "2916",
      "seed": null,
      "record": "6-0",
-     "live": 58
+     "live": 65
     },
     "time": "8:00 PM",
     "line": "GCU -30.5",
     "live": {
-     "detail": "13:52 2nd",
-     "as_of": "9:25 PM"
+     "detail": "10:17 2nd",
+     "as_of": "9:35 PM"
     }
    }
   ]
@@ -19748,5 +19742,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "9:25 PM"
+ "scores_updated": "9:35 PM"
 }
