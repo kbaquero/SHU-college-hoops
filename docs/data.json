@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 20:15 EST",
+ "updated": "2026-11-29 20:25 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18626,7 +18626,7 @@
      "opp_id": "264",
      "seed": null,
      "record": "2-6",
-     "live": 22
+     "live": 24
     },
     "home": {
      "team": "Washington",
@@ -18638,13 +18638,13 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 29
+     "live": 31
     },
     "time": "7:30 PM",
     "line": "WASH -21.5",
     "live": {
-     "detail": "2:04 1st",
-     "as_of": "8:15 PM"
+     "detail": "Halftime",
+     "as_of": "8:25 PM"
     }
    },
    {
@@ -18674,7 +18674,7 @@
      "opp_id": "2253",
      "seed": null,
      "record": "1-6",
-     "live": 8
+     "live": 12
     },
     "home": {
      "team": "Grand Canyon",
@@ -18692,13 +18692,13 @@
      "opp_id": "2916",
      "seed": null,
      "record": "6-0",
-     "live": 14
+     "live": 19
     },
     "time": "8:00 PM",
     "line": "GCU -30.5",
     "live": {
-     "detail": "14:35 1st",
-     "as_of": "8:15 PM"
+     "detail": "11:47 1st",
+     "as_of": "8:25 PM"
     }
    }
   ]
@@ -19748,5 +19748,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "8:15 PM"
+ "scores_updated": "8:25 PM"
 }
