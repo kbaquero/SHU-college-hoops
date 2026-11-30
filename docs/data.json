@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:43 EST",
+ "updated": "2026-11-30 18:53 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18431,13 +18431,13 @@
      "opp_id": "2520",
      "seed": null,
      "record": "4-2",
-     "live": 18
+     "live": 25
     },
     "time": "6:30 PM",
     "line": "CONN -45.5",
     "live": {
-     "detail": "15:09 1st",
-     "as_of": "6:43 PM"
+     "detail": "11:24 1st",
+     "as_of": "6:53 PM"
     }
    },
    {
@@ -19444,5 +19444,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "6:43 PM"
+ "scores_updated": "6:53 PM"
 }
