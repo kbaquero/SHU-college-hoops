@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 21:45 EST",
+ "updated": "2026-11-29 21:55 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18668,7 +18668,7 @@
      "opp_id": "2253",
      "seed": null,
      "record": "1-6",
-     "live": 55
+     "live": 60
     },
     "home": {
      "team": "Grand Canyon",
@@ -18686,13 +18686,13 @@
      "opp_id": "2916",
      "seed": null,
      "record": "6-0",
-     "live": 75
+     "live": 81
     },
     "time": "8:00 PM",
     "line": "GCU -30.5",
     "live": {
-     "detail": "7:00 2nd",
-     "as_of": "9:45 PM"
+     "detail": "4:00 2nd",
+     "as_of": "9:55 PM"
     }
    }
   ]
@@ -19742,5 +19742,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "9:45 PM"
+ "scores_updated": "9:55 PM"
 }
