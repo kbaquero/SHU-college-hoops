@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 19:24 EST",
+ "updated": "2026-11-29 19:35 EST",
  "through": "Sat, Nov 28",
  "season": 2027,
  "standings": [
@@ -18563,7 +18563,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18575,16 +18575,15 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Ohio St.",
      "pts": 0,
-     "final": null,
+     "final": 71,
      "opp_final": null,
      "opp_id": "194",
      "seed": null,
-     "record": "4-5",
-     "live": 71
+     "record": "4-6"
     },
     "home": {
      "team": "Ohio St.",
@@ -18593,17 +18592,12 @@
      "owners": [],
      "id": "194",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-3",
-     "live": 93
+     "final": 93,
+     "won": true,
+     "record": "5-3"
     },
     "time": "5:30 PM",
-    "line": "OSU -25.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "7:24 PM"
-    }
+    "line": "OSU -25.5"
    },
    {
     "id": "401925898",
@@ -18631,7 +18625,8 @@
      "opp_final": null,
      "opp_id": "264",
      "seed": null,
-     "record": "2-6"
+     "record": "2-6",
+     "live": 0
     },
     "home": {
      "team": "Washington",
@@ -18642,10 +18637,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-2"
+     "record": "5-2",
+     "live": 0
     },
     "time": "7:30 PM",
-    "line": "WASH -21.5"
+    "line": "WASH -21.5",
+    "live": {
+     "detail": "19:27 1st",
+     "as_of": "7:35 PM"
+    }
    },
    {
     "id": "401911348",
@@ -19742,5 +19742,5 @@
   "date": "2026-11-29",
   "id": "401924823"
  },
- "scores_updated": "7:24 PM"
+ "scores_updated": "7:35 PM"
 }
