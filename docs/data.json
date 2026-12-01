@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 21:13 EST",
+ "updated": "2026-11-30 21:23 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18482,7 +18482,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18494,11 +18494,10 @@
      "owners": [],
      "id": "3134",
      "seed": null,
-     "final": null,
-     "won": null,
+     "final": 64,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 64
+     "record": ""
     },
     "home": {
      "team": "McNeese",
@@ -18508,23 +18507,18 @@
       "Dennis S.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Champion Christian",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "3134",
      "seed": null,
-     "record": "3-2",
-     "live": 86
+     "record": "4-2"
     },
     "time": "7:30 PM",
-    "line": "",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "9:13 PM"
-    }
+    "line": ""
    },
    {
     "id": "401919034",
@@ -18553,7 +18547,7 @@
      "opp_id": "2724",
      "seed": null,
      "record": "3-5",
-     "live": 66
+     "live": 70
     },
     "home": {
      "team": "Wichita St.",
@@ -18565,13 +18559,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 88
+     "live": 97
     },
     "time": "7:30 PM",
     "line": "WICH -19.5",
     "live": {
-     "detail": "3:47 2nd",
-     "as_of": "9:13 PM"
+     "detail": "0:36 2nd",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -18601,7 +18595,7 @@
      "opp_id": "233",
      "seed": null,
      "record": "3-4",
-     "live": 42
+     "live": 49
     },
     "home": {
      "team": "South Dakota",
@@ -18613,13 +18607,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 39
+     "live": 46
     },
     "time": "8:00 PM",
     "line": "MTST -4.5",
     "live": {
-     "detail": "15:27 2nd",
-     "as_of": "9:13 PM"
+     "detail": "11:19 2nd",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -18643,7 +18637,7 @@
      "final": null,
      "won": null,
      "record": "3-3",
-     "live": 5
+     "live": 11
     },
     "home": {
      "team": "Arizona St.",
@@ -18665,13 +18659,13 @@
      "opp_id": "149",
      "seed": null,
      "record": "5-2",
-     "live": 7
+     "live": 19
     },
     "time": "9:00 PM",
     "line": "ASU -21.5",
     "live": {
-     "detail": "14:23 1st",
-     "as_of": "9:13 PM"
+     "detail": "9:25 1st",
+     "as_of": "9:23 PM"
     }
    }
   ]
@@ -19462,5 +19456,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "9:13 PM"
+ "scores_updated": "9:23 PM"
 }
