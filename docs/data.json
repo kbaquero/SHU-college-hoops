@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 21:50 EST",
+ "updated": "2026-11-30 22:00 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18589,7 +18589,7 @@
      "opp_id": "233",
      "seed": null,
      "record": "3-4",
-     "live": 71
+     "live": 82
     },
     "home": {
      "team": "South Dakota",
@@ -18601,13 +18601,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 61
+     "live": 70
     },
     "time": "8:00 PM",
     "line": "MTST -4.5",
     "live": {
-     "detail": "3:19 2nd",
-     "as_of": "9:50 PM"
+     "detail": "0:34 2nd",
+     "as_of": "10:00 PM"
     }
    },
    {
@@ -19450,5 +19450,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "9:50 PM"
+ "scores_updated": "10:00 PM"
 }
