@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 21:03 EST",
+ "updated": "2026-11-30 21:13 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18498,7 +18498,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 56
+     "live": 64
     },
     "home": {
      "team": "McNeese",
@@ -18517,13 +18517,13 @@
      "opp_id": "3134",
      "seed": null,
      "record": "3-2",
-     "live": 70
+     "live": 86
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "5:36 2nd",
-     "as_of": "9:03 PM"
+     "detail": "End of 2nd",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -18553,7 +18553,7 @@
      "opp_id": "2724",
      "seed": null,
      "record": "3-5",
-     "live": 53
+     "live": 66
     },
     "home": {
      "team": "Wichita St.",
@@ -18565,13 +18565,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 80
+     "live": 88
     },
     "time": "7:30 PM",
     "line": "WICH -19.5",
     "live": {
-     "detail": "8:02 2nd",
-     "as_of": "9:03 PM"
+     "detail": "3:47 2nd",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -18601,7 +18601,7 @@
      "opp_id": "233",
      "seed": null,
      "record": "3-4",
-     "live": 38
+     "live": 42
     },
     "home": {
      "team": "South Dakota",
@@ -18613,13 +18613,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 29
+     "live": 39
     },
     "time": "8:00 PM",
     "line": "MTST -4.5",
     "live": {
-     "detail": "19:31 2nd",
-     "as_of": "9:03 PM"
+     "detail": "15:27 2nd",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -18643,7 +18643,7 @@
      "final": null,
      "won": null,
      "record": "3-3",
-     "live": 0
+     "live": 5
     },
     "home": {
      "team": "Arizona St.",
@@ -18665,13 +18665,13 @@
      "opp_id": "149",
      "seed": null,
      "record": "5-2",
-     "live": 2
+     "live": 7
     },
     "time": "9:00 PM",
     "line": "ASU -21.5",
     "live": {
-     "detail": "18:57 1st",
-     "as_of": "9:03 PM"
+     "detail": "14:23 1st",
+     "as_of": "9:13 PM"
     }
    }
   ]
@@ -19462,5 +19462,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "9:03 PM"
+ "scores_updated": "9:13 PM"
 }
