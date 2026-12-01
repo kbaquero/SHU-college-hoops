@@ -1,5 +1,6 @@
 {
- "updated": "2026-11-30 22:20 EST",
+ "updated": "2026-11-30 22:24 EST",
+ "scores_updated": "10:24 PM",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18422,11 +18423,11 @@
       "Drew & Bob D."
      ],
      "won": true,
-     "score": "",
+     "score": "103-49",
      "opp": "Rider",
      "pts": 1,
      "final": 103,
-     "opp_final": null,
+     "opp_final": 49,
      "opp_id": "2520",
      "seed": null,
      "record": "5-2"
@@ -18453,11 +18454,11 @@
       "Sean F."
      ],
      "won": false,
-     "score": "",
+     "score": "54-70",
      "opp": "Kennesaw St.",
      "pts": 0,
      "final": 54,
-     "opp_final": null,
+     "opp_final": 70,
      "opp_id": "338",
      "seed": null,
      "record": "0-8"
@@ -18508,11 +18509,11 @@
       "Sean P."
      ],
      "won": true,
-     "score": "",
+     "score": "86-64",
      "opp": "Champion Christian",
      "pts": 1,
      "final": 86,
-     "opp_final": null,
+     "opp_final": 64,
      "opp_id": "3134",
      "seed": null,
      "record": "4-2"
@@ -18539,11 +18540,11 @@
       "Joe H."
      ],
      "won": false,
-     "score": "",
+     "score": "70-97",
      "opp": "Wichita St.",
      "pts": 0,
      "final": 70,
-     "opp_final": null,
+     "opp_final": 97,
      "opp_id": "2724",
      "seed": null,
      "record": "3-6"
@@ -18581,11 +18582,11 @@
       "Marty C."
      ],
      "won": true,
-     "score": "",
+     "score": "84-72",
      "opp": "South Dakota",
      "pts": 1,
      "final": 84,
-     "opp_final": null,
+     "opp_final": 72,
      "opp_id": "233",
      "seed": null,
      "record": "4-4"
@@ -18647,13 +18648,13 @@
      "opp_id": "149",
      "seed": null,
      "record": "5-2",
-     "live": 51
+     "live": 53
     },
     "time": "9:00 PM",
     "line": "ASU -21.5",
     "live": {
-     "detail": "11:56 2nd",
-     "as_of": "10:20 PM"
+     "detail": "10:56 2nd",
+     "as_of": "10:24 PM"
     }
    }
   ]
@@ -19443,6 +19444,5 @@
  "gotd": {
   "date": "2026-11-30",
   "id": "401920687"
- },
- "scores_updated": "10:20 PM"
+ }
 }
