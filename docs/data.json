@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 22:00 EST",
+ "updated": "2026-11-30 22:10 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18568,7 +18568,7 @@
     "tbd": false,
     "tv": "Summit League Network, Midco Sports Plus",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18580,16 +18580,15 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "South Dakota",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 84,
      "opp_final": null,
      "opp_id": "233",
      "seed": null,
-     "record": "3-4",
-     "live": 82
+     "record": "4-4"
     },
     "home": {
      "team": "South Dakota",
@@ -18598,17 +18597,12 @@
      "owners": [],
      "id": "233",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-5",
-     "live": 70
+     "final": 72,
+     "won": false,
+     "record": "5-6"
     },
     "time": "8:00 PM",
-    "line": "MTST -4.5",
-    "live": {
-     "detail": "0:34 2nd",
-     "as_of": "10:00 PM"
-    }
+    "line": "MTST -4.5"
    },
    {
     "id": "401921735",
@@ -18631,7 +18625,7 @@
      "final": null,
      "won": null,
      "record": "3-3",
-     "live": 25
+     "live": 29
     },
     "home": {
      "team": "Arizona St.",
@@ -18653,13 +18647,13 @@
      "opp_id": "149",
      "seed": null,
      "record": "5-2",
-     "live": 41
+     "live": 45
     },
     "time": "9:00 PM",
     "line": "ASU -21.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:50 PM"
+     "detail": "15:52 2nd",
+     "as_of": "10:10 PM"
     }
    }
   ]
@@ -19450,5 +19444,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "10:00 PM"
+ "scores_updated": "10:10 PM"
 }
