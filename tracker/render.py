@@ -314,11 +314,11 @@ svg text{fill:var(--mute);font-size:11px}
 </section>
 
 <section class="panel" data-panel="games">
-<h2><span id="today-h">Today's games</span> <span class="h2sub" id="today-label"></span></h2>
+<h2><span id="today-h">Today</span> <span class="h2sub" id="today-label"></span></h2>
 <div class="card" id="today"></div>
-<p class="sub">Scores refresh every 10 minutes while games are live, and finals count toward the standings right away. Times are Eastern. Spreads are the last pregame line from ESPN and are missing for games without one.</p>
+<p class="sub">Scores refresh every 10 minutes while games are live, and finals count toward the standings right away. Times are in your time zone. Spreads are the last pregame line from ESPN and are missing for games without one.</p>
 
-<h2><span id="yesterday-h">Yesterday's games</span> <span class="h2sub" id="yesterday-label"></span></h2>
+<h2><span id="yesterday-h">Yesterday</span> <span class="h2sub" id="yesterday-label"></span></h2>
 <div class="card" id="yesterday"></div>
 <p class="sub">Final scores with the pool points each picked team earned.</p>
 
@@ -423,15 +423,41 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
 const D = JSON.parse(document.getElementById('data').textContent);
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-// "Updated 10:34 PM" today, "Updated yesterday, 5:52 AM", otherwise "Updated Nov 3, 5:52 AM" (Eastern)
+
+// Times show in the viewer's own time zone; the zone is named once per place (header, section labels), not per game.
+// The pool's day itself (5 AM rollover, Today/Yesterday) stays on Eastern.
+const ETZ = 'America/New_York';
+const hm = (d, tz) => new Intl.DateTimeFormat('en-US', {timeZone: tz, hour: 'numeric', minute: '2-digit'}).format(d);
+const zoneAbbr = d => {
+  const n = new Intl.DateTimeFormat('en-US', {timeZoneName: 'short'}).formatToParts(d).find(p => p.type === 'timeZoneName')?.value || '';
+  return {EST:'ET', EDT:'ET', CST:'CT', CDT:'CT', MST:'MT', MDT:'MT', PST:'PT', PDT:'PT', AKST:'AKT', AKDT:'AKT', HST:'HT'}[n] || n;
+};
+const clock = d => hm(d, undefined);
+const ZONE = zoneAbbr(new Date());   // 'ET', 'MT'...
+// an Eastern wall-clock time (date + hour:minute) as an instant
+const etInstant = (ymd, h, mi) => {
+  for (const off of ['-05:00', '-04:00']) {
+    const d = new Date(`${ymd}T${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}:00${off}`);
+    if (hm(d, ETZ) === `${h % 12 || 12}:${String(mi).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`) return d;
+  }
+  return new Date(`${ymd}T${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}:00-05:00`);
+};
+const tipTime = g => g.start && !g.tbd ? clock(new Date(g.start)) : (g.time || '');
+// scores_updated is an Eastern '11:00 PM' on the pool day (after midnight belongs to the night before)
+const asOf = () => {
+  const m = /^(\d+):(\d\d) (AM|PM)$/.exec(D.scores_updated || ''); if (!m || !D.today?.date) return D.scores_updated;
+  let h = +m[1] % 12 + (m[3] === 'PM' ? 12 : 0), ymd = D.today.date;
+  if (h < 5) ymd = new Date(Date.parse(ymd + 'T12:00:00Z') + 864e5).toISOString().slice(0, 10);
+  return clock(etInstant(ymd, h, +m[2]));
+};
+// "Updated 10:34 PM" today, "Updated yesterday, 5:52 AM", otherwise "Updated Nov 3, 5:52 AM" (the viewer's time zone)
 $('#updated').textContent = 'Updated ' + (() => {
   const m = /^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d)/.exec(D.updated || ''); if (!m) return D.updated;
-  const h = +m[4], time = `${h % 12 || 12}:${m[5]} ${h < 12 ? 'AM' : 'PM'}`;
-  const et = d => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York'}).format(d);
-  const day = `${m[1]}-${m[2]}-${m[3]}`, now = new Date();
-  if (day === et(now)) return time;
-  if (day === et(new Date(now - 864e5))) return 'yesterday, ' + time;
-  return new Date(day + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'}) + ', ' + time;
+  const at = etInstant(`${m[1]}-${m[2]}-${m[3]}`, +m[4], +m[5]), time = clock(at);
+  const loc = d => new Intl.DateTimeFormat('en-CA').format(d), now = new Date();
+  if (loc(at) === loc(now)) return `${time} ${ZONE}`;
+  if (loc(at) === loc(new Date(now - 864e5))) return `yesterday, ${time} ${ZONE}`;
+  return at.toLocaleDateString('en-US', {month: 'short', day: 'numeric'}) + `, ${time} ${ZONE}`;
 })();
 
 if (D.warnings.length) $('#warnings').innerHTML = '<div class="warn"><b>Needs attention</b><ul>' + D.warnings.map(w => '<li>' + esc(w) + '</li>').join('') + '</ul></div>';
@@ -487,7 +513,7 @@ ST.forEach((s, i) => { s.rank = i && s.live === ST[i - 1].live ? ST[i - 1].rank 
 $('#daycol').innerHTML = MORNING || STALE ? '<span title="Points gained yesterday"><span class="lg">Yesterday</span><span class="sm">Yest.</span></span>' : '<span title="Points from games that have gone final today">Today</span>';
 setInterval(() => { if (isMorning() !== MORNING) location.reload(); }, 60000);   // flip at noon without a manual refresh
 // when the numbers are from goes in the header (like Today's games); what the arrows/column mean goes underneath
-$('#standings-when').textContent = STALE ? `· Through ${D.today.label}` : !MORNING && finalsToday ? `· Live${D.scores_updated ? ' as of ' + D.scores_updated : ''}` : D.through ? `· Through ${D.through}` : '';
+$('#standings-when').textContent = STALE ? `· Through ${D.today.label}` : !MORNING && finalsToday ? `· Live${D.scores_updated ? ' as of ' + asOf() + ' ' + ZONE : ''}` : D.through ? `· Through ${D.through}` : '';
 $('#standings-label').textContent = STALE ? 'Morning update on its way · ▲▼ vs. the day before' : MORNING ? '▲▼ vs. the day before'
   : finalsToday ? 'Finals only · ▲▼ since this morning' : 'Today fills in as games go final';
 const CHEV = '<span class="chev" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M3.5 1.5L7 5l-3.5 3.5"/></svg></span>';
@@ -581,7 +607,7 @@ function gameList(td, el, labelEl, emptyMsg, finals) {
   const games = td === D.today && !STALE ? [...td.games].sort((a, b) => phase(a) - phase(b)) : td.games;
   el.innerHTML = games.map((g, idx) => {
     const when = g.completed ? esc(g.final_label || 'Final') : finals ? 'No result'
-      : g.live ? `<span class="livepill">LIVE</span><span class="lvclock">${esc(g.live.detail)}</span>` : esc(g.time);
+      : g.live ? `<span class="livepill">LIVE</span><span class="lvclock">${esc(g.live.detail)}</span>` : esc(tipTime(g));
     // a named event says enough on its own; "Neutral site" only labels unnamed neutral-site games
     const ct = g.kind === 'conf_tourney' ? ctInfo(g) : null, ev = ct ? ct.under : g.event;
     const where = ev ? `<div class="gevent">${esc(ev)}</div>` : g.neutral && !ct ? '<div class="gsite">Neutral site</div>' : '';
@@ -595,7 +621,7 @@ function gameList(td, el, labelEl, emptyMsg, finals) {
       side(g.away, '', g) + side(g.home, g.neutral ? 'vs' : 'at', g) + type + `</div></div>`;
   }).join('');
 }
-if (STALE) { $('#today-h').textContent = "Yesterday's games"; $('#yesterday-h').textContent = 'Earlier games'; }
+if (STALE) { $('#today-h').textContent = 'Yesterday'; $('#yesterday-h').textContent = 'Earlier'; }
 // Game of the Day: today's game with the most at stake for the pool.
 // Stakes = (entries involved + 3 per head-to-head pair) x points the win is worth x closeness.
 //   head-to-head pairs: the smaller side, after dropping anyone who owns both teams (they can't lose)
@@ -631,7 +657,7 @@ const PTS = __PTS__;
       `<span class="gd-own">${ownList(own(sd)) || '<span class="sep">–</span>'}</span><span class="gd-sc${lose ? ' lose' : ''}">${v ?? ''}</span>` +
       (fin ? `<span class="gd-pt">${sd.pool && own(sd).length ? pb(sd.pts || 0) : ''}</span>` : '');   // once final, what each owned side paid out
   };
-  const status = fin ? esc(g.final_label || 'Final') : live ? `<span class="livepill">LIVE</span>${esc(g.live.detail)}` : esc(g.time || '');
+  const status = fin ? esc(g.final_label || 'Final') : live ? `<span class="livepill">LIVE</span>${esc(g.live.detail)}` : esc(tipTime(g));
   const info = [status, !fin && !live && g.line && esc(g.line)].filter(Boolean)
     .map((x, i) => i ? `<span class="gd-part"><span class="sep">·</span>${x}</span>` : x).join('');   // the dot travels with its item when it wraps   // compact: status, plus the spread before tip
   el.innerHTML = `<div class="gotd"><div class="gd-top"><b><em>★</em>Game of the Day</b><span class="st">${info}</span></div>` +
@@ -640,7 +666,8 @@ const PTS = __PTS__;
 })();
 gameList(D.today, $('#today'), $('#today-label'), 'No picked teams play today.', false);
 // one timestamp for the whole list, once any game has started
-if (D.scores_updated && (D.today?.games || []).some(g => g.live || g.completed)) $('#today-label').textContent += ` · as of ${D.scores_updated}`;
+if (D.scores_updated && (D.today?.games || []).some(g => g.live || g.completed)) $('#today-label').textContent += ` · as of ${(asOf() + ' ' + ZONE).replace(/ /g, '\u00a0')}`;   // keep the time and zone together
+else if ((D.today?.games || []).length) $('#today-label').textContent += ` · Times ${ZONE}`;
 gameList(D.yesterday, $('#yesterday'), $('#yesterday-label'), 'No picked teams played yesterday.', true);
 
 // teams: sortable table. Each column: label, sort value, cell html, numeric?, first-click direction
@@ -819,7 +846,7 @@ function renderMyCard(me) {
     const team = (fin ? `<b class="tn">${esc(w.team)}</b><i>${g.neutral ? 'vs' : w === h ? 'vs' : 'at'}</i><b class="tn o">${esc(l.team)}</b>`   // both teams are theirs: both bold
       : `<b class="tn">${esc(a.team)}</b><i>${g.neutral ? 'vs' : 'at'}</i><b class="tn o">${esc(h.team)}</b>`);
     const sc = fin ? `${w.final}-${l.final}` : live && a.live != null ? `${a.live}-${h.live ?? 0}` : '';
-    const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(g.time || '');
+    const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(tipTime(g));
     const pts = g.completed ? pb((a.pts || 0) + (h.pts || 0)) : '<span></span>';
     return {pts: g.completed ? (a.pts || 0) + (h.pts || 0) : 0, done: g.completed, won: true, both: true,
       html: (sc || g.completed
@@ -834,7 +861,7 @@ function renderMyCard(me) {
       if (g.completed && m.final != null) { sc = `${m.won ? 'W' : 'L'} ${m.final}-${o.final}`; cls = m.won ? 'lead' : 'trail'; }
       else if (live && m.live != null) { sc = `${m.live}-${o.live ?? 0}`; cls = m.live > (o.live ?? 0) ? 'lead' : m.live < (o.live ?? 0) ? 'trail' : ''; }
       const pts = g.completed ? pb(m.pts || 0) : '<span></span>';
-      const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(g.time || '');
+      const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(tipTime(g));
       const team = `<b class="tn">${esc(m.team)}</b><i>${vs} ${esc(o.team)}</i>`;
       return {pts: g.completed ? (m.pts || 0) : 0, done: g.completed, won: !!m.won,
         // before tip there's no score or points yet, so the matchup gets that space instead of being cut off
@@ -849,7 +876,7 @@ function renderMyCard(me) {
     : `<div class="mc-sec mc-y"><span>${title}</span><span class="ysum none">No games</span></div>`;
   // Time decides what's worth the space: mornings lead with last night's results (and preview today);
   // from noon, or the first final, it's just today. Yesterday stays in the Games tab.
-  const todaySec = () => sec('Today', started && D.scores_updated ? 'as of ' + esc(D.scores_updated) : '', today);
+  const todaySec = () => sec('Today', started && D.scores_updated ? `as of ${esc(asOf())} ${ZONE}` : `Times ${ZONE}`, today);
   // after the switch, yesterday shrinks to one line: the day's record and points
   const ydone = yest.filter(r => r.done), ypts = ydone.reduce((a, r) => a + r.pts, 0);
   const yw = ydone.filter(r => r.won).length, yl = ydone.filter(r => !r.won || r.both).length;   // a both-yours game is a win and a loss
