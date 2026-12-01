@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 20:43 EST",
+ "updated": "2026-11-30 20:53 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18461,7 +18461,7 @@
      "opp_id": "338",
      "seed": null,
      "record": "0-7",
-     "live": 43
+     "live": 48
     },
     "home": {
      "team": "Kennesaw St.",
@@ -18473,13 +18473,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 60
+     "live": 63
     },
     "time": "7:00 PM",
     "line": "KENN -24.5",
     "live": {
-     "detail": "6:11 2nd",
-     "as_of": "8:43 PM"
+     "detail": "2:11 2nd",
+     "as_of": "8:53 PM"
     }
    },
    {
@@ -18504,7 +18504,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 35
+     "live": 47
     },
     "home": {
      "team": "McNeese",
@@ -18523,13 +18523,13 @@
      "opp_id": "3134",
      "seed": null,
      "record": "3-2",
-     "live": 51
+     "live": 68
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "14:09 2nd",
-     "as_of": "8:43 PM"
+     "detail": "8:52 2nd",
+     "as_of": "8:53 PM"
     }
    },
    {
@@ -18559,7 +18559,7 @@
      "opp_id": "2724",
      "seed": null,
      "record": "3-5",
-     "live": 40
+     "live": 51
     },
     "home": {
      "team": "Wichita St.",
@@ -18571,13 +18571,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 57
+     "live": 70
     },
     "time": "7:30 PM",
     "line": "WICH -19.5",
     "live": {
-     "detail": "15:37 2nd",
-     "as_of": "8:43 PM"
+     "detail": "11:48 2nd",
+     "as_of": "8:53 PM"
     }
    },
    {
@@ -18619,13 +18619,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 26
+     "live": 29
     },
     "time": "8:00 PM",
     "line": "MTST -4.5",
     "live": {
-     "detail": "1:40 1st",
-     "as_of": "8:43 PM"
+     "detail": "Halftime",
+     "as_of": "8:53 PM"
     }
    },
    {
@@ -19462,5 +19462,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "8:43 PM"
+ "scores_updated": "8:53 PM"
 }
