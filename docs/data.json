@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 18:23 EST",
+ "updated": "2026-12-01 18:33 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18616,7 +18616,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "Georgia",
@@ -18634,13 +18634,13 @@
      "opp_id": "103",
      "seed": null,
      "record": "6-2",
-     "live": 44
+     "live": 46
     },
     "time": "5:00 PM",
     "line": "UGA -8.5",
     "live": {
-     "detail": "11:53 2nd",
-     "as_of": "6:23 PM"
+     "detail": "8:37 2nd",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -18663,7 +18663,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "6-2"
+     "record": "6-2",
+     "live": 0
     },
     "home": {
      "team": "St. John's",
@@ -18682,10 +18683,15 @@
      "opp_final": null,
      "opp_id": "171",
      "seed": null,
-     "record": "7-1"
+     "record": "7-1",
+     "live": 0
     },
     "time": "6:30 PM",
-    "line": "SJU -26.5"
+    "line": "SJU -26.5",
+    "live": {
+     "detail": "19:36 1st",
+     "as_of": "6:33 PM"
+    }
    },
    {
     "id": "401921778",
@@ -18713,7 +18719,8 @@
      "opp_final": null,
      "opp_id": "218",
      "seed": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 0
     },
     "home": {
      "team": "Temple",
@@ -18724,10 +18731,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 0
     },
     "time": "6:30 PM",
-    "line": "VILL -9.5"
+    "line": "VILL -9.5",
+    "live": {
+     "detail": "19:10 1st",
+     "as_of": "6:33 PM"
+    }
    },
    {
     "id": "401918077",
@@ -20058,5 +20070,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "6:23 PM"
+ "scores_updated": "6:33 PM"
 }
