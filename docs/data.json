@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 17:43 EST",
+ "updated": "2026-12-01 17:53 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18634,13 +18634,13 @@
      "opp_id": "103",
      "seed": null,
      "record": "6-2",
-     "live": 24
+     "live": 26
     },
     "time": "5:00 PM",
     "line": "UGA -8.5",
     "live": {
-     "detail": "1:04 1st",
-     "as_of": "5:43 PM"
+     "detail": "Halftime",
+     "as_of": "5:53 PM"
     }
    },
    {
@@ -20058,5 +20058,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "5:43 PM"
+ "scores_updated": "5:53 PM"
 }
