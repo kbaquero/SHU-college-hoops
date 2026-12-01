@@ -94,7 +94,7 @@ main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .mc-stats{display:flex;gap:16px;padding:0 14px 12px 18px;font-size:13px;color:var(--mute)}
 .mc-stats b{color:var(--ink);font-size:15px;font-variant-numeric:tabular-nums;margin-right:3px}
 .mc-sec{border-top:1px solid var(--line);padding:10px 14px 10px 18px}
-.mc-g .t.wide{grid-column:1/4}.mc-g .t.wide i{display:inline!important;margin-left:4px!important}
+.mc-g .t.wide{grid-column:2/5}.mc-g .t.wide i{display:inline!important;margin-left:4px!important}
 .mc-y{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
 .mc-y .ysum.none{color:var(--mute);font-weight:400}
 .mc-y .ysum{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--ink);font-variant-numeric:tabular-nums}
@@ -102,14 +102,23 @@ main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .mc-none{font-size:14px;color:var(--mute)}
 .mc-h{display:flex;justify-content:space-between;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
 .mc-h span:last-child{text-transform:none;letter-spacing:0;font-weight:400}
-.mc-g{display:grid;grid-template-columns:minmax(0,1fr) 5.2em 2.3em 4.6em;gap:8px;align-items:baseline;font-size:14px;padding:3px 0}
-.mc-g .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc-g{display:grid;grid-template-columns:2.1em minmax(0,1fr) 5.2em 2.3em 4.6em;gap:8px;align-items:baseline;font-size:14px;padding:3px 0}
+.mc-g .t{font-weight:600;white-space:nowrap;display:flex;align-items:baseline;min-width:0}
+.mc-g .t .tn{font-weight:600;flex:none}.mc-g.both .t .tn.o{flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
+.mc-g .t i{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+/* games worth more than a non-conference game say so; the opponent's name gives way first */
+.mc-g .gkc{justify-self:center;align-self:center}
+/* a section with only non-conference games drops the tag column */
+.mc-sec:not(:has(.gk)) .mc-g{grid-template-columns:minmax(0,1fr) 5.2em 2.3em 4.6em}
+.mc-sec:not(:has(.gk)) .gkc{display:none}.mc-sec:not(:has(.gk)) .mc-g .t.wide{grid-column:1/4}
+.mc-g .gk{flex:none;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 5px;border-radius:4px;color:var(--tagc);background:color-mix(in srgb,var(--tagc) 15%,transparent);white-space:nowrap}
 .mc-g .t i{font-style:normal;font-weight:400;color:var(--mute);font-size:12px;margin-left:4px}
 .mc-g .s{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.mc-g .s.lead{font-weight:650}.mc-g .s.trail{color:var(--mute)}
 .mc-g .ptsb{justify-self:center;min-width:0}
-.mc-g .st{font-size:12px;color:var(--mute);text-align:right;white-space:nowrap}.mc-g .st.live{color:var(--ink);font-weight:600}.mc-g .st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-right:5px;vertical-align:1px;animation:livepulse 1.6s ease-in-out infinite}
-@media (max-width:360px){.mc-g{grid-template-columns:minmax(0,1fr) 5.6em 2.2em 4.2em;gap:6px;font-size:13px}
-  .mc-g .t{white-space:normal}.mc-g .t i{display:block;margin-left:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.mc-g .st{font-size:12px;color:var(--mute);text-align:right;white-space:nowrap;justify-self:end;width:max-content}   /* a long live clock grows leftward, so every status ends on the same right edge */.mc-g .st.live{color:var(--ink);font-weight:600}.mc-g .st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-right:5px;vertical-align:1px;animation:livepulse 1.6s ease-in-out infinite}
+@media (max-width:360px){.mc-sec:not(:has(.gk)) .mc-g{grid-template-columns:minmax(0,1fr) 5.6em 2.2em 4.2em}
+  .mc-g{grid-template-columns:2.1em minmax(0,1fr) 5.6em 2.2em 4.2em;gap:6px;font-size:13px}
+  .mc-g .t{white-space:normal;flex-wrap:wrap}.mc-g .t i{flex:1 0 100%;order:2;margin-left:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mc-g .t.wide i{margin-left:0!important}}
 
 .viewas{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;color:var(--mute)}
 .viewas select{font:inherit;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 28px 5px 10px;
@@ -529,6 +538,14 @@ ST.forEach(s => {
 
 // game lists (today = upcoming from this morning, yesterday = finals)
 const roundLong = {playin:'First Four', r64:'Round of 64', r32:'Round of 32', s16:'Sweet 16', e8:'Elite Eight', f4:'Final Four', final:'National Championship'};
+// the Daily Summary's tag for a game worth more than a non-conference one
+const roundShort = {playin:'F4', r64:'R64', r32:'R32', s16:'S16', e8:'E8', f4:'FF', final:'Title'};
+const gkc = g => `<span class="gkc">${gk(g)}</span>`;   // the tag's own column at the far left, empty for non-conference games
+const gk = g => {
+  const ct = g.kind === 'conf_tourney' && ctInfo(g);
+  const txt = g.kind === 'conf' ? 'C' : ct ? 'CT' : g.kind === 'ncaa' ? (roundShort[g.round] || 'NCAA') : '';
+  return txt ? `<span class="gk k-${g.kind}">${txt}</span>` : '';
+};
 const kindName = {nonconf:'Non-conference', conf:'Conference', conf_tourney:'Conference tournament', ncaa:'NCAA tournament', other_post:'Postseason'};
 const phase = g => g.completed ? 2 : g.live ? 0 : 1;
 // conference tournaments: 'Big East Tournament · Semifinal' -> tag 'Big East Tournament', 'Semifinal' under the time;
@@ -799,15 +816,15 @@ function renderMyCard(me) {
   const bothRow = (g, finals) => {
     const a = g.away, h = g.home, live = !g.completed && g.live, fin = g.completed && a.final != null;
     const w = fin ? (a.won ? a : h) : null, l = fin ? (a.won ? h : a) : null;
-    const team = fin ? `${esc(w.team)}<i>${g.neutral ? 'vs' : w === h ? 'vs' : 'at'}</i>${esc(l.team)}`   // both teams are theirs: both bold
-      : `${esc(a.team)}<i>${g.neutral ? 'vs' : 'at'}</i>${esc(h.team)}`;
+    const team = (fin ? `<b class="tn">${esc(w.team)}</b><i>${g.neutral ? 'vs' : w === h ? 'vs' : 'at'}</i><b class="tn o">${esc(l.team)}</b>`   // both teams are theirs: both bold
+      : `<b class="tn">${esc(a.team)}</b><i>${g.neutral ? 'vs' : 'at'}</i><b class="tn o">${esc(h.team)}</b>`);
     const sc = fin ? `${w.final}-${l.final}` : live && a.live != null ? `${a.live}-${h.live ?? 0}` : '';
     const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(g.time || '');
     const pts = g.completed ? pb((a.pts || 0) + (h.pts || 0)) : '<span></span>';
     return {pts: g.completed ? (a.pts || 0) + (h.pts || 0) : 0, done: g.completed, won: true, both: true,
       html: (sc || g.completed
-        ? `<div class="mc-g both"><span class="t">${team}</span><span class="s">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
-        : `<div class="mc-g both"><span class="t wide">${team}</span><span class="st">${st}</span></div>`)};
+        ? `<div class="mc-g both">${gkc(g)}<span class="t">${team}</span><span class="s">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
+        : `<div class="mc-g both">${gkc(g)}<span class="t wide">${team}</span><span class="st">${st}</span></div>`)};
   };
   const rows = (td, finals) => (td?.games || []).flatMap(g => mineSide(g.away) && mineSide(g.home) ? [bothRow(g, finals)] : [[g.away, g.home, false], [g.home, g.away, true]]
     .filter(([m]) => mineSide(m)).map(([m, o, isHome]) => {
@@ -818,12 +835,12 @@ function renderMyCard(me) {
       else if (live && m.live != null) { sc = `${m.live}-${o.live ?? 0}`; cls = m.live > (o.live ?? 0) ? 'lead' : m.live < (o.live ?? 0) ? 'trail' : ''; }
       const pts = g.completed ? pb(m.pts || 0) : '<span></span>';
       const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(g.time || '');
-      const team = `${esc(m.team)}<i>${vs} ${esc(o.team)}</i>`;
+      const team = `<b class="tn">${esc(m.team)}</b><i>${vs} ${esc(o.team)}</i>`;
       return {pts: g.completed ? (m.pts || 0) : 0, done: g.completed, won: !!m.won,
         // before tip there's no score or points yet, so the matchup gets that space instead of being cut off
         html: sc || g.completed
-          ? `<div class="mc-g"><span class="t">${team}</span><span class="s ${cls}">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
-          : `<div class="mc-g"><span class="t wide">${team}</span><span class="st">${st}</span></div>`};
+          ? `<div class="mc-g">${gkc(g)}<span class="t">${team}</span><span class="s ${cls}">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
+          : `<div class="mc-g">${gkc(g)}<span class="t wide">${team}</span><span class="st">${st}</span></div>`};
     }));
   const today = rows(STALE ? D.today : {games: [...(D.today?.games || [])].sort((a, b) => phase(a) - phase(b))}, false), yest = rows(D.yesterday, true);
   const started = (D.today?.games || []).some(g => g.live || g.completed);

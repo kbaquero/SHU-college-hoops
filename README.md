@@ -112,6 +112,8 @@ How games are classified:
 - **The Daily Summary** leads with yesterday's results in the morning (plus today's games as a preview), then
   shows today plus a one-line yesterday (record and points) from noon (or the first final). Full results stay on the
   Games tab. Today's games, there and on the Games tab, run live first, then upcoming by tip, then finals.
+  Conference, conference tournament and NCAA games carry a small C / CT / round tag in a left column; a day with
+  only non-conference games shows no tag column.
   Tournament games show seeds. Conference tournament games are tagged by tournament ("SEC Tournament", "ACC Final"
   for title games), and a conference champion's points show as two pills, +2 for the win and +5 for the title.
 - **Game of the Day** (Standings tab under the summary; marked in gold on the Games tab): today's game with the most
