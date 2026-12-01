@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 12:03 EST",
+ "updated": "2026-12-01 12:13 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18571,7 +18571,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "Southern",
@@ -18590,10 +18591,15 @@
      "opp_final": null,
      "opp_id": "3134",
      "seed": null,
-     "record": "1-7"
+     "record": "1-7",
+     "live": 15
     },
     "time": "12:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "14:29 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401906785",
@@ -18721,7 +18727,7 @@
      "record": "3-4"
     },
     "time": "6:30 PM",
-    "line": "VILL -8.5"
+    "line": "VILL -9.5"
    },
    {
     "id": "401918077",
@@ -19298,7 +19304,7 @@
      "record": "4-4"
     },
     "time": "8:00 PM",
-    "line": "MICH -40.5"
+    "line": "MICH -39.5"
    },
    {
     "id": "401918973",
@@ -20052,5 +20058,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "12:03 PM"
+ "scores_updated": "12:13 PM"
 }
