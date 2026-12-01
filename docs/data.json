@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 23:00 EST",
- "scores_updated": "11:00 PM",
+ "updated": "2026-11-30 23:57 EST",
+ "scores_updated": "11:57 PM",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18639,11 +18639,11 @@
       "Drew & Bob D."
      ],
      "won": true,
-     "score": "",
+     "score": "72-57",
      "opp": "Montana",
      "pts": 1,
      "final": 72,
-     "opp_final": null,
+     "opp_final": 57,
      "opp_id": "149",
      "seed": null,
      "record": "6-2"
