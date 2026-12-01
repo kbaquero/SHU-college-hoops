@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 13:33 EST",
+ "updated": "2026-12-01 13:43 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18556,7 +18556,7 @@
     "tbd": false,
     "tv": "",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18568,11 +18568,10 @@
      "owners": [],
      "id": "3134",
      "seed": null,
-     "final": null,
-     "won": null,
+     "final": 57,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 46
+     "record": ""
     },
     "home": {
      "team": "Southern",
@@ -18583,23 +18582,18 @@
       "Joe H.",
       "Jason H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Champion Christian",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 109,
      "opp_final": null,
      "opp_id": "3134",
      "seed": null,
-     "record": "1-7",
-     "live": 102
+     "record": "2-7"
     },
     "time": "12:00 PM",
-    "line": "",
-    "live": {
-     "detail": "2:52 2nd",
-     "as_of": "1:33 PM"
-    }
+    "line": ""
    },
    {
     "id": "401906785",
@@ -18946,7 +18940,7 @@
      "record": "7-1"
     },
     "time": "7:00 PM",
-    "line": "NCSU -7.5"
+    "line": "NCSU -8.5"
    },
    {
     "id": "401921187",
@@ -19474,7 +19468,7 @@
      "record": "7-1"
     },
     "time": "9:00 PM",
-    "line": "LOU -4.5"
+    "line": "LOU -5.5"
    },
    {
     "id": "401906808",
@@ -20058,5 +20052,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "1:33 PM"
+ "scores_updated": "1:43 PM"
 }
