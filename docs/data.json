@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 20:23 EST",
+ "updated": "2026-11-30 20:33 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18393,7 +18393,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18405,10 +18405,9 @@
      "owners": [],
      "id": "2520",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "2-7",
-     "live": 45
+     "final": 49,
+     "won": false,
+     "record": "2-8"
     },
     "home": {
      "team": "Connecticut",
@@ -18422,23 +18421,18 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Rider",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 103,
      "opp_final": null,
      "opp_id": "2520",
      "seed": null,
-     "record": "4-2",
-     "live": 96
+     "record": "5-2"
     },
     "time": "6:30 PM",
-    "line": "CONN -45.5",
-    "live": {
-     "detail": "2:45 2nd",
-     "as_of": "8:23 PM"
-    }
+    "line": "CONN -45.5"
    },
    {
     "id": "401926789",
@@ -18467,7 +18461,7 @@
      "opp_id": "338",
      "seed": null,
      "record": "0-7",
-     "live": 29
+     "live": 39
     },
     "home": {
      "team": "Kennesaw St.",
@@ -18479,13 +18473,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 45
+     "live": 54
     },
     "time": "7:00 PM",
     "line": "KENN -24.5",
     "live": {
-     "detail": "14:15 2nd",
-     "as_of": "8:23 PM"
+     "detail": "10:19 2nd",
+     "as_of": "8:33 PM"
     }
    },
    {
@@ -18510,7 +18504,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 26
+     "live": 35
     },
     "home": {
      "team": "McNeese",
@@ -18529,13 +18523,13 @@
      "opp_id": "3134",
      "seed": null,
      "record": "3-2",
-     "live": 40
+     "live": 47
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:13 PM"
+     "detail": "15:45 2nd",
+     "as_of": "8:33 PM"
     }
    },
    {
@@ -18613,7 +18607,7 @@
      "opp_id": "233",
      "seed": null,
      "record": "3-4",
-     "live": 20
+     "live": 32
     },
     "home": {
      "team": "South Dakota",
@@ -18625,13 +18619,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 16
+     "live": 19
     },
     "time": "8:00 PM",
     "line": "MTST -4.5",
     "live": {
-     "detail": "10:35 1st",
-     "as_of": "8:23 PM"
+     "detail": "5:53 1st",
+     "as_of": "8:33 PM"
     }
    },
    {
@@ -19468,5 +19462,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "8:23 PM"
+ "scores_updated": "8:33 PM"
 }
