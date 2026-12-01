@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 17:53 EST",
+ "updated": "2026-12-01 18:03 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18616,7 +18616,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 27
+     "live": 29
     },
     "home": {
      "team": "Georgia",
@@ -18639,8 +18639,8 @@
     "time": "5:00 PM",
     "line": "UGA -8.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:53 PM"
+     "detail": "19:25 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -20058,5 +20058,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "5:53 PM"
+ "scores_updated": "6:03 PM"
 }
