@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 19:33 EST",
+ "updated": "2026-11-30 19:43 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18431,13 +18431,13 @@
      "opp_id": "2520",
      "seed": null,
      "record": "4-2",
-     "live": 49
+     "live": 56
     },
     "time": "6:30 PM",
     "line": "CONN -45.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:23 PM"
+     "detail": "18:07 2nd",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -18467,7 +18467,7 @@
      "opp_id": "338",
      "seed": null,
      "record": "0-7",
-     "live": 17
+     "live": 23
     },
     "home": {
      "team": "Kennesaw St.",
@@ -18479,13 +18479,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 16
+     "live": 26
     },
     "time": "7:00 PM",
     "line": "KENN -24.5",
     "live": {
-     "detail": "7:24 1st",
-     "as_of": "7:33 PM"
+     "detail": "3:30 1st",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -18509,7 +18509,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 12
     },
     "home": {
      "team": "McNeese",
@@ -18527,10 +18528,15 @@
      "opp_final": null,
      "opp_id": "3134",
      "seed": null,
-     "record": "3-2"
+     "record": "3-2",
+     "live": 15
     },
     "time": "7:30 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "13:19 1st",
+     "as_of": "7:43 PM"
+    }
    },
    {
     "id": "401919034",
@@ -18559,7 +18565,7 @@
      "opp_id": "2724",
      "seed": null,
      "record": "3-5",
-     "live": 0
+     "live": 5
     },
     "home": {
      "team": "Wichita St.",
@@ -18571,13 +18577,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 0
+     "live": 18
     },
     "time": "7:30 PM",
     "line": "WICH -19.5",
     "live": {
-     "detail": "19:44 1st",
-     "as_of": "7:33 PM"
+     "detail": "14:25 1st",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -19456,5 +19462,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "7:33 PM"
+ "scores_updated": "7:43 PM"
 }
