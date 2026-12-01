@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 22:10 EST",
+ "updated": "2026-11-30 22:20 EST",
  "through": "Sun, Nov 29",
  "season": 2027,
  "standings": [
@@ -18625,7 +18625,7 @@
      "final": null,
      "won": null,
      "record": "3-3",
-     "live": 29
+     "live": 41
     },
     "home": {
      "team": "Arizona St.",
@@ -18647,13 +18647,13 @@
      "opp_id": "149",
      "seed": null,
      "record": "5-2",
-     "live": 45
+     "live": 51
     },
     "time": "9:00 PM",
     "line": "ASU -21.5",
     "live": {
-     "detail": "15:52 2nd",
-     "as_of": "10:10 PM"
+     "detail": "11:56 2nd",
+     "as_of": "10:20 PM"
     }
    }
   ]
@@ -19444,5 +19444,5 @@
   "date": "2026-11-30",
   "id": "401920687"
  },
- "scores_updated": "10:10 PM"
+ "scores_updated": "10:20 PM"
 }
