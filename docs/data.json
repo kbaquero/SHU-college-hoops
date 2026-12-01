@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 13:43 EST",
+ "updated": "2026-12-01 17:03 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18615,7 +18615,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "7-1"
+     "record": "7-1",
+     "live": 2
     },
     "home": {
      "team": "Georgia",
@@ -18632,10 +18633,15 @@
      "opp_final": null,
      "opp_id": "103",
      "seed": null,
-     "record": "6-2"
+     "record": "6-2",
+     "live": 2
     },
     "time": "5:00 PM",
-    "line": "UGA -8.5"
+    "line": "UGA -8.5",
+    "live": {
+     "detail": "19:10 1st",
+     "as_of": "5:03 PM"
+    }
    },
    {
     "id": "401920683",
@@ -18679,7 +18685,7 @@
      "record": "7-1"
     },
     "time": "6:30 PM",
-    "line": "SJU -27.5"
+    "line": "SJU -26.5"
    },
    {
     "id": "401921778",
@@ -18805,7 +18811,7 @@
      "record": "4-4"
     },
     "time": "7:00 PM",
-    "line": "PUR -1.5"
+    "line": "PUR -2.5"
    },
    {
     "id": "401920880",
@@ -19109,7 +19115,7 @@
      "record": "4-4"
     },
     "time": "7:00 PM",
-    "line": "LAS -4.5"
+    "line": "LAS -5.5"
    },
    {
     "id": "401912712",
@@ -19210,7 +19216,7 @@
      "record": "4-4"
     },
     "time": "7:30 PM",
-    "line": "MARQ -34.5"
+    "line": "MARQ -33.5"
    },
    {
     "id": "401921873",
@@ -19383,7 +19389,7 @@
      "record": "7-1"
     },
     "time": "9:00 PM",
-    "line": "ARIZ -36.5"
+    "line": "ARIZ -37.5"
    },
    {
     "id": "401909731",
@@ -20052,5 +20058,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "1:43 PM"
+ "scores_updated": "5:03 PM"
 }
