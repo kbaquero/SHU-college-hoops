@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 21:51 EST",
+ "updated": "2026-12-01 22:01 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -19218,7 +19218,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -19230,10 +19230,9 @@
      "owners": [],
      "id": "164",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-2",
-     "live": 57
+     "final": 61,
+     "won": false,
+     "record": "5-3"
     },
     "home": {
      "team": "Indiana",
@@ -19242,23 +19241,18 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Rutgers",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 77,
      "opp_final": null,
      "opp_id": "164",
      "seed": null,
-     "record": "8-0",
-     "live": 66
+     "record": "9-0"
     },
     "time": "8:00 PM",
-    "line": "IU -11.5",
-    "live": {
-     "detail": "3:47 2nd",
-     "as_of": "9:51 PM"
-    }
+    "line": "IU -11.5"
    },
    {
     "id": "401925734",
@@ -19327,7 +19321,7 @@
      "final": null,
      "won": null,
      "record": "6-1",
-     "live": 64
+     "live": 74
     },
     "home": {
      "team": "SMU",
@@ -19346,13 +19340,13 @@
      "opp_id": "2617",
      "seed": null,
      "record": "6-2",
-     "live": 80
+     "live": 83
     },
     "time": "8:00 PM",
     "line": "SMU -11.5",
     "live": {
-     "detail": "7:34 2nd",
-     "as_of": "9:51 PM"
+     "detail": "5:03 2nd",
+     "as_of": "10:01 PM"
     }
    },
    {
@@ -19424,7 +19418,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 26
+     "live": 28
     },
     "home": {
      "team": "LSU",
@@ -19442,13 +19436,13 @@
      "opp_id": "154",
      "seed": null,
      "record": "8-0",
-     "live": 35
+     "live": 39
     },
     "time": "9:00 PM",
     "line": "LSU -10.5",
     "live": {
-     "detail": "2:42 1st",
-     "as_of": "9:51 PM"
+     "detail": "Halftime",
+     "as_of": "10:01 PM"
     }
    },
    {
@@ -19472,7 +19466,7 @@
      "final": null,
      "won": null,
      "record": "8-0",
-     "live": 37
+     "live": 41
     },
     "home": {
      "team": "Louisville",
@@ -19491,13 +19485,13 @@
      "opp_id": "251",
      "seed": null,
      "record": "7-1",
-     "live": 29
+     "live": 31
     },
     "time": "9:00 PM",
     "line": "LOU -5.5",
     "live": {
-     "detail": "3:39 1st",
-     "as_of": "9:51 PM"
+     "detail": "0:47 1st",
+     "as_of": "10:01 PM"
     }
    },
    {
@@ -19521,7 +19515,7 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 28
+     "live": 32
     },
     "home": {
      "team": "Oklahoma",
@@ -19539,13 +19533,13 @@
      "opp_id": "183",
      "seed": null,
      "record": "5-2",
-     "live": 29
+     "live": 32
     },
     "time": "9:00 PM",
     "line": "OU -4.5",
     "live": {
-     "detail": "2:24 1st",
-     "as_of": "9:51 PM"
+     "detail": "Halftime",
+     "as_of": "10:01 PM"
     }
    },
    {
@@ -19569,7 +19563,7 @@
      "final": null,
      "won": null,
      "record": "6-1",
-     "live": 29
+     "live": 31
     },
     "home": {
      "team": "Virginia Tech",
@@ -19587,13 +19581,13 @@
      "opp_id": "145",
      "seed": null,
      "record": "7-1",
-     "live": 30
+     "live": 33
     },
     "time": "9:00 PM",
     "line": "VT -1.5",
     "live": {
-     "detail": "1:44 1st",
-     "as_of": "9:51 PM"
+     "detail": "Halftime",
+     "as_of": "10:01 PM"
     }
    },
    {
@@ -19672,7 +19666,7 @@
      "opp_id": "57",
      "seed": null,
      "record": "5-2",
-     "live": 4
+     "live": 15
     },
     "home": {
      "team": "Florida",
@@ -19692,13 +19686,13 @@
      "opp_id": "150",
      "seed": null,
      "record": "7-1",
-     "live": 6
+     "live": 19
     },
     "time": "9:30 PM",
     "line": "FLA -3.5",
     "live": {
-     "detail": "15:51 1st",
-     "as_of": "9:51 PM"
+     "detail": "8:12 1st",
+     "as_of": "10:01 PM"
     }
    },
    {
@@ -19722,7 +19716,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 21
+     "live": 31
     },
     "home": {
      "team": "Saint Mary's",
@@ -19741,13 +19735,13 @@
      "opp_id": "2275",
      "seed": null,
      "record": "7-2",
-     "live": 13
+     "live": 26
     },
     "time": "9:30 PM",
     "line": "SMC -23.5",
     "live": {
-     "detail": "11:06 1st",
-     "as_of": "9:51 PM"
+     "detail": "7:03 1st",
+     "as_of": "10:01 PM"
     }
    },
    {
@@ -19790,7 +19784,7 @@
      "record": "5-3"
     },
     "time": "10:00 PM",
-    "line": "SEA -21.5"
+    "line": "SEA -20.5"
    },
    {
     "id": "401921875",
@@ -20112,5 +20106,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "9:51 PM"
+ "scores_updated": "10:01 PM"
 }
