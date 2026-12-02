@@ -108,15 +108,15 @@ main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .mc-g .t i{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
 /* games worth more than a non-conference game say so; the opponent's name gives way first */
 .mc-g .gkc{justify-self:center;align-self:center}
-/* a section with only non-conference games drops the tag column */
-.mc-sec:not(:has(.gk)) .mc-g{grid-template-columns:minmax(0,1fr) 5.2em 2.3em 4.6em}
-.mc-sec:not(:has(.gk)) .gkc{display:none}.mc-sec:not(:has(.gk)) .mc-g .t.wide{grid-column:1/4}
+/* a section with only non-conference games drops the tag column (NC tags show only beside other kinds) */
+.mc-sec:not(:has(.gk:not(.k-nonconf))) .mc-g{grid-template-columns:minmax(0,1fr) 5.2em 2.3em 4.6em}
+.mc-sec:not(:has(.gk:not(.k-nonconf))) .gkc{display:none}.mc-sec:not(:has(.gk:not(.k-nonconf))) .mc-g .t.wide{grid-column:1/4}
 .mc-g .gk{flex:none;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 5px;border-radius:4px;color:var(--tagc);background:color-mix(in srgb,var(--tagc) 15%,transparent);white-space:nowrap}
 .mc-g .t i{font-style:normal;font-weight:400;color:var(--mute);font-size:12px;margin-left:4px}
 .mc-g .s{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.mc-g .s.lead{font-weight:650}.mc-g .s.trail{color:var(--mute)}
 .mc-g .ptsb{justify-self:center;min-width:0}
 .mc-g .st{font-size:12px;color:var(--mute);text-align:right;white-space:nowrap;justify-self:end;width:max-content}   /* a long live clock grows leftward, so every status ends on the same right edge */.mc-g .st.live{color:var(--ink);font-weight:600}.mc-g .st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-right:5px;vertical-align:1px;animation:livepulse 1.6s ease-in-out infinite}
-@media (max-width:360px){.mc-sec:not(:has(.gk)) .mc-g{grid-template-columns:minmax(0,1fr) 5.6em 2.2em 4.2em}
+@media (max-width:360px){.mc-sec:not(:has(.gk:not(.k-nonconf))) .mc-g{grid-template-columns:minmax(0,1fr) 5.6em 2.2em 4.2em}
   .mc-g{grid-template-columns:2.1em minmax(0,1fr) 5.6em 2.2em 4.2em;gap:6px;font-size:13px}
   .mc-g .t{white-space:normal;flex-wrap:wrap}.mc-g .t i{flex:1 0 100%;order:2;margin-left:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mc-g .t.wide i{margin-left:0!important}}
 
@@ -569,7 +569,7 @@ const roundShort = {playin:'F4', r64:'R64', r32:'R32', s16:'S16', e8:'E8', f4:'F
 const gkc = g => `<span class="gkc">${gk(g)}</span>`;   // the tag's own column at the far left, empty for non-conference games
 const gk = g => {
   const ct = g.kind === 'conf_tourney' && ctInfo(g);
-  const txt = g.kind === 'conf' ? 'C' : ct ? 'CT' : g.kind === 'ncaa' ? (roundShort[g.round] || 'NCAA') : '';
+  const txt = g.kind === 'conf' ? 'C' : ct ? 'CT' : g.kind === 'ncaa' ? (roundShort[g.round] || 'NCAA') : g.kind === 'nonconf' ? 'NC' : '';
   return txt ? `<span class="gk k-${g.kind}">${txt}</span>` : '';
 };
 const kindName = {nonconf:'Non-conference', conf:'Conference', conf_tourney:'Conference tournament', ncaa:'NCAA tournament', other_post:'Postseason'};
