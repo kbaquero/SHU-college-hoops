@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 20:50 EST",
+ "updated": "2026-12-01 21:01 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18729,7 +18729,7 @@
     "tbd": false,
     "tv": "ESPNU",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18741,10 +18741,9 @@
      "owners": [],
      "id": "2",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-3",
-     "live": 76
+     "final": 76,
+     "won": true,
+     "record": "5-3"
     },
     "home": {
      "team": "Clemson",
@@ -18753,23 +18752,18 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Auburn",
      "pts": 0,
-     "final": null,
+     "final": 51,
      "opp_final": null,
      "opp_id": "2",
      "seed": null,
-     "record": "4-4",
-     "live": 51
+     "record": "4-5"
     },
     "time": "7:00 PM",
-    "line": "AUB -2.5",
-    "live": {
-     "detail": "0:40 2nd",
-     "as_of": "8:50 PM"
-    }
+    "line": "AUB -2.5"
    },
    {
     "id": "401921874",
@@ -18777,7 +18771,7 @@
     "tbd": false,
     "tv": "Peacock",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -18789,16 +18783,15 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Purdue",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 67,
      "opp_final": null,
      "opp_id": "2509",
      "seed": null,
-     "record": "5-2",
-     "live": 65
+     "record": "6-2"
     },
     "home": {
      "team": "Purdue",
@@ -18807,17 +18800,12 @@
      "owners": [],
      "id": "2509",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-4",
-     "live": 64
+     "final": 66,
+     "won": false,
+     "record": "4-5"
     },
     "time": "7:00 PM",
-    "line": "PUR -2.5",
-    "live": {
-     "detail": "0:27 2nd",
-     "as_of": "8:50 PM"
-    }
+    "line": "PUR -2.5"
    },
    {
     "id": "401920880",
@@ -18825,7 +18813,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -18837,16 +18825,15 @@
      "owners": [
       "Chris C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "UCF",
      "pts": 0,
-     "final": null,
+     "final": 72,
      "opp_final": null,
      "opp_id": "2116",
      "seed": null,
-     "record": "3-5",
-     "live": 67
+     "record": "3-6"
     },
     "home": {
      "team": "UCF",
@@ -18855,17 +18842,12 @@
      "owners": [],
      "id": "2116",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 94
+     "final": 97,
+     "won": true,
+     "record": "6-3"
     },
     "time": "7:00 PM",
-    "line": "UCF -19.5",
-    "live": {
-     "detail": "1:40 2nd",
-     "as_of": "8:50 PM"
-    }
+    "line": "UCF -19.5"
    },
    {
     "id": "401919830",
@@ -18896,7 +18878,7 @@
      "opp_id": "277",
      "seed": null,
      "record": "4-5",
-     "live": 37
+     "live": 40
     },
     "home": {
      "team": "West Virginia",
@@ -18915,13 +18897,13 @@
      "opp_id": "2385",
      "seed": null,
      "record": "5-2",
-     "live": 71
+     "live": 77
     },
     "time": "7:00 PM",
     "line": "WVU -28.5",
     "live": {
-     "detail": "6:07 2nd",
-     "as_of": "8:50 PM"
+     "detail": "2:41 2nd",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -18945,7 +18927,7 @@
      "final": null,
      "won": null,
      "record": "6-1",
-     "live": 63
+     "live": 68
     },
     "home": {
      "team": "N.C. State",
@@ -18963,13 +18945,13 @@
      "opp_id": "2579",
      "seed": null,
      "record": "7-1",
-     "live": 59
+     "live": 66
     },
     "time": "7:00 PM",
     "line": "NCSU -8.5",
     "live": {
-     "detail": "3:52 2nd",
-     "as_of": "8:50 PM"
+     "detail": "0:33 2nd",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -19036,7 +19018,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 49
+     "live": 51
     },
     "home": {
      "team": "Providence",
@@ -19054,13 +19036,13 @@
      "opp_id": "284",
      "seed": null,
      "record": "5-3",
-     "live": 55
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "PROV -29.5",
     "live": {
-     "detail": "2:31 2nd",
-     "as_of": "8:50 PM"
+     "detail": "0:27 2nd",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -19084,7 +19066,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 58
+     "live": 61
     },
     "home": {
      "team": "Tennessee",
@@ -19102,13 +19084,13 @@
      "opp_id": "52",
      "seed": null,
      "record": "7-1",
-     "live": 65
+     "live": 71
     },
     "time": "7:00 PM",
     "line": "TENN -5.5",
     "live": {
-     "detail": "8:40 2nd",
-     "as_of": "8:50 PM"
+     "detail": "6:16 2nd",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -19138,7 +19120,7 @@
      "opp_id": "2325",
      "seed": null,
      "record": "5-4",
-     "live": 71
+     "live": 83
     },
     "home": {
      "team": "La Salle",
@@ -19150,13 +19132,13 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 81
+     "live": 86
     },
     "time": "7:00 PM",
     "line": "LAS -5.5",
     "live": {
-     "detail": "2:52 2nd",
-     "as_of": "8:50 PM"
+     "detail": "1:00 2nd",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -19191,7 +19173,7 @@
      "opp_id": "153",
      "seed": null,
      "record": "4-3",
-     "live": 50
+     "live": 58
     },
     "home": {
      "team": "North Carolina",
@@ -19209,13 +19191,13 @@
      "opp_id": "8",
      "seed": null,
      "record": "5-2",
-     "live": 50
+     "live": 55
     },
     "time": "7:30 PM",
     "line": "ARK -1.5",
     "live": {
-     "detail": "15:30 2nd",
-     "as_of": "8:50 PM"
+     "detail": "12:41 2nd",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -19263,13 +19245,13 @@
      "opp_id": "2681",
      "seed": null,
      "record": "4-4",
-     "live": 58
+     "live": 62
     },
     "time": "7:30 PM",
     "line": "MARQ -33.5",
     "live": {
-     "detail": "10:41 2nd",
-     "as_of": "8:50 PM"
+     "detail": "7:49 2nd",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -19387,7 +19369,7 @@
      "final": null,
      "won": null,
      "record": "6-1",
-     "live": 38
+     "live": 40
     },
     "home": {
      "team": "SMU",
@@ -19406,13 +19388,13 @@
      "opp_id": "2617",
      "seed": null,
      "record": "6-2",
-     "live": 40
+     "live": 45
     },
     "time": "8:00 PM",
     "line": "SMU -11.5",
     "live": {
-     "detail": "2:22 1st",
-     "as_of": "8:50 PM"
+     "detail": "Halftime",
+     "as_of": "9:01 PM"
     }
    },
    {
@@ -20124,5 +20106,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "8:50 PM"
+ "scores_updated": "9:01 PM"
 }
