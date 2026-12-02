@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-01 23:11 EST",
+ "updated": "2026-12-01 23:17 EST",
+ "scores_updated": "11:17 PM",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -18583,11 +18584,11 @@
       "Jason H."
      ],
      "won": true,
-     "score": "",
+     "score": "109-57",
      "opp": "Champion Christian",
      "pts": 1,
      "final": 109,
-     "opp_final": null,
+     "opp_final": 57,
      "opp_id": "3134",
      "seed": null,
      "record": "2-7"
@@ -18625,11 +18626,11 @@
       "Dennis S."
      ],
      "won": true,
-     "score": "",
+     "score": "68-61",
      "opp": "Boston College",
      "pts": 1,
      "final": 68,
-     "opp_final": null,
+     "opp_final": 61,
      "opp_id": "103",
      "seed": null,
      "record": "7-2"
@@ -18669,11 +18670,11 @@
       "Kevin B."
      ],
      "won": true,
-     "score": "",
+     "score": "92-57",
      "opp": "Columbia",
      "pts": 1,
      "final": 92,
-     "opp_final": null,
+     "opp_final": 57,
      "opp_id": "171",
      "seed": null,
      "record": "8-1"
@@ -18700,11 +18701,11 @@
       "Sean F."
      ],
      "won": true,
-     "score": "",
+     "score": "82-76",
      "opp": "Temple",
      "pts": 1,
      "final": 82,
-     "opp_final": null,
+     "opp_final": 76,
      "opp_id": "218",
      "seed": null,
      "record": "6-3"
@@ -18753,11 +18754,11 @@
       "Mike L."
      ],
      "won": false,
-     "score": "",
+     "score": "51-76",
      "opp": "Auburn",
      "pts": 0,
      "final": 51,
-     "opp_final": null,
+     "opp_final": 76,
      "opp_id": "2",
      "seed": null,
      "record": "4-5"
@@ -18784,11 +18785,11 @@
       "Dan P."
      ],
      "won": true,
-     "score": "",
+     "score": "67-66",
      "opp": "Purdue",
      "pts": 2,
      "final": 67,
-     "opp_final": null,
+     "opp_final": 66,
      "opp_id": "2509",
      "seed": null,
      "record": "6-2"
@@ -18826,11 +18827,11 @@
       "Chris C."
      ],
      "won": false,
-     "score": "",
+     "score": "72-97",
      "opp": "UCF",
      "pts": 0,
      "final": 72,
-     "opp_final": null,
+     "opp_final": 97,
      "opp_id": "2116",
      "seed": null,
      "record": "3-6"
@@ -18870,11 +18871,11 @@
       "Kevin B."
      ],
      "won": false,
-     "score": "",
+     "score": "46-87",
      "opp": "West Virginia",
      "pts": 0,
      "final": 46,
-     "opp_final": null,
+     "opp_final": 87,
      "opp_id": "277",
      "seed": null,
      "record": "4-6"
@@ -18888,17 +18889,63 @@
       "Sean P."
      ],
      "won": true,
-     "score": "",
+     "score": "87-46",
      "opp": "Mercyhurst",
      "pts": 1,
      "final": 87,
-     "opp_final": null,
+     "opp_final": 46,
      "opp_id": "2385",
      "seed": null,
      "record": "6-2"
     },
     "time": "7:00 PM",
     "line": "WVU -28.5"
+   },
+   {
+    "id": "401925734",
+    "start": "2026-12-01T19:00:00-05:00",
+    "tbd": false,
+    "tv": "BTN",
+    "neutral": false,
+    "completed": true,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Mississippi Valley St.",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2400",
+     "seed": null,
+     "final": 67,
+     "won": false,
+     "record": "0-7"
+    },
+    "home": {
+     "team": "Michigan",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Joe H.",
+      "Connor C. & Conor G.",
+      "Ben D.",
+      "Jason H.",
+      "Kevin B."
+     ],
+     "won": true,
+     "score": "90-67",
+     "opp": "Mississippi Valley St.",
+     "pts": 1,
+     "final": 90,
+     "opp_final": 67,
+     "opp_id": "2400",
+     "seed": null,
+     "record": "5-4"
+    },
+    "time": "7:00 PM",
+    "line": "MICH -40.5"
    },
    {
     "id": "401918962",
@@ -18930,11 +18977,11 @@
       "Sean P."
      ],
      "won": false,
-     "score": "",
+     "score": "68-72",
      "opp": "South Carolina",
      "pts": 0,
      "final": 68,
-     "opp_final": null,
+     "opp_final": 72,
      "opp_id": "2579",
      "seed": null,
      "record": "7-2"
@@ -18973,11 +19020,11 @@
       "Ben D."
      ],
      "won": true,
-     "score": "",
+     "score": "107-67",
      "opp": "Kutztown",
      "pts": 1,
      "final": 107,
-     "opp_final": null,
+     "opp_final": 67,
      "opp_id": "2315",
      "seed": null,
      "record": "6-4"
@@ -19015,11 +19062,11 @@
       "Ben D."
      ],
      "won": true,
-     "score": "",
+     "score": "61-52",
      "opp": "Stonehill",
      "pts": 1,
      "final": 61,
-     "opp_final": null,
+     "opp_final": 52,
      "opp_id": "284",
      "seed": null,
      "record": "6-3"
@@ -19057,11 +19104,11 @@
       "Sean F."
      ],
      "won": true,
-     "score": "",
+     "score": "87-75",
      "opp": "Florida St.",
      "pts": 1,
      "final": 87,
-     "opp_final": null,
+     "opp_final": 75,
      "opp_id": "52",
      "seed": null,
      "record": "8-1"
@@ -19088,11 +19135,11 @@
       "Dan P."
      ],
      "won": false,
-     "score": "",
+     "score": "86-93",
      "opp": "La Salle",
      "pts": 0,
      "final": 86,
-     "opp_final": null,
+     "opp_final": 93,
      "opp_id": "2325",
      "seed": null,
      "record": "5-5"
@@ -19135,11 +19182,11 @@
       "Dan P."
      ],
      "won": true,
-     "score": "",
+     "score": "83-82",
      "opp": "North Carolina",
      "pts": 1,
      "final": 83,
-     "opp_final": null,
+     "opp_final": 82,
      "opp_id": "153",
      "seed": null,
      "record": "5-3"
@@ -19152,11 +19199,11 @@
       "Sean F."
      ],
      "won": false,
-     "score": "",
+     "score": "82-83",
      "opp": "Arkansas",
      "pts": 0,
      "final": 82,
-     "opp_final": null,
+     "opp_final": 83,
      "opp_id": "8",
      "seed": null,
      "record": "5-3"
@@ -19183,11 +19230,11 @@
       "Mike C."
      ],
      "won": false,
-     "score": "",
+     "score": "47-73",
      "opp": "Marquette",
      "pts": 0,
      "final": 47,
-     "opp_final": null,
+     "opp_final": 73,
      "opp_id": "269",
      "seed": null,
      "record": "2-6"
@@ -19200,11 +19247,11 @@
       "Sean P."
      ],
      "won": true,
-     "score": "",
+     "score": "73-47",
      "opp": "Wagner",
      "pts": 1,
      "final": 73,
-     "opp_final": null,
+     "opp_final": 47,
      "opp_id": "2681",
      "seed": null,
      "record": "5-4"
@@ -19242,63 +19289,17 @@
       "Marty C."
      ],
      "won": true,
-     "score": "",
+     "score": "77-61",
      "opp": "Rutgers",
      "pts": 2,
      "final": 77,
-     "opp_final": null,
+     "opp_final": 61,
      "opp_id": "164",
      "seed": null,
      "record": "9-0"
     },
     "time": "8:00 PM",
     "line": "IU -11.5"
-   },
-   {
-    "id": "401925734",
-    "start": "2026-12-01T20:00:00-05:00",
-    "tbd": false,
-    "tv": "BTN",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Mississippi Valley St.",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2400",
-     "seed": null,
-     "final": 67,
-     "won": false,
-     "record": "0-7"
-    },
-    "home": {
-     "team": "Michigan",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Joe H.",
-      "Connor C. & Conor G.",
-      "Ben D.",
-      "Jason H.",
-      "Kevin B."
-     ],
-     "won": true,
-     "score": "",
-     "opp": "Mississippi Valley St.",
-     "pts": 1,
-     "final": 90,
-     "opp_final": null,
-     "opp_id": "2400",
-     "seed": null,
-     "record": "5-4"
-    },
-    "time": "8:00 PM",
-    "line": "MICH -40.5"
    },
    {
     "id": "401918973",
@@ -19331,11 +19332,11 @@
       "Dennis S."
      ],
      "won": true,
-     "score": "",
+     "score": "98-92",
      "opp": "Stephen F. Austin",
      "pts": 1,
      "final": 98,
-     "opp_final": null,
+     "opp_final": 92,
      "opp_id": "2617",
      "seed": null,
      "record": "7-2"
@@ -19373,11 +19374,11 @@
       "Dan P."
      ],
      "won": true,
-     "score": "",
+     "score": "97-63",
      "opp": "LSU New Orleans",
      "pts": 1,
      "final": 97,
-     "opp_final": null,
+     "opp_final": 63,
      "opp_id": "2443",
      "seed": null,
      "record": "8-1"
@@ -19424,13 +19425,13 @@
      "opp_id": "154",
      "seed": null,
      "record": "8-0",
-     "live": 82
+     "live": 84
     },
     "time": "9:00 PM",
     "line": "LSU -10.5",
     "live": {
-     "detail": "0:29 2nd",
-     "as_of": "11:11 PM"
+     "detail": "End of 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -19454,7 +19455,7 @@
      "final": null,
      "won": null,
      "record": "8-0",
-     "live": 69
+     "live": 73
     },
     "home": {
      "team": "Louisville",
@@ -19473,13 +19474,13 @@
      "opp_id": "251",
      "seed": null,
      "record": "7-1",
-     "live": 58
+     "live": 61
     },
     "time": "9:00 PM",
     "line": "LOU -5.5",
     "live": {
-     "detail": "3:34 2nd",
-     "as_of": "11:11 PM"
+     "detail": "1:47 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -19521,13 +19522,13 @@
      "opp_id": "183",
      "seed": null,
      "record": "5-2",
-     "live": 56
+     "live": 58
     },
     "time": "9:00 PM",
     "line": "OU -4.5",
     "live": {
-     "detail": "4:01 2nd",
-     "as_of": "11:11 PM"
+     "detail": "2:10 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -19569,13 +19570,13 @@
      "opp_id": "145",
      "seed": null,
      "record": "7-1",
-     "live": 62
+     "live": 66
     },
     "time": "9:00 PM",
     "line": "VT -1.5",
     "live": {
-     "detail": "0:54 2nd",
-     "as_of": "11:11 PM"
+     "detail": "0:18 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -19597,11 +19598,11 @@
       "Dennis S."
      ],
      "won": true,
-     "score": "",
+     "score": "82-73",
      "opp": "Northwestern",
      "pts": 2,
      "final": 82,
-     "opp_final": null,
+     "opp_final": 73,
      "opp_id": "77",
      "seed": null,
      "record": "6-2"
@@ -19648,7 +19649,7 @@
      "opp_id": "57",
      "seed": null,
      "record": "5-2",
-     "live": 50
+     "live": 54
     },
     "home": {
      "team": "Florida",
@@ -19668,13 +19669,13 @@
      "opp_id": "150",
      "seed": null,
      "record": "7-1",
-     "live": 48
+     "live": 50
     },
     "time": "9:30 PM",
     "line": "FLA -3.5",
     "live": {
-     "detail": "10:24 2nd",
-     "as_of": "11:11 PM"
+     "detail": "7:50 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -19698,7 +19699,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 58
+     "live": 64
     },
     "home": {
      "team": "Saint Mary's",
@@ -19717,13 +19718,13 @@
      "opp_id": "2275",
      "seed": null,
      "record": "7-2",
-     "live": 67
+     "live": 76
     },
     "time": "9:30 PM",
     "line": "SMC -23.5",
     "live": {
-     "detail": "7:42 2nd",
-     "as_of": "11:11 PM"
+     "detail": "4:04 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -19753,7 +19754,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "2-7",
-     "live": 15
+     "live": 18
     },
     "home": {
      "team": "Seattle",
@@ -19765,13 +19766,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 49
+     "live": 53
     },
     "time": "10:00 PM",
     "line": "SEA -20.5",
     "live": {
-     "detail": "16:48 2nd",
-     "as_of": "11:11 PM"
+     "detail": "14:37 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -19795,7 +19796,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 37
+     "live": 45
     },
     "home": {
      "team": "UCLA",
@@ -19816,13 +19817,13 @@
      "opp_id": "2483",
      "seed": null,
      "record": "7-1",
-     "live": 43
+     "live": 55
     },
     "time": "10:00 PM",
     "line": "UCLA -11.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "11:01 PM"
+     "detail": "16:01 2nd",
+     "as_of": "11:17 PM"
     }
    }
   ]
@@ -20099,6 +20100,5 @@
  "gotd": {
   "date": "2026-12-01",
   "id": "401912712"
- },
- "scores_updated": "11:11 PM"
+ }
 }
