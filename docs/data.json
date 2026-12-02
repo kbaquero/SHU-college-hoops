@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 22:51 EST",
+ "updated": "2026-12-01 23:01 EST",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -19349,7 +19349,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19361,10 +19361,9 @@
      "owners": [],
      "id": "2443",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-4",
-     "live": 61
+     "final": 63,
+     "won": false,
+     "record": "3-5"
     },
     "home": {
      "team": "Arizona",
@@ -19373,23 +19372,18 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "LSU New Orleans",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 97,
      "opp_final": null,
      "opp_id": "2443",
      "seed": null,
-     "record": "7-1",
-     "live": 94
+     "record": "8-1"
     },
     "time": "9:00 PM",
-    "line": "ARIZ -36.5",
-    "live": {
-     "detail": "1:53 2nd",
-     "as_of": "10:51 PM"
-    }
+    "line": "ARIZ -36.5"
    },
    {
     "id": "401909731",
@@ -19412,7 +19406,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 56
+     "live": 68
     },
     "home": {
      "team": "LSU",
@@ -19430,13 +19424,13 @@
      "opp_id": "154",
      "seed": null,
      "record": "8-0",
-     "live": 71
+     "live": 75
     },
     "time": "9:00 PM",
     "line": "LSU -10.5",
     "live": {
-     "detail": "6:13 2nd",
-     "as_of": "10:51 PM"
+     "detail": "3:40 2nd",
+     "as_of": "11:01 PM"
     }
    },
    {
@@ -19460,7 +19454,7 @@
      "final": null,
      "won": null,
      "record": "8-0",
-     "live": 58
+     "live": 61
     },
     "home": {
      "team": "Louisville",
@@ -19479,13 +19473,13 @@
      "opp_id": "251",
      "seed": null,
      "record": "7-1",
-     "live": 44
+     "live": 49
     },
     "time": "9:00 PM",
     "line": "LOU -5.5",
     "live": {
-     "detail": "10:30 2nd",
-     "as_of": "10:51 PM"
+     "detail": "8:00 2nd",
+     "as_of": "11:01 PM"
     }
    },
    {
@@ -19509,7 +19503,7 @@
      "final": null,
      "won": null,
      "record": "5-2",
-     "live": 43
+     "live": 51
     },
     "home": {
      "team": "Oklahoma",
@@ -19527,13 +19521,13 @@
      "opp_id": "183",
      "seed": null,
      "record": "5-2",
-     "live": 51
+     "live": 54
     },
     "time": "9:00 PM",
     "line": "OU -4.5",
     "live": {
-     "detail": "10:52 2nd",
-     "as_of": "10:51 PM"
+     "detail": "7:53 2nd",
+     "as_of": "11:01 PM"
     }
    },
    {
@@ -19557,7 +19551,7 @@
      "final": null,
      "won": null,
      "record": "6-1",
-     "live": 49
+     "live": 61
     },
     "home": {
      "team": "Virginia Tech",
@@ -19575,13 +19569,13 @@
      "opp_id": "145",
      "seed": null,
      "record": "7-1",
-     "live": 50
+     "live": 56
     },
     "time": "9:00 PM",
     "line": "VT -1.5",
     "live": {
-     "detail": "7:30 2nd",
-     "as_of": "10:51 PM"
+     "detail": "4:00 2nd",
+     "as_of": "11:01 PM"
     }
    },
    {
@@ -19590,7 +19584,7 @@
     "tbd": false,
     "tv": "Peacock",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -19602,16 +19596,15 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Northwestern",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 82,
      "opp_final": null,
      "opp_id": "77",
      "seed": null,
-     "record": "5-2",
-     "live": 80
+     "record": "6-2"
     },
     "home": {
      "team": "Northwestern",
@@ -19620,17 +19613,12 @@
      "owners": [],
      "id": "77",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 71
+     "final": 73,
+     "won": false,
+     "record": "5-4"
     },
     "time": "9:00 PM",
-    "line": "WIS -5.5",
-    "live": {
-     "detail": "0:36 2nd",
-     "as_of": "10:51 PM"
-    }
+    "line": "WIS -5.5"
    },
    {
     "id": "401906775",
@@ -19660,7 +19648,7 @@
      "opp_id": "57",
      "seed": null,
      "record": "5-2",
-     "live": 37
+     "live": 45
     },
     "home": {
      "team": "Florida",
@@ -19680,13 +19668,13 @@
      "opp_id": "150",
      "seed": null,
      "record": "7-1",
-     "live": 38
+     "live": 40
     },
     "time": "9:30 PM",
     "line": "FLA -3.5",
     "live": {
-     "detail": "15:50 2nd",
-     "as_of": "10:51 PM"
+     "detail": "13:43 2nd",
+     "as_of": "11:01 PM"
     }
    },
    {
@@ -19710,7 +19698,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 45
+     "live": 52
     },
     "home": {
      "team": "Saint Mary's",
@@ -19729,13 +19717,13 @@
      "opp_id": "2275",
      "seed": null,
      "record": "7-2",
-     "live": 53
+     "live": 58
     },
     "time": "9:30 PM",
     "line": "SMC -23.5",
     "live": {
-     "detail": "15:28 2nd",
-     "as_of": "10:51 PM"
+     "detail": "11:07 2nd",
+     "as_of": "11:01 PM"
     }
    },
    {
@@ -19807,7 +19795,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 33
+     "live": 37
     },
     "home": {
      "team": "UCLA",
@@ -19828,13 +19816,13 @@
      "opp_id": "2483",
      "seed": null,
      "record": "7-1",
-     "live": 41
+     "live": 43
     },
     "time": "10:00 PM",
     "line": "UCLA -11.5",
     "live": {
-     "detail": "1:55 1st",
-     "as_of": "10:51 PM"
+     "detail": "Halftime",
+     "as_of": "11:01 PM"
     }
    }
   ]
@@ -20112,5 +20100,5 @@
   "date": "2026-12-01",
   "id": "401912712"
  },
- "scores_updated": "10:51 PM"
+ "scores_updated": "11:01 PM"
 }
