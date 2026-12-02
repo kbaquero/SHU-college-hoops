@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 18:33 EST",
+ "updated": "2026-12-02 18:43 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -19358,7 +19358,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 0
+     "live": 15
     },
     "home": {
      "team": "Georgetown",
@@ -19376,13 +19376,13 @@
      "opp_id": "2349",
      "seed": null,
      "record": "6-2",
-     "live": 0
+     "live": 12
     },
     "time": "6:30 PM",
     "line": "GTWN -19.5",
     "live": {
-     "detail": "19:44 1st",
-     "as_of": "6:33 PM"
+     "detail": "13:27 1st",
+     "as_of": "6:43 PM"
     }
    },
    {
@@ -20109,7 +20109,7 @@
      "record": "4-4"
     },
     "time": "8:00 PM",
-    "line": "SLU -42.5"
+    "line": "SLU -44.5"
    },
    {
     "id": "401906763",
@@ -21436,5 +21436,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "6:33 PM"
+ "scores_updated": "6:43 PM"
 }
