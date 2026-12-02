@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 23:31 EST",
- "scores_updated": "11:31 PM",
+ "updated": "2026-12-01 23:41 EST",
+ "scores_updated": "11:41 PM",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -19477,7 +19477,7 @@
     "tbd": false,
     "tv": "ESPNU",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19489,10 +19489,9 @@
      "owners": [],
      "id": "183",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-2",
-     "live": 66
+     "final": 66,
+     "won": true,
+     "record": "6-2"
     },
     "home": {
      "team": "Oklahoma",
@@ -19501,23 +19500,18 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Syracuse",
      "pts": 0,
-     "final": null,
+     "final": 62,
      "opp_final": null,
      "opp_id": "183",
      "seed": null,
-     "record": "5-2",
-     "live": 62
+     "record": "5-3"
     },
     "time": "9:00 PM",
-    "line": "OU -4.5",
-    "live": {
-     "detail": "0:02 2nd",
-     "as_of": "11:31 PM"
-    }
+    "line": "OU -4.5"
    },
    {
     "id": "401920383",
@@ -19631,7 +19625,7 @@
      "opp_id": "57",
      "seed": null,
      "record": "5-2",
-     "live": 63
+     "live": 68
     },
     "home": {
      "team": "Florida",
@@ -19651,13 +19645,13 @@
      "opp_id": "150",
      "seed": null,
      "record": "7-1",
-     "live": 54
+     "live": 59
     },
     "time": "9:30 PM",
     "line": "FLA -3.5",
     "live": {
-     "detail": "3:51 2nd",
-     "as_of": "11:31 PM"
+     "detail": "0:45 2nd",
+     "as_of": "11:41 PM"
     }
    },
    {
@@ -19730,7 +19724,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "2-7",
-     "live": 25
+     "live": 27
     },
     "home": {
      "team": "Seattle",
@@ -19742,13 +19736,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 64
+     "live": 69
     },
     "time": "10:00 PM",
     "line": "SEA -20.5",
     "live": {
-     "detail": "10:27 2nd",
-     "as_of": "11:31 PM"
+     "detail": "7:04 2nd",
+     "as_of": "11:41 PM"
     }
    },
    {
@@ -19772,7 +19766,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 50
+     "live": 58
     },
     "home": {
      "team": "UCLA",
@@ -19793,13 +19787,13 @@
      "opp_id": "2483",
      "seed": null,
      "record": "7-1",
-     "live": 63
+     "live": 70
     },
     "time": "10:00 PM",
     "line": "UCLA -11.5",
     "live": {
-     "detail": "12:58 2nd",
-     "as_of": "11:31 PM"
+     "detail": "10:29 2nd",
+     "as_of": "11:41 PM"
     }
    }
   ]
