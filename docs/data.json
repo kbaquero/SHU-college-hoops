@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 00:11 EST",
- "scores_updated": "12:11 AM",
+ "updated": "2026-12-02 00:21 EST",
+ "scores_updated": "12:21 AM",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -19739,7 +19739,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -19751,10 +19751,9 @@
      "owners": [],
      "id": "2483",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-3",
-     "live": 73
+     "final": 73,
+     "won": false,
+     "record": "4-4"
     },
     "home": {
      "team": "UCLA",
@@ -19766,23 +19765,18 @@
       "Drew & Bob D.",
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Oregon",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 88,
      "opp_final": null,
      "opp_id": "2483",
      "seed": null,
-     "record": "7-1",
-     "live": 88
+     "record": "8-1"
     },
     "time": "10:00 PM",
-    "line": "UCLA -11.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "12:11 AM"
-    }
+    "line": "UCLA -11.5"
    }
   ]
  },
