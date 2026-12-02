@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 23:41 EST",
- "scores_updated": "11:41 PM",
+ "updated": "2026-12-01 23:51 EST",
+ "scores_updated": "11:51 PM",
  "through": "Mon, Nov 30",
  "season": 2027,
  "standings": [
@@ -19603,7 +19603,7 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19616,16 +19616,15 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Florida",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 74,
      "opp_final": null,
      "opp_id": "57",
      "seed": null,
-     "record": "5-2",
-     "live": 68
+     "record": "6-2"
     },
     "home": {
      "team": "Florida",
@@ -19636,23 +19635,18 @@
       "Jason H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Duke",
      "pts": 0,
-     "final": null,
+     "final": 63,
      "opp_final": null,
      "opp_id": "150",
      "seed": null,
-     "record": "7-1",
-     "live": 59
+     "record": "7-2"
     },
     "time": "9:30 PM",
-    "line": "FLA -3.5",
-    "live": {
-     "detail": "0:45 2nd",
-     "as_of": "11:41 PM"
-    }
+    "line": "FLA -3.5"
    },
    {
     "id": "401917554",
@@ -19724,7 +19718,7 @@
      "opp_id": "2547",
      "seed": null,
      "record": "2-7",
-     "live": 27
+     "live": 35
     },
     "home": {
      "team": "Seattle",
@@ -19736,13 +19730,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 69
+     "live": 81
     },
     "time": "10:00 PM",
     "line": "SEA -20.5",
     "live": {
-     "detail": "7:04 2nd",
-     "as_of": "11:41 PM"
+     "detail": "3:12 2nd",
+     "as_of": "11:51 PM"
     }
    },
    {
@@ -19766,7 +19760,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 58
+     "live": 60
     },
     "home": {
      "team": "UCLA",
@@ -19787,13 +19781,13 @@
      "opp_id": "2483",
      "seed": null,
      "record": "7-1",
-     "live": 70
+     "live": 78
     },
     "time": "10:00 PM",
     "line": "UCLA -11.5",
     "live": {
-     "detail": "10:29 2nd",
-     "as_of": "11:41 PM"
+     "detail": "7:14 2nd",
+     "as_of": "11:51 PM"
     }
    }
   ]
