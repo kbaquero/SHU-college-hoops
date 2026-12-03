@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 23:22 EST",
+ "updated": "2026-12-02 23:32 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -20111,7 +20111,7 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20123,10 +20123,9 @@
      "owners": [],
      "id": "333",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-2",
-     "live": 62
+     "final": 68,
+     "won": false,
+     "record": "6-3"
     },
     "home": {
      "team": "Miami FL",
@@ -20138,23 +20137,18 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Alabama",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 101,
      "opp_final": null,
      "opp_id": "333",
      "seed": null,
-     "record": "7-2",
-     "live": 99
+     "record": "8-2"
     },
     "time": "9:15 PM",
-    "line": "MIA -5.5",
-    "live": {
-     "detail": "2:19 2nd",
-     "as_of": "11:22 PM"
-    }
+    "line": "MIA -5.5"
    },
    {
     "id": "401906795",
@@ -21436,5 +21430,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "11:22 PM"
+ "scores_updated": "11:32 PM"
 }
