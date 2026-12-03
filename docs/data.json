@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 18:53 EST",
+ "updated": "2026-12-02 19:03 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -19358,7 +19358,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 26
+     "live": 29
     },
     "home": {
      "team": "Georgetown",
@@ -19376,13 +19376,13 @@
      "opp_id": "2349",
      "seed": null,
      "record": "6-2",
-     "live": 24
+     "live": 33
     },
     "time": "6:30 PM",
     "line": "GTWN -19.5",
     "live": {
-     "detail": "7:37 1st",
-     "as_of": "6:53 PM"
+     "detail": "4:04 1st",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -19411,7 +19411,8 @@
      "opp_final": null,
      "opp_id": "85",
      "seed": null,
-     "record": "2-6"
+     "record": "2-6",
+     "live": 21
     },
     "home": {
      "team": "IU Indy",
@@ -19422,10 +19423,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-4"
+     "record": "4-4",
+     "live": 14
     },
     "time": "6:30 PM",
-    "line": "IUIN -2.5"
+    "line": "IUIN -2.5",
+    "live": {
+     "detail": "6:56 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401911036",
@@ -19489,7 +19495,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "7-1"
+     "record": "7-1",
+     "live": 2
     },
     "home": {
      "team": "High Point",
@@ -19507,10 +19514,15 @@
      "opp_final": null,
      "opp_id": "2244",
      "seed": null,
-     "record": "8-0"
+     "record": "8-0",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "HPU -3.5"
+    "line": "HPU -3.5",
+    "live": {
+     "detail": "19:48 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401919810",
@@ -19577,7 +19589,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "Lehigh",
@@ -19594,10 +19607,15 @@
      "opp_final": null,
      "opp_id": "130198",
      "seed": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 2
     },
     "time": "7:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:45 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401912216",
@@ -19619,7 +19637,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 0
     },
     "home": {
      "team": "Maryland",
@@ -19636,10 +19655,15 @@
      "opp_final": null,
      "opp_id": "44",
      "seed": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 2
     },
     "time": "7:00 PM",
-    "line": "MD -18.5"
+    "line": "MD -18.5",
+    "live": {
+     "detail": "19:03 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401920870",
@@ -19716,7 +19740,8 @@
      "opp_final": null,
      "opp_id": "2086",
      "seed": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 0
     },
     "home": {
      "team": "Butler",
@@ -19727,10 +19752,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "BTLR -18.5"
+    "line": "BTLR -18.5",
+    "live": {
+     "detail": "19:42 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401922233",
@@ -19801,7 +19831,8 @@
      "opp_final": null,
      "opp_id": "282",
      "seed": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 0
     },
     "home": {
      "team": "Indiana St.",
@@ -19812,10 +19843,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-4"
+     "record": "4-4",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "INST -4.5"
+    "line": "INST -4.5",
+    "live": {
+     "detail": "19:37 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401920860",
@@ -21436,5 +21472,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "6:53 PM"
+ "scores_updated": "7:03 PM"
 }
