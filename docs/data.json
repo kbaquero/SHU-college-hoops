@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 19:03 EST",
+ "updated": "2026-12-02 19:13 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -19358,7 +19358,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 29
+     "live": 37
     },
     "home": {
      "team": "Georgetown",
@@ -19376,13 +19376,13 @@
      "opp_id": "2349",
      "seed": null,
      "record": "6-2",
-     "live": 33
+     "live": 46
     },
     "time": "6:30 PM",
     "line": "GTWN -19.5",
     "live": {
-     "detail": "4:04 1st",
-     "as_of": "7:03 PM"
+     "detail": "0:33 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -19412,7 +19412,7 @@
      "opp_id": "85",
      "seed": null,
      "record": "2-6",
-     "live": 21
+     "live": 30
     },
     "home": {
      "team": "IU Indy",
@@ -19424,13 +19424,13 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 14
+     "live": 24
     },
     "time": "6:30 PM",
     "line": "IUIN -2.5",
     "live": {
-     "detail": "6:56 1st",
-     "as_of": "7:03 PM"
+     "detail": "3:48 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -19459,7 +19459,8 @@
      "opp_final": null,
      "opp_id": "2711",
      "seed": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 6
     },
     "home": {
      "team": "Western Michigan",
@@ -19470,10 +19471,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "6-1"
+     "record": "6-1",
+     "live": 12
     },
     "time": "7:00 PM",
-    "line": "WMU -6.5"
+    "line": "WMU -6.5",
+    "live": {
+     "detail": "14:27 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401920078",
@@ -19496,7 +19502,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 2
+     "live": 7
     },
     "home": {
      "team": "High Point",
@@ -19515,13 +19521,13 @@
      "opp_id": "2244",
      "seed": null,
      "record": "8-0",
-     "live": 0
+     "live": 7
     },
     "time": "7:00 PM",
     "line": "HPU -3.5",
     "live": {
-     "detail": "19:48 1st",
-     "as_of": "7:03 PM"
+     "detail": "14:57 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -19544,7 +19550,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 13
     },
     "home": {
      "team": "LIU",
@@ -19563,10 +19570,15 @@
      "opp_final": null,
      "opp_id": "172",
      "seed": null,
-     "record": "1-7"
+     "record": "1-7",
+     "live": 9
     },
     "time": "7:00 PM",
-    "line": "LIU -1.5"
+    "line": "LIU -1.5",
+    "live": {
+     "detail": "15:02 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401926758",
@@ -19590,7 +19602,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 0
+     "live": 2
     },
     "home": {
      "team": "Lehigh",
@@ -19608,13 +19620,13 @@
      "opp_id": "130198",
      "seed": null,
      "record": "4-5",
-     "live": 2
+     "live": 19
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "19:45 1st",
-     "as_of": "7:03 PM"
+     "detail": "13:33 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -19638,7 +19650,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 0
+     "live": 5
     },
     "home": {
      "team": "Maryland",
@@ -19656,13 +19668,13 @@
      "opp_id": "44",
      "seed": null,
      "record": "3-5",
-     "live": 2
+     "live": 14
     },
     "time": "7:00 PM",
     "line": "MD -18.5",
     "live": {
-     "detail": "19:03 1st",
-     "as_of": "7:03 PM"
+     "detail": "14:22 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -19741,7 +19753,7 @@
      "opp_id": "2086",
      "seed": null,
      "record": "3-4",
-     "live": 0
+     "live": 12
     },
     "home": {
      "team": "Butler",
@@ -19753,13 +19765,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 0
+     "live": 8
     },
     "time": "7:00 PM",
     "line": "BTLR -18.5",
     "live": {
-     "detail": "19:42 1st",
-     "as_of": "7:03 PM"
+     "detail": "13:46 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -19782,7 +19794,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 5
     },
     "home": {
      "team": "Queens",
@@ -19799,10 +19812,15 @@
      "opp_final": null,
      "opp_id": "324",
      "seed": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 14
     },
     "time": "7:00 PM",
-    "line": "QUC -5.5"
+    "line": "QUC -5.5",
+    "live": {
+     "detail": "15:13 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401926146",
@@ -19832,7 +19850,7 @@
      "opp_id": "282",
      "seed": null,
      "record": "4-5",
-     "live": 0
+     "live": 7
     },
     "home": {
      "team": "Indiana St.",
@@ -19844,13 +19862,13 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 0
+     "live": 12
     },
     "time": "7:00 PM",
     "line": "INST -4.5",
     "live": {
-     "detail": "19:37 1st",
-     "as_of": "7:03 PM"
+     "detail": "14:01 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -19879,7 +19897,8 @@
      "opp_final": null,
      "opp_id": "276",
      "seed": null,
-     "record": "8-1"
+     "record": "8-1",
+     "live": 18
     },
     "home": {
      "team": "Marshall",
@@ -19890,10 +19909,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-4"
+     "record": "4-4",
+     "live": 5
     },
     "time": "7:00 PM",
-    "line": "UNCW -2.5"
+    "line": "UNCW -2.5",
+    "live": {
+     "detail": "15:04 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401921647",
@@ -20145,7 +20169,7 @@
      "record": "4-4"
     },
     "time": "8:00 PM",
-    "line": "SLU -44.5"
+    "line": "SLU -45.5"
    },
    {
     "id": "401906763",
@@ -21472,5 +21496,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "7:03 PM"
+ "scores_updated": "7:13 PM"
 }
