@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 18:33 EST",
+ "updated": "2026-12-03 18:42 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19881,7 +19881,7 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 15
+     "live": 20
     },
     "home": {
      "team": "Indiana",
@@ -19899,13 +19899,13 @@
      "opp_id": "2710",
      "seed": null,
      "record": "9-0",
-     "live": 31
+     "live": 39
     },
     "time": "6:00 PM",
     "line": "IU -37.5",
     "live": {
-     "detail": "5:44 1st",
-     "as_of": "6:33 PM"
+     "detail": "2:38 1st",
+     "as_of": "6:42 PM"
     }
    },
    {
@@ -19929,7 +19929,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 31
+     "live": 37
     },
     "home": {
      "team": "Vermont",
@@ -19952,13 +19952,13 @@
      "opp_id": "163",
      "seed": null,
      "record": "3-7",
-     "live": 31
+     "live": 35
     },
     "time": "6:00 PM",
     "line": "PRIN -3.5",
     "live": {
-     "detail": "4:06 1st",
-     "as_of": "6:33 PM"
+     "detail": "0:04 1st",
+     "as_of": "6:42 PM"
     }
    },
    {
@@ -21125,5 +21125,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "6:33 PM"
+ "scores_updated": "6:42 PM"
 }
