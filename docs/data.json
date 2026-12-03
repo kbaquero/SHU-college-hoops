@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 22:12 EST",
+ "updated": "2026-12-02 22:22 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -20177,7 +20177,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 37
+     "live": 44
     },
     "home": {
      "team": "Mississippi St.",
@@ -20195,13 +20195,13 @@
      "opp_id": "59",
      "seed": null,
      "record": "5-3",
-     "live": 46
+     "live": 51
     },
     "time": "9:15 PM",
     "line": "MSST -14.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "10:02 PM"
+     "detail": "17:39 2nd",
+     "as_of": "10:22 PM"
     }
    }
   ]
@@ -21442,5 +21442,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "10:12 PM"
+ "scores_updated": "10:22 PM"
 }
