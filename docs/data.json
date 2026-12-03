@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 23:02 EST",
+ "updated": "2026-12-02 23:12 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -20126,7 +20126,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 52
+     "live": 57
     },
     "home": {
      "team": "Miami FL",
@@ -20147,13 +20147,13 @@
      "opp_id": "333",
      "seed": null,
      "record": "7-2",
-     "live": 79
+     "live": 86
     },
     "time": "9:15 PM",
     "line": "MIA -5.5",
     "live": {
-     "detail": "9:13 2nd",
-     "as_of": "11:02 PM"
+     "detail": "6:09 2nd",
+     "as_of": "11:12 PM"
     }
    },
    {
@@ -20177,7 +20177,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 72
+     "live": 78
     },
     "home": {
      "team": "Mississippi St.",
@@ -20195,13 +20195,13 @@
      "opp_id": "59",
      "seed": null,
      "record": "5-3",
-     "live": 85
+     "live": 88
     },
     "time": "9:15 PM",
     "line": "MSST -14.5",
     "live": {
-     "detail": "3:49 2nd",
-     "as_of": "11:02 PM"
+     "detail": "0:45 2nd",
+     "as_of": "11:12 PM"
     }
    }
   ]
@@ -21442,5 +21442,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "11:02 PM"
+ "scores_updated": "11:12 PM"
 }
