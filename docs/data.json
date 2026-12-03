@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 05:45 EST",
+ "updated": "2026-12-03 18:03 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19880,7 +19880,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "2-8"
+     "record": "2-8",
+     "live": 5
     },
     "home": {
      "team": "Indiana",
@@ -19897,10 +19898,15 @@
      "opp_final": null,
      "opp_id": "2710",
      "seed": null,
-     "record": "9-0"
+     "record": "9-0",
+     "live": 2
     },
     "time": "6:00 PM",
-    "line": "IU -37.5"
+    "line": "IU -37.5",
+    "live": {
+     "detail": "18:55 1st",
+     "as_of": "6:03 PM"
+    }
    },
    {
     "id": "401920696",
@@ -19947,7 +19953,7 @@
      "record": "3-7"
     },
     "time": "6:00 PM",
-    "line": "PRIN -1.5"
+    "line": "PRIN -3.5"
    },
    {
     "id": "401921143",
@@ -20031,7 +20037,7 @@
      "record": "4-6"
     },
     "time": "7:00 PM",
-    "line": "LEM -1.5"
+    "line": "LEM -2.5"
    },
    {
     "id": "401926155",
@@ -20118,7 +20124,7 @@
      "record": "4-4"
     },
     "time": "8:00 PM",
-    "line": "HOW -9.5"
+    "line": "HOW -8.5"
    },
    {
     "id": "401911526",
@@ -20202,7 +20208,7 @@
      "record": "2-6"
     },
     "time": "9:00 PM",
-    "line": "UTU -5.5"
+    "line": "UTU -6.5"
    },
    {
     "id": "401917376",
@@ -20244,7 +20250,7 @@
      "record": "4-3"
     },
     "time": "10:00 PM",
-    "line": "UCI -10.5"
+    "line": "UCI -8.5"
    }
   ]
  },
@@ -21112,5 +21118,6 @@
  "gotd": {
   "date": "2026-12-03",
   "id": "401920696"
- }
+ },
+ "scores_updated": "6:03 PM"
 }
