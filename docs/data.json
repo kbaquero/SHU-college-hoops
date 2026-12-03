@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 23:12 EST",
+ "updated": "2026-12-02 23:22 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -20126,7 +20126,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 57
+     "live": 62
     },
     "home": {
      "team": "Miami FL",
@@ -20147,13 +20147,13 @@
      "opp_id": "333",
      "seed": null,
      "record": "7-2",
-     "live": 86
+     "live": 99
     },
     "time": "9:15 PM",
     "line": "MIA -5.5",
     "live": {
-     "detail": "6:09 2nd",
-     "as_of": "11:12 PM"
+     "detail": "2:19 2nd",
+     "as_of": "11:22 PM"
     }
    },
    {
@@ -20162,7 +20162,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20174,10 +20174,9 @@
      "owners": [],
      "id": "59",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-2",
-     "live": 78
+     "final": 80,
+     "won": false,
+     "record": "6-3"
     },
     "home": {
      "team": "Mississippi St.",
@@ -20186,23 +20185,18 @@
      "owners": [
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Georgia Tech",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 90,
      "opp_final": null,
      "opp_id": "59",
      "seed": null,
-     "record": "5-3",
-     "live": 88
+     "record": "6-3"
     },
     "time": "9:15 PM",
-    "line": "MSST -14.5",
-    "live": {
-     "detail": "0:45 2nd",
-     "as_of": "11:12 PM"
-    }
+    "line": "MSST -14.5"
    }
   ]
  },
@@ -21442,5 +21436,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "11:12 PM"
+ "scores_updated": "11:22 PM"
 }
