@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 21:01 EST",
+ "updated": "2026-12-02 21:12 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -19427,7 +19427,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -19439,16 +19439,15 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Western Michigan",
      "pts": 0,
-     "final": null,
+     "final": 64,
      "opp_final": null,
      "opp_id": "2711",
      "seed": null,
-     "record": "3-4",
-     "live": 61
+     "record": "3-5"
     },
     "home": {
      "team": "Western Michigan",
@@ -19457,17 +19456,12 @@
      "owners": [],
      "id": "2711",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-1",
-     "live": 72
+     "final": 75,
+     "won": true,
+     "record": "7-1"
     },
     "time": "7:00 PM",
-    "line": "WMU -6.5",
-    "live": {
-     "detail": "0:27 2nd",
-     "as_of": "9:01 PM"
-    }
+    "line": "WMU -6.5"
    },
    {
     "id": "401920078",
@@ -19605,7 +19599,7 @@
     "tbd": false,
     "tv": "B1G+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19617,10 +19611,9 @@
      "owners": [],
      "id": "44",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-3",
-     "live": 78
+     "final": 81,
+     "won": false,
+     "record": "6-4"
     },
     "home": {
      "team": "Maryland",
@@ -19629,23 +19622,18 @@
      "owners": [
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "American",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "44",
      "seed": null,
-     "record": "3-5",
-     "live": 85
+     "record": "4-5"
     },
     "time": "7:00 PM",
-    "line": "MD -18.5",
-    "live": {
-     "detail": "0:33 2nd",
-     "as_of": "9:01 PM"
-    }
+    "line": "MD -18.5"
    },
    {
     "id": "401920870",
@@ -19653,7 +19641,7 @@
     "tbd": false,
     "tv": "ESPN+, Patriot League TV",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19665,16 +19653,15 @@
      "owners": [
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "NJIT",
      "pts": 0,
-     "final": null,
+     "final": 58,
      "opp_final": null,
      "opp_id": "2885",
      "seed": null,
-     "record": "6-4",
-     "live": 58
+     "record": "6-5"
     },
     "home": {
      "team": "NJIT",
@@ -19683,23 +19670,18 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Navy",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 74,
      "opp_final": null,
      "opp_id": "2426",
      "seed": null,
-     "record": "1-9",
-     "live": 73
+     "record": "2-9"
     },
     "time": "7:00 PM",
-    "line": "NJIT -1.5",
-    "live": {
-     "detail": "0:24 2nd",
-     "as_of": "9:01 PM"
-    }
+    "line": "NJIT -1.5"
    },
    {
     "id": "401902283",
@@ -19707,7 +19689,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19720,16 +19702,15 @@
       "Chris C.",
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Butler",
      "pts": 0,
-     "final": null,
+     "final": 70,
      "opp_final": null,
      "opp_id": "2086",
      "seed": null,
-     "record": "3-4",
-     "live": 65
+     "record": "3-5"
     },
     "home": {
      "team": "Butler",
@@ -19738,17 +19719,12 @@
      "owners": [],
      "id": "2086",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 69
+     "final": 74,
+     "won": true,
+     "record": "6-3"
     },
     "time": "7:00 PM",
-    "line": "BTLR -18.5",
-    "live": {
-     "detail": "1:22 2nd",
-     "as_of": "9:01 PM"
-    }
+    "line": "BTLR -18.5"
    },
    {
     "id": "401922233",
@@ -19841,7 +19817,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19853,16 +19829,15 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Marshall",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "276",
      "seed": null,
-     "record": "8-1",
-     "live": 81
+     "record": "9-1"
     },
     "home": {
      "team": "Marshall",
@@ -19871,17 +19846,12 @@
      "owners": [],
      "id": "276",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-4",
-     "live": 69
+     "final": 75,
+     "won": false,
+     "record": "4-5"
     },
     "time": "7:00 PM",
-    "line": "UNCW -2.5",
-    "live": {
-     "detail": "0:50 2nd",
-     "as_of": "9:01 PM"
-    }
+    "line": "UNCW -2.5"
    },
    {
     "id": "401921647",
@@ -19889,7 +19859,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19901,16 +19871,15 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Notre Dame",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 82,
      "opp_final": null,
      "opp_id": "87",
      "seed": null,
-     "record": "8-0",
-     "live": 73
+     "record": "9-0"
     },
     "home": {
      "team": "Notre Dame",
@@ -19919,17 +19888,12 @@
      "owners": [],
      "id": "87",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "8-1",
-     "live": 55
+     "final": 67,
+     "won": false,
+     "record": "8-2"
     },
     "time": "7:15 PM",
-    "line": "VAN -5.5",
-    "live": {
-     "detail": "4:32 2nd",
-     "as_of": "9:01 PM"
-    }
+    "line": "VAN -5.5"
    },
    {
     "id": "401919022",
@@ -19958,7 +19922,7 @@
      "opp_id": "5",
      "seed": null,
      "record": "5-2",
-     "live": 74
+     "live": 83
     },
     "home": {
      "team": "UAB",
@@ -19970,13 +19934,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 75
+     "live": 81
     },
     "time": "7:30 PM",
     "line": "UAB -5.5",
     "live": {
-     "detail": "5:25 2nd",
-     "as_of": "9:01 PM"
+     "detail": "0:45 2nd",
+     "as_of": "9:12 PM"
     }
    },
    {
@@ -20000,7 +19964,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 32
+     "live": 42
     },
     "home": {
      "team": "Morehead St.",
@@ -20018,13 +19982,13 @@
      "opp_id": "91",
      "seed": null,
      "record": "3-6",
-     "live": 31
+     "live": 35
     },
     "time": "7:45 PM",
     "line": "BELL -1.5",
     "live": {
-     "detail": "12:29 2nd",
-     "as_of": "9:01 PM"
+     "detail": "8:06 2nd",
+     "as_of": "9:12 PM"
     }
    },
    {
@@ -20066,13 +20030,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 39
+     "live": 43
     },
     "time": "8:00 PM",
     "line": "OKST -5.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:01 PM"
+     "detail": "19:23 2nd",
+     "as_of": "9:12 PM"
     }
    },
    {
@@ -20096,7 +20060,7 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 33
+     "live": 41
     },
     "home": {
      "team": "Lipscomb",
@@ -20114,13 +20078,13 @@
      "opp_id": "2427",
      "seed": null,
      "record": "4-6",
-     "live": 37
+     "live": 39
     },
     "time": "8:00 PM",
     "line": "LIP -8.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:01 PM"
+     "detail": "17:02 2nd",
+     "as_of": "9:12 PM"
     }
    },
    {
@@ -21496,5 +21460,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "9:01 PM"
+ "scores_updated": "9:12 PM"
 }
