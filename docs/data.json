@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 21:22 EST",
+ "updated": "2026-12-02 21:32 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -19958,7 +19958,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 49
+     "live": 54
     },
     "home": {
      "team": "Morehead St.",
@@ -19976,13 +19976,13 @@
      "opp_id": "91",
      "seed": null,
      "record": "3-6",
-     "live": 39
+     "live": 47
     },
     "time": "7:45 PM",
     "line": "BELL -1.5",
     "live": {
-     "detail": "4:26 2nd",
-     "as_of": "9:22 PM"
+     "detail": "1:29 2nd",
+     "as_of": "9:32 PM"
     }
    },
    {
@@ -20012,7 +20012,7 @@
      "opp_id": "197",
      "seed": null,
      "record": "7-0",
-     "live": 32
+     "live": 37
     },
     "home": {
      "team": "Oklahoma St.",
@@ -20024,13 +20024,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 52
+     "live": 58
     },
     "time": "8:00 PM",
     "line": "OKST -5.5",
     "live": {
-     "detail": "15:34 2nd",
-     "as_of": "9:22 PM"
+     "detail": "12:00 2nd",
+     "as_of": "9:32 PM"
     }
    },
    {
@@ -20054,7 +20054,7 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 49
+     "live": 57
     },
     "home": {
      "team": "Lipscomb",
@@ -20072,13 +20072,13 @@
      "opp_id": "2427",
      "seed": null,
      "record": "4-6",
-     "live": 48
+     "live": 51
     },
     "time": "8:00 PM",
     "line": "LIP -8.5",
     "live": {
-     "detail": "12:44 2nd",
-     "as_of": "9:22 PM"
+     "detail": "8:51 2nd",
+     "as_of": "9:32 PM"
     }
    },
    {
@@ -20102,7 +20102,7 @@
      "final": null,
      "won": null,
      "record": "0-8",
-     "live": 33
+     "live": 44
     },
     "home": {
      "team": "Saint Louis",
@@ -20120,13 +20120,13 @@
      "opp_id": "2029",
      "seed": null,
      "record": "4-4",
-     "live": 58
+     "live": 75
     },
     "time": "8:00 PM",
     "line": "SLU -44.5",
     "live": {
-     "detail": "17:12 2nd",
-     "as_of": "9:22 PM"
+     "detail": "12:39 2nd",
+     "as_of": "9:32 PM"
     }
    },
    {
@@ -20149,7 +20149,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "6-2"
+     "record": "6-2",
+     "live": 5
     },
     "home": {
      "team": "Miami FL",
@@ -20169,10 +20170,15 @@
      "opp_final": null,
      "opp_id": "333",
      "seed": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 17
     },
     "time": "9:15 PM",
-    "line": "MIA -5.5"
+    "line": "MIA -5.5",
+    "live": {
+     "detail": "14:52 1st",
+     "as_of": "9:32 PM"
+    }
    },
    {
     "id": "401906795",
@@ -20195,7 +20201,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 4
+     "live": 16
     },
     "home": {
      "team": "Mississippi St.",
@@ -20213,13 +20219,13 @@
      "opp_id": "59",
      "seed": null,
      "record": "5-3",
-     "live": 6
+     "live": 14
     },
     "time": "9:15 PM",
     "line": "MSST -14.5",
     "live": {
-     "detail": "18:03 1st",
-     "as_of": "9:22 PM"
+     "detail": "12:48 1st",
+     "as_of": "9:32 PM"
     }
    }
   ]
@@ -21460,5 +21466,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "9:22 PM"
+ "scores_updated": "9:32 PM"
 }
