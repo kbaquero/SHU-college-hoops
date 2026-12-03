@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 19:51 EST",
+ "updated": "2026-12-02 20:01 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -19358,7 +19358,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 59
+     "live": 71
     },
     "home": {
      "team": "Georgetown",
@@ -19376,13 +19376,13 @@
      "opp_id": "2349",
      "seed": null,
      "record": "6-2",
-     "live": 66
+     "live": 74
     },
     "time": "6:30 PM",
     "line": "GTWN -19.5",
     "live": {
-     "detail": "11:47 2nd",
-     "as_of": "7:51 PM"
+     "detail": "7:55 2nd",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -19424,13 +19424,13 @@
      "final": null,
      "won": null,
      "record": "4-4",
-     "live": 40
+     "live": 52
     },
     "time": "6:30 PM",
     "line": "IUIN -2.5",
     "live": {
-     "detail": "12:28 2nd",
-     "as_of": "7:51 PM"
+     "detail": "9:07 2nd",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -19521,13 +19521,13 @@
      "opp_id": "2244",
      "seed": null,
      "record": "8-0",
-     "live": 45
+     "live": 47
     },
     "time": "7:00 PM",
     "line": "HPU -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:51 PM"
+     "detail": "19:38 2nd",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -19576,8 +19576,8 @@
     "time": "7:00 PM",
     "line": "LIU -1.5",
     "live": {
-     "detail": "0:32 1st",
-     "as_of": "7:51 PM"
+     "detail": "Halftime",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -19602,7 +19602,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 16
+     "live": 23
     },
     "home": {
      "team": "Lehigh",
@@ -19620,13 +19620,13 @@
      "opp_id": "130198",
      "seed": null,
      "record": "4-5",
-     "live": 64
+     "live": 72
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:41 PM"
+     "detail": "16:38 2nd",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -19704,7 +19704,7 @@
      "opp_id": "2885",
      "seed": null,
      "record": "6-4",
-     "live": 12
+     "live": 17
     },
     "home": {
      "team": "NJIT",
@@ -19722,13 +19722,13 @@
      "opp_id": "2426",
      "seed": null,
      "record": "1-9",
-     "live": 23
+     "live": 29
     },
     "time": "7:00 PM",
     "line": "NJIT -1.5",
     "live": {
-     "detail": "3:39 1st",
-     "as_of": "7:51 PM"
+     "detail": "Halftime",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -19952,7 +19952,7 @@
      "opp_id": "87",
      "seed": null,
      "record": "8-0",
-     "live": 27
+     "live": 42
     },
     "home": {
      "team": "Notre Dame",
@@ -19964,13 +19964,13 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 34
+     "live": 39
     },
     "time": "7:15 PM",
     "line": "VAN -5.5",
     "live": {
-     "detail": "4:26 1st",
-     "as_of": "7:51 PM"
+     "detail": "0:00 1st",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -20000,7 +20000,7 @@
      "opp_id": "5",
      "seed": null,
      "record": "5-2",
-     "live": 11
+     "live": 21
     },
     "home": {
      "team": "UAB",
@@ -20012,13 +20012,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 16
+     "live": 26
     },
     "time": "7:30 PM",
     "line": "UAB -5.5",
     "live": {
-     "detail": "10:30 1st",
-     "as_of": "7:51 PM"
+     "detail": "5:24 1st",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -20042,7 +20042,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 0
+     "live": 8
     },
     "home": {
      "team": "Morehead St.",
@@ -20060,13 +20060,13 @@
      "opp_id": "91",
      "seed": null,
      "record": "3-6",
-     "live": 0
+     "live": 3
     },
     "time": "7:45 PM",
     "line": "BELL -1.5",
     "live": {
-     "detail": "16:39 1st",
-     "as_of": "7:51 PM"
+     "detail": "11:51 1st",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -20095,7 +20095,8 @@
      "opp_final": null,
      "opp_id": "197",
      "seed": null,
-     "record": "7-0"
+     "record": "7-0",
+     "live": 0
     },
     "home": {
      "team": "Oklahoma St.",
@@ -20106,10 +20107,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "6-2"
+     "record": "6-2",
+     "live": 2
     },
     "time": "8:00 PM",
-    "line": "OKST -5.5"
+    "line": "OKST -5.5",
+    "live": {
+     "detail": "19:39 1st",
+     "as_of": "8:01 PM"
+    }
    },
    {
     "id": "401920710",
@@ -21520,5 +21526,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "7:51 PM"
+ "scores_updated": "8:01 PM"
 }
