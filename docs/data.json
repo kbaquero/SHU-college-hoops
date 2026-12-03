@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 22:02 EST",
+ "updated": "2026-12-02 22:12 EST",
  "through": "Tue, Dec 1",
  "season": 2027,
  "standings": [
@@ -19985,7 +19985,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19997,16 +19997,15 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Oklahoma St.",
      "pts": 0,
-     "final": null,
+     "final": 58,
      "opp_final": null,
      "opp_id": "197",
      "seed": null,
-     "record": "7-0",
-     "live": 48
+     "record": "7-1"
     },
     "home": {
      "team": "Oklahoma St.",
@@ -20015,17 +20014,12 @@
      "owners": [],
      "id": "197",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-2",
-     "live": 74
+     "final": 77,
+     "won": true,
+     "record": "7-2"
     },
     "time": "8:00 PM",
-    "line": "OKST -5.5",
-    "live": {
-     "detail": "2:28 2nd",
-     "as_of": "10:02 PM"
-    }
+    "line": "OKST -5.5"
    },
    {
     "id": "401920710",
@@ -20075,7 +20069,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20087,10 +20081,9 @@
      "owners": [],
      "id": "2029",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "0-8",
-     "live": 56
+     "final": 65,
+     "won": false,
+     "record": "0-9"
     },
     "home": {
      "team": "Saint Louis",
@@ -20099,23 +20092,18 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Arkansas Pine Bluff",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 110,
      "opp_final": null,
      "opp_id": "2029",
      "seed": null,
-     "record": "4-4",
-     "live": 105
+     "record": "5-4"
     },
     "time": "8:00 PM",
-    "line": "SLU -44.5",
-    "live": {
-     "detail": "3:02 2nd",
-     "as_of": "10:02 PM"
-    }
+    "line": "SLU -44.5"
    },
    {
     "id": "401906763",
@@ -20138,7 +20126,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 22
+     "live": 27
     },
     "home": {
      "team": "Miami FL",
@@ -20159,13 +20147,13 @@
      "opp_id": "333",
      "seed": null,
      "record": "7-2",
-     "live": 46
+     "live": 58
     },
     "time": "9:15 PM",
     "line": "MIA -5.5",
     "live": {
-     "detail": "3:48 1st",
-     "as_of": "10:02 PM"
+     "detail": "Halftime",
+     "as_of": "10:12 PM"
     }
    },
    {
@@ -21454,5 +21442,5 @@
   "date": "2026-12-02",
   "id": "401920870"
  },
- "scores_updated": "10:02 PM"
+ "scores_updated": "10:12 PM"
 }
