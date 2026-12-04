@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:53 EST",
+ "updated": "2026-12-03 22:03 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -20097,7 +20097,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 53
+     "live": 57
     },
     "home": {
      "team": "Howard",
@@ -20117,13 +20117,13 @@
      "opp_id": "2755",
      "seed": null,
      "record": "4-4",
-     "live": 69
+     "live": 71
     },
     "time": "8:00 PM",
     "line": "HOW -8.5",
     "live": {
-     "detail": "7:16 2nd",
-     "as_of": "9:53 PM"
+     "detail": "4:25 2nd",
+     "as_of": "10:03 PM"
     }
    },
    {
@@ -20132,7 +20132,7 @@
     "tbd": false,
     "tv": "WDAY, Summit League Network, Midco Sports Plus",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20144,10 +20144,9 @@
      "owners": [],
      "id": "302",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-4",
-     "live": 93
+     "final": 98,
+     "won": true,
+     "record": "6-4"
     },
     "home": {
      "team": "North Dakota St.",
@@ -20156,23 +20155,18 @@
      "owners": [
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "UC Davis",
      "pts": 0,
-     "final": null,
+     "final": 95,
      "opp_final": null,
      "opp_id": "302",
      "seed": null,
-     "record": "3-8",
-     "live": 88
+     "record": "3-9"
     },
     "time": "8:00 PM",
-    "line": "NDSU -4.5",
-    "live": {
-     "detail": "0:33 2nd",
-     "as_of": "9:53 PM"
-    }
+    "line": "NDSU -4.5"
    },
    {
     "id": "401913420",
@@ -20201,7 +20195,7 @@
      "opp_id": "3101",
      "seed": null,
      "record": "2-6",
-     "live": 38
+     "live": 42
     },
     "home": {
      "team": "Utah Tech",
@@ -20213,13 +20207,13 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 41
+     "live": 43
     },
     "time": "9:00 PM",
     "line": "UTU -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:53 PM"
+     "detail": "18:33 2nd",
+     "as_of": "10:03 PM"
     }
    },
    {
@@ -20242,7 +20236,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-3"
+     "record": "4-3",
+     "live": 0
     },
     "home": {
      "team": "UC Irvine",
@@ -20259,10 +20254,15 @@
      "opp_final": null,
      "opp_id": "27",
      "seed": null,
-     "record": "4-3"
+     "record": "4-3",
+     "live": 0
     },
     "time": "10:00 PM",
-    "line": "UCI -8.5"
+    "line": "UCI -8.5",
+    "live": {
+     "detail": "19:50 1st",
+     "as_of": "10:03 PM"
+    }
    }
   ]
  },
@@ -21131,5 +21131,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "9:53 PM"
+ "scores_updated": "10:03 PM"
 }
