@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:33 EST",
+ "updated": "2026-12-03 21:43 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -20039,7 +20039,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20051,11 +20051,10 @@
      "owners": [],
      "id": "405",
      "seed": null,
-     "final": null,
-     "won": null,
+     "final": 70,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 62
+     "record": ""
     },
     "home": {
      "team": "Southeast Missouri",
@@ -20064,23 +20063,18 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Mission",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 97,
      "opp_final": null,
      "opp_id": "405",
      "seed": null,
-     "record": "3-6",
-     "live": 86
+     "record": "4-6"
     },
     "time": "7:30 PM",
-    "line": "",
-    "live": {
-     "detail": "3:27 2nd",
-     "as_of": "9:23 PM"
-    }
+    "line": ""
    },
    {
     "id": "401928391",
@@ -20103,7 +20097,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 44
+     "live": 50
     },
     "home": {
      "team": "Howard",
@@ -20123,13 +20117,13 @@
      "opp_id": "2755",
      "seed": null,
      "record": "4-4",
-     "live": 55
+     "live": 57
     },
     "time": "8:00 PM",
     "line": "HOW -8.5",
     "live": {
-     "detail": "14:38 2nd",
-     "as_of": "9:33 PM"
+     "detail": "10:30 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -20153,7 +20147,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 68
+     "live": 78
     },
     "home": {
      "team": "North Dakota St.",
@@ -20171,13 +20165,13 @@
      "opp_id": "302",
      "seed": null,
      "record": "3-8",
-     "live": 73
+     "live": 79
     },
     "time": "8:00 PM",
     "line": "NDSU -4.5",
     "live": {
-     "detail": "8:46 2nd",
-     "as_of": "9:33 PM"
+     "detail": "5:47 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -20207,7 +20201,7 @@
      "opp_id": "3101",
      "seed": null,
      "record": "2-6",
-     "live": 30
+     "live": 38
     },
     "home": {
      "team": "Utah Tech",
@@ -20219,13 +20213,13 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 24
+     "live": 39
     },
     "time": "9:00 PM",
     "line": "UTU -6.5",
     "live": {
-     "detail": "5:49 1st",
-     "as_of": "9:33 PM"
+     "detail": "1:30 1st",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -21137,5 +21131,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "9:33 PM"
+ "scores_updated": "9:43 PM"
 }
