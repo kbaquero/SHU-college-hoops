@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 22:33 EST",
+ "updated": "2026-12-03 22:43 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -20189,7 +20189,7 @@
      "opp_id": "3101",
      "seed": null,
      "record": "2-6",
-     "live": 64
+     "live": 66
     },
     "home": {
      "team": "Utah Tech",
@@ -20201,13 +20201,13 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 66
+     "live": 76
     },
     "time": "9:00 PM",
     "line": "UTU -6.5",
     "live": {
-     "detail": "7:21 2nd",
-     "as_of": "10:33 PM"
+     "detail": "3:41 2nd",
+     "as_of": "10:43 PM"
     }
    },
    {
@@ -20231,7 +20231,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 11
+     "live": 16
     },
     "home": {
      "team": "UC Irvine",
@@ -20249,13 +20249,13 @@
      "opp_id": "27",
      "seed": null,
      "record": "4-3",
-     "live": 26
+     "live": 36
     },
     "time": "10:00 PM",
     "line": "UCI -8.5",
     "live": {
-     "detail": "6:18 1st",
-     "as_of": "10:33 PM"
+     "detail": "2:23 1st",
+     "as_of": "10:43 PM"
     }
    }
   ]
@@ -21125,5 +21125,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "10:33 PM"
+ "scores_updated": "10:43 PM"
 }
