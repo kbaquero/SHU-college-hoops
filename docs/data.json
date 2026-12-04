@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 23:33 EST",
+ "updated": "2026-12-03 23:43 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -20225,7 +20225,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 48
+     "live": 55
     },
     "home": {
      "team": "UC Irvine",
@@ -20243,13 +20243,13 @@
      "opp_id": "27",
      "seed": null,
      "record": "4-3",
-     "live": 64
+     "live": 71
     },
     "time": "10:00 PM",
     "line": "UCI -8.5",
     "live": {
-     "detail": "10:40 2nd",
-     "as_of": "11:33 PM"
+     "detail": "7:21 2nd",
+     "as_of": "11:43 PM"
     }
    }
   ]
@@ -21119,5 +21119,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "11:33 PM"
+ "scores_updated": "11:43 PM"
 }
