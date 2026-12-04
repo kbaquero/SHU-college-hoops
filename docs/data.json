@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:03 EST",
+ "updated": "2026-12-03 21:13 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19976,7 +19976,7 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-2",
-     "live": 65
+     "live": 70
     },
     "home": {
      "team": "Elon",
@@ -19988,13 +19988,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 69
+     "live": 76
     },
     "time": "7:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "2:44 OT",
-     "as_of": "9:03 PM"
+     "detail": "0:10 OT",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -20003,7 +20003,7 @@
     "tbd": false,
     "tv": "NEC Front Row",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20015,10 +20015,9 @@
      "owners": [],
      "id": "2066",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-4",
-     "live": 60
+     "final": 60,
+     "won": true,
+     "record": "6-4"
     },
     "home": {
      "team": "Le Moyne",
@@ -20027,23 +20026,18 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Binghamton",
      "pts": 0,
-     "final": null,
+     "final": 59,
      "opp_final": null,
      "opp_id": "2066",
      "seed": null,
-     "record": "4-6",
-     "live": 59
+     "record": "4-7"
     },
     "time": "7:00 PM",
-    "line": "LEM -2.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "9:03 PM"
-    }
+    "line": "LEM -2.5"
    },
    {
     "id": "401926155",
@@ -20067,7 +20061,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 54
+     "live": 61
     },
     "home": {
      "team": "Southeast Missouri",
@@ -20085,13 +20079,13 @@
      "opp_id": "405",
      "seed": null,
      "record": "3-6",
-     "live": 78
+     "live": 86
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "7:56 2nd",
-     "as_of": "9:03 PM"
+     "detail": "3:27 2nd",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -20165,7 +20159,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 42
+     "live": 47
     },
     "home": {
      "team": "North Dakota St.",
@@ -20183,13 +20177,13 @@
      "opp_id": "302",
      "seed": null,
      "record": "3-8",
-     "live": 51
+     "live": 55
     },
     "time": "8:00 PM",
     "line": "NDSU -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:53 PM"
+     "detail": "17:12 2nd",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -20219,7 +20213,7 @@
      "opp_id": "3101",
      "seed": null,
      "record": "2-6",
-     "live": 0
+     "live": 10
     },
     "home": {
      "team": "Utah Tech",
@@ -20231,13 +20225,13 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 0
+     "live": 13
     },
     "time": "9:00 PM",
     "line": "UTU -6.5",
     "live": {
-     "detail": "19:15 1st",
-     "as_of": "9:03 PM"
+     "detail": "14:05 1st",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -21149,5 +21143,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "9:03 PM"
+ "scores_updated": "9:13 PM"
 }
