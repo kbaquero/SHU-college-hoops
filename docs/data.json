@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 18:52 EST",
+ "updated": "2026-12-03 19:02 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19929,7 +19929,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 37
+     "live": 45
     },
     "home": {
      "team": "Vermont",
@@ -19952,13 +19952,13 @@
      "opp_id": "163",
      "seed": null,
      "record": "3-7",
-     "live": 35
+     "live": 38
     },
     "time": "6:00 PM",
     "line": "PRIN -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:52 PM"
+     "detail": "18:07 2nd",
+     "as_of": "7:02 PM"
     }
    },
    {
@@ -20001,7 +20001,7 @@
      "record": "3-5"
     },
     "time": "7:00 PM",
-    "line": "JMU -3.5"
+    "line": "JMU -2.5"
    },
    {
     "id": "401911281",
@@ -20023,7 +20023,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-4"
+     "record": "5-4",
+     "live": 0
     },
     "home": {
      "team": "Le Moyne",
@@ -20040,10 +20041,15 @@
      "opp_final": null,
      "opp_id": "2066",
      "seed": null,
-     "record": "4-6"
+     "record": "4-6",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "LEM -2.5"
+    "line": "LEM -2.5",
+    "live": {
+     "detail": "19:10 1st",
+     "as_of": "7:02 PM"
+    }
    },
    {
     "id": "401926155",
@@ -21125,5 +21131,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "6:52 PM"
+ "scores_updated": "7:02 PM"
 }
