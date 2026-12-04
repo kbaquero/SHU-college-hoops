@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 19:52 EST",
+ "updated": "2026-12-03 20:02 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19993,8 +19993,8 @@
     "time": "7:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:52 PM"
+     "detail": "19:43 2nd",
+     "as_of": "8:02 PM"
     }
    },
    {
@@ -20067,7 +20067,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 17
+     "live": 23
     },
     "home": {
      "team": "Southeast Missouri",
@@ -20085,13 +20085,13 @@
      "opp_id": "405",
      "seed": null,
      "record": "3-6",
-     "live": 25
+     "live": 41
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "11:10 1st",
-     "as_of": "7:52 PM"
+     "detail": "6:23 1st",
+     "as_of": "8:02 PM"
     }
    },
    {
@@ -21131,5 +21131,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "7:52 PM"
+ "scores_updated": "8:02 PM"
 }
