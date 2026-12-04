@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 00:03 EST",
+ "updated": "2026-12-04 00:13 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -20210,7 +20210,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -20222,10 +20222,9 @@
      "owners": [],
      "id": "27",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-3",
-     "live": 72
+     "final": 78,
+     "won": false,
+     "record": "4-4"
     },
     "home": {
      "team": "UC Irvine",
@@ -20234,23 +20233,18 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UC Riverside",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 87,
      "opp_final": null,
      "opp_id": "27",
      "seed": null,
-     "record": "4-3",
-     "live": 82
+     "record": "5-3"
     },
     "time": "10:00 PM",
-    "line": "UCI -8.5",
-    "live": {
-     "detail": "1:24 2nd",
-     "as_of": "12:03 AM"
-    }
+    "line": "UCI -8.5"
    }
   ]
  },
@@ -21119,5 +21113,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "12:03 AM"
+ "scores_updated": "12:13 AM"
 }
