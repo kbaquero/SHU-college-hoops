@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 22:53 EST",
+ "updated": "2026-12-03 23:03 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -20168,7 +20168,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -20180,16 +20180,15 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Utah Tech",
      "pts": 0,
-     "final": null,
+     "final": 77,
      "opp_final": null,
      "opp_id": "3101",
      "seed": null,
-     "record": "2-6",
-     "live": 75
+     "record": "2-7"
     },
     "home": {
      "team": "Utah Tech",
@@ -20198,17 +20197,12 @@
      "owners": [],
      "id": "3101",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "2-6",
-     "live": 79
+     "final": 82,
+     "won": true,
+     "record": "3-6"
     },
     "time": "9:00 PM",
-    "line": "UTU -6.5",
-    "live": {
-     "detail": "0:34 2nd",
-     "as_of": "10:53 PM"
-    }
+    "line": "UTU -6.5"
    },
    {
     "id": "401917376",
@@ -21125,5 +21119,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "10:53 PM"
+ "scores_updated": "11:03 PM"
 }
