@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 20:32 EST",
+ "updated": "2026-12-03 20:43 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19976,7 +19976,7 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-2",
-     "live": 53
+     "live": 59
     },
     "home": {
      "team": "Elon",
@@ -19988,13 +19988,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 54
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "7:44 2nd",
-     "as_of": "8:32 PM"
+     "detail": "3:48 2nd",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -20018,7 +20018,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 46
+     "live": 53
     },
     "home": {
      "team": "Le Moyne",
@@ -20036,13 +20036,13 @@
      "opp_id": "2066",
      "seed": null,
      "record": "4-6",
-     "live": 46
+     "live": 53
     },
     "time": "7:00 PM",
     "line": "LEM -2.5",
     "live": {
-     "detail": "7:36 2nd",
-     "as_of": "8:32 PM"
+     "detail": "3:53 2nd",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -20067,7 +20067,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 32
+     "live": 34
     },
     "home": {
      "team": "Southeast Missouri",
@@ -20085,13 +20085,13 @@
      "opp_id": "405",
      "seed": null,
      "record": "3-6",
-     "live": 52
+     "live": 57
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "20:00 2nd",
-     "as_of": "8:32 PM"
+     "detail": "16:19 2nd",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -20115,7 +20115,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 11
+     "live": 18
     },
     "home": {
      "team": "Howard",
@@ -20135,13 +20135,13 @@
      "opp_id": "2755",
      "seed": null,
      "record": "4-4",
-     "live": 15
+     "live": 23
     },
     "time": "8:00 PM",
     "line": "HOW -8.5",
     "live": {
-     "detail": "11:33 1st",
-     "as_of": "8:32 PM"
+     "detail": "7:32 1st",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -20165,7 +20165,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 23
+     "live": 35
     },
     "home": {
      "team": "North Dakota St.",
@@ -20183,13 +20183,13 @@
      "opp_id": "302",
      "seed": null,
      "record": "3-8",
-     "live": 25
+     "live": 38
     },
     "time": "8:00 PM",
     "line": "NDSU -4.5",
     "live": {
-     "detail": "7:49 1st",
-     "as_of": "8:32 PM"
+     "detail": "3:27 1st",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -21143,5 +21143,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "8:32 PM"
+ "scores_updated": "8:43 PM"
 }
