@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 19:42 EST",
+ "updated": "2026-12-03 19:52 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19866,7 +19866,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19878,10 +19878,9 @@
      "owners": [],
      "id": "2710",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "2-8",
-     "live": 51
+     "final": 57,
+     "won": false,
+     "record": "2-9"
     },
     "home": {
      "team": "Indiana",
@@ -19890,23 +19889,18 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Western Illinois",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 88,
      "opp_final": null,
      "opp_id": "2710",
      "seed": null,
-     "record": "9-0",
-     "live": 85
+     "record": "10-0"
     },
     "time": "6:00 PM",
-    "line": "IU -37.5",
-    "live": {
-     "detail": "3:29 2nd",
-     "as_of": "7:42 PM"
-    }
+    "line": "IU -37.5"
    },
    {
     "id": "401920696",
@@ -19914,7 +19908,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -19926,10 +19920,9 @@
      "owners": [],
      "id": "163",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-3",
-     "live": 76
+     "final": 78,
+     "won": true,
+     "record": "7-3"
     },
     "home": {
      "team": "Vermont",
@@ -19943,23 +19936,18 @@
       "Sean P.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Princeton",
      "pts": 0,
-     "final": null,
+     "final": 73,
      "opp_final": null,
      "opp_id": "163",
      "seed": null,
-     "record": "3-7",
-     "live": 73
+     "record": "3-8"
     },
     "time": "6:00 PM",
-    "line": "PRIN -3.5",
-    "live": {
-     "detail": "0:41 2nd",
-     "as_of": "7:42 PM"
-    }
+    "line": "PRIN -3.5"
    },
    {
     "id": "401921143",
@@ -19988,7 +19976,7 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-2",
-     "live": 27
+     "live": 30
     },
     "home": {
      "team": "Elon",
@@ -20000,13 +19988,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 34
+     "live": 37
     },
     "time": "7:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "1:41 1st",
-     "as_of": "7:42 PM"
+     "detail": "Halftime",
+     "as_of": "7:52 PM"
     }
    },
    {
@@ -20048,13 +20036,13 @@
      "opp_id": "2066",
      "seed": null,
      "record": "4-6",
-     "live": 21
+     "live": 26
     },
     "time": "7:00 PM",
     "line": "LEM -2.5",
     "live": {
-     "detail": "2:41 1st",
-     "as_of": "7:42 PM"
+     "detail": "Halftime",
+     "as_of": "7:52 PM"
     }
    },
    {
@@ -20079,7 +20067,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 9
+     "live": 17
     },
     "home": {
      "team": "Southeast Missouri",
@@ -20097,13 +20085,13 @@
      "opp_id": "405",
      "seed": null,
      "record": "3-6",
-     "live": 15
+     "live": 25
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "14:58 1st",
-     "as_of": "7:42 PM"
+     "detail": "11:10 1st",
+     "as_of": "7:52 PM"
     }
    },
    {
@@ -21143,5 +21131,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "7:42 PM"
+ "scores_updated": "7:52 PM"
 }
