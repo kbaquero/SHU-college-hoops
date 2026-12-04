@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 19:32 EST",
+ "updated": "2026-12-03 19:42 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -19881,7 +19881,7 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 39
+     "live": 51
     },
     "home": {
      "team": "Indiana",
@@ -19899,13 +19899,13 @@
      "opp_id": "2710",
      "seed": null,
      "record": "9-0",
-     "live": 76
+     "live": 85
     },
     "time": "6:00 PM",
     "line": "IU -37.5",
     "live": {
-     "detail": "7:25 2nd",
-     "as_of": "7:32 PM"
+     "detail": "3:29 2nd",
+     "as_of": "7:42 PM"
     }
    },
    {
@@ -19929,7 +19929,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 63
+     "live": 76
     },
     "home": {
      "team": "Vermont",
@@ -19952,13 +19952,13 @@
      "opp_id": "163",
      "seed": null,
      "record": "3-7",
-     "live": 62
+     "live": 73
     },
     "time": "6:00 PM",
     "line": "PRIN -3.5",
     "live": {
-     "detail": "4:44 2nd",
-     "as_of": "7:32 PM"
+     "detail": "0:41 2nd",
+     "as_of": "7:42 PM"
     }
    },
    {
@@ -19988,7 +19988,7 @@
      "opp_id": "2210",
      "seed": null,
      "record": "6-2",
-     "live": 20
+     "live": 27
     },
     "home": {
      "team": "Elon",
@@ -20000,13 +20000,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 32
+     "live": 34
     },
     "time": "7:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "5:39 1st",
-     "as_of": "7:32 PM"
+     "detail": "1:41 1st",
+     "as_of": "7:42 PM"
     }
    },
    {
@@ -20030,7 +20030,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 22
+     "live": 26
     },
     "home": {
      "team": "Le Moyne",
@@ -20048,13 +20048,13 @@
      "opp_id": "2066",
      "seed": null,
      "record": "4-6",
-     "live": 20
+     "live": 21
     },
     "time": "7:00 PM",
     "line": "LEM -2.5",
     "live": {
-     "detail": "6:09 1st",
-     "as_of": "7:32 PM"
+     "detail": "2:41 1st",
+     "as_of": "7:42 PM"
     }
    },
    {
@@ -20078,7 +20078,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 9
     },
     "home": {
      "team": "Southeast Missouri",
@@ -20095,10 +20096,15 @@
      "opp_final": null,
      "opp_id": "405",
      "seed": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 15
     },
     "time": "7:30 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "14:58 1st",
+     "as_of": "7:42 PM"
+    }
    },
    {
     "id": "401928391",
@@ -21137,5 +21143,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "7:32 PM"
+ "scores_updated": "7:42 PM"
 }
