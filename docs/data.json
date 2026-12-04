@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:23 EST",
+ "updated": "2026-12-03 21:33 EST",
  "through": "Wed, Dec 2",
  "season": 2027,
  "standings": [
@@ -20103,7 +20103,7 @@
      "final": null,
      "won": null,
      "record": "4-3",
-     "live": 40
+     "live": 44
     },
     "home": {
      "team": "Howard",
@@ -20123,13 +20123,13 @@
      "opp_id": "2755",
      "seed": null,
      "record": "4-4",
-     "live": 46
+     "live": 55
     },
     "time": "8:00 PM",
     "line": "HOW -8.5",
     "live": {
-     "detail": "17:23 2nd",
-     "as_of": "9:23 PM"
+     "detail": "14:38 2nd",
+     "as_of": "9:33 PM"
     }
    },
    {
@@ -20153,7 +20153,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 59
+     "live": 68
     },
     "home": {
      "team": "North Dakota St.",
@@ -20171,13 +20171,13 @@
      "opp_id": "302",
      "seed": null,
      "record": "3-8",
-     "live": 65
+     "live": 73
     },
     "time": "8:00 PM",
     "line": "NDSU -4.5",
     "live": {
-     "detail": "12:33 2nd",
-     "as_of": "9:23 PM"
+     "detail": "8:46 2nd",
+     "as_of": "9:33 PM"
     }
    },
    {
@@ -20207,7 +20207,7 @@
      "opp_id": "3101",
      "seed": null,
      "record": "2-6",
-     "live": 19
+     "live": 30
     },
     "home": {
      "team": "Utah Tech",
@@ -20219,13 +20219,13 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 20
+     "live": 24
     },
     "time": "9:00 PM",
     "line": "UTU -6.5",
     "live": {
-     "detail": "9:27 1st",
-     "as_of": "9:23 PM"
+     "detail": "5:49 1st",
+     "as_of": "9:33 PM"
     }
    },
    {
@@ -21137,5 +21137,5 @@
   "date": "2026-12-03",
   "id": "401920696"
  },
- "scores_updated": "9:23 PM"
+ "scores_updated": "9:33 PM"
 }
