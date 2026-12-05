@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 20:53 EST",
+ "updated": "2026-12-04 21:03 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20127,7 +20127,7 @@
      "opp_id": "356",
      "seed": null,
      "record": "5-2",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "Illinois",
@@ -20145,13 +20145,13 @@
      "opp_id": "41",
      "seed": null,
      "record": "7-1",
-     "live": 72
+     "live": 82
     },
     "time": "7:00 PM",
     "line": "ILL -5.5",
     "live": {
-     "detail": "8:08 2nd",
-     "as_of": "8:53 PM"
+     "detail": "5:22 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -20160,7 +20160,7 @@
     "tbd": false,
     "tv": "ESPN2",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20172,10 +20172,9 @@
      "owners": [],
      "id": "108",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-7",
-     "live": 43
+     "final": 46,
+     "won": false,
+     "record": "3-8"
     },
     "home": {
      "team": "Duke",
@@ -20185,23 +20184,18 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Harvard",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 78,
      "opp_final": null,
      "opp_id": "108",
      "seed": null,
-     "record": "6-2",
-     "live": 73
+     "record": "7-2"
     },
     "time": "7:00 PM",
-    "line": "DUKE -32.5",
-    "live": {
-     "detail": "3:03 2nd",
-     "as_of": "8:53 PM"
-    }
+    "line": "DUKE -32.5"
    },
    {
     "id": "401920416",
@@ -20273,7 +20267,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 60
+     "live": 66
     },
     "home": {
      "team": "Iona",
@@ -20292,13 +20286,13 @@
      "opp_id": "2514",
      "seed": null,
      "record": "3-6",
-     "live": 63
+     "live": 65
     },
     "time": "7:00 PM",
     "line": "IONA -3.5",
     "live": {
-     "detail": "3:23 2nd",
-     "as_of": "8:53 PM"
+     "detail": "0:31 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -20328,7 +20322,7 @@
      "opp_id": "2550",
      "seed": null,
      "record": "3-5",
-     "live": 51
+     "live": 57
     },
     "home": {
      "team": "Seton Hall",
@@ -20346,13 +20340,13 @@
      "opp_id": "2306",
      "seed": null,
      "record": "7-1",
-     "live": 57
+     "live": 66
     },
     "time": "7:00 PM",
     "line": "HALL -6.5",
     "live": {
-     "detail": "3:44 2nd",
-     "as_of": "8:53 PM"
+     "detail": "1:03 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -20376,7 +20370,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 62
+     "live": 63
     },
     "home": {
      "team": "Marist",
@@ -20396,13 +20390,13 @@
      "opp_id": "2529",
      "seed": null,
      "record": "3-4",
-     "live": 49
+     "live": 54
     },
     "time": "7:00 PM",
     "line": "MRST -2.5",
     "live": {
-     "detail": "2:34 2nd",
-     "as_of": "8:53 PM"
+     "detail": "0:00 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -20426,7 +20420,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 69
+     "live": 75
     },
     "home": {
      "team": "Siena",
@@ -20445,13 +20439,13 @@
      "opp_id": "2771",
      "seed": null,
      "record": "5-3",
-     "live": 74
+     "live": 78
     },
     "time": "7:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "1:30 2nd",
-     "as_of": "8:53 PM"
+     "detail": "0:00 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -20481,7 +20475,7 @@
      "opp_id": "2450",
      "seed": null,
      "record": "0-8",
-     "live": 6
+     "live": 9
     },
     "home": {
      "team": "Norfolk St.",
@@ -20499,13 +20493,13 @@
      "opp_id": "50",
      "seed": null,
      "record": "2-8",
-     "live": 12
+     "live": 25
     },
     "time": "8:30 PM",
     "line": "NORF -8.5",
     "live": {
-     "detail": "11:46 1st",
-     "as_of": "8:53 PM"
+     "detail": "7:18 1st",
+     "as_of": "9:03 PM"
     }
    }
   ]
@@ -20906,5 +20900,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "8:53 PM"
+ "scores_updated": "9:03 PM"
 }
