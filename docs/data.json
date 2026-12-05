@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 13:03 EST",
+ "updated": "2026-12-05 13:13 EST",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -20454,8 +20454,8 @@
     "time": "12:00 PM",
     "line": "SJU -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "1:03 PM"
+     "detail": "19:29 2nd",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -20512,8 +20512,8 @@
     "time": "12:00 PM",
     "line": "ASU -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "1:03 PM"
+     "detail": "19:26 2nd",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -20593,7 +20593,7 @@
      "opp_id": "130",
      "seed": null,
      "record": "7-2",
-     "live": 29
+     "live": 32
     },
     "home": {
      "team": "Michigan",
@@ -20615,13 +20615,13 @@
      "opp_id": "97",
      "seed": null,
      "record": "5-4",
-     "live": 40
+     "live": 45
     },
     "time": "12:00 PM",
     "line": "LOU -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "12:53 PM"
+     "detail": "18:33 2nd",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -20699,7 +20699,7 @@
      "opp_id": "2241",
      "seed": null,
      "record": "4-5",
-     "live": 2
+     "live": 8
     },
     "home": {
      "team": "Gardner Webb",
@@ -20711,13 +20711,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 2
+     "live": 14
     },
     "time": "1:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "19:18 1st",
-     "as_of": "1:03 PM"
+     "detail": "15:48 1st",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -20740,7 +20740,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-4"
+     "record": "5-4",
+     "live": 9
     },
     "home": {
      "team": "Robert Morris",
@@ -20757,10 +20758,15 @@
      "opp_final": null,
      "opp_id": "2754",
      "seed": null,
-     "record": "2-7"
+     "record": "2-7",
+     "live": 7
     },
     "time": "1:00 PM",
-    "line": "YSU -1.5"
+    "line": "YSU -1.5",
+    "live": {
+     "detail": "14:06 1st",
+     "as_of": "1:13 PM"
+    }
    },
    {
     "id": "401920777",
@@ -21249,7 +21255,7 @@
      "record": "3-6"
     },
     "time": "3:00 PM",
-    "line": "FIU -3.5"
+    "line": "FIU -4.5"
    },
    {
     "id": "401917558",
@@ -22628,5 +22634,5 @@
   "date": "2026-12-05",
   "id": "401906809"
  },
- "scores_updated": "1:03 PM"
+ "scores_updated": "1:13 PM"
 }
