@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:23 EST",
+ "updated": "2026-12-04 21:33 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20261,7 +20261,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 71
+     "live": 72
     },
     "home": {
      "team": "Iona",
@@ -20280,13 +20280,13 @@
      "opp_id": "2514",
      "seed": null,
      "record": "3-6",
-     "live": 71
+     "live": 75
     },
     "time": "7:00 PM",
     "line": "IONA -3.5",
     "live": {
-     "detail": "End of OT",
-     "as_of": "9:23 PM"
+     "detail": "1:52 2OT",
+     "as_of": "9:33 PM"
     }
    },
    {
@@ -20876,5 +20876,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "9:23 PM"
+ "scores_updated": "9:33 PM"
 }
