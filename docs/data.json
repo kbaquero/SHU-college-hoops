@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 12:53 EST",
+ "updated": "2026-12-05 13:03 EST",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -20449,13 +20449,13 @@
      "opp_id": "12",
      "seed": null,
      "record": "8-1",
-     "live": 27
+     "live": 28
     },
     "time": "12:00 PM",
     "line": "SJU -3.5",
     "live": {
-     "detail": "0:34 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -20512,8 +20512,8 @@
     "time": "12:00 PM",
     "line": "ASU -1.5",
     "live": {
-     "detail": "1:41 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -20537,7 +20537,7 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 30
+     "live": 34
     },
     "home": {
      "team": "Baylor",
@@ -20556,13 +20556,13 @@
      "opp_id": "235",
      "seed": null,
      "record": "5-3",
-     "live": 29
+     "live": 41
     },
     "time": "12:00 PM",
     "line": "BAY -10.5",
     "live": {
-     "detail": "2:55 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -20651,7 +20651,7 @@
      "opp_id": "227",
      "seed": null,
      "record": "6-3",
-     "live": 32
+     "live": 38
     },
     "home": {
      "team": "Rhode Island",
@@ -20663,13 +20663,13 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 28
+     "live": 33
     },
     "time": "12:00 PM",
     "line": "PROV -6.5",
     "live": {
-     "detail": "2:37 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -20698,7 +20698,8 @@
      "opp_final": null,
      "opp_id": "2241",
      "seed": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 2
     },
     "home": {
      "team": "Gardner Webb",
@@ -20709,10 +20710,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 2
     },
     "time": "1:00 PM",
-    "line": "QUC -8.5"
+    "line": "QUC -8.5",
+    "live": {
+     "detail": "19:18 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401919213",
@@ -20884,7 +20890,7 @@
      "record": "7-2"
     },
     "time": "2:00 PM",
-    "line": "GW -21.5"
+    "line": "GW -22.5"
    },
    {
     "id": "401921812",
@@ -21853,7 +21859,7 @@
      "record": "0-9"
     },
     "time": "6:00 PM",
-    "line": "TNST -19.5"
+    "line": "TNST -18.5"
    },
    {
     "id": "401926865",
@@ -22622,5 +22628,5 @@
   "date": "2026-12-05",
   "id": "401906809"
  },
- "scores_updated": "12:53 PM"
+ "scores_updated": "1:03 PM"
 }
