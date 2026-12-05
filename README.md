@@ -114,8 +114,7 @@ How games are classified:
   Games tab. Today's games, there and on the Games tab, run live first, then upcoming by tip, then finals.
   Times show in the viewer's own time zone, named once in the header and section labels (ET, CT, MT, PT);
   the pool's day still rolls over at 5 AM Eastern.
-  Conference, conference tournament and NCAA games carry a small C / CT / round tag in a left column; a day with
-  only non-conference games shows no tag column.
+  Every game carries a small tag in a left column: NC, C, CT or the NCAA round.
   Tournament games show seeds. Conference tournament games are tagged by tournament ("SEC Tournament", "ACC Final"
   for title games), and a conference champion's points show as two pills, +2 for the win and +5 for the title.
 - **Game of the Day** (Standings tab under the summary; marked in gold on the Games tab): today's game with the most
