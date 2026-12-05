@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:43 EST",
+ "updated": "2026-12-04 21:53 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20246,10 +20246,10 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final 2OT",
     "event": "",
     "away": {
      "team": "Quinnipiac",
@@ -20258,10 +20258,9 @@
      "owners": [],
      "id": "2514",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-5",
-     "live": 80
+     "final": 82,
+     "won": false,
+     "record": "3-6"
     },
     "home": {
      "team": "Iona",
@@ -20271,23 +20270,18 @@
       "Dennis S.",
       "Jason H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Quinnipiac",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 86,
      "opp_final": null,
      "opp_id": "2514",
      "seed": null,
-     "record": "3-6",
-     "live": 83
+     "record": "4-6"
     },
     "time": "7:00 PM",
-    "line": "IONA -3.5",
-    "live": {
-     "detail": "0:21 2OT",
-     "as_of": "9:43 PM"
-    }
+    "line": "IONA -3.5"
    },
    {
     "id": "401909801",
@@ -20451,7 +20445,7 @@
      "opp_id": "2450",
      "seed": null,
      "record": "0-8",
-     "live": 29
+     "live": 36
     },
     "home": {
      "team": "Norfolk St.",
@@ -20469,13 +20463,13 @@
      "opp_id": "50",
      "seed": null,
      "record": "2-8",
-     "live": 40
+     "live": 43
     },
     "time": "8:30 PM",
     "line": "NORF -8.5",
     "live": {
-     "detail": "17:00 2nd",
-     "as_of": "9:43 PM"
+     "detail": "13:30 2nd",
+     "as_of": "9:53 PM"
     }
    }
   ]
@@ -20876,5 +20870,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "9:43 PM"
+ "scores_updated": "9:53 PM"
 }
