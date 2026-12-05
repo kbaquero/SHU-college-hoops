@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:53 EST",
+ "updated": "2026-12-04 22:03 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20445,7 +20445,7 @@
      "opp_id": "2450",
      "seed": null,
      "record": "0-8",
-     "live": 36
+     "live": 41
     },
     "home": {
      "team": "Norfolk St.",
@@ -20463,13 +20463,13 @@
      "opp_id": "50",
      "seed": null,
      "record": "2-8",
-     "live": 43
+     "live": 46
     },
     "time": "8:30 PM",
     "line": "NORF -8.5",
     "live": {
-     "detail": "13:30 2nd",
-     "as_of": "9:53 PM"
+     "detail": "10:32 2nd",
+     "as_of": "10:03 PM"
     }
    }
   ]
@@ -20870,5 +20870,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "9:53 PM"
+ "scores_updated": "10:03 PM"
 }
