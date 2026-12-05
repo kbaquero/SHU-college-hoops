@@ -102,7 +102,7 @@ main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .mc-none{font-size:14px;color:var(--mute)}
 .mc-h{display:flex;justify-content:space-between;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
 .mc-h span:last-child{text-transform:none;letter-spacing:0;font-weight:400}
-.mc-g{display:grid;grid-template-columns:2.1em minmax(0,1fr) 5.2em 2.3em 4.6em;gap:8px;align-items:baseline;font-size:14px;padding:3px 0}
+.mc-g{position:relative;display:grid;grid-template-columns:2.1em minmax(0,1fr) 5.2em 2.3em 4.6em;gap:8px;align-items:baseline;font-size:14px;padding:3px 0}
 .mc-g .t{font-weight:600;white-space:nowrap;display:flex;align-items:baseline;min-width:0}
 .mc-g .t .tn{font-weight:600;flex:none}.mc-g.both .t .tn.o{flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
 .mc-g .t i{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
@@ -110,7 +110,9 @@ main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .mc-g .gkc{justify-self:center;align-self:center}
 .mc-g .gk{flex:none;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 5px;border-radius:4px;color:var(--tagc);background:color-mix(in srgb,var(--tagc) 15%,transparent);white-space:nowrap}
 .mc-g .t i{font-style:normal;font-weight:400;color:var(--mute);font-size:12px;margin-left:4px}
-.mc-g .s{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.mc-g .s.lead{font-weight:650}.mc-g .s.trail{color:var(--mute)}
+.mc-g .s{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.mc-g .t[data-full]{cursor:pointer}
+.mtip{position:absolute;left:2.6em;top:calc(100% - 2px);z-index:3;max-width:calc(100% - 2.6em);background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18);padding:5px 9px;font-size:13px;font-weight:600;white-space:normal}
+.mc-g .s{font-weight:400}.mc-g .s b{font-weight:650}.mc-g .s.trail{color:var(--mute)}
 .mc-g .ptsb{justify-self:center;min-width:0}
 .mc-g .st{font-size:12px;color:var(--mute);text-align:right;white-space:nowrap;justify-self:end;width:max-content}   /* a long live clock grows leftward, so every status ends on the same right edge */.mc-g .st.live{color:var(--ink);font-weight:600}.mc-g .st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-right:5px;vertical-align:1px;animation:livepulse 1.6s ease-in-out infinite}
 @media (max-width:360px){.mc-g{grid-template-columns:2.1em minmax(0,1fr) 5.6em 2.2em 4.2em;gap:6px;font-size:13px}
@@ -423,6 +425,15 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 // Times show in the viewer's own time zone; the zone is named once per place (header, section labels), not per game.
 // The pool's day itself (5 AM rollover, Today/Yesterday) stays on Eastern.
 const ETZ = 'America/New_York';
+// tap a matchup in the Daily Summary to see both teams in full; tap anywhere else to close
+document.addEventListener('click', e => {
+  const t = e.target.closest('#mycard .mc-g .t[data-full]'), open = document.querySelector('.mtip');
+  const same = open && t && open.parentNode === t.parentNode;
+  open?.remove();
+  if (!t || same) return;
+  const tip = document.createElement('div'); tip.className = 'mtip'; tip.textContent = t.dataset.full;
+  t.parentNode.appendChild(tip);
+});
 const hm = (d, tz) => new Intl.DateTimeFormat('en-US', {timeZone: tz, hour: 'numeric', minute: '2-digit'}).format(d);
 const zoneAbbr = d => {
   const n = new Intl.DateTimeFormat('en-US', {timeZoneName: 'short'}).formatToParts(d).find(p => p.type === 'timeZoneName')?.value || '';
@@ -841,29 +852,31 @@ function renderMyCard(me) {
     const w = fin ? (a.won ? a : h) : null, l = fin ? (a.won ? h : a) : null;
     const team = (fin ? `<b class="tn">${esc(w.team)}</b><i>${g.neutral ? 'vs' : w === h ? 'vs' : 'at'}</i><b class="tn o">${esc(l.team)}</b>`   // both teams are theirs: both bold
       : `<b class="tn">${esc(a.team)}</b><i>${g.neutral ? 'vs' : 'at'}</i><b class="tn o">${esc(h.team)}</b>`);
-    const sc = fin ? `${w.final}-${l.final}` : live && a.live != null ? `${a.live}-${h.live ?? 0}` : '';
+    const full = fin ? `${w.team} ${g.neutral ? 'vs' : w === h ? 'vs' : 'at'} ${l.team}` : `${a.team} ${g.neutral ? 'vs' : 'at'} ${h.team}`;
+    const sc = fin ? `<b>${w.final}</b>-<b>${l.final}</b>` : live && a.live != null ? `<b>${a.live}</b>-<b>${h.live ?? 0}</b>` : '';   // both numbers are theirs
     const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(tipTime(g));
     const pts = g.completed ? pb((a.pts || 0) + (h.pts || 0)) : '<span></span>';
     return {pts: g.completed ? (a.pts || 0) + (h.pts || 0) : 0, done: g.completed, won: true, both: true,
       html: (sc || g.completed
-        ? `<div class="mc-g both">${gkc(g)}<span class="t">${team}</span><span class="s">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
-        : `<div class="mc-g both">${gkc(g)}<span class="t wide">${team}</span><span class="st">${st}</span></div>`)};
+        ? `<div class="mc-g both">${gkc(g)}<span class="t" data-full="${esc(full)}" title="${esc(full)}">${team}</span><span class="s">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
+        : `<div class="mc-g both">${gkc(g)}<span class="t wide" data-full="${esc(full)}" title="${esc(full)}">${team}</span><span class="st">${st}</span></div>`)};
   };
   const rows = (td, finals) => (td?.games || []).flatMap(g => mineSide(g.away) && mineSide(g.home) ? [bothRow(g, finals)] : [[g.away, g.home, false], [g.home, g.away, true]]
     .filter(([m]) => mineSide(m)).map(([m, o, isHome]) => {
       const live = !g.completed && g.live;
       const vs = g.neutral ? 'vs' : isHome ? 'vs' : 'at';
       let sc = '', cls = '';
-      if (g.completed && m.final != null) { sc = `${m.won ? 'W' : 'L'} ${m.final}-${o.final}`; cls = m.won ? 'lead' : 'trail'; }
-      else if (live && m.live != null) { sc = `${m.live}-${o.live ?? 0}`; cls = m.live > (o.live ?? 0) ? 'lead' : m.live < (o.live ?? 0) ? 'trail' : ''; }
+      // the entry's own number is bold, win or lose, so it's clear which side is theirs
+      if (g.completed && m.final != null) { sc = `<b>${m.won ? 'W' : 'L'} ${m.final}</b>-${o.final}`; cls = m.won ? '' : 'trail'; }
+      else if (live && m.live != null) { sc = `<b>${m.live}</b>-${o.live ?? 0}`; }
       const pts = g.completed ? pb(m.pts || 0) : '<span></span>';
       const st = g.completed ? esc(g.final_label || 'Final') : live ? esc(g.live.detail) : finals ? 'No result' : esc(tipTime(g));
       const team = `<b class="tn">${esc(m.team)}</b><i>${vs} ${esc(o.team)}</i>`;
       return {pts: g.completed ? (m.pts || 0) : 0, done: g.completed, won: !!m.won,
         // before tip there's no score or points yet, so the matchup gets that space instead of being cut off
         html: sc || g.completed
-          ? `<div class="mc-g">${gkc(g)}<span class="t">${team}</span><span class="s ${cls}">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
-          : `<div class="mc-g">${gkc(g)}<span class="t wide">${team}</span><span class="st">${st}</span></div>`};
+          ? `<div class="mc-g">${gkc(g)}<span class="t" data-full="${esc(`${m.team} ${vs} ${o.team}`)}" title="${esc(`${m.team} ${vs} ${o.team}`)}">${team}</span><span class="s ${cls}">${sc}</span>${pts}<span class="st${live ? ' live' : ''}">${st}</span></div>`
+          : `<div class="mc-g">${gkc(g)}<span class="t wide" data-full="${esc(`${m.team} ${vs} ${o.team}`)}" title="${esc(`${m.team} ${vs} ${o.team}`)}">${team}</span><span class="st">${st}</span></div>`};
     }));
   const today = rows(STALE ? D.today : {games: [...(D.today?.games || [])].sort((a, b) => phase(a) - phase(b))}, false), yest = rows(D.yesterday, true);
   const started = (D.today?.games || []).some(g => g.live || g.completed);
