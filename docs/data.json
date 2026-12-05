@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 18:24 EST",
- "scores_updated": "6:24 PM",
+ "updated": "2026-12-05 18:34 EST",
+ "scores_updated": "6:34 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21462,7 +21462,7 @@
      "opp_id": "277",
      "seed": null,
      "record": "7-2",
-     "live": 51
+     "live": 53
     },
     "home": {
      "team": "West Virginia",
@@ -21481,13 +21481,13 @@
      "opp_id": "259",
      "seed": null,
      "record": "6-2",
-     "live": 49
+     "live": 56
     },
     "time": "4:30 PM",
     "line": "WVU -7.5",
     "live": {
-     "detail": "6:11 2nd",
-     "as_of": "6:24 PM"
+     "detail": "3:06 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -21511,7 +21511,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 70
+     "live": 80
     },
     "home": {
      "team": "Penn",
@@ -21529,13 +21529,13 @@
      "opp_id": "218",
      "seed": null,
      "record": "6-4",
-     "live": 64
+     "live": 72
     },
     "time": "4:45 PM",
     "line": "TEM -2.5",
     "live": {
-     "detail": "11:10 2nd",
-     "as_of": "6:24 PM"
+     "detail": "7:26 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -21559,7 +21559,7 @@
      "final": null,
      "won": null,
      "record": "7-0",
-     "live": 51
+     "live": 56
     },
     "home": {
      "team": "Buffalo",
@@ -21577,13 +21577,13 @@
      "opp_id": "193",
      "seed": null,
      "record": "3-5",
-     "live": 46
+     "live": 55
     },
     "time": "5:00 PM",
     "line": "M-OH -6.5",
     "live": {
-     "detail": "13:10 2nd",
-     "as_of": "6:24 PM"
+     "detail": "9:48 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -21608,7 +21608,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 46
+     "live": 52
     },
     "home": {
      "team": "Lipscomb",
@@ -21626,13 +21626,13 @@
      "opp_id": "2519",
      "seed": null,
      "record": "4-7",
-     "live": 58
+     "live": 68
     },
     "time": "5:00 PM",
     "line": "",
     "live": {
-     "detail": "10:28 2nd",
-     "as_of": "6:24 PM"
+     "detail": "7:42 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -21656,7 +21656,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 48
+     "live": 53
     },
     "home": {
      "team": "McNeese",
@@ -21675,13 +21675,13 @@
      "opp_id": "2277",
      "seed": null,
      "record": "4-2",
-     "live": 58
+     "live": 65
     },
     "time": "5:00 PM",
     "line": "MCN -9.5",
     "live": {
-     "detail": "13:09 2nd",
-     "as_of": "6:24 PM"
+     "detail": "11:04 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -21705,7 +21705,7 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 40
+     "live": 45
     },
     "home": {
      "team": "Miami FL",
@@ -21726,13 +21726,13 @@
      "opp_id": "56",
      "seed": null,
      "record": "8-2",
-     "live": 73
+     "live": 77
     },
     "time": "5:00 PM",
     "line": "MIA -35.5",
     "live": {
-     "detail": "12:30 2nd",
-     "as_of": "6:24 PM"
+     "detail": "8:32 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -21762,7 +21762,7 @@
      "opp_id": "2635",
      "seed": null,
      "record": "6-2",
-     "live": 57
+     "live": 70
     },
     "home": {
      "team": "Tennessee Tech",
@@ -21774,13 +21774,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 50
+     "live": 57
     },
     "time": "5:00 PM",
     "line": "TNTC -8.5",
     "live": {
-     "detail": "13:41 2nd",
-     "as_of": "6:24 PM"
+     "detail": "9:29 2nd",
+     "as_of": "6:34 PM"
     }
    },
    {
@@ -21853,7 +21853,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 21
+     "live": 30
     },
     "home": {
      "team": "Florida A&M",
@@ -21871,13 +21871,13 @@
      "opp_id": "2634",
      "seed": null,
      "record": "0-9",
-     "live": 11
+     "live": 18
     },
     "time": "6:00 PM",
     "line": "TNST -18.5",
     "live": {
-     "detail": "10:57 1st",
-     "as_of": "6:24 PM"
+     "detail": "7:08 1st",
+     "as_of": "6:34 PM"
     }
    },
    {
