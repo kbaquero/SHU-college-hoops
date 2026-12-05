@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:13 EST",
+ "updated": "2026-12-04 21:23 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20101,7 +20101,7 @@
     "tbd": false,
     "tv": "Fox",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20118,16 +20118,15 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Illinois",
      "pts": 0,
-     "final": null,
+     "final": 68,
      "opp_final": null,
      "opp_id": "356",
      "seed": null,
-     "record": "5-2",
-     "live": 62
+     "record": "5-3"
     },
     "home": {
      "team": "Illinois",
@@ -20136,23 +20135,18 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Connecticut",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 90,
      "opp_final": null,
      "opp_id": "41",
      "seed": null,
-     "record": "7-1",
-     "live": 86
+     "record": "8-1"
     },
     "time": "7:00 PM",
-    "line": "ILL -5.5",
-    "live": {
-     "detail": "2:57 2nd",
-     "as_of": "9:13 PM"
-    }
+    "line": "ILL -5.5"
    },
    {
     "id": "401909569",
@@ -20267,7 +20261,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 70
+     "live": 71
     },
     "home": {
      "team": "Iona",
@@ -20286,13 +20280,13 @@
      "opp_id": "2514",
      "seed": null,
      "record": "3-6",
-     "live": 69
+     "live": 71
     },
     "time": "7:00 PM",
     "line": "IONA -3.5",
     "live": {
-     "detail": "3:22 OT",
-     "as_of": "9:13 PM"
+     "detail": "End of OT",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -20457,7 +20451,7 @@
      "opp_id": "2450",
      "seed": null,
      "record": "0-8",
-     "live": 19
+     "live": 25
     },
     "home": {
      "team": "Norfolk St.",
@@ -20475,13 +20469,13 @@
      "opp_id": "50",
      "seed": null,
      "record": "2-8",
-     "live": 35
+     "live": 37
     },
     "time": "8:30 PM",
     "line": "NORF -8.5",
     "live": {
-     "detail": "2:49 1st",
-     "as_of": "9:13 PM"
+     "detail": "Halftime",
+     "as_of": "9:23 PM"
     }
    }
   ]
@@ -20882,5 +20876,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "9:13 PM"
+ "scores_updated": "9:23 PM"
 }
