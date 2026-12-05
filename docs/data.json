@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 19:53 EST",
+ "updated": "2026-12-04 20:03 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20127,7 +20127,7 @@
      "opp_id": "356",
      "seed": null,
      "record": "5-2",
-     "live": 28
+     "live": 35
     },
     "home": {
      "team": "Illinois",
@@ -20145,13 +20145,13 @@
      "opp_id": "41",
      "seed": null,
      "record": "7-1",
-     "live": 44
+     "live": 49
     },
     "time": "7:00 PM",
     "line": "ILL -5.5",
     "live": {
-     "detail": "2:10 1st",
-     "as_of": "7:53 PM"
+     "detail": "Halftime",
+     "as_of": "8:03 PM"
     }
    },
    {
@@ -20194,13 +20194,13 @@
      "opp_id": "108",
      "seed": null,
      "record": "6-2",
-     "live": 33
+     "live": 35
     },
     "time": "7:00 PM",
     "line": "DUKE -32.5",
     "live": {
-     "detail": "0:57 1st",
-     "as_of": "7:53 PM"
+     "detail": "Halftime",
+     "as_of": "8:03 PM"
     }
    },
    {
@@ -20456,8 +20456,8 @@
     "time": "7:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "7:53 PM"
+     "detail": "Halftime",
+     "as_of": "8:03 PM"
     }
    },
    {
@@ -20906,5 +20906,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "7:53 PM"
+ "scores_updated": "8:03 PM"
 }
