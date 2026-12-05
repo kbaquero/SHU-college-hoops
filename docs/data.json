@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 17:44 EST",
- "scores_updated": "5:44 PM",
+ "updated": "2026-12-05 17:54 EST",
+ "scores_updated": "5:54 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21280,7 +21280,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 60
+     "live": 66
     },
     "home": {
      "team": "Arkansas",
@@ -21303,13 +21303,13 @@
      "opp_id": "198",
      "seed": null,
      "record": "5-3",
-     "live": 62
+     "live": 70
     },
     "time": "4:00 PM",
     "line": "ARK -22.5",
     "live": {
-     "detail": "7:10 2nd",
-     "as_of": "5:44 PM"
+     "detail": "3:10 2nd",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21333,7 +21333,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 55
+     "live": 57
     },
     "home": {
      "team": "BYU",
@@ -21353,13 +21353,13 @@
      "opp_id": "77",
      "seed": null,
      "record": "7-1",
-     "live": 78
+     "live": 91
     },
     "time": "4:00 PM",
     "line": "BYU -15.5",
     "live": {
-     "detail": "5:17 2nd",
-     "as_of": "5:44 PM"
+     "detail": "1:29 2nd",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21383,7 +21383,7 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 55
+     "live": 56
     },
     "home": {
      "team": "SIUE",
@@ -21402,13 +21402,13 @@
      "opp_id": "2172",
      "seed": null,
      "record": "4-6",
-     "live": 53
+     "live": 56
     },
     "time": "4:00 PM",
     "line": "SIUE -1.5",
     "live": {
-     "detail": "3:02 2nd",
-     "as_of": "5:44 PM"
+     "detail": "0:31 2nd",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21438,7 +21438,7 @@
      "opp_id": "2382",
      "seed": null,
      "record": "5-5",
-     "live": 50
+     "live": 60
     },
     "home": {
      "team": "Mercer",
@@ -21450,13 +21450,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 63
+     "live": 70
     },
     "time": "4:00 PM",
     "line": "MER -4.5",
     "live": {
-     "detail": "5:33 2nd",
-     "as_of": "5:44 PM"
+     "detail": "3:02 2nd",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21486,7 +21486,7 @@
      "opp_id": "277",
      "seed": null,
      "record": "7-2",
-     "live": 31
+     "live": 38
     },
     "home": {
      "team": "West Virginia",
@@ -21505,13 +21505,13 @@
      "opp_id": "259",
      "seed": null,
      "record": "6-2",
-     "live": 37
+     "live": 43
     },
     "time": "4:30 PM",
     "line": "WVU -7.5",
     "live": {
-     "detail": "19:28 2nd",
-     "as_of": "5:44 PM"
+     "detail": "15:38 2nd",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21558,8 +21558,8 @@
     "time": "4:45 PM",
     "line": "TEM -2.5",
     "live": {
-     "detail": "0:35 1st",
-     "as_of": "5:44 PM"
+     "detail": "Halftime",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21583,7 +21583,7 @@
      "final": null,
      "won": null,
      "record": "7-0",
-     "live": 28
+     "live": 40
     },
     "home": {
      "team": "Buffalo",
@@ -21601,13 +21601,13 @@
      "opp_id": "193",
      "seed": null,
      "record": "3-5",
-     "live": 27
+     "live": 34
     },
     "time": "5:00 PM",
     "line": "M-OH -6.5",
     "live": {
-     "detail": "4:11 1st",
-     "as_of": "5:44 PM"
+     "detail": "0:00 1st",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21632,7 +21632,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 27
+     "live": 30
     },
     "home": {
      "team": "Lipscomb",
@@ -21655,8 +21655,8 @@
     "time": "5:00 PM",
     "line": "",
     "live": {
-     "detail": "0:56 1st",
-     "as_of": "5:44 PM"
+     "detail": "Halftime",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21699,13 +21699,13 @@
      "opp_id": "2277",
      "seed": null,
      "record": "4-2",
-     "live": 35
+     "live": 42
     },
     "time": "5:00 PM",
     "line": "MCN -9.5",
     "live": {
-     "detail": "2:17 1st",
-     "as_of": "5:44 PM"
+     "detail": "Halftime",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21750,13 +21750,13 @@
      "opp_id": "56",
      "seed": null,
      "record": "8-2",
-     "live": 45
+     "live": 50
     },
     "time": "5:00 PM",
     "line": "MIA -35.5",
     "live": {
-     "detail": "1:31 1st",
-     "as_of": "5:44 PM"
+     "detail": "Halftime",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21786,7 +21786,7 @@
      "opp_id": "2635",
      "seed": null,
      "record": "6-2",
-     "live": 37
+     "live": 39
     },
     "home": {
      "team": "Tennessee Tech",
@@ -21798,13 +21798,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 31
+     "live": 35
     },
     "time": "5:00 PM",
     "line": "TNTC -8.5",
     "live": {
-     "detail": "1:12 1st",
-     "as_of": "5:44 PM"
+     "detail": "Halftime",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -21835,7 +21835,7 @@
      "opp_id": "305",
      "seed": null,
      "record": "7-2",
-     "live": 6
+     "live": 9
     },
     "home": {
      "team": "DePaul",
@@ -21847,13 +21847,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 5
+     "live": 11
     },
     "time": "5:30 PM",
     "line": "DEP -7.5",
     "live": {
-     "detail": "14:58 1st",
-     "as_of": "5:44 PM"
+     "detail": "10:29 1st",
+     "as_of": "5:54 PM"
     }
    },
    {
