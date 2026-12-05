@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:33 EST",
+ "updated": "2026-12-04 21:43 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20261,7 +20261,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 72
+     "live": 80
     },
     "home": {
      "team": "Iona",
@@ -20280,13 +20280,13 @@
      "opp_id": "2514",
      "seed": null,
      "record": "3-6",
-     "live": 75
+     "live": 83
     },
     "time": "7:00 PM",
     "line": "IONA -3.5",
     "live": {
-     "detail": "1:52 2OT",
-     "as_of": "9:33 PM"
+     "detail": "0:21 2OT",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -20451,7 +20451,7 @@
      "opp_id": "2450",
      "seed": null,
      "record": "0-8",
-     "live": 25
+     "live": 29
     },
     "home": {
      "team": "Norfolk St.",
@@ -20469,13 +20469,13 @@
      "opp_id": "50",
      "seed": null,
      "record": "2-8",
-     "live": 37
+     "live": 40
     },
     "time": "8:30 PM",
     "line": "NORF -8.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:23 PM"
+     "detail": "17:00 2nd",
+     "as_of": "9:43 PM"
     }
    }
   ]
@@ -20876,5 +20876,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "9:33 PM"
+ "scores_updated": "9:43 PM"
 }
