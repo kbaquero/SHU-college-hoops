@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:03 EST",
+ "updated": "2026-12-04 21:13 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20127,7 +20127,7 @@
      "opp_id": "356",
      "seed": null,
      "record": "5-2",
-     "live": 56
+     "live": 62
     },
     "home": {
      "team": "Illinois",
@@ -20145,13 +20145,13 @@
      "opp_id": "41",
      "seed": null,
      "record": "7-1",
-     "live": 82
+     "live": 86
     },
     "time": "7:00 PM",
     "line": "ILL -5.5",
     "live": {
-     "detail": "5:22 2nd",
-     "as_of": "9:03 PM"
+     "detail": "2:57 2nd",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -20267,7 +20267,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 66
+     "live": 70
     },
     "home": {
      "team": "Iona",
@@ -20286,13 +20286,13 @@
      "opp_id": "2514",
      "seed": null,
      "record": "3-6",
-     "live": 65
+     "live": 69
     },
     "time": "7:00 PM",
     "line": "IONA -3.5",
     "live": {
-     "detail": "0:31 2nd",
-     "as_of": "9:03 PM"
+     "detail": "3:22 OT",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -20301,7 +20301,7 @@
     "tbd": false,
     "tv": "truTV",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20313,16 +20313,15 @@
      "owners": [
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Seton Hall",
      "pts": 0,
-     "final": null,
+     "final": 57,
      "opp_final": null,
      "opp_id": "2550",
      "seed": null,
-     "record": "3-5",
-     "live": 57
+     "record": "3-6"
     },
     "home": {
      "team": "Seton Hall",
@@ -20331,23 +20330,18 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Kansas St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 72,
      "opp_final": null,
      "opp_id": "2306",
      "seed": null,
-     "record": "7-1",
-     "live": 66
+     "record": "8-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -6.5",
-    "live": {
-     "detail": "1:03 2nd",
-     "as_of": "9:03 PM"
-    }
+    "line": "HALL -6.5"
    },
    {
     "id": "401924797",
@@ -20355,7 +20349,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -20367,10 +20361,9 @@
      "owners": [],
      "id": "2529",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-4",
-     "live": 63
+     "final": 63,
+     "won": true,
+     "record": "4-4"
     },
     "home": {
      "team": "Marist",
@@ -20381,23 +20374,18 @@
       "Dan P.",
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Sacred Heart",
      "pts": 0,
-     "final": null,
+     "final": 54,
      "opp_final": null,
      "opp_id": "2529",
      "seed": null,
-     "record": "3-4",
-     "live": 54
+     "record": "3-5"
     },
     "time": "7:00 PM",
-    "line": "MRST -2.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "9:03 PM"
-    }
+    "line": "MRST -2.5"
    },
    {
     "id": "401924812",
@@ -20405,7 +20393,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -20417,10 +20405,9 @@
      "owners": [],
      "id": "2771",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-5",
-     "live": 75
+     "final": 75,
+     "won": false,
+     "record": "3-6"
     },
     "home": {
      "team": "Siena",
@@ -20430,23 +20417,18 @@
       "Drew & Bob D.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Merrimack",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 78,
      "opp_final": null,
      "opp_id": "2771",
      "seed": null,
-     "record": "5-3",
-     "live": 78
+     "record": "6-3"
     },
     "time": "7:00 PM",
-    "line": "SIE -4.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "9:03 PM"
-    }
+    "line": "SIE -4.5"
    },
    {
     "id": "401925899",
@@ -20475,7 +20457,7 @@
      "opp_id": "2450",
      "seed": null,
      "record": "0-8",
-     "live": 9
+     "live": 19
     },
     "home": {
      "team": "Norfolk St.",
@@ -20493,13 +20475,13 @@
      "opp_id": "50",
      "seed": null,
      "record": "2-8",
-     "live": 25
+     "live": 35
     },
     "time": "8:30 PM",
     "line": "NORF -8.5",
     "live": {
-     "detail": "7:18 1st",
-     "as_of": "9:03 PM"
+     "detail": "2:49 1st",
+     "as_of": "9:13 PM"
     }
    }
   ]
@@ -20900,5 +20882,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "9:03 PM"
+ "scores_updated": "9:13 PM"
 }
