@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 22:33 EST",
+ "updated": "2026-12-04 22:43 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20424,7 +20424,7 @@
     "tbd": false,
     "tv": "ESPNU",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20436,16 +20436,15 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Norfolk St.",
      "pts": 0,
-     "final": null,
+     "final": 59,
      "opp_final": null,
      "opp_id": "2450",
      "seed": null,
-     "record": "0-8",
-     "live": 59
+     "record": "0-9"
     },
     "home": {
      "team": "Norfolk St.",
@@ -20454,23 +20453,18 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Florida A&M",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 70,
      "opp_final": null,
      "opp_id": "50",
      "seed": null,
-     "record": "2-8",
-     "live": 68
+     "record": "3-8"
     },
     "time": "8:30 PM",
-    "line": "NORF -8.5",
-    "live": {
-     "detail": "1:48 2nd",
-     "as_of": "10:33 PM"
-    }
+    "line": "NORF -8.5"
    }
   ]
  },
@@ -20870,5 +20864,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "10:33 PM"
+ "scores_updated": "10:43 PM"
 }
