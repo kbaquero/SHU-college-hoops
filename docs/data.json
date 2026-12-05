@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 14:13 EST",
+ "updated": "2026-12-05 14:23 EST",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -20408,7 +20408,7 @@
     "tbd": false,
     "tv": "Fox",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20420,16 +20420,15 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "St. John's",
      "pts": 0,
-     "final": null,
+     "final": 62,
      "opp_final": null,
      "opp_id": "2599",
      "seed": null,
-     "record": "8-1",
-     "live": 62
+     "record": "8-2"
     },
     "home": {
      "team": "St. John's",
@@ -20440,23 +20439,18 @@
       "Mike L.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Arizona",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 64,
      "opp_final": null,
      "opp_id": "12",
      "seed": null,
-     "record": "8-1",
-     "live": 62
+     "record": "9-1"
     },
     "time": "12:00 PM",
-    "line": "SJU -3.5",
-    "live": {
-     "detail": "0:21 2nd",
-     "as_of": "2:13 PM"
-    }
+    "line": "SJU -3.5"
    },
    {
     "id": "401906809",
@@ -20559,7 +20553,7 @@
     "tbd": false,
     "tv": "Peacock",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -20572,16 +20566,15 @@
       "Chris C.",
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Michigan",
      "pts": 0,
-     "final": null,
+     "final": 74,
      "opp_final": null,
      "opp_id": "130",
      "seed": null,
-     "record": "7-2",
-     "live": 67
+     "record": "7-3"
     },
     "home": {
      "team": "Michigan",
@@ -20594,23 +20587,18 @@
       "Jason H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Louisville",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 91,
      "opp_final": null,
      "opp_id": "97",
      "seed": null,
-     "record": "5-4",
-     "live": 88
+     "record": "6-4"
     },
     "time": "12:00 PM",
-    "line": "LOU -3.5",
-    "live": {
-     "detail": "2:47 2nd",
-     "as_of": "2:13 PM"
-    }
+    "line": "LOU -3.5"
    },
    {
     "id": "401909538",
@@ -20651,13 +20639,13 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 67
+     "live": 71
     },
     "time": "12:00 PM",
     "line": "PROV -6.5",
     "live": {
-     "detail": "2:12 2nd",
-     "as_of": "2:13 PM"
+     "detail": "0:37 2nd",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -20687,7 +20675,7 @@
      "opp_id": "2241",
      "seed": null,
      "record": "4-5",
-     "live": 43
+     "live": 55
     },
     "home": {
      "team": "Gardner Webb",
@@ -20699,13 +20687,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 39
+     "live": 47
     },
     "time": "1:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "17:37 2nd",
-     "as_of": "2:13 PM"
+     "detail": "12:59 2nd",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -20729,7 +20717,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 43
+     "live": 44
     },
     "home": {
      "team": "Robert Morris",
@@ -20747,13 +20735,13 @@
      "opp_id": "2754",
      "seed": null,
      "record": "2-7",
-     "live": 23
+     "live": 26
     },
     "time": "1:00 PM",
     "line": "YSU -1.5",
     "live": {
-     "detail": "16:10 2nd",
-     "as_of": "2:13 PM"
+     "detail": "12:35 2nd",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -20777,7 +20765,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 11
+     "live": 20
     },
     "home": {
      "team": "Colgate",
@@ -20797,13 +20785,13 @@
      "opp_id": "172",
      "seed": null,
      "record": "5-4",
-     "live": 12
+     "live": 16
     },
     "time": "2:00 PM",
     "line": "COLG -4.5",
     "live": {
-     "detail": "13:59 1st",
-     "as_of": "2:13 PM"
+     "detail": "8:52 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -20832,7 +20820,8 @@
      "opp_final": null,
      "opp_id": "2545",
      "seed": null,
-     "record": "1-7"
+     "record": "1-7",
+     "live": 0
     },
     "home": {
      "team": "Southeastern Louisiana",
@@ -20843,10 +20832,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 3
     },
     "time": "2:00 PM",
-    "line": "SELA -6.5"
+    "line": "SELA -6.5",
+    "live": {
+     "detail": "19:07 1st",
+     "as_of": "2:23 PM"
+    }
    },
    {
     "id": "401919811",
@@ -20877,7 +20871,7 @@
      "opp_id": "45",
      "seed": null,
      "record": "1-8",
-     "live": 6
+     "live": 10
     },
     "home": {
      "team": "George Washington",
@@ -20889,13 +20883,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 13
+     "live": 15
     },
     "time": "2:00 PM",
     "line": "GW -22.5",
     "live": {
-     "detail": "14:27 1st",
-     "as_of": "2:13 PM"
+     "detail": "9:17 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -20937,13 +20931,13 @@
      "opp_id": "2275",
      "seed": null,
      "record": "9-0",
-     "live": 9
+     "live": 15
     },
     "time": "2:00 PM",
     "line": "LSU -24.5",
     "live": {
-     "detail": "15:01 1st",
-     "as_of": "2:13 PM"
+     "detail": "11:29 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -20967,7 +20961,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 7
+     "live": 14
     },
     "home": {
      "team": "Lehigh",
@@ -20985,13 +20979,13 @@
      "opp_id": "2405",
      "seed": null,
      "record": "5-5",
-     "live": 10
+     "live": 14
     },
     "time": "2:00 PM",
     "line": "LEH -1.5",
     "live": {
-     "detail": "15:53 1st",
-     "as_of": "2:13 PM"
+     "detail": "11:20 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -21021,7 +21015,7 @@
      "opp_id": "269",
      "seed": null,
      "record": "6-2",
-     "live": 0
+     "live": 2
     },
     "home": {
      "team": "Marquette",
@@ -21039,13 +21033,13 @@
      "opp_id": "275",
      "seed": null,
      "record": "5-4",
-     "live": 11
+     "live": 16
     },
     "time": "2:00 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "14:42 1st",
-     "as_of": "2:13 PM"
+     "detail": "11:09 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -21077,7 +21071,7 @@
      "opp_id": "2415",
      "seed": null,
      "record": "4-6",
-     "live": 2
+     "live": 15
     },
     "home": {
      "team": "Morgan St.",
@@ -21095,13 +21089,13 @@
      "opp_id": "2385",
      "seed": null,
      "record": "4-5",
-     "live": 6
+     "live": 15
     },
     "time": "2:00 PM",
     "line": "MERC -2.5",
     "live": {
-     "detail": "15:31 1st",
-     "as_of": "2:13 PM"
+     "detail": "10:17 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -21132,7 +21126,7 @@
      "opp_id": "2413",
      "seed": null,
      "record": "3-5",
-     "live": 2
+     "live": 9
     },
     "home": {
      "team": "Morehead St.",
@@ -21150,13 +21144,13 @@
      "opp_id": "2506",
      "seed": null,
      "record": "3-7",
-     "live": 6
+     "live": 14
     },
     "time": "2:00 PM",
     "line": "PRES -4.5",
     "live": {
-     "detail": "15:26 1st",
-     "as_of": "2:13 PM"
+     "detail": "11:15 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -21186,7 +21180,7 @@
      "opp_id": "2097",
      "seed": null,
      "record": "3-8",
-     "live": 13
+     "live": 17
     },
     "home": {
      "team": "Campbell",
@@ -21198,13 +21192,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 13
+     "live": 18
     },
     "time": "2:00 PM",
     "line": "CAM -11.5",
     "live": {
-     "detail": "13:02 1st",
-     "as_of": "2:13 PM"
+     "detail": "9:18 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -22670,5 +22664,5 @@
   "date": "2026-12-05",
   "id": "401906809"
  },
- "scores_updated": "2:13 PM"
+ "scores_updated": "2:23 PM"
 }
