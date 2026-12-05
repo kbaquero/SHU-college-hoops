@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 19:03 EST",
+ "updated": "2026-12-04 19:13 EST",
  "through": "Thu, Dec 3",
  "season": 2027,
  "standings": [
@@ -20127,7 +20127,7 @@
      "opp_id": "356",
      "seed": null,
      "record": "5-2",
-     "live": 2
+     "live": 13
     },
     "home": {
      "team": "Illinois",
@@ -20145,13 +20145,13 @@
      "opp_id": "41",
      "seed": null,
      "record": "7-1",
-     "live": 0
+     "live": 10
     },
     "time": "7:00 PM",
     "line": "ILL -5.5",
     "live": {
-     "detail": "19:43 1st",
-     "as_of": "7:03 PM"
+     "detail": "15:59 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -20174,7 +20174,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-7"
+     "record": "3-7",
+     "live": 10
     },
     "home": {
      "team": "Duke",
@@ -20192,10 +20193,15 @@
      "opp_final": null,
      "opp_id": "108",
      "seed": null,
-     "record": "6-2"
+     "record": "6-2",
+     "live": 5
     },
     "time": "7:00 PM",
-    "line": "DUKE -32.5"
+    "line": "DUKE -32.5",
+    "live": {
+     "detail": "15:31 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401920416",
@@ -20223,7 +20229,8 @@
      "opp_final": null,
      "opp_id": "2272",
      "seed": null,
-     "record": "2-6"
+     "record": "2-6",
+     "live": 3
     },
     "home": {
      "team": "High Point",
@@ -20241,10 +20248,15 @@
      "opp_final": null,
      "opp_id": "2681",
      "seed": null,
-     "record": "9-0"
+     "record": "9-0",
+     "live": 8
     },
     "time": "7:00 PM",
-    "line": "HPU -25.5"
+    "line": "HPU -25.5",
+    "live": {
+     "detail": "15:52 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401921193",
@@ -20267,7 +20279,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 0
+     "live": 5
     },
     "home": {
      "team": "Iona",
@@ -20286,13 +20298,13 @@
      "opp_id": "2514",
      "seed": null,
      "record": "3-6",
-     "live": 0
+     "live": 7
     },
     "time": "7:00 PM",
     "line": "IONA -3.5",
     "live": {
-     "detail": "19:57 1st",
-     "as_of": "7:03 PM"
+     "detail": "15:08 1st",
+     "as_of": "7:13 PM"
     }
    },
    {
@@ -20321,7 +20333,8 @@
      "opp_final": null,
      "opp_id": "2550",
      "seed": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 7
     },
     "home": {
      "team": "Seton Hall",
@@ -20338,10 +20351,15 @@
      "opp_final": null,
      "opp_id": "2306",
      "seed": null,
-     "record": "7-1"
+     "record": "7-1",
+     "live": 11
     },
     "time": "7:00 PM",
-    "line": "HALL -6.5"
+    "line": "HALL -6.5",
+    "live": {
+     "detail": "14:52 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401924797",
@@ -20363,7 +20381,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 8
     },
     "home": {
      "team": "Marist",
@@ -20382,10 +20401,15 @@
      "opp_final": null,
      "opp_id": "2529",
      "seed": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 5
     },
     "time": "7:00 PM",
-    "line": "MRST -2.5"
+    "line": "MRST -2.5",
+    "live": {
+     "detail": "15:02 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401924812",
@@ -20407,7 +20431,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 9
     },
     "home": {
      "team": "Siena",
@@ -20425,10 +20450,15 @@
      "opp_final": null,
      "opp_id": "2771",
      "seed": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 9
     },
     "time": "7:00 PM",
-    "line": "SIE -4.5"
+    "line": "SIE -4.5",
+    "live": {
+     "detail": "14:39 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401925899",
@@ -20876,5 +20906,5 @@
   "date": "2026-12-04",
   "id": "401913532"
  },
- "scores_updated": "7:03 PM"
+ "scores_updated": "7:13 PM"
 }
