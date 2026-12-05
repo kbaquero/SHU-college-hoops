@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 17:58 EST",
- "scores_updated": "5:58 PM",
+ "updated": "2026-12-05 18:04 EST",
+ "scores_updated": "6:04 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21265,7 +21265,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21277,10 +21277,9 @@
      "owners": [],
      "id": "198",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 69
+     "final": 69,
+     "won": false,
+     "record": "5-4"
     },
     "home": {
      "team": "Arkansas",
@@ -21294,23 +21293,18 @@
       "Ben D.",
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Oral Roberts",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 80,
      "opp_final": null,
      "opp_id": "198",
      "seed": null,
-     "record": "5-3",
-     "live": 75
+     "record": "6-3"
     },
     "time": "4:00 PM",
-    "line": "ARK -22.5",
-    "live": {
-     "detail": "1:27 2nd",
-     "as_of": "5:58 PM"
-    }
+    "line": "ARK -22.5"
    },
    {
     "id": "401920738",
@@ -21426,7 +21420,7 @@
      "opp_id": "2382",
      "seed": null,
      "record": "5-5",
-     "live": 68
+     "live": 70
     },
     "home": {
      "team": "Mercer",
@@ -21438,13 +21432,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 70
+     "live": 72
     },
     "time": "4:00 PM",
     "line": "MER -4.5",
     "live": {
-     "detail": "0:45 2nd",
-     "as_of": "5:58 PM"
+     "detail": "0:02 2nd",
+     "as_of": "6:04 PM"
     }
    },
    {
@@ -21474,7 +21468,7 @@
      "opp_id": "277",
      "seed": null,
      "record": "7-2",
-     "live": 43
+     "live": 45
     },
     "home": {
      "team": "West Virginia",
@@ -21493,13 +21487,13 @@
      "opp_id": "259",
      "seed": null,
      "record": "6-2",
-     "live": 43
+     "live": 45
     },
     "time": "4:30 PM",
     "line": "WVU -7.5",
     "live": {
-     "detail": "14:17 2nd",
-     "as_of": "5:58 PM"
+     "detail": "11:58 2nd",
+     "as_of": "6:04 PM"
     }
    },
    {
@@ -21523,7 +21517,7 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 49
+     "live": 51
     },
     "home": {
      "team": "Penn",
@@ -21541,13 +21535,13 @@
      "opp_id": "218",
      "seed": null,
      "record": "6-4",
-     "live": 47
+     "live": 49
     },
     "time": "4:45 PM",
     "line": "TEM -2.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:58 PM"
+     "detail": "18:46 2nd",
+     "as_of": "6:04 PM"
     }
    },
    {
@@ -21638,13 +21632,13 @@
      "opp_id": "2519",
      "seed": null,
      "record": "4-7",
-     "live": 49
+     "live": 51
     },
     "time": "5:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:58 PM"
+     "detail": "19:05 2nd",
+     "as_of": "6:04 PM"
     }
    },
    {
@@ -21743,8 +21737,8 @@
     "time": "5:00 PM",
     "line": "MIA -35.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:58 PM"
+     "detail": "20:00 2nd",
+     "as_of": "6:04 PM"
     }
    },
    {
@@ -21823,7 +21817,7 @@
      "opp_id": "305",
      "seed": null,
      "record": "7-2",
-     "live": 16
+     "live": 19
     },
     "home": {
      "team": "DePaul",
@@ -21840,8 +21834,8 @@
     "time": "5:30 PM",
     "line": "DEP -7.5",
     "live": {
-     "detail": "6:58 1st",
-     "as_of": "5:58 PM"
+     "detail": "6:00 1st",
+     "as_of": "6:04 PM"
     }
    },
    {
@@ -21864,7 +21858,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-4"
+     "record": "3-4",
+     "live": 3
     },
     "home": {
      "team": "Florida A&M",
@@ -21881,10 +21876,15 @@
      "opp_final": null,
      "opp_id": "2634",
      "seed": null,
-     "record": "0-9"
+     "record": "0-9",
+     "live": 3
     },
     "time": "6:00 PM",
-    "line": "TNST -18.5"
+    "line": "TNST -18.5",
+    "live": {
+     "detail": "18:50 1st",
+     "as_of": "6:04 PM"
+    }
    },
    {
     "id": "401926865",
