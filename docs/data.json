@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 16:23 EST",
- "scores_updated": "4:23 PM",
+ "updated": "2026-12-05 16:33 EST",
+ "scores_updated": "4:33 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -20777,7 +20777,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -20789,16 +20789,15 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Southeastern Louisiana",
      "pts": 0,
-     "final": null,
+     "final": 63,
      "opp_final": null,
      "opp_id": "2545",
      "seed": null,
-     "record": "1-7",
-     "live": 61
+     "record": "1-8"
     },
     "home": {
      "team": "Southeastern Louisiana",
@@ -20807,17 +20806,12 @@
      "owners": [],
      "id": "2545",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-5",
-     "live": 66
+     "final": 68,
+     "won": true,
+     "record": "4-5"
     },
     "time": "2:00 PM",
-    "line": "SELA -6.5",
-    "live": {
-     "detail": "0:19 2nd",
-     "as_of": "4:23 PM"
-    }
+    "line": "SELA -6.5"
    },
    {
     "id": "401919811",
@@ -20926,7 +20920,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 62
+     "live": 64
     },
     "home": {
      "team": "Lehigh",
@@ -20944,13 +20938,13 @@
      "opp_id": "2405",
      "seed": null,
      "record": "5-5",
-     "live": 64
+     "live": 68
     },
     "time": "2:00 PM",
     "line": "LEH -1.5",
     "live": {
-     "detail": "2:50 OT",
-     "as_of": "4:23 PM"
+     "detail": "0:37 OT",
+     "as_of": "4:33 PM"
     }
    },
    {
@@ -21171,7 +21165,7 @@
      "opp_id": "278",
      "seed": null,
      "record": "2-7",
-     "live": 63
+     "live": 67
     },
     "home": {
      "team": "Fresno St.",
@@ -21183,13 +21177,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 74
+     "live": 83
     },
     "time": "2:35 PM",
     "line": "FRES -12.5",
     "live": {
-     "detail": "6:01 2nd",
-     "as_of": "4:23 PM"
+     "detail": "0:53 2nd",
+     "as_of": "4:33 PM"
     }
    },
    {
@@ -21213,7 +21207,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 51
+     "live": 56
     },
     "home": {
      "team": "Jacksonville",
@@ -21231,13 +21225,13 @@
      "opp_id": "2229",
      "seed": null,
      "record": "3-6",
-     "live": 49
+     "live": 57
     },
     "time": "3:00 PM",
     "line": "FIU -3.5",
     "live": {
-     "detail": "13:04 2nd",
-     "as_of": "4:23 PM"
+     "detail": "9:45 2nd",
+     "as_of": "4:33 PM"
     }
    },
    {
@@ -21268,7 +21262,7 @@
      "opp_id": "197",
      "seed": null,
      "record": "8-2",
-     "live": 28
+     "live": 38
     },
     "home": {
      "team": "Oklahoma St.",
@@ -21280,13 +21274,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 45
+     "live": 49
     },
     "time": "3:15 PM",
     "line": "OKST -7.5",
     "live": {
-     "detail": "18:43 2nd",
-     "as_of": "4:23 PM"
+     "detail": "15:37 2nd",
+     "as_of": "4:33 PM"
     }
    },
    {
@@ -21310,7 +21304,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 17
+     "live": 26
     },
     "home": {
      "team": "Arkansas",
@@ -21333,13 +21327,13 @@
      "opp_id": "198",
      "seed": null,
      "record": "5-3",
-     "live": 22
+     "live": 30
     },
     "time": "4:00 PM",
     "line": "ARK -22.5",
     "live": {
-     "detail": "9:32 1st",
-     "as_of": "4:23 PM"
+     "detail": "4:34 1st",
+     "as_of": "4:33 PM"
     }
    },
    {
@@ -21363,7 +21357,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 24
+     "live": 27
     },
     "home": {
      "team": "BYU",
@@ -21383,13 +21377,13 @@
      "opp_id": "77",
      "seed": null,
      "record": "7-1",
-     "live": 31
+     "live": 38
     },
     "time": "4:00 PM",
     "line": "BYU -15.5",
     "live": {
-     "detail": "8:59 1st",
-     "as_of": "4:23 PM"
+     "detail": "4:59 1st",
+     "as_of": "4:33 PM"
     }
    },
    {
@@ -21413,7 +21407,7 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 15
+     "live": 21
     },
     "home": {
      "team": "SIUE",
@@ -21432,13 +21426,13 @@
      "opp_id": "2172",
      "seed": null,
      "record": "4-6",
-     "live": 16
+     "live": 20
     },
     "time": "4:00 PM",
     "line": "SIUE -1.5",
     "live": {
-     "detail": "9:18 1st",
-     "as_of": "4:23 PM"
+     "detail": "4:11 1st",
+     "as_of": "4:33 PM"
     }
    },
    {
@@ -21468,7 +21462,7 @@
      "opp_id": "2382",
      "seed": null,
      "record": "5-5",
-     "live": 16
+     "live": 27
     },
     "home": {
      "team": "Mercer",
@@ -21480,13 +21474,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 17
+     "live": 22
     },
     "time": "4:00 PM",
     "line": "MER -4.5",
     "live": {
-     "detail": "9:06 1st",
-     "as_of": "4:23 PM"
+     "detail": "4:21 1st",
+     "as_of": "4:33 PM"
     }
    },
    {
