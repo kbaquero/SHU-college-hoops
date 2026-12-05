@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 14:53 EST",
+ "updated": "2026-12-05 15:03 EST",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -20669,7 +20669,7 @@
      "opp_id": "2241",
      "seed": null,
      "record": "4-5",
-     "live": 79
+     "live": 81
     },
     "home": {
      "team": "Gardner Webb",
@@ -20681,13 +20681,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 66
+     "live": 74
     },
     "time": "1:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "3:54 2nd",
-     "as_of": "2:53 PM"
+     "detail": "1:12 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -20711,7 +20711,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 64
+     "live": 68
     },
     "home": {
      "team": "Robert Morris",
@@ -20729,13 +20729,13 @@
      "opp_id": "2754",
      "seed": null,
      "record": "2-7",
-     "live": 54
+     "live": 59
     },
     "time": "1:00 PM",
     "line": "YSU -1.5",
     "live": {
-     "detail": "2:49 2nd",
-     "as_of": "2:53 PM"
+     "detail": "0:19 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -20779,13 +20779,13 @@
      "opp_id": "172",
      "seed": null,
      "record": "5-4",
-     "live": 42
+     "live": 45
     },
     "time": "2:00 PM",
     "line": "COLG -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:53 PM"
+     "detail": "19:14 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -20815,7 +20815,7 @@
      "opp_id": "2545",
      "seed": null,
      "record": "1-7",
-     "live": 19
+     "live": 24
     },
     "home": {
      "team": "Southeastern Louisiana",
@@ -20827,13 +20827,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 33
+     "live": 40
     },
     "time": "2:00 PM",
     "line": "SELA -6.5",
     "live": {
-     "detail": "6:34 1st",
-     "as_of": "2:53 PM"
+     "detail": "2:24 1st",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -21174,7 +21174,7 @@
      "opp_id": "2097",
      "seed": null,
      "record": "3-8",
-     "live": 37
+     "live": 41
     },
     "home": {
      "team": "Campbell",
@@ -21186,13 +21186,13 @@
      "final": null,
      "won": null,
      "record": "3-5",
-     "live": 42
+     "live": 44
     },
     "time": "2:00 PM",
     "line": "CAM -11.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:53 PM"
+     "detail": "18:19 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -21224,7 +21224,7 @@
      "opp_id": "278",
      "seed": null,
      "record": "2-7",
-     "live": 9
+     "live": 16
     },
     "home": {
      "team": "Fresno St.",
@@ -21236,13 +21236,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 15
+     "live": 22
     },
     "time": "2:30 PM",
     "line": "FRES -12.5",
     "live": {
-     "detail": "12:12 1st",
-     "as_of": "2:53 PM"
+     "detail": "8:11 1st",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -21265,7 +21265,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 0
     },
     "home": {
      "team": "Jacksonville",
@@ -21282,10 +21283,15 @@
      "opp_final": null,
      "opp_id": "2229",
      "seed": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 0
     },
     "time": "3:00 PM",
-    "line": "FIU -3.5"
+    "line": "FIU -3.5",
+    "live": {
+     "detail": "19:41 1st",
+     "as_of": "3:03 PM"
+    }
    },
    {
     "id": "401917558",
@@ -22664,5 +22670,5 @@
   "date": "2026-12-05",
   "id": "401906809"
  },
- "scores_updated": "2:53 PM"
+ "scores_updated": "3:03 PM"
 }
