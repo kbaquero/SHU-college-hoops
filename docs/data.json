@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 12:03 EST",
+ "updated": "2026-12-05 12:13 EST",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -20428,7 +20428,8 @@
      "opp_final": null,
      "opp_id": "2599",
      "seed": null,
-     "record": "8-1"
+     "record": "8-1",
+     "live": 5
     },
     "home": {
      "team": "St. John's",
@@ -20447,10 +20448,15 @@
      "opp_final": null,
      "opp_id": "12",
      "seed": null,
-     "record": "8-1"
+     "record": "8-1",
+     "live": 3
     },
     "time": "12:00 PM",
-    "line": "SJU -3.5"
+    "line": "SJU -3.5",
+    "live": {
+     "detail": "15:29 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401906809",
@@ -20482,7 +20488,8 @@
      "opp_final": null,
      "opp_id": "201",
      "seed": null,
-     "record": "6-2"
+     "record": "6-2",
+     "live": 5
     },
     "home": {
      "team": "Oklahoma",
@@ -20499,10 +20506,15 @@
      "opp_final": null,
      "opp_id": "9",
      "seed": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 2
     },
     "time": "12:00 PM",
-    "line": "ASU -1.5"
+    "line": "ASU -1.5",
+    "live": {
+     "detail": "16:59 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401909754",
@@ -20525,7 +20537,7 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 0
+     "live": 10
     },
     "home": {
      "team": "Baylor",
@@ -20544,13 +20556,13 @@
      "opp_id": "235",
      "seed": null,
      "record": "5-3",
-     "live": 3
+     "live": 7
     },
     "time": "12:00 PM",
     "line": "BAY -10.5",
     "live": {
-     "detail": "19:22 1st",
-     "as_of": "12:03 PM"
+     "detail": "15:34 1st",
+     "as_of": "12:13 PM"
     }
    },
    {
@@ -20580,7 +20592,8 @@
      "opp_final": null,
      "opp_id": "130",
      "seed": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 12
     },
     "home": {
      "team": "Michigan",
@@ -20601,10 +20614,15 @@
      "opp_final": null,
      "opp_id": "97",
      "seed": null,
-     "record": "5-4"
+     "record": "5-4",
+     "live": 12
     },
     "time": "12:00 PM",
-    "line": "LOU -3.5"
+    "line": "LOU -3.5",
+    "live": {
+     "detail": "13:16 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401909538",
@@ -20632,7 +20650,8 @@
      "opp_final": null,
      "opp_id": "227",
      "seed": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 2
     },
     "home": {
      "team": "Rhode Island",
@@ -20643,10 +20662,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "8-1"
+     "record": "8-1",
+     "live": 7
     },
     "time": "12:00 PM",
-    "line": "PROV -6.5"
+    "line": "PROV -6.5",
+    "live": {
+     "detail": "16:32 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401911397",
@@ -20860,7 +20884,7 @@
      "record": "7-2"
     },
     "time": "2:00 PM",
-    "line": "GW -20.5"
+    "line": "GW -21.5"
    },
    {
     "id": "401921812",
@@ -22598,5 +22622,5 @@
   "date": "2026-12-05",
   "id": "401906809"
  },
- "scores_updated": "12:03 PM"
+ "scores_updated": "12:13 PM"
 }
