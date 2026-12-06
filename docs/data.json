@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 20:54 EST",
- "scores_updated": "8:54 PM",
+ "updated": "2026-12-05 21:05 EST",
+ "scores_updated": "9:05 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21847,7 +21847,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 60
+     "live": 68
     },
     "home": {
      "team": "UNC Wilmington",
@@ -21865,13 +21865,13 @@
      "opp_id": "2674",
      "seed": null,
      "record": "9-1",
-     "live": 69
+     "live": 74
     },
     "time": "7:00 PM",
     "line": "UNCW -5.5",
     "live": {
-     "detail": "6:23 2nd",
-     "as_of": "8:54 PM"
+     "detail": "2:36 2nd",
+     "as_of": "9:05 PM"
     }
    },
    {
@@ -21901,7 +21901,7 @@
      "opp_id": "2603",
      "seed": null,
      "record": "6-3",
-     "live": 40
+     "live": 43
     },
     "home": {
      "team": "Saint Joseph's",
@@ -21913,13 +21913,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 35
+     "live": 41
     },
     "time": "7:30 PM",
     "line": "VILL -8.5",
     "live": {
-     "detail": "15:59 2nd",
-     "as_of": "8:54 PM"
+     "detail": "12:59 2nd",
+     "as_of": "9:05 PM"
     }
    },
    {
@@ -21991,7 +21991,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 32
+     "live": 40
     },
     "home": {
      "team": "Grand Canyon",
@@ -22009,13 +22009,13 @@
      "opp_id": "2541",
      "seed": null,
      "record": "7-1",
-     "live": 36
+     "live": 37
     },
     "time": "8:00 PM",
     "line": "GCU -8.5",
     "live": {
-     "detail": "3:25 1st",
-     "as_of": "8:54 PM"
+     "detail": "Halftime",
+     "as_of": "9:05 PM"
     }
    },
    {
@@ -22045,7 +22045,7 @@
      "opp_id": "2464",
      "seed": null,
      "record": "4-4",
-     "live": 33
+     "live": 36
     },
     "home": {
      "team": "Northern Arizona",
@@ -22057,13 +22057,13 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 42
+     "live": 46
     },
     "time": "8:00 PM",
     "line": "MTST -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:54 PM"
+     "detail": "17:31 2nd",
+     "as_of": "9:05 PM"
     }
    },
    {
@@ -22087,7 +22087,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 4
+     "live": 8
     },
     "home": {
      "team": "Howard",
@@ -22107,13 +22107,13 @@
      "opp_id": "2261",
      "seed": null,
      "record": "5-4",
-     "live": 8
+     "live": 11
     },
     "time": "8:30 PM",
     "line": "HOW -6.5",
     "live": {
-     "detail": "11:27 1st",
-     "as_of": "8:54 PM"
+     "detail": "7:24 1st",
+     "as_of": "9:05 PM"
     }
    },
    {
@@ -22143,7 +22143,7 @@
      "opp_id": "253",
      "seed": null,
      "record": "2-7",
-     "live": 17
+     "live": 28
     },
     "home": {
      "team": "Southern Utah",
@@ -22155,13 +22155,13 @@
      "final": null,
      "won": null,
      "record": "3-7",
-     "live": 10
+     "live": 24
     },
     "time": "8:30 PM",
     "line": "SUU -4.5",
     "live": {
-     "detail": "9:44 1st",
-     "as_of": "8:54 PM"
+     "detail": "5:46 1st",
+     "as_of": "9:05 PM"
     }
    },
    {
