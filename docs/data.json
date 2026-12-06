@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 21:25 EST",
- "scores_updated": "9:25 PM",
+ "updated": "2026-12-05 21:35 EST",
+ "scores_updated": "9:35 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21832,10 +21832,10 @@
     "tbd": false,
     "tv": "FloSports",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final OT",
     "event": "",
     "away": {
      "team": "Valparaiso",
@@ -21844,10 +21844,9 @@
      "owners": [],
      "id": "2674",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 75
+     "final": 77,
+     "won": false,
+     "record": "5-4"
     },
     "home": {
      "team": "UNC Wilmington",
@@ -21856,23 +21855,18 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Valparaiso",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 87,
      "opp_final": null,
      "opp_id": "2674",
      "seed": null,
-     "record": "9-1",
-     "live": 80
+     "record": "10-1"
     },
     "time": "7:00 PM",
-    "line": "UNCW -5.5",
-    "live": {
-     "detail": "1:13 OT",
-     "as_of": "9:25 PM"
-    }
+    "line": "UNCW -5.5"
    },
    {
     "id": "401929280",
@@ -21901,7 +21895,7 @@
      "opp_id": "2603",
      "seed": null,
      "record": "6-3",
-     "live": 59
+     "live": 61
     },
     "home": {
      "team": "Saint Joseph's",
@@ -21913,13 +21907,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 52
+     "live": 54
     },
     "time": "7:30 PM",
     "line": "VILL -8.5",
     "live": {
-     "detail": "6:32 2nd",
-     "as_of": "9:25 PM"
+     "detail": "4:11 2nd",
+     "as_of": "9:35 PM"
     }
    },
    {
@@ -21949,7 +21943,7 @@
      "opp_id": "2492",
      "seed": null,
      "record": "4-5",
-     "live": 46
+     "live": 49
     },
     "home": {
      "team": "Pepperdine",
@@ -21961,13 +21955,13 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 49
+     "live": 51
     },
     "time": "8:00 PM",
     "line": "PEPP -9.5",
     "live": {
-     "detail": "14:23 2nd",
-     "as_of": "9:25 PM"
+     "detail": "11:20 2nd",
+     "as_of": "9:35 PM"
     }
    },
    {
@@ -21991,7 +21985,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 40
+     "live": 43
     },
     "home": {
      "team": "Grand Canyon",
@@ -22009,13 +22003,13 @@
      "opp_id": "2541",
      "seed": null,
      "record": "7-1",
-     "live": 41
+     "live": 46
     },
     "time": "8:00 PM",
     "line": "GCU -8.5",
     "live": {
-     "detail": "18:01 2nd",
-     "as_of": "9:25 PM"
+     "detail": "15:11 2nd",
+     "as_of": "9:35 PM"
     }
    },
    {
@@ -22045,7 +22039,7 @@
      "opp_id": "2464",
      "seed": null,
      "record": "4-4",
-     "live": 39
+     "live": 55
     },
     "home": {
      "team": "Northern Arizona",
@@ -22057,13 +22051,13 @@
      "final": null,
      "won": null,
      "record": "2-6",
-     "live": 59
+     "live": 69
     },
     "time": "8:00 PM",
     "line": "MTST -6.5",
     "live": {
-     "detail": "10:38 2nd",
-     "as_of": "9:25 PM"
+     "detail": "5:42 2nd",
+     "as_of": "9:35 PM"
     }
    },
    {
@@ -22160,8 +22154,8 @@
     "time": "8:30 PM",
     "line": "SUU -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:25 PM"
+     "detail": "20:00 2nd",
+     "as_of": "9:35 PM"
     }
    },
    {
