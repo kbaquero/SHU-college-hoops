@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 18:15 EST",
- "scores_updated": "6:15 PM",
+ "updated": "2026-12-06 18:25 EST",
+ "scores_updated": "6:25 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -22037,7 +22037,7 @@
     "tbd": false,
     "tv": "CW",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -22049,16 +22049,15 @@
      "owners": [
       "Jason H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Washington St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 95,
      "opp_final": null,
      "opp_id": "265",
      "seed": null,
-     "record": "3-9",
-     "live": 91
+     "record": "4-9"
     },
     "home": {
      "team": "Washington St.",
@@ -22067,17 +22066,12 @@
      "owners": [],
      "id": "265",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-6",
-     "live": 79
+     "final": 86,
+     "won": false,
+     "record": "4-7"
     },
     "time": "4:00 PM",
-    "line": "WSU -10.5",
-    "live": {
-     "detail": "1:18 2nd",
-     "as_of": "6:15 PM"
-    }
+    "line": "WSU -10.5"
    },
    {
     "id": "401906855",
