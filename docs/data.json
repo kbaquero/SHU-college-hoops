@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 13:13 EST",
+ "updated": "2026-12-06 13:23 EST",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21605,7 +21605,7 @@
      "opp_id": "57",
      "seed": null,
      "record": "3-8",
-     "live": 23
+     "live": 33
     },
     "home": {
      "team": "Florida",
@@ -21625,13 +21625,13 @@
      "opp_id": "261",
      "seed": null,
      "record": "7-2",
-     "live": 54
+     "live": 63
     },
     "time": "12:00 PM",
     "line": "FLA -31.5",
     "live": {
-     "detail": "15:22 2nd",
-     "as_of": "1:13 PM"
+     "detail": "10:48 2nd",
+     "as_of": "1:23 PM"
     }
    },
    {
@@ -21661,7 +21661,7 @@
      "opp_id": "194",
      "seed": null,
      "record": "4-5",
-     "live": 33
+     "live": 39
     },
     "home": {
      "team": "Ohio St.",
@@ -21673,13 +21673,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 38
+     "live": 42
     },
     "time": "12:00 PM",
     "line": "OSU -7.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "1:03 PM"
+     "detail": "14:36 2nd",
+     "as_of": "1:23 PM"
     }
    },
    {
@@ -21709,7 +21709,7 @@
      "opp_id": "228",
      "seed": null,
      "record": "4-7",
-     "live": 2
+     "live": 5
     },
     "home": {
      "team": "Clemson",
@@ -21727,13 +21727,13 @@
      "opp_id": "2330",
      "seed": null,
      "record": "4-5",
-     "live": 9
+     "live": 14
     },
     "time": "1:00 PM",
     "line": "CLEM -26.5",
     "live": {
-     "detail": "14:18 1st",
-     "as_of": "1:13 PM"
+     "detail": "10:51 1st",
+     "as_of": "1:23 PM"
     }
    },
    {
@@ -21765,7 +21765,7 @@
      "opp_id": "314",
      "seed": null,
      "record": "3-5",
-     "live": 5
+     "live": 7
     },
     "home": {
      "team": "Iona",
@@ -21784,13 +21784,13 @@
      "opp_id": "2368",
      "seed": null,
      "record": "4-6",
-     "live": 4
+     "live": 6
     },
     "time": "1:00 PM",
     "line": "IONA -4.5",
     "live": {
-     "detail": "14:25 1st",
-     "as_of": "1:13 PM"
+     "detail": "10:42 1st",
+     "as_of": "1:23 PM"
     }
    },
    {
@@ -24004,5 +24004,5 @@
   "date": "2026-12-06",
   "id": "401921194"
  },
- "scores_updated": "1:13 PM"
+ "scores_updated": "1:23 PM"
 }
