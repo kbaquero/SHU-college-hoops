@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 16:04 EST",
- "scores_updated": "4:04 PM",
+ "updated": "2026-12-06 16:14 EST",
+ "scores_updated": "4:14 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21820,7 +21820,7 @@
     "tbd": false,
     "tv": "MW+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21832,16 +21832,15 @@
      "owners": [
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Air Force",
      "pts": 0,
-     "final": null,
+     "final": 74,
      "opp_final": null,
      "opp_id": "2005",
      "seed": null,
-     "record": "6-5",
-     "live": 67
+     "record": "6-6"
     },
     "home": {
      "team": "Air Force",
@@ -21850,17 +21849,12 @@
      "owners": [],
      "id": "2005",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "5-4",
-     "live": 84
+     "final": 88,
+     "won": true,
+     "record": "6-4"
     },
     "time": "2:00 PM",
-    "line": "AF -8.5",
-    "live": {
-     "detail": "1:51 2nd",
-     "as_of": "4:04 PM"
-    }
+    "line": "AF -8.5"
    },
    {
     "id": "401911257",
@@ -21868,7 +21862,7 @@
     "tbd": false,
     "tv": "USA Net",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21880,16 +21874,15 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Saint Louis",
      "pts": 0,
-     "final": null,
+     "final": 73,
      "opp_final": null,
      "opp_id": "139",
      "seed": null,
-     "record": "4-6",
-     "live": 73
+     "record": "4-7"
     },
     "home": {
      "team": "Saint Louis",
@@ -21898,23 +21891,18 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Southeast Missouri",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 98,
      "opp_final": null,
      "opp_id": "2546",
      "seed": null,
-     "record": "5-4",
-     "live": 97
+     "record": "6-4"
     },
     "time": "2:00 PM",
-    "line": "SLU -22.5",
-    "live": {
-     "detail": "1:21 2nd",
-     "as_of": "4:04 PM"
-    }
+    "line": "SLU -22.5"
    },
    {
     "id": "401924860",
@@ -21980,7 +21968,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 26
+     "live": 30
     },
     "home": {
      "team": "North Carolina",
@@ -21998,13 +21986,13 @@
      "opp_id": "2086",
      "seed": null,
      "record": "5-3",
-     "live": 39
+     "live": 42
     },
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "3:54 PM"
+     "detail": "17:02 2nd",
+     "as_of": "4:14 PM"
     }
    },
    {
@@ -22028,7 +22016,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 2
+     "live": 15
     },
     "home": {
      "team": "James Madison",
@@ -22046,13 +22034,13 @@
      "opp_id": "2344",
      "seed": null,
      "record": "6-3",
-     "live": 0
+     "live": 10
     },
     "time": "4:00 PM",
     "line": "JMU -9.5",
     "live": {
-     "detail": "19:10 1st",
-     "as_of": "4:04 PM"
+     "detail": "13:16 1st",
+     "as_of": "4:14 PM"
     }
    },
    {
@@ -22081,7 +22069,8 @@
      "opp_final": null,
      "opp_id": "265",
      "seed": null,
-     "record": "3-9"
+     "record": "3-9",
+     "live": 8
     },
     "home": {
      "team": "Washington St.",
@@ -22092,10 +22081,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-6"
+     "record": "4-6",
+     "live": 5
     },
     "time": "4:00 PM",
-    "line": "WSU -10.5"
+    "line": "WSU -10.5",
+    "live": {
+     "detail": "17:42 1st",
+     "as_of": "4:14 PM"
+    }
    },
    {
     "id": "401906855",
@@ -22143,7 +22137,7 @@
      "record": "8-1"
     },
     "time": "7:00 PM",
-    "line": "TENN -4.5"
+    "line": "TENN -5.5"
    },
    {
     "id": "401918059",
