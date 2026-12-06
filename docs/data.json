@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 16:54 EST",
- "scores_updated": "4:54 PM",
+ "updated": "2026-12-06 17:04 EST",
+ "scores_updated": "5:04 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21968,7 +21968,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 64
+     "live": 76
     },
     "home": {
      "team": "North Carolina",
@@ -21986,13 +21986,13 @@
      "opp_id": "2086",
      "seed": null,
      "record": "5-3",
-     "live": 75
+     "live": 81
     },
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "1:46 2nd",
-     "as_of": "4:54 PM"
+     "detail": "0:28 2nd",
+     "as_of": "5:04 PM"
     }
    },
    {
@@ -22070,7 +22070,7 @@
      "opp_id": "265",
      "seed": null,
      "record": "3-9",
-     "live": 38
+     "live": 42
     },
     "home": {
      "team": "Washington St.",
@@ -22082,13 +22082,13 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 33
+     "live": 42
     },
     "time": "4:00 PM",
     "line": "WSU -10.5",
     "live": {
-     "detail": "2:32 1st",
-     "as_of": "4:54 PM"
+     "detail": "Halftime",
+     "as_of": "5:04 PM"
     }
    },
    {
