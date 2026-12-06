@@ -102,6 +102,8 @@ main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .mc-none{font-size:14px;color:var(--mute)}
 .mc-h{display:flex;justify-content:space-between;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
 .mc-h span:last-child{text-transform:none;letter-spacing:0;font-weight:400}
+.mc-h .mc-asof{text-transform:none;letter-spacing:0;font-weight:400}.mc-h .ysum{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.ysum .rec{font-weight:750}.mc-h:has(.ysum){align-items:center}
 .mc-g{position:relative;display:grid;grid-template-columns:2.1em minmax(0,1fr) 5.2em 2.3em 4.6em;gap:8px;align-items:baseline;font-size:14px;padding:3px 0}
 .mc-g .t{font-weight:600;white-space:nowrap;display:flex;align-items:baseline;min-width:0}
 .mc-g .t .tn{font-weight:600;flex:none}.mc-g.both .t .tn.o{flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
@@ -885,11 +887,16 @@ function renderMyCard(me) {
     : `<div class="mc-sec mc-y"><span>${title}</span><span class="ysum none">No games</span></div>`;
   // Time decides what's worth the space: mornings lead with last night's results (and preview today);
   // from noon, or the first final, it's just today. Yesterday stays in the Games tab.
-  const todaySec = () => sec('Today', started && D.scores_updated ? `as of ${esc(asOf())} ${ZONE}` : `Times ${ZONE}`, today);
+  // today's finals so far: record and points, like the Yesterday line
+  const tdone = today.filter(r => r.done), tpts = tdone.reduce((a, r) => a + r.pts, 0);
+  const tw = tdone.filter(r => r.won).length, tl = tdone.filter(r => !r.won || r.both).length;
+  const tsum = tdone.length ? `<span class="ysum"><b class="rec">${tw}-${tl}</b>${pb(tpts)}</span>` : '';
+  const asof = started && D.scores_updated ? `as of ${esc(asOf())} ${ZONE}` : `Times ${ZONE}`;
+  const todaySec = () => tsum ? sec(`Today <span class="mc-asof">· ${asof}</span>`, tsum, today) : sec('Today', asof, today);
   // after the switch, yesterday shrinks to one line: the day's record and points
   const ydone = yest.filter(r => r.done), ypts = ydone.reduce((a, r) => a + r.pts, 0);
   const yw = ydone.filter(r => r.won).length, yl = ydone.filter(r => !r.won || r.both).length;   // a both-yours game is a win and a loss
-  const yline = ydone.length ? `<div class="mc-sec mc-y"><span>Yesterday</span><span class="ysum">${yw}-${yl}${pb(ypts)}</span></div>` : sec('Yesterday', '', []);
+  const yline = ydone.length ? `<div class="mc-sec mc-y"><span>Yesterday</span><span class="ysum"><b class="rec">${yw}-${yl}</b>${pb(ypts)}</span></div>` : sec('Yesterday', '', []);
   const body = STALE ? sec('Yesterday', '', today) + sec(D.yesterday?.label || 'Earlier', '', yest)
     : MORNING ? sec('Yesterday', '', yest) + todaySec()
     : todaySec() + yline;
