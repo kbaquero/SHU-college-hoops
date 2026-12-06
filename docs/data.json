@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 19:04 EST",
- "scores_updated": "7:04 PM",
+ "updated": "2026-12-05 19:14 EST",
+ "scores_updated": "7:14 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21490,7 +21490,7 @@
     "tbd": false,
     "tv": "NBC Sports Phil",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21502,10 +21502,9 @@
      "owners": [],
      "id": "218",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-5",
-     "live": 88
+     "final": 88,
+     "won": false,
+     "record": "3-6"
     },
     "home": {
      "team": "Penn",
@@ -21514,23 +21513,18 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Temple",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 94,
      "opp_final": null,
      "opp_id": "218",
      "seed": null,
-     "record": "6-4",
-     "live": 92
+     "record": "7-4"
     },
     "time": "4:45 PM",
-    "line": "TEM -2.5",
-    "live": {
-     "detail": "0:06 2nd",
-     "as_of": "7:04 PM"
-    }
+    "line": "TEM -2.5"
    },
    {
     "id": "401911042",
@@ -21538,7 +21532,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -21550,10 +21544,9 @@
      "owners": [],
      "id": "193",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "7-0",
-     "live": 68
+     "final": 72,
+     "won": false,
+     "record": "7-1"
     },
     "home": {
      "team": "Buffalo",
@@ -21562,23 +21555,18 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Miami OH",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 75,
      "opp_final": null,
      "opp_id": "193",
      "seed": null,
-     "record": "3-5",
-     "live": 72
+     "record": "4-5"
     },
     "time": "5:00 PM",
-    "line": "M-OH -6.5",
-    "live": {
-     "detail": "0:21 2nd",
-     "as_of": "7:04 PM"
-    }
+    "line": "M-OH -6.5"
    },
    {
     "id": "401920711",
@@ -21629,7 +21617,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -21641,10 +21629,9 @@
      "owners": [],
      "id": "2277",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "7-1",
-     "live": 72
+     "final": 72,
+     "won": false,
+     "record": "7-2"
     },
     "home": {
      "team": "McNeese",
@@ -21654,23 +21641,18 @@
       "Dennis S.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Houston Christian",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 92,
      "opp_final": null,
      "opp_id": "2277",
      "seed": null,
-     "record": "4-2",
-     "live": 92
+     "record": "5-2"
     },
     "time": "5:00 PM",
-    "line": "MCN -9.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "7:04 PM"
-    }
+    "line": "MCN -9.5"
    },
    {
     "id": "401921724",
@@ -21744,7 +21726,7 @@
      "opp_id": "2635",
      "seed": null,
      "record": "6-2",
-     "live": 80
+     "live": 87
     },
     "home": {
      "team": "Tennessee Tech",
@@ -21756,13 +21738,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 78
+     "live": 88
     },
     "time": "5:00 PM",
     "line": "TNTC -8.5",
     "live": {
-     "detail": "0:24 2nd",
-     "as_of": "7:04 PM"
+     "detail": "1:51 OT",
+     "as_of": "7:14 PM"
     }
    },
    {
@@ -21805,13 +21787,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 39
+     "live": 47
     },
     "time": "5:30 PM",
     "line": "DEP -7.5",
     "live": {
-     "detail": "8:49 2nd",
-     "as_of": "7:04 PM"
+     "detail": "7:03 2nd",
+     "as_of": "7:14 PM"
     }
    },
    {
@@ -21835,7 +21817,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 48
+     "live": 62
     },
     "home": {
      "team": "Florida A&M",
@@ -21853,13 +21835,13 @@
      "opp_id": "2634",
      "seed": null,
      "record": "0-9",
-     "live": 29
+     "live": 32
     },
     "time": "6:00 PM",
     "line": "TNST -18.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:04 PM"
+     "detail": "15:55 2nd",
+     "as_of": "7:14 PM"
     }
    },
    {
@@ -21882,7 +21864,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 4
     },
     "home": {
      "team": "UNC Wilmington",
@@ -21899,10 +21882,15 @@
      "opp_final": null,
      "opp_id": "2674",
      "seed": null,
-     "record": "9-1"
+     "record": "9-1",
+     "live": 13
     },
     "time": "7:00 PM",
-    "line": "UNCW -5.5"
+    "line": "UNCW -5.5",
+    "live": {
+     "detail": "16:16 1st",
+     "as_of": "7:14 PM"
+    }
    },
    {
     "id": "401929280",
@@ -21944,7 +21932,7 @@
      "record": "7-1"
     },
     "time": "7:30 PM",
-    "line": "VILL -9.5"
+    "line": "VILL -8.5"
    },
    {
     "id": "401917559",
