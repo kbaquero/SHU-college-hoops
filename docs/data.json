@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 21:45 EST",
- "scores_updated": "9:45 PM",
+ "updated": "2026-12-05 21:55 EST",
+ "scores_updated": "9:55 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21874,7 +21874,7 @@
     "tbd": false,
     "tv": "NBC Sports Phil +",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21886,16 +21886,15 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Saint Joseph's",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 74,
      "opp_final": null,
      "opp_id": "2603",
      "seed": null,
-     "record": "6-3",
-     "live": 68
+     "record": "7-3"
     },
     "home": {
      "team": "Saint Joseph's",
@@ -21904,17 +21903,12 @@
      "owners": [],
      "id": "2603",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "7-1",
-     "live": 62
+     "final": 68,
+     "won": false,
+     "record": "7-2"
     },
     "time": "7:30 PM",
-    "line": "VILL -8.5",
-    "live": {
-     "detail": "1:13 2nd",
-     "as_of": "9:45 PM"
-    }
+    "line": "VILL -8.5"
    },
    {
     "id": "401917559",
@@ -21943,7 +21937,7 @@
      "opp_id": "2492",
      "seed": null,
      "record": "4-5",
-     "live": 53
+     "live": 57
     },
     "home": {
      "team": "Pepperdine",
@@ -21955,13 +21949,13 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 58
+     "live": 63
     },
     "time": "8:00 PM",
     "line": "PEPP -9.5",
     "live": {
-     "detail": "7:37 2nd",
-     "as_of": "9:45 PM"
+     "detail": "4:10 2nd",
+     "as_of": "9:55 PM"
     }
    },
    {
@@ -21985,7 +21979,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 55
+     "live": 60
     },
     "home": {
      "team": "Grand Canyon",
@@ -22003,13 +21997,13 @@
      "opp_id": "2541",
      "seed": null,
      "record": "7-1",
-     "live": 58
+     "live": 67
     },
     "time": "8:00 PM",
     "line": "GCU -8.5",
     "live": {
-     "detail": "10:35 2nd",
-     "as_of": "9:45 PM"
+     "detail": "7:13 2nd",
+     "as_of": "9:55 PM"
     }
    },
    {
@@ -22018,7 +22012,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -22030,16 +22024,15 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Northern Arizona",
      "pts": 0,
-     "final": null,
+     "final": 61,
      "opp_final": null,
      "opp_id": "2464",
      "seed": null,
-     "record": "4-4",
-     "live": 61
+     "record": "4-5"
     },
     "home": {
      "team": "Northern Arizona",
@@ -22048,17 +22041,12 @@
      "owners": [],
      "id": "2464",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "2-6",
-     "live": 80
+     "final": 80,
+     "won": true,
+     "record": "3-6"
     },
     "time": "8:00 PM",
-    "line": "MTST -6.5",
-    "live": {
-     "detail": "0:21 2nd",
-     "as_of": "9:45 PM"
-    }
+    "line": "MTST -6.5"
    },
    {
     "id": "401929290",
@@ -22081,7 +22069,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 33
+     "live": 39
     },
     "home": {
      "team": "Howard",
@@ -22101,13 +22089,13 @@
      "opp_id": "2261",
      "seed": null,
      "record": "5-4",
-     "live": 32
+     "live": 39
     },
     "time": "8:30 PM",
     "line": "HOW -6.5",
     "live": {
-     "detail": "16:55 2nd",
-     "as_of": "9:45 PM"
+     "detail": "12:49 2nd",
+     "as_of": "9:55 PM"
     }
    },
    {
@@ -22137,7 +22125,7 @@
      "opp_id": "253",
      "seed": null,
      "record": "2-7",
-     "live": 57
+     "live": 65
     },
     "home": {
      "team": "Southern Utah",
@@ -22149,13 +22137,13 @@
      "final": null,
      "won": null,
      "record": "3-7",
-     "live": 43
+     "live": 52
     },
     "time": "8:30 PM",
     "line": "SUU -4.5",
     "live": {
-     "detail": "14:55 2nd",
-     "as_of": "9:45 PM"
+     "detail": "11:09 2nd",
+     "as_of": "9:55 PM"
     }
    },
    {
