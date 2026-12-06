@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 17:34 EST",
- "scores_updated": "5:34 PM",
+ "updated": "2026-12-06 17:44 EST",
+ "scores_updated": "5:44 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -22010,7 +22010,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 65
+     "live": 70
     },
     "home": {
      "team": "James Madison",
@@ -22028,13 +22028,13 @@
      "opp_id": "2344",
      "seed": null,
      "record": "6-3",
-     "live": 65
+     "live": 73
     },
     "time": "4:00 PM",
     "line": "JMU -9.5",
     "live": {
-     "detail": "9:27 2nd",
-     "as_of": "5:34 PM"
+     "detail": "5:46 2nd",
+     "as_of": "5:44 PM"
     }
    },
    {
@@ -22064,7 +22064,7 @@
      "opp_id": "265",
      "seed": null,
      "record": "3-9",
-     "live": 64
+     "live": 68
     },
     "home": {
      "team": "Washington St.",
@@ -22076,13 +22076,13 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 57
+     "live": 64
     },
     "time": "4:00 PM",
     "line": "WSU -10.5",
     "live": {
-     "detail": "13:09 2nd",
-     "as_of": "5:34 PM"
+     "detail": "11:01 2nd",
+     "as_of": "5:44 PM"
     }
    },
    {
