@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 15:54 EST",
- "scores_updated": "3:54 PM",
+ "updated": "2026-12-06 16:04 EST",
+ "scores_updated": "4:04 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21841,7 +21841,7 @@
      "opp_id": "2005",
      "seed": null,
      "record": "6-5",
-     "live": 61
+     "live": 67
     },
     "home": {
      "team": "Air Force",
@@ -21853,13 +21853,13 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 82
+     "live": 84
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "5:49 2nd",
-     "as_of": "3:54 PM"
+     "detail": "1:51 2nd",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -21889,7 +21889,7 @@
      "opp_id": "139",
      "seed": null,
      "record": "4-6",
-     "live": 69
+     "live": 73
     },
     "home": {
      "team": "Saint Louis",
@@ -21907,13 +21907,13 @@
      "opp_id": "2546",
      "seed": null,
      "record": "5-4",
-     "live": 86
+     "live": 97
     },
     "time": "2:00 PM",
     "line": "SLU -22.5",
     "live": {
-     "detail": "4:19 2nd",
-     "as_of": "3:54 PM"
+     "detail": "1:21 2nd",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -21922,7 +21922,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -21935,16 +21935,15 @@
       "Drew & Bob D.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Quinnipiac",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 99,
      "opp_final": null,
      "opp_id": "2514",
      "seed": null,
-     "record": "6-3",
-     "live": 98
+     "record": "7-3"
     },
     "home": {
      "team": "Quinnipiac",
@@ -21953,17 +21952,12 @@
      "owners": [],
      "id": "2514",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-6",
-     "live": 70
+     "final": 78,
+     "won": false,
+     "record": "3-7"
     },
     "time": "2:00 PM",
-    "line": "SIE -4.5",
-    "live": {
-     "detail": "2:19 2nd",
-     "as_of": "3:54 PM"
-    }
+    "line": "SIE -4.5"
    },
    {
     "id": "401902284",
@@ -22033,7 +22027,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "6-4"
+     "record": "6-4",
+     "live": 2
     },
     "home": {
      "team": "James Madison",
@@ -22050,10 +22045,15 @@
      "opp_final": null,
      "opp_id": "2344",
      "seed": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 0
     },
     "time": "4:00 PM",
-    "line": "JMU -9.5"
+    "line": "JMU -9.5",
+    "live": {
+     "detail": "19:10 1st",
+     "as_of": "4:04 PM"
+    }
    },
    {
     "id": "401929364",
