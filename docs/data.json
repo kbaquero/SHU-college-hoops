@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 19:24 EST",
- "scores_updated": "7:24 PM",
+ "updated": "2026-12-05 19:34 EST",
+ "scores_updated": "7:34 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21726,7 +21726,7 @@
      "opp_id": "2635",
      "seed": null,
      "record": "6-2",
-     "live": 92
+     "live": 100
     },
     "home": {
      "team": "Tennessee Tech",
@@ -21738,13 +21738,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 92
+     "live": 103
     },
     "time": "5:00 PM",
     "line": "TNTC -8.5",
     "live": {
-     "detail": "End of OT",
-     "as_of": "7:24 PM"
+     "detail": "0:59 2OT",
+     "as_of": "7:34 PM"
     }
    },
    {
@@ -21753,7 +21753,7 @@
     "tbd": false,
     "tv": "TNT",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21766,16 +21766,15 @@
       "Mike C.",
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "DePaul",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 61,
      "opp_final": null,
      "opp_id": "305",
      "seed": null,
-     "record": "7-2",
-     "live": 53
+     "record": "8-2"
     },
     "home": {
      "team": "DePaul",
@@ -21784,17 +21783,12 @@
      "owners": [],
      "id": "305",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "7-1",
-     "live": 52
+     "final": 57,
+     "won": false,
+     "record": "7-2"
     },
     "time": "5:30 PM",
-    "line": "DEP -7.5",
-    "live": {
-     "detail": "3:33 2nd",
-     "as_of": "7:24 PM"
-    }
+    "line": "DEP -7.5"
    },
    {
     "id": "401911709",
@@ -21817,7 +21811,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 69
+     "live": 75
     },
     "home": {
      "team": "Florida A&M",
@@ -21835,13 +21829,13 @@
      "opp_id": "2634",
      "seed": null,
      "record": "0-9",
-     "live": 35
+     "live": 40
     },
     "time": "6:00 PM",
     "line": "TNST -18.5",
     "live": {
-     "detail": "11:55 2nd",
-     "as_of": "7:24 PM"
+     "detail": "7:57 2nd",
+     "as_of": "7:34 PM"
     }
    },
    {
@@ -21865,7 +21859,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 11
+     "live": 17
     },
     "home": {
      "team": "UNC Wilmington",
@@ -21883,13 +21877,13 @@
      "opp_id": "2674",
      "seed": null,
      "record": "9-1",
-     "live": 30
+     "live": 33
     },
     "time": "7:00 PM",
     "line": "UNCW -5.5",
     "live": {
-     "detail": "10:59 1st",
-     "as_of": "7:24 PM"
+     "detail": "7:28 1st",
+     "as_of": "7:34 PM"
     }
    },
    {
