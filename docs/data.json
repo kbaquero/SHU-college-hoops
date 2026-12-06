@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 15:33 EST",
- "scores_updated": "3:33 PM",
+ "updated": "2026-12-06 15:43 EST",
+ "scores_updated": "3:43 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21792,7 +21792,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 51
+     "live": 56
     },
     "home": {
      "team": "High Point",
@@ -21811,13 +21811,13 @@
      "opp_id": "108807",
      "seed": null,
      "record": "10-0",
-     "live": 108
+     "live": 120
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "5:47 2nd",
-     "as_of": "3:33 PM"
+     "detail": "2:11 2nd",
+     "as_of": "3:43 PM"
     }
    },
    {
@@ -21847,7 +21847,7 @@
      "opp_id": "2005",
      "seed": null,
      "record": "6-5",
-     "live": 45
+     "live": 47
     },
     "home": {
      "team": "Air Force",
@@ -21859,13 +21859,13 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 63
+     "live": 71
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "12:01 2nd",
-     "as_of": "3:33 PM"
+     "detail": "9:52 2nd",
+     "as_of": "3:43 PM"
     }
    },
    {
@@ -21895,7 +21895,7 @@
      "opp_id": "139",
      "seed": null,
      "record": "4-6",
-     "live": 57
+     "live": 59
     },
     "home": {
      "team": "Saint Louis",
@@ -21913,13 +21913,13 @@
      "opp_id": "2546",
      "seed": null,
      "record": "5-4",
-     "live": 68
+     "live": 76
     },
     "time": "2:00 PM",
     "line": "SLU -22.5",
     "live": {
-     "detail": "11:26 2nd",
-     "as_of": "3:33 PM"
+     "detail": "9:08 2nd",
+     "as_of": "3:43 PM"
     }
    },
    {
@@ -21950,7 +21950,7 @@
      "opp_id": "2514",
      "seed": null,
      "record": "6-3",
-     "live": 75
+     "live": 85
     },
     "home": {
      "team": "Quinnipiac",
@@ -21962,13 +21962,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 48
+     "live": 60
     },
     "time": "2:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "9:34 2nd",
-     "as_of": "3:33 PM"
+     "detail": "6:38 2nd",
+     "as_of": "3:43 PM"
     }
    },
    {
@@ -21992,7 +21992,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 12
+     "live": 22
     },
     "home": {
      "team": "North Carolina",
@@ -22015,8 +22015,8 @@
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "6:11 1st",
-     "as_of": "3:33 PM"
+     "detail": "3:31 1st",
+     "as_of": "3:43 PM"
     }
    },
    {
