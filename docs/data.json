@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 23:59 EST",
- "scores_updated": "11:59 PM",
+ "updated": "2026-12-06 00:09 EST",
+ "scores_updated": "12:09 AM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -22128,7 +22128,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -22140,10 +22140,9 @@
      "owners": [],
      "id": "28",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "4-4",
-     "live": 49
+     "final": 57,
+     "won": false,
+     "record": "4-5"
     },
     "home": {
      "team": "UC Irvine",
@@ -22152,23 +22151,18 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UC San Diego",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 77,
      "opp_final": null,
      "opp_id": "28",
      "seed": null,
-     "record": "5-3",
-     "live": 73
+     "record": "6-3"
     },
     "time": "10:00 PM",
-    "line": "UCI -6.5",
-    "live": {
-     "detail": "2:35 2nd",
-     "as_of": "11:59 PM"
-    }
+    "line": "UCI -6.5"
    },
    {
     "id": "401926138",
@@ -22191,7 +22185,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 7
+     "live": 11
     },
     "home": {
      "team": "UCLA",
@@ -22212,13 +22206,13 @@
      "opp_id": "2250",
      "seed": null,
      "record": "8-1",
-     "live": 12
+     "live": 20
     },
     "time": "11:30 PM",
     "line": "UCLA -1.5",
     "live": {
-     "detail": "13:37 1st",
-     "as_of": "11:59 PM"
+     "detail": "9:36 1st",
+     "as_of": "12:09 AM"
     }
    }
   ]
