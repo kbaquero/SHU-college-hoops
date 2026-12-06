@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 14:43 EST",
+ "updated": "2026-12-06 14:53 EST",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21676,7 +21676,7 @@
     "tbd": false,
     "tv": "ACCNX",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21688,16 +21688,15 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Clemson",
      "pts": 0,
-     "final": null,
+     "final": 40,
      "opp_final": null,
      "opp_id": "228",
      "seed": null,
-     "record": "4-7",
-     "live": 38
+     "record": "4-8"
     },
     "home": {
      "team": "Clemson",
@@ -21706,23 +21705,18 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Le Moyne",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 64,
      "opp_final": null,
      "opp_id": "2330",
      "seed": null,
-     "record": "4-5",
-     "live": 58
+     "record": "5-5"
     },
     "time": "1:00 PM",
-    "line": "CLEM -26.5",
-    "live": {
-     "detail": "2:44 2nd",
-     "as_of": "2:43 PM"
-    }
+    "line": "CLEM -26.5"
    },
    {
     "id": "401921194",
@@ -21753,7 +21747,7 @@
      "opp_id": "314",
      "seed": null,
      "record": "3-5",
-     "live": 42
+     "live": 49
     },
     "home": {
      "team": "Iona",
@@ -21772,13 +21766,13 @@
      "opp_id": "2368",
      "seed": null,
      "record": "4-6",
-     "live": 45
+     "live": 50
     },
     "time": "1:00 PM",
     "line": "IONA -4.5",
     "live": {
-     "detail": "5:54 2nd",
-     "as_of": "2:43 PM"
+     "detail": "2:40 2nd",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -21822,13 +21816,13 @@
      "opp_id": "108807",
      "seed": null,
      "record": "10-0",
-     "live": 57
+     "live": 60
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "0:11 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -21858,7 +21852,7 @@
      "opp_id": "2005",
      "seed": null,
      "record": "6-5",
-     "live": 26
+     "live": 29
     },
     "home": {
      "team": "Air Force",
@@ -21870,13 +21864,13 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 36
+     "live": 43
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "5:12 1st",
-     "as_of": "2:43 PM"
+     "detail": "2:35 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -21906,7 +21900,7 @@
      "opp_id": "139",
      "seed": null,
      "record": "4-6",
-     "live": 33
+     "live": 41
     },
     "home": {
      "team": "Saint Louis",
@@ -21924,13 +21918,13 @@
      "opp_id": "2546",
      "seed": null,
      "record": "5-4",
-     "live": 36
+     "live": 48
     },
     "time": "2:00 PM",
     "line": "SLU -22.5",
     "live": {
-     "detail": "3:31 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -21961,7 +21955,7 @@
      "opp_id": "2514",
      "seed": null,
      "record": "6-3",
-     "live": 39
+     "live": 51
     },
     "home": {
      "team": "Quinnipiac",
@@ -21973,13 +21967,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 20
+     "live": 29
     },
     "time": "2:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "3:26 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -24016,5 +24010,5 @@
   "date": "2026-12-06",
   "id": "401921194"
  },
- "scores_updated": "2:43 PM"
+ "scores_updated": "2:53 PM"
 }
