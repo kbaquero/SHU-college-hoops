@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 19:34 EST",
- "scores_updated": "7:34 PM",
+ "updated": "2026-12-05 19:44 EST",
+ "scores_updated": "7:44 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21705,10 +21705,10 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final 2OT",
     "event": "",
     "away": {
      "team": "Samford",
@@ -21717,16 +21717,15 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Tennessee Tech",
      "pts": 0,
-     "final": null,
+     "final": 101,
      "opp_final": null,
      "opp_id": "2635",
      "seed": null,
-     "record": "6-2",
-     "live": 100
+     "record": "6-3"
     },
     "home": {
      "team": "Tennessee Tech",
@@ -21735,17 +21734,12 @@
      "owners": [],
      "id": "2635",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "8-2",
-     "live": 103
+     "final": 108,
+     "won": true,
+     "record": "9-2"
     },
     "time": "5:00 PM",
-    "line": "TNTC -8.5",
-    "live": {
-     "detail": "0:59 2OT",
-     "as_of": "7:34 PM"
-    }
+    "line": "TNTC -8.5"
    },
    {
     "id": "401909508",
@@ -21811,7 +21805,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 75
+     "live": 80
     },
     "home": {
      "team": "Florida A&M",
@@ -21829,13 +21823,13 @@
      "opp_id": "2634",
      "seed": null,
      "record": "0-9",
-     "live": 40
+     "live": 47
     },
     "time": "6:00 PM",
     "line": "TNST -18.5",
     "live": {
-     "detail": "7:57 2nd",
-     "as_of": "7:34 PM"
+     "detail": "4:50 2nd",
+     "as_of": "7:44 PM"
     }
    },
    {
@@ -21859,7 +21853,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 17
+     "live": 20
     },
     "home": {
      "team": "UNC Wilmington",
@@ -21877,13 +21871,13 @@
      "opp_id": "2674",
      "seed": null,
      "record": "9-1",
-     "live": 33
+     "live": 42
     },
     "time": "7:00 PM",
     "line": "UNCW -5.5",
     "live": {
-     "detail": "7:28 1st",
-     "as_of": "7:34 PM"
+     "detail": "3:33 1st",
+     "as_of": "7:44 PM"
     }
    },
    {
@@ -21912,7 +21906,8 @@
      "opp_final": null,
      "opp_id": "2603",
      "seed": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 0
     },
     "home": {
      "team": "Saint Joseph's",
@@ -21923,10 +21918,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "7-1"
+     "record": "7-1",
+     "live": 0
     },
     "time": "7:30 PM",
-    "line": "VILL -8.5"
+    "line": "VILL -8.5",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "7:44 PM"
+    }
    },
    {
     "id": "401917559",
@@ -22010,7 +22010,7 @@
      "record": "7-1"
     },
     "time": "8:00 PM",
-    "line": "GCU -8.5"
+    "line": "GCU -7.5"
    },
    {
     "id": "401913424",
