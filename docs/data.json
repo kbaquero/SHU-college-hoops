@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 22:28 EST",
- "scores_updated": "10:28 PM",
+ "updated": "2026-12-05 22:39 EST",
+ "scores_updated": "10:39 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21958,7 +21958,7 @@
     "tbd": false,
     "tv": "MW+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21970,10 +21970,9 @@
      "owners": [],
      "id": "2541",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "8-2",
-     "live": 78
+     "final": 78,
+     "won": false,
+     "record": "8-3"
     },
     "home": {
      "team": "Grand Canyon",
@@ -21982,23 +21981,18 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Santa Clara",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 83,
      "opp_final": null,
      "opp_id": "2541",
      "seed": null,
-     "record": "7-1",
-     "live": 81
+     "record": "8-1"
     },
     "time": "8:00 PM",
-    "line": "GCU -8.5",
-    "live": {
-     "detail": "0:28 2nd",
-     "as_of": "10:28 PM"
-    }
+    "line": "GCU -8.5"
    },
    {
     "id": "401913424",
@@ -22063,7 +22057,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 56
+     "live": 59
     },
     "home": {
      "team": "Howard",
@@ -22083,13 +22077,13 @@
      "opp_id": "2261",
      "seed": null,
      "record": "5-4",
-     "live": 52
+     "live": 59
     },
     "time": "8:30 PM",
     "line": "HOW -6.5",
     "live": {
-     "detail": "3:49 2nd",
-     "as_of": "10:28 PM"
+     "detail": "1:03 2nd",
+     "as_of": "10:39 PM"
     }
    },
    {
@@ -22098,7 +22092,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -22110,16 +22104,15 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Southern Utah",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 78,
      "opp_final": null,
      "opp_id": "253",
      "seed": null,
-     "record": "2-7",
-     "live": 78
+     "record": "3-7"
     },
     "home": {
      "team": "Southern Utah",
@@ -22128,17 +22121,12 @@
      "owners": [],
      "id": "253",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-7",
-     "live": 77
+     "final": 77,
+     "won": false,
+     "record": "3-8"
     },
     "time": "8:30 PM",
-    "line": "SUU -4.5",
-    "live": {
-     "detail": "0:47 2nd",
-     "as_of": "10:28 PM"
-    }
+    "line": "SUU -4.5"
    },
    {
     "id": "401917384",
@@ -22179,13 +22167,13 @@
      "opp_id": "28",
      "seed": null,
      "record": "5-3",
-     "live": 24
+     "live": 28
     },
     "time": "10:00 PM",
     "line": "UCI -6.5",
     "live": {
-     "detail": "9:49 1st",
-     "as_of": "10:28 PM"
+     "detail": "6:17 1st",
+     "as_of": "10:39 PM"
     }
    },
    {
