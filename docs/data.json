@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 13:53 EST",
+ "updated": "2026-12-06 14:03 EST",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21655,7 +21655,7 @@
      "opp_id": "194",
      "seed": null,
      "record": "4-5",
-     "live": 56
+     "live": 63
     },
     "home": {
      "team": "Ohio St.",
@@ -21667,13 +21667,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 59
+     "live": 65
     },
     "time": "12:00 PM",
     "line": "OSU -7.5",
     "live": {
-     "detail": "3:53 2nd",
-     "as_of": "1:53 PM"
+     "detail": "0:48 2nd",
+     "as_of": "2:03 PM"
     }
    },
    {
@@ -21808,7 +21808,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "High Point",
@@ -21826,10 +21827,15 @@
      "opp_final": null,
      "opp_id": "108807",
      "seed": null,
-     "record": "10-0"
+     "record": "10-0",
+     "live": 3
     },
     "time": "2:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:29 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401911340",
@@ -21899,7 +21905,8 @@
      "opp_final": null,
      "opp_id": "139",
      "seed": null,
-     "record": "4-6"
+     "record": "4-6",
+     "live": 2
     },
     "home": {
      "team": "Saint Louis",
@@ -21916,10 +21923,15 @@
      "opp_final": null,
      "opp_id": "2546",
      "seed": null,
-     "record": "5-4"
+     "record": "5-4",
+     "live": 2
     },
     "time": "2:00 PM",
-    "line": "SLU -22.5"
+    "line": "SLU -22.5",
+    "live": {
+     "detail": "19:22 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401924860",
@@ -21948,7 +21960,8 @@
      "opp_final": null,
      "opp_id": "2514",
      "seed": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 0
     },
     "home": {
      "team": "Quinnipiac",
@@ -21959,10 +21972,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 0
     },
     "time": "2:00 PM",
-    "line": "SIE -4.5"
+    "line": "SIE -4.5",
+    "live": {
+     "detail": "19:41 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401902284",
@@ -23998,5 +24016,5 @@
   "date": "2026-12-06",
   "id": "401921194"
  },
- "scores_updated": "1:53 PM"
+ "scores_updated": "2:03 PM"
 }
