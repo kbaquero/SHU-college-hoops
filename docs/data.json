@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 18:54 EST",
- "scores_updated": "6:54 PM",
+ "updated": "2026-12-05 19:04 EST",
+ "scores_updated": "7:04 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21441,7 +21441,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21453,16 +21453,15 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "West Virginia",
      "pts": 0,
-     "final": null,
+     "final": 59,
      "opp_final": null,
      "opp_id": "277",
      "seed": null,
-     "record": "7-2",
-     "live": 59
+     "record": "7-3"
     },
     "home": {
      "team": "West Virginia",
@@ -21472,23 +21471,18 @@
       "Sean F.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Virginia Tech",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 64,
      "opp_final": null,
      "opp_id": "259",
      "seed": null,
-     "record": "6-2",
-     "live": 63
+     "record": "7-2"
     },
     "time": "4:30 PM",
-    "line": "WVU -7.5",
-    "live": {
-     "detail": "0:02 2nd",
-     "as_of": "6:54 PM"
-    }
+    "line": "WVU -7.5"
    },
    {
     "id": "401929279",
@@ -21529,13 +21523,13 @@
      "opp_id": "218",
      "seed": null,
      "record": "6-4",
-     "live": 87
+     "live": 92
     },
     "time": "4:45 PM",
     "line": "TEM -2.5",
     "live": {
-     "detail": "2:01 2nd",
-     "as_of": "6:54 PM"
+     "detail": "0:06 2nd",
+     "as_of": "7:04 PM"
     }
    },
    {
@@ -21559,7 +21553,7 @@
      "final": null,
      "won": null,
      "record": "7-0",
-     "live": 64
+     "live": 68
     },
     "home": {
      "team": "Buffalo",
@@ -21577,13 +21571,13 @@
      "opp_id": "193",
      "seed": null,
      "record": "3-5",
-     "live": 67
+     "live": 72
     },
     "time": "5:00 PM",
     "line": "M-OH -6.5",
     "live": {
-     "detail": "3:46 2nd",
-     "as_of": "6:54 PM"
+     "detail": "0:21 2nd",
+     "as_of": "7:04 PM"
     }
    },
    {
@@ -21650,7 +21644,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 68
+     "live": 72
     },
     "home": {
      "team": "McNeese",
@@ -21669,13 +21663,13 @@
      "opp_id": "2277",
      "seed": null,
      "record": "4-2",
-     "live": 86
+     "live": 92
     },
     "time": "5:00 PM",
     "line": "MCN -9.5",
     "live": {
-     "detail": "3:54 2nd",
-     "as_of": "6:54 PM"
+     "detail": "0:00 2nd",
+     "as_of": "7:04 PM"
     }
    },
    {
@@ -21684,7 +21678,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21696,10 +21690,9 @@
      "owners": [],
      "id": "56",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "3-6",
-     "live": 61
+     "final": 61,
+     "won": false,
+     "record": "3-7"
     },
     "home": {
      "team": "Miami FL",
@@ -21711,23 +21704,18 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Stetson",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 102,
      "opp_final": null,
      "opp_id": "56",
      "seed": null,
-     "record": "8-2",
-     "live": 100
+     "record": "9-2"
     },
     "time": "5:00 PM",
-    "line": "MIA -35.5",
-    "live": {
-     "detail": "0:12 2nd",
-     "as_of": "6:54 PM"
-    }
+    "line": "MIA -35.5"
    },
    {
     "id": "401911824",
@@ -21756,7 +21744,7 @@
      "opp_id": "2635",
      "seed": null,
      "record": "6-2",
-     "live": 76
+     "live": 80
     },
     "home": {
      "team": "Tennessee Tech",
@@ -21768,13 +21756,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 72
+     "live": 78
     },
     "time": "5:00 PM",
     "line": "TNTC -8.5",
     "live": {
-     "detail": "3:44 2nd",
-     "as_of": "6:54 PM"
+     "detail": "0:24 2nd",
+     "as_of": "7:04 PM"
     }
    },
    {
@@ -21805,7 +21793,7 @@
      "opp_id": "305",
      "seed": null,
      "record": "7-2",
-     "live": 47
+     "live": 49
     },
     "home": {
      "team": "DePaul",
@@ -21817,13 +21805,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 32
+     "live": 39
     },
     "time": "5:30 PM",
     "line": "DEP -7.5",
     "live": {
-     "detail": "12:04 2nd",
-     "as_of": "6:54 PM"
+     "detail": "8:49 2nd",
+     "as_of": "7:04 PM"
     }
    },
    {
@@ -21865,13 +21853,13 @@
      "opp_id": "2634",
      "seed": null,
      "record": "0-9",
-     "live": 28
+     "live": 29
     },
     "time": "6:00 PM",
     "line": "TNST -18.5",
     "live": {
      "detail": "Halftime",
-     "as_of": "6:54 PM"
+     "as_of": "7:04 PM"
     }
    },
    {
