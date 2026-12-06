@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 19:14 EST",
- "scores_updated": "7:14 PM",
+ "updated": "2026-12-05 19:24 EST",
+ "scores_updated": "7:24 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21726,7 +21726,7 @@
      "opp_id": "2635",
      "seed": null,
      "record": "6-2",
-     "live": 87
+     "live": 92
     },
     "home": {
      "team": "Tennessee Tech",
@@ -21738,13 +21738,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 88
+     "live": 92
     },
     "time": "5:00 PM",
     "line": "TNTC -8.5",
     "live": {
-     "detail": "1:51 OT",
-     "as_of": "7:14 PM"
+     "detail": "End of OT",
+     "as_of": "7:24 PM"
     }
    },
    {
@@ -21775,7 +21775,7 @@
      "opp_id": "305",
      "seed": null,
      "record": "7-2",
-     "live": 49
+     "live": 53
     },
     "home": {
      "team": "DePaul",
@@ -21787,13 +21787,13 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 47
+     "live": 52
     },
     "time": "5:30 PM",
     "line": "DEP -7.5",
     "live": {
-     "detail": "7:03 2nd",
-     "as_of": "7:14 PM"
+     "detail": "3:33 2nd",
+     "as_of": "7:24 PM"
     }
    },
    {
@@ -21817,7 +21817,7 @@
      "final": null,
      "won": null,
      "record": "3-4",
-     "live": 62
+     "live": 69
     },
     "home": {
      "team": "Florida A&M",
@@ -21835,13 +21835,13 @@
      "opp_id": "2634",
      "seed": null,
      "record": "0-9",
-     "live": 32
+     "live": 35
     },
     "time": "6:00 PM",
     "line": "TNST -18.5",
     "live": {
-     "detail": "15:55 2nd",
-     "as_of": "7:14 PM"
+     "detail": "11:55 2nd",
+     "as_of": "7:24 PM"
     }
    },
    {
@@ -21865,7 +21865,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 4
+     "live": 11
     },
     "home": {
      "team": "UNC Wilmington",
@@ -21883,13 +21883,13 @@
      "opp_id": "2674",
      "seed": null,
      "record": "9-1",
-     "live": 13
+     "live": 30
     },
     "time": "7:00 PM",
     "line": "UNCW -5.5",
     "live": {
-     "detail": "16:16 1st",
-     "as_of": "7:14 PM"
+     "detail": "10:59 1st",
+     "as_of": "7:24 PM"
     }
    },
    {
