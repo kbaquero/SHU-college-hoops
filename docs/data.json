@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 14:03 EST",
+ "updated": "2026-12-06 14:13 EST",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21634,7 +21634,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -21646,16 +21646,15 @@
      "owners": [
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Ohio St.",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 66,
      "opp_final": null,
      "opp_id": "194",
      "seed": null,
-     "record": "4-5",
-     "live": 63
+     "record": "5-5"
     },
     "home": {
      "team": "Ohio St.",
@@ -21664,17 +21663,12 @@
      "owners": [],
      "id": "194",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-3",
-     "live": 65
+     "final": 65,
+     "won": false,
+     "record": "6-4"
     },
     "time": "12:00 PM",
-    "line": "OSU -7.5",
-    "live": {
-     "detail": "0:48 2nd",
-     "as_of": "2:03 PM"
-    }
+    "line": "OSU -7.5"
    },
    {
     "id": "401918078",
@@ -21703,7 +21697,7 @@
      "opp_id": "228",
      "seed": null,
      "record": "4-7",
-     "live": 23
+     "live": 28
     },
     "home": {
      "team": "Clemson",
@@ -21721,13 +21715,13 @@
      "opp_id": "2330",
      "seed": null,
      "record": "4-5",
-     "live": 26
+     "live": 35
     },
     "time": "1:00 PM",
     "line": "CLEM -26.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "1:53 PM"
+     "detail": "15:29 2nd",
+     "as_of": "2:13 PM"
     }
    },
    {
@@ -21759,7 +21753,7 @@
      "opp_id": "314",
      "seed": null,
      "record": "3-5",
-     "live": 19
+     "live": 25
     },
     "home": {
      "team": "Iona",
@@ -21778,13 +21772,13 @@
      "opp_id": "2368",
      "seed": null,
      "record": "4-6",
-     "live": 22
+     "live": 29
     },
     "time": "1:00 PM",
     "line": "IONA -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "1:53 PM"
+     "detail": "15:09 2nd",
+     "as_of": "2:13 PM"
     }
    },
    {
@@ -21809,7 +21803,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 0
+     "live": 9
     },
     "home": {
      "team": "High Point",
@@ -21828,13 +21822,13 @@
      "opp_id": "108807",
      "seed": null,
      "record": "10-0",
-     "live": 3
+     "live": 22
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "19:29 1st",
-     "as_of": "2:03 PM"
+     "detail": "13:35 1st",
+     "as_of": "2:13 PM"
     }
    },
    {
@@ -21863,7 +21857,8 @@
      "opp_final": null,
      "opp_id": "2005",
      "seed": null,
-     "record": "6-5"
+     "record": "6-5",
+     "live": 9
     },
     "home": {
      "team": "Air Force",
@@ -21874,10 +21869,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "5-4"
+     "record": "5-4",
+     "live": 13
     },
     "time": "2:00 PM",
-    "line": "AF -8.5"
+    "line": "AF -8.5",
+    "live": {
+     "detail": "16:16 1st",
+     "as_of": "2:13 PM"
+    }
    },
    {
     "id": "401911257",
@@ -21906,7 +21906,7 @@
      "opp_id": "139",
      "seed": null,
      "record": "4-6",
-     "live": 2
+     "live": 9
     },
     "home": {
      "team": "Saint Louis",
@@ -21924,13 +21924,13 @@
      "opp_id": "2546",
      "seed": null,
      "record": "5-4",
-     "live": 2
+     "live": 9
     },
     "time": "2:00 PM",
     "line": "SLU -22.5",
     "live": {
-     "detail": "19:22 1st",
-     "as_of": "2:03 PM"
+     "detail": "15:44 1st",
+     "as_of": "2:13 PM"
     }
    },
    {
@@ -21961,7 +21961,7 @@
      "opp_id": "2514",
      "seed": null,
      "record": "6-3",
-     "live": 0
+     "live": 8
     },
     "home": {
      "team": "Quinnipiac",
@@ -21978,8 +21978,8 @@
     "time": "2:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "19:41 1st",
-     "as_of": "2:03 PM"
+     "detail": "14:23 1st",
+     "as_of": "2:13 PM"
     }
    },
    {
@@ -24016,5 +24016,5 @@
   "date": "2026-12-06",
   "id": "401921194"
  },
- "scores_updated": "2:03 PM"
+ "scores_updated": "2:13 PM"
 }
