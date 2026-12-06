@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 14:53 EST",
+ "updated": "2026-12-06 15:03 EST",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21747,7 +21747,7 @@
      "opp_id": "314",
      "seed": null,
      "record": "3-5",
-     "live": 49
+     "live": 55
     },
     "home": {
      "team": "Iona",
@@ -21766,13 +21766,13 @@
      "opp_id": "2368",
      "seed": null,
      "record": "4-6",
-     "live": 50
+     "live": 57
     },
     "time": "1:00 PM",
     "line": "IONA -4.5",
     "live": {
-     "detail": "2:40 2nd",
-     "as_of": "2:53 PM"
+     "detail": "0:02 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -21797,7 +21797,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 24
+     "live": 31
     },
     "home": {
      "team": "High Point",
@@ -21816,13 +21816,13 @@
      "opp_id": "108807",
      "seed": null,
      "record": "10-0",
-     "live": 60
+     "live": 66
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:53 PM"
+     "detail": "17:44 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -21852,7 +21852,7 @@
      "opp_id": "2005",
      "seed": null,
      "record": "6-5",
-     "live": 29
+     "live": 33
     },
     "home": {
      "team": "Air Force",
@@ -21864,13 +21864,13 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 43
+     "live": 46
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "2:35 1st",
-     "as_of": "2:53 PM"
+     "detail": "Halftime",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -21996,7 +21996,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 0
     },
     "home": {
      "team": "North Carolina",
@@ -22013,10 +22014,15 @@
      "opp_final": null,
      "opp_id": "2086",
      "seed": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 0
     },
     "time": "3:00 PM",
-    "line": "UNC -6.5"
+    "line": "UNC -6.5",
+    "live": {
+     "detail": "19:27 1st",
+     "as_of": "3:03 PM"
+    }
    },
    {
     "id": "401922050",
@@ -24010,5 +24016,5 @@
   "date": "2026-12-06",
   "id": "401921194"
  },
- "scores_updated": "2:53 PM"
+ "scores_updated": "3:03 PM"
 }
