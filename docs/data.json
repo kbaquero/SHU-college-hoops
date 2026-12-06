@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 01:49 EST",
- "scores_updated": "1:49 AM",
+ "updated": "2026-12-06 01:59 EST",
+ "scores_updated": "1:59 AM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -22185,7 +22185,7 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 72
+     "live": 79
     },
     "home": {
      "team": "UCLA",
@@ -22206,13 +22206,13 @@
      "opp_id": "2250",
      "seed": null,
      "record": "8-1",
-     "live": 73
+     "live": 82
     },
     "time": "11:30 PM",
     "line": "UCLA -1.5",
     "live": {
-     "detail": "0:07 2nd",
-     "as_of": "1:49 AM"
+     "detail": "2:10 OT",
+     "as_of": "1:59 AM"
     }
    }
   ]
