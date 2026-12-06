@@ -108,7 +108,7 @@ main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .mc-g .t i{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
 /* games worth more than a non-conference game say so; the opponent's name gives way first */
 .mc-g .gkc{justify-self:center;align-self:center}
-.mc-g .gk{flex:none;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 5px;border-radius:4px;color:var(--tagc);background:color-mix(in srgb,var(--tagc) 15%,transparent);white-space:nowrap}
+.mc-g .gk,.gotd .gk{flex:none;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 5px;border-radius:4px;color:var(--tagc);background:color-mix(in srgb,var(--tagc) 15%,transparent);white-space:nowrap}
 .mc-g .t i{font-style:normal;font-weight:400;color:var(--mute);font-size:12px;margin-left:4px}
 .mc-g .s{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.mc-g .t[data-full]{cursor:pointer}
 .mtip{position:absolute;left:2.6em;top:calc(100% - 2px);z-index:3;max-width:calc(100% - 2.6em);background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18);padding:5px 9px;font-size:13px;font-weight:600;white-space:normal}
@@ -667,7 +667,7 @@ const PTS = __PTS__;
   const status = fin ? esc(g.final_label || 'Final') : live ? `<span class="livepill">LIVE</span>${esc(g.live.detail)}` : esc(tipTime(g));
   const info = [status, !fin && !live && g.line && esc(g.line)].filter(Boolean)
     .map((x, i) => i ? `<span class="gd-part"><span class="sep">·</span>${x}</span>` : x).join('');   // the dot travels with its item when it wraps   // compact: status, plus the spread before tip
-  el.innerHTML = `<div class="gotd"><div class="gd-top"><b><em>★</em>Game of the Day</b><span class="st">${info}</span></div>` +
+  el.innerHTML = `<div class="gotd"><div class="gd-top"><b><em>★</em>Game of the Day</b><span class="st">${gk(g)}${info}</span></div>` +
     `<div class="gd-m${fin ? ' fin' : ''}">${side(g.away, g.home)}${side(g.home, g.away)}</div></div>`;
   el.hidden = false;
 })();
