@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 15:44 EST",
- "scores_updated": "3:44 PM",
+ "updated": "2026-12-06 15:54 EST",
+ "scores_updated": "3:54 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21776,7 +21776,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21788,11 +21788,10 @@
      "owners": [],
      "id": "108807",
      "seed": null,
-     "final": null,
-     "won": null,
+     "final": 61,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 56
+     "record": ""
     },
     "home": {
      "team": "High Point",
@@ -21802,23 +21801,18 @@
       "Drew & Bob D.",
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "William Peace",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 127,
      "opp_final": null,
      "opp_id": "108807",
      "seed": null,
-     "record": "10-0",
-     "live": 122
+     "record": "11-0"
     },
     "time": "2:00 PM",
-    "line": "",
-    "live": {
-     "detail": "2:11 2nd",
-     "as_of": "3:44 PM"
-    }
+    "line": ""
    },
    {
     "id": "401911340",
@@ -21847,7 +21841,7 @@
      "opp_id": "2005",
      "seed": null,
      "record": "6-5",
-     "live": 51
+     "live": 61
     },
     "home": {
      "team": "Air Force",
@@ -21859,13 +21853,13 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 76
+     "live": 82
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "9:22 2nd",
-     "as_of": "3:44 PM"
+     "detail": "5:49 2nd",
+     "as_of": "3:54 PM"
     }
    },
    {
@@ -21895,7 +21889,7 @@
      "opp_id": "139",
      "seed": null,
      "record": "4-6",
-     "live": 64
+     "live": 69
     },
     "home": {
      "team": "Saint Louis",
@@ -21913,13 +21907,13 @@
      "opp_id": "2546",
      "seed": null,
      "record": "5-4",
-     "live": 76
+     "live": 86
     },
     "time": "2:00 PM",
     "line": "SLU -22.5",
     "live": {
-     "detail": "8:30 2nd",
-     "as_of": "3:44 PM"
+     "detail": "4:19 2nd",
+     "as_of": "3:54 PM"
     }
    },
    {
@@ -21950,7 +21944,7 @@
      "opp_id": "2514",
      "seed": null,
      "record": "6-3",
-     "live": 85
+     "live": 98
     },
     "home": {
      "team": "Quinnipiac",
@@ -21962,13 +21956,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 63
+     "live": 70
     },
     "time": "2:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "6:09 2nd",
-     "as_of": "3:44 PM"
+     "detail": "2:19 2nd",
+     "as_of": "3:54 PM"
     }
    },
    {
@@ -21992,7 +21986,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 22
+     "live": 26
     },
     "home": {
      "team": "North Carolina",
@@ -22010,13 +22004,13 @@
      "opp_id": "2086",
      "seed": null,
      "record": "5-3",
-     "live": 35
+     "live": 39
     },
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "3:18 1st",
-     "as_of": "3:44 PM"
+     "detail": "Halftime",
+     "as_of": "3:54 PM"
     }
    },
    {
