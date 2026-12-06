@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 17:04 EST",
- "scores_updated": "5:04 PM",
+ "updated": "2026-12-06 17:14 EST",
+ "scores_updated": "5:14 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21953,7 +21953,7 @@
     "tbd": false,
     "tv": "ESPN2",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -21965,10 +21965,9 @@
      "owners": [],
      "id": "2086",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-3",
-     "live": 76
+     "final": 80,
+     "won": false,
+     "record": "6-4"
     },
     "home": {
      "team": "North Carolina",
@@ -21977,23 +21976,18 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Butler",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 84,
      "opp_final": null,
      "opp_id": "2086",
      "seed": null,
-     "record": "5-3",
-     "live": 81
+     "record": "6-3"
     },
     "time": "3:00 PM",
-    "line": "UNC -6.5",
-    "live": {
-     "detail": "0:28 2nd",
-     "as_of": "5:04 PM"
-    }
+    "line": "UNC -6.5"
    },
    {
     "id": "401922050",
@@ -22016,7 +22010,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 43
+     "live": 54
     },
     "home": {
      "team": "James Madison",
@@ -22034,13 +22028,13 @@
      "opp_id": "2344",
      "seed": null,
      "record": "6-3",
-     "live": 48
+     "live": 59
     },
     "time": "4:00 PM",
     "line": "JMU -9.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "4:54 PM"
+     "detail": "15:32 2nd",
+     "as_of": "5:14 PM"
     }
    },
    {
