@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 01:59 EST",
- "scores_updated": "1:59 AM",
+ "updated": "2026-12-06 02:09 EST",
+ "scores_updated": "2:09 AM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -22170,10 +22170,10 @@
     "tbd": false,
     "tv": "Fox",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final OT",
     "event": "",
     "away": {
      "team": "Gonzaga",
@@ -22182,10 +22182,9 @@
      "owners": [],
      "id": "2250",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "6-2",
-     "live": 79
+     "final": 81,
+     "won": false,
+     "record": "6-3"
     },
     "home": {
      "team": "UCLA",
@@ -22197,23 +22196,18 @@
       "Drew & Bob D.",
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Gonzaga",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "2250",
      "seed": null,
-     "record": "8-1",
-     "live": 82
+     "record": "9-1"
     },
     "time": "11:30 PM",
-    "line": "UCLA -1.5",
-    "live": {
-     "detail": "2:10 OT",
-     "as_of": "1:59 AM"
-    }
+    "line": "UCLA -1.5"
    }
   ]
  },
