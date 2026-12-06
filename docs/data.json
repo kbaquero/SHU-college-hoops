@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 15:43 EST",
- "scores_updated": "3:43 PM",
+ "updated": "2026-12-06 15:44 EST",
+ "scores_updated": "3:44 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21811,13 +21811,13 @@
      "opp_id": "108807",
      "seed": null,
      "record": "10-0",
-     "live": 120
+     "live": 122
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
      "detail": "2:11 2nd",
-     "as_of": "3:43 PM"
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -21847,7 +21847,7 @@
      "opp_id": "2005",
      "seed": null,
      "record": "6-5",
-     "live": 47
+     "live": 51
     },
     "home": {
      "team": "Air Force",
@@ -21859,13 +21859,13 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 71
+     "live": 76
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "9:52 2nd",
-     "as_of": "3:43 PM"
+     "detail": "9:22 2nd",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -21895,7 +21895,7 @@
      "opp_id": "139",
      "seed": null,
      "record": "4-6",
-     "live": 59
+     "live": 64
     },
     "home": {
      "team": "Saint Louis",
@@ -21918,8 +21918,8 @@
     "time": "2:00 PM",
     "line": "SLU -22.5",
     "live": {
-     "detail": "9:08 2nd",
-     "as_of": "3:43 PM"
+     "detail": "8:30 2nd",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -21962,13 +21962,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 60
+     "live": 63
     },
     "time": "2:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "6:38 2nd",
-     "as_of": "3:43 PM"
+     "detail": "6:09 2nd",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -22010,13 +22010,13 @@
      "opp_id": "2086",
      "seed": null,
      "record": "5-3",
-     "live": 33
+     "live": 35
     },
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "3:31 1st",
-     "as_of": "3:43 PM"
+     "detail": "3:18 1st",
+     "as_of": "3:44 PM"
     }
    },
    {
