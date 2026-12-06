@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 16:14 EST",
- "scores_updated": "4:14 PM",
+ "updated": "2026-12-06 16:24 EST",
+ "scores_updated": "4:24 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21968,7 +21968,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 30
+     "live": 39
     },
     "home": {
      "team": "North Carolina",
@@ -21986,13 +21986,13 @@
      "opp_id": "2086",
      "seed": null,
      "record": "5-3",
-     "live": 42
+     "live": 46
     },
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "17:02 2nd",
-     "as_of": "4:14 PM"
+     "detail": "13:11 2nd",
+     "as_of": "4:24 PM"
     }
    },
    {
@@ -22016,7 +22016,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 15
+     "live": 28
     },
     "home": {
      "team": "James Madison",
@@ -22034,13 +22034,13 @@
      "opp_id": "2344",
      "seed": null,
      "record": "6-3",
-     "live": 10
+     "live": 24
     },
     "time": "4:00 PM",
     "line": "JMU -9.5",
     "live": {
-     "detail": "13:16 1st",
-     "as_of": "4:14 PM"
+     "detail": "8:04 1st",
+     "as_of": "4:24 PM"
     }
    },
    {
@@ -22070,7 +22070,7 @@
      "opp_id": "265",
      "seed": null,
      "record": "3-9",
-     "live": 8
+     "live": 16
     },
     "home": {
      "team": "Washington St.",
@@ -22082,13 +22082,13 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 5
+     "live": 10
     },
     "time": "4:00 PM",
     "line": "WSU -10.5",
     "live": {
-     "detail": "17:42 1st",
-     "as_of": "4:14 PM"
+     "detail": "14:03 1st",
+     "as_of": "4:24 PM"
     }
    },
    {
