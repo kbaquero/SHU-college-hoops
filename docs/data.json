@@ -1,5 +1,6 @@
 {
  "updated": "2026-12-06 15:33 EST",
+ "scores_updated": "3:33 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21597,11 +21598,11 @@
       "Drew & Bob D."
      ],
      "won": false,
-     "score": "",
+     "score": "47-87",
      "opp": "Florida",
      "pts": 0,
      "final": 47,
-     "opp_final": null,
+     "opp_final": 87,
      "opp_id": "57",
      "seed": null,
      "record": "3-9"
@@ -21616,11 +21617,11 @@
       "Kevin B."
      ],
      "won": true,
-     "score": "",
+     "score": "87-47",
      "opp": "Vermont",
      "pts": 1,
      "final": 87,
-     "opp_final": null,
+     "opp_final": 47,
      "opp_id": "261",
      "seed": null,
      "record": "8-2"
@@ -21647,11 +21648,11 @@
       "Mike C."
      ],
      "won": true,
-     "score": "",
+     "score": "66-65",
      "opp": "Ohio St.",
      "pts": 2,
      "final": 66,
-     "opp_final": null,
+     "opp_final": 65,
      "opp_id": "194",
      "seed": null,
      "record": "5-5"
@@ -21689,11 +21690,11 @@
       "Joe H."
      ],
      "won": false,
-     "score": "",
+     "score": "40-64",
      "opp": "Clemson",
      "pts": 0,
      "final": 40,
-     "opp_final": null,
+     "opp_final": 64,
      "opp_id": "228",
      "seed": null,
      "record": "4-8"
@@ -21706,11 +21707,11 @@
       "Mike L."
      ],
      "won": true,
-     "score": "",
+     "score": "64-40",
      "opp": "Le Moyne",
      "pts": 1,
      "final": 64,
-     "opp_final": null,
+     "opp_final": 40,
      "opp_id": "2330",
      "seed": null,
      "record": "5-5"
@@ -21739,11 +21740,11 @@
       "Mike L."
      ],
      "won": false,
-     "score": "",
+     "score": "55-57",
      "opp": "Iona",
      "pts": 0,
      "final": 55,
-     "opp_final": null,
+     "opp_final": 57,
      "opp_id": "314",
      "seed": null,
      "record": "3-6"
@@ -21757,11 +21758,11 @@
       "Jason H."
      ],
      "won": true,
-     "score": "",
+     "score": "57-55",
      "opp": "Marist",
      "pts": 2,
      "final": 57,
-     "opp_final": null,
+     "opp_final": 55,
      "opp_id": "2368",
      "seed": null,
      "record": "5-6"
@@ -21791,7 +21792,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 49
+     "live": 51
     },
     "home": {
      "team": "High Point",
@@ -21810,12 +21811,12 @@
      "opp_id": "108807",
      "seed": null,
      "record": "10-0",
-     "live": 105
+     "live": 108
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "6:18 2nd",
+     "detail": "5:47 2nd",
      "as_of": "3:33 PM"
     }
    },
@@ -21858,12 +21859,12 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 61
+     "live": 63
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "12:34 2nd",
+     "detail": "12:01 2nd",
      "as_of": "3:33 PM"
     }
    },
@@ -21949,7 +21950,7 @@
      "opp_id": "2514",
      "seed": null,
      "record": "6-3",
-     "live": 73
+     "live": 75
     },
     "home": {
      "team": "Quinnipiac",
@@ -21966,7 +21967,7 @@
     "time": "2:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "9:46 2nd",
+     "detail": "9:34 2nd",
      "as_of": "3:33 PM"
     }
    },
@@ -22009,12 +22010,12 @@
      "opp_id": "2086",
      "seed": null,
      "record": "5-3",
-     "live": 31
+     "live": 33
     },
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "7:19 1st",
+     "detail": "6:11 1st",
      "as_of": "3:33 PM"
     }
    },
@@ -24009,6 +24010,5 @@
  "gotd": {
   "date": "2026-12-06",
   "id": "401921194"
- },
- "scores_updated": "3:33 PM"
+ }
 }
