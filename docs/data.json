@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 21:55 EST",
- "scores_updated": "9:55 PM",
+ "updated": "2026-12-05 22:05 EST",
+ "scores_updated": "10:05 PM",
  "through": "Fri, Dec 4",
  "season": 2027,
  "standings": [
@@ -21937,7 +21937,7 @@
      "opp_id": "2492",
      "seed": null,
      "record": "4-5",
-     "live": 57
+     "live": 62
     },
     "home": {
      "team": "Pepperdine",
@@ -21949,13 +21949,13 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 63
+     "live": 67
     },
     "time": "8:00 PM",
     "line": "PEPP -9.5",
     "live": {
-     "detail": "4:10 2nd",
-     "as_of": "9:55 PM"
+     "detail": "1:39 2nd",
+     "as_of": "10:05 PM"
     }
    },
    {
@@ -21979,7 +21979,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 60
+     "live": 63
     },
     "home": {
      "team": "Grand Canyon",
@@ -22002,8 +22002,8 @@
     "time": "8:00 PM",
     "line": "GCU -8.5",
     "live": {
-     "detail": "7:13 2nd",
-     "as_of": "9:55 PM"
+     "detail": "5:35 2nd",
+     "as_of": "10:05 PM"
     }
    },
    {
@@ -22069,7 +22069,7 @@
      "final": null,
      "won": null,
      "record": "1-7",
-     "live": 39
+     "live": 45
     },
     "home": {
      "team": "Howard",
@@ -22089,13 +22089,13 @@
      "opp_id": "2261",
      "seed": null,
      "record": "5-4",
-     "live": 39
+     "live": 41
     },
     "time": "8:30 PM",
     "line": "HOW -6.5",
     "live": {
-     "detail": "12:49 2nd",
-     "as_of": "9:55 PM"
+     "detail": "9:59 2nd",
+     "as_of": "10:05 PM"
     }
    },
    {
@@ -22125,7 +22125,7 @@
      "opp_id": "253",
      "seed": null,
      "record": "2-7",
-     "live": 65
+     "live": 71
     },
     "home": {
      "team": "Southern Utah",
@@ -22137,13 +22137,13 @@
      "final": null,
      "won": null,
      "record": "3-7",
-     "live": 52
+     "live": 63
     },
     "time": "8:30 PM",
     "line": "SUU -4.5",
     "live": {
-     "detail": "11:09 2nd",
-     "as_of": "9:55 PM"
+     "detail": "6:52 2nd",
+     "as_of": "10:05 PM"
     }
    },
    {
@@ -22166,7 +22166,8 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "4-4"
+     "record": "4-4",
+     "live": 2
     },
     "home": {
      "team": "UC Irvine",
@@ -22183,10 +22184,15 @@
      "opp_final": null,
      "opp_id": "28",
      "seed": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 3
     },
     "time": "10:00 PM",
-    "line": "UCI -6.5"
+    "line": "UCI -6.5",
+    "live": {
+     "detail": "18:51 1st",
+     "as_of": "10:05 PM"
+    }
    },
    {
     "id": "401926138",
