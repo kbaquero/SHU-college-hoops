@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 15:13 EST",
+ "updated": "2026-12-06 15:23 EST",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21791,7 +21791,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 33
+     "live": 38
     },
     "home": {
      "team": "High Point",
@@ -21810,13 +21810,13 @@
      "opp_id": "108807",
      "seed": null,
      "record": "10-0",
-     "live": 83
+     "live": 96
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "13:16 2nd",
-     "as_of": "3:13 PM"
+     "detail": "9:40 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -21846,7 +21846,7 @@
      "opp_id": "2005",
      "seed": null,
      "record": "6-5",
-     "live": 33
+     "live": 41
     },
     "home": {
      "team": "Air Force",
@@ -21858,13 +21858,13 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 46
+     "live": 51
     },
     "time": "2:00 PM",
     "line": "AF -8.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "3:03 PM"
+     "detail": "16:06 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -21894,7 +21894,7 @@
      "opp_id": "139",
      "seed": null,
      "record": "4-6",
-     "live": 46
+     "live": 48
     },
     "home": {
      "team": "Saint Louis",
@@ -21912,13 +21912,13 @@
      "opp_id": "2546",
      "seed": null,
      "record": "5-4",
-     "live": 52
+     "live": 59
     },
     "time": "2:00 PM",
     "line": "SLU -22.5",
     "live": {
-     "detail": "17:21 2nd",
-     "as_of": "3:13 PM"
+     "detail": "14:44 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -21949,7 +21949,7 @@
      "opp_id": "2514",
      "seed": null,
      "record": "6-3",
-     "live": 53
+     "live": 61
     },
     "home": {
      "team": "Quinnipiac",
@@ -21961,13 +21961,13 @@
      "final": null,
      "won": null,
      "record": "3-6",
-     "live": 29
+     "live": 37
     },
     "time": "2:00 PM",
     "line": "SIE -4.5",
     "live": {
-     "detail": "18:15 2nd",
-     "as_of": "3:13 PM"
+     "detail": "13:30 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -21991,7 +21991,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 2
+     "live": 8
     },
     "home": {
      "team": "North Carolina",
@@ -22009,13 +22009,13 @@
      "opp_id": "2086",
      "seed": null,
      "record": "5-3",
-     "live": 4
+     "live": 17
     },
     "time": "3:00 PM",
     "line": "UNC -6.5",
     "live": {
-     "detail": "14:46 1st",
-     "as_of": "3:13 PM"
+     "detail": "11:17 1st",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -24010,5 +24010,5 @@
   "date": "2026-12-06",
   "id": "401921194"
  },
- "scores_updated": "3:13 PM"
+ "scores_updated": "3:23 PM"
 }
