@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 12:13 EST",
+ "updated": "2026-12-06 12:23 EST",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -21605,7 +21605,7 @@
      "opp_id": "57",
      "seed": null,
      "record": "3-8",
-     "live": 8
+     "live": 13
     },
     "home": {
      "team": "Florida",
@@ -21625,13 +21625,13 @@
      "opp_id": "261",
      "seed": null,
      "record": "7-2",
-     "live": 11
+     "live": 23
     },
     "time": "12:00 PM",
     "line": "FLA -31.5",
     "live": {
-     "detail": "14:11 1st",
-     "as_of": "12:13 PM"
+     "detail": "9:38 1st",
+     "as_of": "12:23 PM"
     }
    },
    {
@@ -21661,7 +21661,7 @@
      "opp_id": "194",
      "seed": null,
      "record": "4-5",
-     "live": 6
+     "live": 9
     },
     "home": {
      "team": "Ohio St.",
@@ -21673,13 +21673,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 10
+     "live": 17
     },
     "time": "12:00 PM",
     "line": "OSU -7.5",
     "live": {
-     "detail": "13:51 1st",
-     "as_of": "12:13 PM"
+     "detail": "11:36 1st",
+     "as_of": "12:23 PM"
     }
    },
    {
@@ -23992,5 +23992,5 @@
   "date": "2026-12-06",
   "id": "401921194"
  },
- "scores_updated": "12:13 PM"
+ "scores_updated": "12:23 PM"
 }
