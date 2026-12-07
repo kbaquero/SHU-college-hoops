@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 21:59 EST",
- "scores_updated": "9:59 PM",
+ "updated": "2026-12-06 22:09 EST",
+ "scores_updated": "10:09 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -22127,7 +22127,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -22139,16 +22139,15 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "California",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 87,
      "opp_final": null,
      "opp_id": "25",
      "seed": null,
-     "record": "9-0",
-     "live": 87
+     "record": "10-0"
     },
     "home": {
      "team": "California",
@@ -22157,17 +22156,12 @@
      "owners": [],
      "id": "25",
      "seed": null,
-     "final": null,
-     "won": null,
-     "record": "7-2",
-     "live": 70
+     "final": 70,
+     "won": false,
+     "record": "7-3"
     },
     "time": "8:00 PM",
-    "line": "VAN -9.5",
-    "live": {
-     "detail": "0:06 2nd",
-     "as_of": "9:59 PM"
-    }
+    "line": "VAN -9.5"
    }
   ]
  },
