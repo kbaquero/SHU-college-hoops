@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 19:53 EST",
- "scores_updated": "7:53 PM",
+ "updated": "2026-12-06 20:03 EST",
+ "scores_updated": "8:03 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -22100,7 +22100,7 @@
      "opp_id": "2633",
      "seed": null,
      "record": "7-2",
-     "live": 31
+     "live": 35
     },
     "home": {
      "team": "Tennessee",
@@ -22118,13 +22118,13 @@
      "opp_id": "152",
      "seed": null,
      "record": "8-1",
-     "live": 39
+     "live": 41
     },
     "time": "7:00 PM",
     "line": "TENN -5.5",
     "live": {
-     "detail": "2:23 1st",
-     "as_of": "7:53 PM"
+     "detail": "Halftime",
+     "as_of": "8:03 PM"
     }
    },
    {
@@ -22153,7 +22153,8 @@
      "opp_final": null,
      "opp_id": "25",
      "seed": null,
-     "record": "9-0"
+     "record": "9-0",
+     "live": 0
     },
     "home": {
      "team": "California",
@@ -22164,10 +22165,15 @@
      "seed": null,
      "final": null,
      "won": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 0
     },
     "time": "8:00 PM",
-    "line": "VAN -9.5"
+    "line": "VAN -9.5",
+    "live": {
+     "detail": "19:36 1st",
+     "as_of": "8:03 PM"
+    }
    }
   ]
  },
