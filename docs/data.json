@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 17:36 EST",
+ "updated": "2026-12-07 17:39 EST",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -22281,7 +22281,7 @@
    "owners": [
     "Dan P."
    ],
-   "ap": 6
+   "ap": 13
   },
   "Arizona St.": {
    "conf": "B12",
@@ -22316,7 +22316,7 @@
     "Marty C.",
     "Mike L."
    ],
-   "ap": 21
+   "ap": 19
   },
   "Baylor": {
    "conf": "B12",
@@ -22364,7 +22364,7 @@
     "Jason H.",
     "Drew & Bob D."
    ],
-   "ap": 16
+   "ap": 20
   },
   "Duke": {
    "conf": "ACC",
@@ -22373,7 +22373,7 @@
     "Joe H.",
     "Kevin B."
    ],
-   "ap": 13
+   "ap": 6
   },
   "Florida": {
    "conf": "SEC",
@@ -22383,7 +22383,7 @@
     "Jason H.",
     "Kevin B."
    ],
-   "ap": 3
+   "ap": 9
   },
   "Florida A&M": {
    "conf": "SWAC",
@@ -22450,7 +22450,7 @@
    "owners": [
     "Sean P."
    ],
-   "ap": 4
+   "ap": 2
   },
   "Incarnate Word": {
    "conf": "Slnd",
@@ -22525,7 +22525,7 @@
    "owners": [
     "Mike C."
    ],
-   "ap": 17
+   "ap": 14
   },
   "Le Moyne": {
    "conf": "NEC",
@@ -22558,7 +22558,7 @@
     "Chris C.",
     "Connor C. & Conor G."
    ],
-   "ap": 7
+   "ap": 18
   },
   "Marist": {
    "conf": "MC",
@@ -22614,7 +22614,7 @@
     "Jason H.",
     "Drew & Bob D."
    ],
-   "ap": 20
+   "ap": 16
   },
   "Michigan": {
    "conf": "B10",
@@ -22843,7 +22843,7 @@
     "Mike L.",
     "Kevin B."
    ],
-   "ap": 15
+   "ap": 7
   },
   "Tennessee": {
    "conf": "SEC",
@@ -22851,7 +22851,7 @@
    "owners": [
     "Sean F."
    ],
-   "ap": 11
+   "ap": 17
   },
   "UC Irvine": {
    "conf": "BW",
@@ -22870,7 +22870,7 @@
     "Drew & Bob D.",
     "Mike L."
    ],
-   "ap": 14
+   "ap": 12
   },
   "UNC Wilmington": {
    "conf": "CAA",
@@ -22886,7 +22886,7 @@
    "owners": [
     "Mike L."
    ],
-   "ap": 12
+   "ap": 10
   },
   "Vermont": {
    "conf": "AE",
@@ -23903,7 +23903,7 @@
      "record": "5-6"
     },
     "time": "7:00 PM",
-    "line": "PENN -5.5"
+    "line": "PENN -4.5"
    },
    {
     "id": "401917562",
