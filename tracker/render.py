@@ -191,6 +191,7 @@ h2.withnote{margin-bottom:2px}
 .k-nonconf{--tagc:var(--mute)}
 .k-conf{--tagc:#2563eb}
 .k-conf_tourney{--tagc:#7c3aed}
+.seed.ap{min-width:0;margin-right:5px}
 .seed{display:inline-block;min-width:1.5em;margin-right:4px;font-size:11px;font-weight:650;color:var(--mute);font-variant-numeric:tabular-nums}
 .k-ncaa{--tagc:#a16207}
 .k-other_post{--tagc:var(--mute)}
@@ -426,6 +427,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 
 // Times show in the viewer's own time zone; the zone is named once per place (header, section labels), not per game.
 // The pool's day itself (5 AM rollover, Today/Yesterday) stays on Eastern.
+// AP Top 25 rank: from the game itself when ESPN sends it, else the team's latest poll spot
+const apRank = sd => sd.rank || D.team_info?.[sd.team]?.ap || null;
 const ETZ = 'America/New_York';
 // tap a matchup in the Daily Summary to see both teams in full; tap anywhere else to close
 document.addEventListener('click', e => {
@@ -610,7 +613,7 @@ function gameList(td, el, labelEl, emptyMsg, finals) {
     const pts = live ? '<span></span>' : !g.completed ? '' : champ ? `<span class="pp">${pb(PTS.ct)}${pb(PTS.ct_champ)}</span>` : s.pool ? pb(s.pts || 0) : '<span></span>';
     const own = s.pool && s.owners.length ? `<div class="own">${ownList(s.owners)}</div>` : '';
     return `<div class="side${s.pool ? ' pool' : ''}${g.completed && !s.won ? ' lost' : ''}${g.completed || live ? ' fin' : ''}">` +
-      `<span class="at">${prefix}</span><span class="nm">${(g.kind === 'ncaa' || g.kind === 'conf_tourney') && s.seed ? `<span class="seed">${s.seed}</span>` : ''}${esc(s.team)}${rc}</span>${sc}${pts}${own}</div>`;
+      `<span class="at">${prefix}</span><span class="nm">${(g.kind === 'ncaa' || g.kind === 'conf_tourney') && s.seed ? `<span class="seed">${s.seed}</span>` : apRank(s) ? `<span class="seed ap">${apRank(s)}</span>` : ''}${esc(s.team)}${rc}</span>${sc}${pts}${own}</div>`;
   };
   // today: live games first, then upcoming by tip, then finals (their points are already in the standings)
   const games = td === D.today && !STALE ? [...td.games].sort((a, b) => phase(a) - phase(b)) : td.games;
@@ -662,7 +665,7 @@ const PTS = __PTS__;
   const side = (sd, other) => {
     const v = sc(sd), lose = fin && !sd.won;
     // one line per team: name + record, its pool owners, score
-    return `<span class="gd-t${lose ? ' lose' : ''}">${esc(sd.team)}${sd.record ? `<i>${esc(sd.record)}</i>` : ''}</span>` +
+    return `<span class="gd-t${lose ? ' lose' : ''}">${apRank(sd) ? `<span class="seed ap">${apRank(sd)}</span>` : ''}${esc(sd.team)}${sd.record ? `<i>${esc(sd.record)}</i>` : ''}</span>` +
       `<span class="gd-own">${ownList(own(sd)) || '<span class="sep">–</span>'}</span><span class="gd-sc${lose ? ' lose' : ''}">${v ?? ''}</span>` +
       (fin ? `<span class="gd-pt">${sd.pool && own(sd).length ? pb(sd.pts || 0) : ''}</span>` : '');   // once final, what each owned side paid out
   };
@@ -685,6 +688,7 @@ const COLS = [
   {label:'Team', num:false, dir:1, val:(t) => t.toLowerCase(),
    html:(t, b) => nameWithChev(t) + (b.ct_champ ? ' <span class="chip">Conf champ</span>' : '') + (b.ncaa_w.length ? ' <span class="chip">' + roundName[b.ncaa_w[b.ncaa_w.length - 1]] + '</span>' : '')},
   {label:'Conf', num:false, dir:1, val:(t, b, i) => i.conf, html:(t, b, i) => i.conf},
+  {label:'AP', dir:1, val:(t, b, i) => i.ap || null, html:(t, b, i) => i.ap || '–'},
   {label:'$', dir:-1, val:(t, b, i) => i.salary, html:(t, b, i) => i.salary},
   {label:'Overall', dir:-1, val:(t, b) => recVal(...wl(b)), html:(t, b) => rec(b)},
   {label:'Conf', dir:-1, val:(t, b) => recVal(b.conf_w, b.conf_l), html:(t, b) => `${b.conf_w}-${b.conf_l}`},

@@ -54,7 +54,8 @@ def todays_games(results, owners, today):
             row["sides"][team] = {"pool": True, "home": bool(g.get("home")), "owners": owners.get(team, []),
                                   "won": g.get("won"), "score": g.get("score", ""), "opp": g.get("opp_name", ""),
                                   "pts": g.get("pts", 0), "final": mine, "opp_final": theirs,
-                                  "opp_id": g.get("opp_id", ""), "seed": g.get("seed"), "opp_seed": g.get("opp_seed")}
+                                  "opp_id": g.get("opp_id", ""), "seed": g.get("seed"), "opp_seed": g.get("opp_seed"),
+                                  "rank": g.get("rank"), "opp_rank": g.get("opp_rank")}
     out = []
     for row in games.values():
         sides = row.pop("sides")
@@ -62,11 +63,11 @@ def todays_games(results, owners, today):
         if len(teams) == 1:   # opponent isn't in anyone's lineup
             name, s = teams[0]
             teams.append((s["opp"], {"pool": False, "home": not s["home"] and not row["neutral"], "owners": [],
-                                     "id": s.get("opp_id", ""), "seed": s.get("opp_seed"),
+                                     "id": s.get("opp_id", ""), "seed": s.get("opp_seed"), "rank": s.get("opp_rank"),
                                      "final": s.get("opp_final"),
                                      "won": (not s["won"]) if s.get("won") is not None else None}))
         teams.sort(key=lambda kv: kv[1]["home"])           # away team first, home team second
-        row["away"], row["home"] = ({"team": n, **{k: v for k, v in s.items() if k != "opp_seed"}} for n, s in teams[:2])
+        row["away"], row["home"] = ({"team": n, **{k: v for k, v in s.items() if k not in ("opp_seed", "opp_rank")}} for n, s in teams[:2])
         if row["start"] and not row["tbd"]:
             t = dt.datetime.fromisoformat(row["start"])
             row["time"] = t.strftime("%I:%M %p").lstrip("0")
@@ -134,7 +135,7 @@ def run(get_schedule=None, get_team_list=None, now=None, docs=DOCS, get_lines=No
     # the previous evening, so late games finish in Today's games and the standings only move each morning.
     pool_day = (now - dt.timedelta(hours=5)).date()
     today = pool_day.isoformat()
-    todays = {}
+    todays, ap = {}, {}
     for name in picked:
         t = by_name[name]
         if not t.get("espn_id"):
@@ -147,6 +148,8 @@ def run(get_schedule=None, get_team_list=None, now=None, docs=DOCS, get_lines=No
             games = None
         if games is None:
             continue
+        past = [g for g in games if g["date"] <= today]   # AP rank: the poll spot ESPN showed on the latest game
+        ap[name] = max(past, key=lambda g: g["date"]).get("rank") if past else None
         for g in games:   # league-list name for D-I opponents ("Loyola Marymount"), ESPN's short name otherwise
             g["opp_name"] = name_of.get(g["opp_id"]) or g.get("opp_short") or g["opp_name"]
         # Standings count only games before today (Eastern), so a full run at any hour matches the morning
@@ -227,6 +230,7 @@ def run(get_schedule=None, get_team_list=None, now=None, docs=DOCS, get_lines=No
                 else:
                     side["record"] = (info.get("records") or {}).get(side.get("id", ""), "")
                     side["seed"] = side.get("seed") or (info.get("seeds") or {}).get(side.get("id", ""))
+                    side["rank"] = side.get("rank") or (info.get("ranks") or {}).get(side.get("id", ""))
         if block is data_today and isinstance(board, dict):
             apply_board(block["games"], {k: v for k, v in board.items() if isinstance(v, dict)}, now)   # schedules can lag; the scoreboard is fresher
 
@@ -240,7 +244,8 @@ def run(get_schedule=None, get_team_list=None, now=None, docs=DOCS, get_lines=No
         "standings": standings,
         "teams": results,
         "team_info": {t: {"conf": by_name[t]["conf"], "salary": by_name[t]["salary"],
-                          "owners": owners.get(t, [])} for t in picked},
+                          "owners": owners.get(t, []),
+                          "ap": ap[t] if t in ap else prev.get("team_info", {}).get(t, {}).get("ap")} for t in picked},
         "history": history,
         "today": data_today,
         "yesterday": data_yesterday,

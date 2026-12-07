@@ -26,6 +26,13 @@ def _g(gid, away, home, line="", start="2026-11-15T19:00:00-05:00", **kw):
     return {"id": gid, "kind": "nonconf", "line": line, "start": start, "completed": False,
             "away": side(away), "home": side(home), **kw}
 
+class APRank(unittest.TestCase):
+    def test_only_top_25_counts(self):
+        from tracker.espn import _ap
+        self.assertEqual(_ap({"curatedRank": {"current": 7}}), 7)
+        self.assertIsNone(_ap({"curatedRank": {"current": 99}}))   # ESPN's "unranked"
+        self.assertIsNone(_ap({}))
+
 class PoolDay(unittest.TestCase):
     def test_tip_after_midnight_belongs_to_the_night_before(self):
         from tracker.espn import _when

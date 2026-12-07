@@ -12,6 +12,12 @@ ET = ZoneInfo("America/New_York")
 POOL_DAY_STARTS = 5   # hours after midnight ET: a 12:49 AM tip from a West Coast or Hawaii game belongs to the night before
 
 
+def _ap(c):
+    """A competitor's AP Top 25 rank (ESPN's curatedRank; 99 or missing means unranked)."""
+    r = ((c or {}).get("curatedRank") or {}).get("current")
+    return r if isinstance(r, int) and 1 <= r <= 25 else None
+
+
 def _when(iso):
     """ESPN gives UTC times; the pool lives on Eastern time (a 9 PM ET tip is already 'tomorrow' in UTC),
     and its day runs 5 AM to 5 AM, so a game is dated by the pool day it tips in."""
@@ -119,6 +125,7 @@ def parse_event(ev, team_id, season_type):
         "status_detail": status.get("type", {}).get("shortDetail") or status.get("type", {}).get("detail") or "",
         "seed": seed,
         "opp_seed": opp.get("seed"),   # tournament seeds, NCAA and (when ESPN sends them) conference
+        "rank": _ap(me), "opp_rank": _ap(opp),   # AP Top 25 at game time
     }
 
 
@@ -180,7 +187,7 @@ def _board(day):
     out = {}
     for ev in data.get("events", []):
         comp = (ev.get("competitions") or [{}])[0]
-        recs, scores, winners, seeds = {}, {}, {}, {}
+        recs, scores, winners, seeds, ranks = {}, {}, {}, {}, {}
         for c in comp.get("competitors", []):
             tid = str(c.get("id") or c.get("team", {}).get("id"))
             r = _record(c)
@@ -193,9 +200,11 @@ def _board(day):
                 winners[tid] = bool(c.get("winner"))
             if c.get("seed"):
                 seeds[tid] = c["seed"]
+            if _ap(c):
+                ranks[tid] = _ap(c)
         stype = (comp.get("status") or ev.get("status") or {}).get("type", {})
         out[str(ev.get("id"))] = {
-            "line": _line(comp.get("odds")), "records": recs, "scores": scores, "winners": winners, "seeds": seeds,
+            "line": _line(comp.get("odds")), "records": recs, "scores": scores, "winners": winners, "seeds": seeds, "ranks": ranks,
             "state": stype.get("state", ""),            # pre / in / post
             "completed": bool(stype.get("completed")),
             "detail": stype.get("shortDetail") or stype.get("detail") or "",   # e.g. "Halftime", "8:12 - 2nd Half"

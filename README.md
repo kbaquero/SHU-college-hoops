@@ -115,6 +115,8 @@ How games are classified:
   Times show in the viewer's own time zone, named once in the header and section labels (ET, CT, MT, PT);
   the pool's day still rolls over at 5 AM Eastern.
   Every game carries a small tag in a left column: NC, C, CT or the NCAA round.
+  AP Top 25 ranks (from ESPN) show before ranked teams on the Games tab and Game of the Day, and in an AP column
+  on the Teams tab; during tournaments the seed shows instead.
   Tournament games show seeds. Conference tournament games are tagged by tournament ("SEC Tournament", "ACC Final"
   for title games), and a conference champion's points show as two pills, +2 for the win and +5 for the title.
 - **Game of the Day** (Standings tab under the summary; marked in gold on the Games tab): today's game with the most
