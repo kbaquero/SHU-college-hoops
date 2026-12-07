@@ -191,7 +191,9 @@ h2.withnote{margin-bottom:2px}
 .k-nonconf{--tagc:var(--mute)}
 .k-conf{--tagc:#2563eb}
 .k-conf_tourney{--tagc:#7c3aed}
-.seed.ap{min-width:0;margin-right:5px}
+.seed.ap{min-width:1.6em;margin-right:3px}
+.game.ranked .side{grid-template-columns:2.4em minmax(0,1fr)}.game.ranked .gtype{margin-left:calc(2.4em + 6px)}
+.side .at{display:flex;justify-content:space-between;gap:3px}.side .apn{margin-left:auto;font-size:11px;font-weight:650;color:var(--mute);font-variant-numeric:tabular-nums}   /* the same width on both lines, so the two names line up */
 .seed{display:inline-block;min-width:1.5em;margin-right:4px;font-size:11px;font-weight:650;color:var(--mute);font-variant-numeric:tabular-nums}
 .k-ncaa{--tagc:#a16207}
 .k-other_post{--tagc:var(--mute)}
@@ -603,6 +605,8 @@ function gameList(td, el, labelEl, emptyMsg, finals) {
   el.classList.toggle('ot', td.games.some(g => /OT/.test(g.final_label || '')));
   // one team: [at] name + record ........ score  pts   (entry names on the line below)
   const side = (s, prefix, g) => {
+    // AP rank sits in the narrow column left of the name (beside "at"), so names line up with no gap under them
+    const tseed = (g.kind === 'ncaa' || g.kind === 'conf_tourney') && s.seed;
     const rc = s.record ? `<span class="trec">${esc(s.record)}</span>` : '';
     // score + points cells only exist once a game is final, so upcoming games give names the full width
     const live = !g.completed && g.live;
@@ -613,7 +617,7 @@ function gameList(td, el, labelEl, emptyMsg, finals) {
     const pts = live ? '<span></span>' : !g.completed ? '' : champ ? `<span class="pp">${pb(PTS.ct)}${pb(PTS.ct_champ)}</span>` : s.pool ? pb(s.pts || 0) : '<span></span>';
     const own = s.pool && s.owners.length ? `<div class="own">${ownList(s.owners)}</div>` : '';
     return `<div class="side${s.pool ? ' pool' : ''}${g.completed && !s.won ? ' lost' : ''}${g.completed || live ? ' fin' : ''}">` +
-      `<span class="at">${prefix}</span><span class="nm">${(g.kind === 'ncaa' || g.kind === 'conf_tourney') && s.seed ? `<span class="seed">${s.seed}</span>` : apRank(s) ? `<span class="seed ap">${apRank(s)}</span>` : ''}${esc(s.team)}${rc}</span>${sc}${pts}${own}</div>`;
+      `<span class="at">${prefix}${!tseed && apRank(s) ? `<span class="apn">${apRank(s)}</span>` : ''}</span><span class="nm">${tseed ? `<span class="seed">${s.seed}</span>` : ''}${esc(s.team)}${rc}</span>${sc}${pts}${own}</div>`;
   };
   // today: live games first, then upcoming by tip, then finals (their points are already in the standings)
   const games = td === D.today && !STALE ? [...td.games].sort((a, b) => phase(a) - phase(b)) : td.games;
@@ -629,7 +633,7 @@ function gameList(td, el, labelEl, emptyMsg, finals) {
     const gotd = td === D.today && window.GOTD && g.id === window.GOTD;
     const star = gotd ? '<span class="tag gotd-tag">★ Game of the Day</span>' : '';
     const type = label || star ? `<div class="gtype">${label ? `<span class="tag k-${g.kind}">${esc(label)}</span>` : ''}${star}</div>` : '';
-    return `<div class="game${gotd ? ' is-gotd' : ''}${two ? ' pp2' : ''}" data-idx="${idx}"><div class="gleft"><div class="gtime${finals && !g.completed ? ' dim' : ''}">${when}</div>${under}</div><div class="sides">` +
+    return `<div class="game${gotd ? ' is-gotd' : ''}${two ? ' pp2' : ''}${apRank(g.away) || apRank(g.home) ? ' ranked' : ''}" data-idx="${idx}"><div class="gleft"><div class="gtime${finals && !g.completed ? ' dim' : ''}">${when}</div>${under}</div><div class="sides">` +
       side(g.away, '', g) + side(g.home, g.neutral ? 'vs' : 'at', g) + type + `</div></div>`;
   }).join('');
 }
@@ -665,7 +669,7 @@ const PTS = __PTS__;
   const side = (sd, other) => {
     const v = sc(sd), lose = fin && !sd.won;
     // one line per team: name + record, its pool owners, score
-    return `<span class="gd-t${lose ? ' lose' : ''}">${apRank(sd) ? `<span class="seed ap">${apRank(sd)}</span>` : ''}${esc(sd.team)}${sd.record ? `<i>${esc(sd.record)}</i>` : ''}</span>` +
+    return `<span class="gd-t${lose ? ' lose' : ''}">${apRank(sd) ? `<span class="seed ap">${apRank(sd)}</span>` : apRank(other) ? '<span class="seed ap"></span>' : ''}${esc(sd.team)}${sd.record ? `<i>${esc(sd.record)}</i>` : ''}</span>` +
       `<span class="gd-own">${ownList(own(sd)) || '<span class="sep">–</span>'}</span><span class="gd-sc${lose ? ' lose' : ''}">${v ?? ''}</span>` +
       (fin ? `<span class="gd-pt">${sd.pool && own(sd).length ? pb(sd.pts || 0) : ''}</span>` : '');   // once final, what each owned side paid out
   };
