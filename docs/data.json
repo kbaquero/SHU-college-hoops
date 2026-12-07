@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 18:25 EST",
- "scores_updated": "6:25 PM",
+ "updated": "2026-12-06 19:13 EST",
+ "scores_updated": "7:13 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -22099,7 +22099,8 @@
      "opp_final": null,
      "opp_id": "2633",
      "seed": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 0
     },
     "home": {
      "team": "Tennessee",
@@ -22116,10 +22117,15 @@
      "opp_final": null,
      "opp_id": "152",
      "seed": null,
-     "record": "8-1"
+     "record": "8-1",
+     "live": 2
     },
     "time": "7:00 PM",
-    "line": "TENN -5.5"
+    "line": "TENN -5.5",
+    "live": {
+     "detail": "18:53 1st",
+     "as_of": "7:13 PM"
+    }
    },
    {
     "id": "401918059",
