@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 20:03 EST",
- "scores_updated": "8:03 PM",
+ "updated": "2026-12-06 20:13 EST",
+ "scores_updated": "8:13 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -22154,7 +22154,7 @@
      "opp_id": "25",
      "seed": null,
      "record": "9-0",
-     "live": 0
+     "live": 5
     },
     "home": {
      "team": "California",
@@ -22166,13 +22166,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 0
+     "live": 5
     },
     "time": "8:00 PM",
     "line": "VAN -9.5",
     "live": {
-     "detail": "19:36 1st",
-     "as_of": "8:03 PM"
+     "detail": "15:42 1st",
+     "as_of": "8:13 PM"
     }
    }
   ]
