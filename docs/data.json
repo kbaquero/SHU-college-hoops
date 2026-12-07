@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 05:45 EST",
+ "updated": "2026-12-07 17:36 EST",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -337,6 +337,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -361,6 +363,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -385,6 +389,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -409,6 +415,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -433,6 +441,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -457,6 +467,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -481,6 +493,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -505,6 +519,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -549,6 +565,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 5,
+     "opp_rank": 22,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -573,6 +591,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 5,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -597,6 +617,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 12,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -621,6 +643,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 12,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -645,6 +669,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 12,
+     "opp_rank": 3,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -669,6 +695,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 8,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -693,6 +721,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 8,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -717,6 +747,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 8,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -741,6 +773,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 6,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -765,6 +799,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 6,
+     "opp_rank": 15,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -809,6 +845,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -833,6 +871,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -857,6 +897,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -881,6 +923,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -905,6 +949,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -929,6 +975,8 @@
      "status_detail": "Final/2OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 20,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -953,6 +1001,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -977,6 +1027,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1001,6 +1053,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1045,6 +1099,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 12,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1069,6 +1125,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 12,
+     "opp_rank": 9,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1093,6 +1151,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 19,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1117,6 +1177,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 19,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1141,6 +1203,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1165,6 +1229,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1189,6 +1255,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 11,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1213,6 +1281,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1237,6 +1307,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1281,6 +1353,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1305,6 +1379,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1329,6 +1405,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 23,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1353,6 +1431,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 23,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1377,6 +1457,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 21,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1401,6 +1483,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 19,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1425,6 +1509,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 19,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1449,6 +1535,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 19,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1473,6 +1561,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 21,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1517,6 +1607,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1541,6 +1633,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1565,6 +1659,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1589,6 +1685,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 7,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1613,6 +1711,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1637,6 +1737,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 15,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1661,6 +1763,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 22,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1685,6 +1789,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -1709,6 +1815,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1753,6 +1861,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1777,6 +1887,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1801,6 +1913,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1825,6 +1939,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1849,6 +1965,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1873,6 +1991,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -1897,6 +2017,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -1921,6 +2043,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -1945,6 +2069,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -1989,6 +2115,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2013,6 +2141,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2037,6 +2167,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2061,6 +2193,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2085,6 +2219,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2109,6 +2245,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2133,6 +2271,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2157,6 +2297,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2181,6 +2323,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2205,6 +2349,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2249,6 +2395,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2273,6 +2421,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2297,6 +2447,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 13,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2321,6 +2473,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2345,6 +2499,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2369,6 +2525,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2393,6 +2551,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2417,6 +2577,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2441,6 +2603,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2465,6 +2629,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2509,6 +2675,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 4,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2533,6 +2701,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 4,
+     "opp_rank": 16,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2557,6 +2727,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 4,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2581,6 +2753,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 4,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2605,6 +2779,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": 12,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2629,6 +2805,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 10,
+     "opp_rank": 16,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2653,6 +2831,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 16,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2677,6 +2857,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 16,
+     "opp_rank": 4,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2721,6 +2903,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 2,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2745,6 +2929,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 2,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2769,6 +2955,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 2,
+     "opp_rank": 5,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2793,6 +2981,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 2,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2817,6 +3007,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 5,
+     "opp_rank": 10,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -2841,6 +3033,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 5,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2865,6 +3059,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 16,
+     "opp_rank": 10,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2889,6 +3085,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": 3,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2913,6 +3111,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2957,6 +3157,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 1,
+     "opp_rank": 14,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -2981,6 +3183,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 1,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3005,6 +3209,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 1,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3029,6 +3235,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 1,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3053,6 +3261,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 1,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3077,6 +3287,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 1,
+     "opp_rank": 8,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3101,6 +3313,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 1,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3125,6 +3339,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3149,6 +3365,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": 13,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3173,6 +3391,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3217,6 +3437,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3241,6 +3463,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3265,6 +3489,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3289,6 +3515,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3313,6 +3541,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3337,6 +3567,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3361,6 +3593,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3385,6 +3619,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3409,6 +3645,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3433,6 +3671,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3477,6 +3717,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3501,6 +3743,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3525,6 +3769,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3549,6 +3795,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3573,6 +3821,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3597,6 +3847,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3621,6 +3873,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3645,6 +3899,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3669,6 +3925,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3693,6 +3951,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3737,6 +3997,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3761,6 +4023,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3785,6 +4049,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3809,6 +4075,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3833,6 +4101,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3857,6 +4127,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3881,6 +4153,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 7,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3905,6 +4179,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 6,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -3929,6 +4205,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3973,6 +4251,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -3997,6 +4277,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4021,6 +4303,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4045,6 +4329,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4069,6 +4355,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4093,6 +4381,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4117,6 +4407,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -4141,6 +4433,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -4165,6 +4459,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4209,6 +4505,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4233,6 +4531,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4257,6 +4557,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4281,6 +4583,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4305,6 +4609,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4329,6 +4635,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4353,6 +4661,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4377,6 +4687,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -4401,6 +4713,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4445,6 +4759,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4469,6 +4785,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4493,6 +4811,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4517,6 +4837,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4541,6 +4863,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4565,6 +4889,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4589,6 +4915,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4613,6 +4941,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4637,6 +4967,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4661,6 +4993,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4685,6 +5019,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4729,6 +5065,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -4753,6 +5091,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4777,6 +5117,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -4801,6 +5143,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4825,6 +5169,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4849,6 +5195,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -4873,6 +5221,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4897,6 +5247,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -4921,6 +5273,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4945,6 +5299,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -4989,6 +5345,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5013,6 +5371,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5037,6 +5397,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": 16,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5061,6 +5423,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 3,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5085,6 +5449,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 10,
+     "opp_rank": 5,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5109,6 +5475,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 10,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5133,6 +5501,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 4,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5157,6 +5527,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 4,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5181,6 +5553,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 4,
+     "opp_rank": 16,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5225,6 +5599,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5249,6 +5625,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5273,6 +5651,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5297,6 +5677,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5321,6 +5703,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5345,6 +5729,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5369,6 +5755,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5393,6 +5781,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5417,6 +5807,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -5461,6 +5853,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5485,6 +5879,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5509,6 +5905,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5533,6 +5931,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5557,6 +5957,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 20,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5581,6 +5983,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5605,6 +6009,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 23,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5629,6 +6035,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 23,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5653,6 +6061,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 19,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -5677,6 +6087,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 19,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5721,6 +6133,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5745,6 +6159,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5769,6 +6185,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 13,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5793,6 +6211,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5817,6 +6237,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5841,6 +6263,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5865,6 +6289,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -5889,6 +6315,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5913,6 +6341,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -5937,6 +6367,8 @@
      "status_detail": "Final/2OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -5961,6 +6393,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -6005,6 +6439,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6029,6 +6465,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6053,6 +6491,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6077,6 +6517,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6101,6 +6543,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6125,6 +6569,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6149,6 +6595,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6173,6 +6621,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -6217,6 +6667,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6241,6 +6693,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 1,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6265,6 +6719,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6289,6 +6745,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6313,6 +6771,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6337,6 +6797,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6361,6 +6823,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 23,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6385,6 +6849,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6409,6 +6875,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6433,6 +6901,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6477,6 +6947,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6501,6 +6973,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 23,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6525,6 +6999,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6549,6 +7025,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6573,6 +7051,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6597,6 +7077,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6621,6 +7103,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6645,6 +7129,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6669,6 +7155,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6693,6 +7181,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6737,6 +7227,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6761,6 +7253,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6785,6 +7279,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6809,6 +7305,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -6833,6 +7331,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6857,6 +7357,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 22,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6881,6 +7383,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 15,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6905,6 +7409,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6929,6 +7435,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6973,6 +7481,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -6997,6 +7507,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7021,6 +7533,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7045,6 +7559,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7069,6 +7585,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7093,6 +7611,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7117,6 +7637,8 @@
      "status_detail": "Final/2OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7141,6 +7663,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7165,6 +7689,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7189,6 +7715,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7233,6 +7761,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7257,6 +7787,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7281,6 +7813,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7305,6 +7839,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 14,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7329,6 +7865,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7353,6 +7891,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7377,6 +7917,8 @@
      "status_detail": "Final/2OT",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7401,6 +7943,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7425,6 +7969,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7449,6 +7995,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7493,6 +8041,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7517,6 +8067,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7541,6 +8093,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7565,6 +8119,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7589,6 +8145,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7613,6 +8171,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7637,6 +8197,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7661,6 +8223,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7685,6 +8249,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7709,6 +8275,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7733,6 +8301,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7757,6 +8327,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7801,6 +8373,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7825,6 +8399,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7849,6 +8425,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7873,6 +8451,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7897,6 +8477,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7921,6 +8503,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -7945,6 +8529,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7969,6 +8555,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -7993,6 +8581,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8017,6 +8607,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8041,6 +8633,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8085,6 +8679,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8109,6 +8705,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8133,6 +8731,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8157,6 +8757,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8181,6 +8783,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8205,6 +8809,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8229,6 +8835,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8253,6 +8861,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8277,6 +8887,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8301,6 +8913,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8325,6 +8939,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8349,6 +8965,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8393,6 +9011,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 11,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8417,6 +9037,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 11,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8441,6 +9063,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 10,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8465,6 +9089,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 23,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8489,6 +9115,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": 5,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8513,6 +9141,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": 13,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8537,6 +9167,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": 9,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8561,6 +9193,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 25,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8585,6 +9219,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 7,
+     "opp_rank": 5,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8609,6 +9245,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 7,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8653,6 +9291,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8677,6 +9317,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8701,6 +9343,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8725,6 +9369,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8749,6 +9395,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8773,6 +9421,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8797,6 +9447,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8821,6 +9473,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -8845,6 +9499,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -8889,6 +9545,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8913,6 +9571,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -8937,6 +9597,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 20,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8961,6 +9623,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -8985,6 +9649,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9009,6 +9675,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9033,6 +9701,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 2,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9057,6 +9727,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9081,6 +9753,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9105,6 +9779,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9149,6 +9825,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9173,6 +9851,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9197,6 +9877,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 6,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9221,6 +9903,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9245,6 +9929,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9269,6 +9955,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 9,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9293,6 +9981,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9317,6 +10007,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -9341,6 +10033,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9365,6 +10059,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -9409,6 +10105,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9433,6 +10131,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9457,6 +10157,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9481,6 +10183,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9505,6 +10209,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9529,6 +10235,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9553,6 +10261,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -9597,6 +10307,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9621,6 +10333,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9645,6 +10359,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9669,6 +10385,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9693,6 +10411,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9717,6 +10437,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9741,6 +10463,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9765,6 +10489,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9789,6 +10515,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9813,6 +10541,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9837,6 +10567,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9881,6 +10613,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": 1,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -9905,6 +10639,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9929,6 +10665,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9953,6 +10691,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -9977,6 +10717,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10001,6 +10743,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10025,6 +10769,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10049,6 +10795,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10073,6 +10821,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 17,
+     "opp_rank": 15,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10097,6 +10847,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": 24,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10121,6 +10873,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10165,6 +10919,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 16,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10189,6 +10945,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 16,
+     "opp_rank": 4,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10213,6 +10971,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10237,6 +10997,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 20,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10261,6 +11023,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 18,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10285,6 +11049,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10309,6 +11075,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 17,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10333,6 +11101,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10357,6 +11127,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10381,6 +11153,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 7,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10425,6 +11199,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10449,6 +11225,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10473,6 +11251,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10497,6 +11277,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10521,6 +11303,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10545,6 +11329,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10569,6 +11355,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10593,6 +11381,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10617,6 +11407,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10661,6 +11453,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10685,6 +11479,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10709,6 +11505,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 23,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10733,6 +11531,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10757,6 +11557,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 22,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10781,6 +11583,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10805,6 +11609,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10829,6 +11635,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10853,6 +11661,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -10897,6 +11707,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10921,6 +11733,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10945,6 +11759,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 11,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -10969,6 +11785,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -10993,6 +11811,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11017,6 +11837,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11041,6 +11863,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11065,6 +11889,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11089,6 +11915,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11113,6 +11941,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11137,6 +11967,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11181,6 +12013,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11205,6 +12039,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11229,6 +12065,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11253,6 +12091,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11277,6 +12117,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11301,6 +12143,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11325,6 +12169,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11349,6 +12195,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11373,6 +12221,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11397,6 +12247,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11441,6 +12293,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11465,6 +12319,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11489,6 +12345,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11513,6 +12371,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11537,6 +12397,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11561,6 +12423,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11585,6 +12449,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11609,6 +12475,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11633,6 +12501,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11657,6 +12527,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 11,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11701,6 +12573,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11725,6 +12599,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11749,6 +12625,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11773,6 +12651,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11797,6 +12677,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11821,6 +12703,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11845,6 +12729,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11869,6 +12755,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11893,6 +12781,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11917,6 +12807,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -11941,6 +12833,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -11985,6 +12879,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12009,6 +12905,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12033,6 +12931,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12057,6 +12957,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12081,6 +12983,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12105,6 +13009,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12129,6 +13035,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12153,6 +13061,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12177,6 +13087,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12201,6 +13113,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12225,6 +13139,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12249,6 +13165,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12293,6 +13211,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12317,6 +13237,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12341,6 +13263,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12365,6 +13289,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12389,6 +13315,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12413,6 +13341,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12437,6 +13367,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12461,6 +13393,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12485,6 +13419,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12509,6 +13445,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12533,6 +13471,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12557,6 +13497,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12601,6 +13543,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12625,6 +13569,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12649,6 +13595,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12673,6 +13621,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12697,6 +13647,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12721,6 +13673,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12745,6 +13699,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12769,6 +13725,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12793,6 +13751,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12837,6 +13797,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12861,6 +13823,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12885,6 +13849,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12909,6 +13875,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12933,6 +13901,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -12957,6 +13927,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -12981,6 +13953,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13005,6 +13979,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13029,6 +14005,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13053,6 +14031,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13077,6 +14057,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13101,6 +14083,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13125,6 +14109,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13169,6 +14155,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13193,6 +14181,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13217,6 +14207,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13241,6 +14233,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13265,6 +14259,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13289,6 +14285,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13313,6 +14311,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13337,6 +14337,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13361,6 +14363,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13405,6 +14409,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 3,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13429,6 +14435,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13453,6 +14461,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13477,6 +14487,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13501,6 +14513,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13525,6 +14539,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13549,6 +14565,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13573,6 +14591,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13597,6 +14617,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13621,6 +14643,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13645,6 +14669,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13689,6 +14715,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13713,6 +14741,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13737,6 +14767,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13761,6 +14793,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13785,6 +14819,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13809,6 +14845,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13833,6 +14871,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13857,6 +14897,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13881,6 +14923,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13925,6 +14969,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13949,6 +14995,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -13973,6 +15021,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -13997,6 +15047,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14021,6 +15073,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14045,6 +15099,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14069,6 +15125,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 8,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14093,6 +15151,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 19,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14117,6 +15177,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14141,6 +15203,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14185,6 +15249,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14209,6 +15275,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14233,6 +15301,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14257,6 +15327,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 23,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14281,6 +15353,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14305,6 +15379,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 25,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14329,6 +15405,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14353,6 +15431,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 1,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14377,6 +15457,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14401,6 +15483,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14445,6 +15529,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14469,6 +15555,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14493,6 +15581,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 19,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14517,6 +15607,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14541,6 +15633,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14565,6 +15659,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14589,6 +15685,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14613,6 +15711,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14637,6 +15737,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -14661,6 +15763,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -14705,6 +15809,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14729,6 +15835,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14753,6 +15861,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14777,6 +15887,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14801,6 +15913,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 2,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14825,6 +15939,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14849,6 +15965,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14873,6 +15991,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14897,6 +16017,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14921,6 +16043,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -14945,6 +16069,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -14989,6 +16115,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15013,6 +16141,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15037,6 +16167,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15061,6 +16193,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15085,6 +16219,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15109,6 +16245,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15133,6 +16271,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15157,6 +16297,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 20,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15181,6 +16323,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15205,6 +16349,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15249,6 +16395,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15273,6 +16421,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15297,6 +16447,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15321,6 +16473,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15345,6 +16499,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15369,6 +16525,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15393,6 +16551,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15417,6 +16577,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15441,6 +16603,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15465,6 +16629,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15509,6 +16675,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15533,6 +16701,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15557,6 +16727,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15581,6 +16753,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15605,6 +16779,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15629,6 +16805,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15653,6 +16831,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15677,6 +16857,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 6,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15701,6 +16883,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 7,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15725,6 +16909,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15749,6 +16935,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15793,6 +16981,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15817,6 +17007,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15841,6 +17033,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -15865,6 +17059,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15889,6 +17085,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15913,6 +17111,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15937,6 +17137,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15961,6 +17163,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -15985,6 +17189,8 @@
      "status_detail": "Final/2OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -16029,6 +17235,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16053,6 +17261,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16077,6 +17287,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16101,6 +17313,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 18,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16125,6 +17339,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16149,6 +17365,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16173,6 +17391,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16197,6 +17417,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16221,6 +17443,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16265,6 +17489,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16289,6 +17515,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16313,6 +17541,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16337,6 +17567,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16361,6 +17593,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 13,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16385,6 +17619,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16409,6 +17645,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16433,6 +17671,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16457,6 +17697,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -16481,6 +17723,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -16525,6 +17769,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16549,6 +17795,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16573,6 +17821,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16597,6 +17847,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16621,6 +17873,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16645,6 +17899,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16669,6 +17925,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16693,6 +17951,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16717,6 +17977,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16741,6 +18003,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16765,6 +18029,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16809,6 +18075,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16833,6 +18101,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16857,6 +18127,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16881,6 +18153,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16905,6 +18179,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16929,6 +18205,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -16953,6 +18231,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 21,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -16977,6 +18257,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 14,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17001,6 +18283,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17025,6 +18309,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17069,6 +18355,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17093,6 +18381,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17117,6 +18407,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17141,6 +18433,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17165,6 +18459,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17189,6 +18485,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17213,6 +18511,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": 25,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17237,6 +18537,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 13,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17261,6 +18563,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 15,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17285,6 +18589,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 15,
+     "opp_rank": 6,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17329,6 +18635,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 8,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17353,6 +18661,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 11,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17377,6 +18687,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 11,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17401,6 +18713,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": 2,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17425,6 +18739,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17449,6 +18765,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 9,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17473,6 +18791,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 9,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17497,6 +18817,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 9,
+     "opp_rank": 25,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17521,6 +18843,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 11,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17545,6 +18869,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 11,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17589,6 +18915,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17613,6 +18941,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17637,6 +18967,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17661,6 +18993,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17685,6 +19019,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17709,6 +19045,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17733,6 +19071,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17757,6 +19097,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -17781,6 +19123,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -17825,6 +19169,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 22,
+     "opp_rank": 5,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17849,6 +19195,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 22,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17873,6 +19221,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 9,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17897,6 +19247,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 7,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17921,6 +19273,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 7,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17945,6 +19299,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 7,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -17969,6 +19325,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 6,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -17993,6 +19351,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 6,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18017,6 +19377,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -18041,6 +19403,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18085,6 +19449,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18109,6 +19475,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18133,6 +19501,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18157,6 +19527,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18181,6 +19553,8 @@
      "status_detail": "Postponed",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18205,6 +19579,8 @@
      "status_detail": "Final/2OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18229,6 +19605,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18253,6 +19631,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18277,6 +19657,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18301,6 +19683,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18325,6 +19709,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18349,6 +19735,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18393,6 +19781,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 24,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18417,6 +19807,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 24,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18441,6 +19833,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 22,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18465,6 +19859,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 22,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18489,6 +19885,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 15,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18513,6 +19911,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 15,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18537,6 +19937,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18561,6 +19963,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 14,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18585,6 +19989,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 12,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18609,6 +20015,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": 12,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18653,6 +20061,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18677,6 +20087,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18701,6 +20113,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18725,6 +20139,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18749,6 +20165,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18773,6 +20191,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -18797,6 +20217,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18821,6 +20243,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18845,6 +20269,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18869,6 +20295,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18893,6 +20321,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18917,6 +20347,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 3,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18961,6 +20393,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -18985,6 +20419,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19009,6 +20445,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19033,6 +20471,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19057,6 +20497,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19081,6 +20523,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 18,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19105,6 +20549,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19129,6 +20575,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 12,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19153,6 +20601,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19177,6 +20627,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19221,6 +20673,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19245,6 +20699,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19269,6 +20725,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19293,6 +20751,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19317,6 +20777,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19341,6 +20803,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19365,6 +20829,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19389,6 +20855,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19413,6 +20881,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 23,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19437,6 +20907,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19481,6 +20953,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19505,6 +20979,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 14,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19529,6 +21005,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 4,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19553,6 +21031,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19577,6 +21057,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19601,6 +21083,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19625,6 +21109,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19649,6 +21135,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19673,6 +21161,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19717,6 +21207,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19741,6 +21233,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19765,6 +21259,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19789,6 +21285,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19813,6 +21311,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19837,6 +21337,8 @@
      "status_detail": "Final/OT",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -19861,6 +21363,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19885,6 +21389,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -19909,6 +21415,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -19933,6 +21441,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -19977,6 +21487,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20001,6 +21513,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20025,6 +21539,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20049,6 +21565,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20073,6 +21591,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 11,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -20097,6 +21617,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 1,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20121,6 +21643,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20145,6 +21669,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20169,6 +21695,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20213,6 +21741,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20237,6 +21767,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20261,6 +21793,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20285,6 +21819,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20309,6 +21845,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20333,6 +21871,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20357,6 +21897,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20381,6 +21923,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 2,
      "round": null
@@ -20405,6 +21949,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20449,6 +21995,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": 8,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20473,6 +22021,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20497,6 +22047,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20521,6 +22073,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20545,6 +22099,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20569,6 +22125,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20593,6 +22151,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20617,6 +22177,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
      "round": null
@@ -20641,6 +22203,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20665,6 +22229,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
      "round": null
@@ -20689,6 +22255,8 @@
      "status_detail": "Final",
      "seed": null,
      "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
      "kind": "conf",
      "pts": 0,
      "round": null
@@ -20704,14 +22272,16 @@
     "Mike C.",
     "Jason H.",
     "Sean P."
-   ]
+   ],
+   "ap": null
   },
   "Arizona": {
    "conf": "B12",
    "salary": 17,
    "owners": [
     "Dan P."
-   ]
+   ],
+   "ap": 6
   },
   "Arizona St.": {
    "conf": "B12",
@@ -20722,7 +22292,8 @@
     "Ben D.",
     "Jason H.",
     "Drew & Bob D."
-   ]
+   ],
+   "ap": null
   },
   "Arkansas": {
    "conf": "SEC",
@@ -20734,7 +22305,8 @@
     "Marty C.",
     "Ben D.",
     "Dan P."
-   ]
+   ],
+   "ap": null
   },
   "BYU": {
    "conf": "B12",
@@ -20743,7 +22315,8 @@
     "Dennis S.",
     "Marty C.",
     "Mike L."
-   ]
+   ],
+   "ap": 21
   },
   "Baylor": {
    "conf": "B12",
@@ -20751,21 +22324,24 @@
    "owners": [
     "Chris C.",
     "Mike C."
-   ]
+   ],
+   "ap": null
   },
   "Buffalo": {
    "conf": "MAC",
    "salary": 7,
    "owners": [
     "Marty C."
-   ]
+   ],
+   "ap": null
   },
   "Clemson": {
    "conf": "ACC",
    "salary": 12,
    "owners": [
     "Mike L."
-   ]
+   ],
+   "ap": null
   },
   "Colgate": {
    "conf": "PL",
@@ -20774,7 +22350,8 @@
     "Marty C.",
     "Jason H.",
     "Sean P."
-   ]
+   ],
+   "ap": null
   },
   "Connecticut": {
    "conf": "BE",
@@ -20786,7 +22363,8 @@
     "Dan P.",
     "Jason H.",
     "Drew & Bob D."
-   ]
+   ],
+   "ap": 16
   },
   "Duke": {
    "conf": "ACC",
@@ -20794,7 +22372,8 @@
    "owners": [
     "Joe H.",
     "Kevin B."
-   ]
+   ],
+   "ap": 13
   },
   "Florida": {
    "conf": "SEC",
@@ -20803,42 +22382,48 @@
     "Joe H.",
     "Jason H.",
     "Kevin B."
-   ]
+   ],
+   "ap": 3
   },
   "Florida A&M": {
    "conf": "SWAC",
    "salary": 5,
    "owners": [
     "Sean F."
-   ]
+   ],
+   "ap": null
   },
   "Florida Gulf Coast": {
    "conf": "ASun",
    "salary": 6,
    "owners": [
     "Dan P."
-   ]
+   ],
+   "ap": null
   },
   "Georgetown": {
    "conf": "BE",
    "salary": 10,
    "owners": [
     "Connor C. & Conor G."
-   ]
+   ],
+   "ap": null
   },
   "Georgia": {
    "conf": "SEC",
    "salary": 12,
    "owners": [
     "Dennis S."
-   ]
+   ],
+   "ap": null
   },
   "Grand Canyon": {
    "conf": "MWC",
    "salary": 12,
    "owners": [
     "Sean F."
-   ]
+   ],
+   "ap": null
   },
   "High Point": {
    "conf": "BSth",
@@ -20846,7 +22431,8 @@
    "owners": [
     "Drew & Bob D.",
     "Mike L."
-   ]
+   ],
+   "ap": null
   },
   "Howard": {
    "conf": "MEAC",
@@ -20855,28 +22441,32 @@
     "Mike C.",
     "Sean P.",
     "Kevin B."
-   ]
+   ],
+   "ap": null
   },
   "Illinois": {
    "conf": "B10",
    "salary": 17,
    "owners": [
     "Sean P."
-   ]
+   ],
+   "ap": 4
   },
   "Incarnate Word": {
    "conf": "Slnd",
    "salary": 5,
    "owners": [
     "Dan P."
-   ]
+   ],
+   "ap": null
   },
   "Indiana": {
    "conf": "B10",
    "salary": 12,
    "owners": [
     "Marty C."
-   ]
+   ],
+   "ap": 15
   },
   "Iona": {
    "conf": "MC",
@@ -20884,35 +22474,40 @@
    "owners": [
     "Dennis S.",
     "Jason H."
-   ]
+   ],
+   "ap": null
   },
   "Iowa": {
    "conf": "B10",
    "salary": 12,
    "owners": [
     "Dan P."
-   ]
+   ],
+   "ap": null
   },
   "Jacksonville": {
    "conf": "ASun",
    "salary": 6,
    "owners": [
     "Chris C."
-   ]
+   ],
+   "ap": null
   },
   "James Madison": {
    "conf": "SB",
    "salary": 8,
    "owners": [
     "Connor C. & Conor G."
-   ]
+   ],
+   "ap": null
   },
   "Kansas St.": {
    "conf": "B12",
    "salary": 9,
    "owners": [
     "Kevin B."
-   ]
+   ],
+   "ap": null
   },
   "LIU": {
    "conf": "NEC",
@@ -20921,35 +22516,40 @@
     "Chris C.",
     "Connor C. & Conor G.",
     "Drew & Bob D."
-   ]
+   ],
+   "ap": null
   },
   "LSU": {
    "conf": "SEC",
    "salary": 11,
    "owners": [
     "Mike C."
-   ]
+   ],
+   "ap": 17
   },
   "Le Moyne": {
    "conf": "NEC",
    "salary": 5,
    "owners": [
     "Joe H."
-   ]
+   ],
+   "ap": null
   },
   "Lehigh": {
    "conf": "PL",
    "salary": 6,
    "owners": [
     "Chris C."
-   ]
+   ],
+   "ap": null
   },
   "Lipscomb": {
    "conf": "ASun",
    "salary": 7,
    "owners": [
     "Ben D."
-   ]
+   ],
+   "ap": null
   },
   "Louisville": {
    "conf": "ACC",
@@ -20957,7 +22557,8 @@
    "owners": [
     "Chris C.",
     "Connor C. & Conor G."
-   ]
+   ],
+   "ap": 7
   },
   "Marist": {
    "conf": "MC",
@@ -20966,21 +22567,24 @@
     "Marty C.",
     "Dan P.",
     "Mike L."
-   ]
+   ],
+   "ap": null
   },
   "Marquette": {
    "conf": "BE",
    "salary": 13,
    "owners": [
     "Sean P."
-   ]
+   ],
+   "ap": null
   },
   "Maryland": {
    "conf": "B10",
    "salary": 11,
    "owners": [
     "Mike C."
-   ]
+   ],
+   "ap": null
   },
   "McNeese": {
    "conf": "Slnd",
@@ -20988,7 +22592,8 @@
    "owners": [
     "Dennis S.",
     "Sean P."
-   ]
+   ],
+   "ap": null
   },
   "Mercyhurst": {
    "conf": "NEC",
@@ -20997,7 +22602,8 @@
     "Chris C.",
     "Joe H.",
     "Kevin B."
-   ]
+   ],
+   "ap": null
   },
   "Miami FL": {
    "conf": "ACC",
@@ -21007,7 +22613,8 @@
     "Dan P.",
     "Jason H.",
     "Drew & Bob D."
-   ]
+   ],
+   "ap": 20
   },
   "Michigan": {
    "conf": "B10",
@@ -21018,91 +22625,104 @@
     "Ben D.",
     "Jason H.",
     "Kevin B."
-   ]
+   ],
+   "ap": null
   },
   "Mississippi St.": {
    "conf": "SEC",
    "salary": 11,
    "owners": [
     "Drew & Bob D."
-   ]
+   ],
+   "ap": null
   },
   "Montana St.": {
    "conf": "BSky",
    "salary": 8,
    "owners": [
     "Marty C."
-   ]
+   ],
+   "ap": null
   },
   "Morehead St.": {
    "conf": "OVC",
    "salary": 5,
    "owners": [
     "Sean F."
-   ]
+   ],
+   "ap": null
   },
   "Morgan St.": {
    "conf": "MEAC",
    "salary": 5,
    "owners": [
     "Sean F."
-   ]
+   ],
+   "ap": null
   },
   "N.C. State": {
    "conf": "ACC",
    "salary": 11,
    "owners": [
     "Sean P."
-   ]
+   ],
+   "ap": null
   },
   "NJIT": {
    "conf": "AE",
    "salary": 5,
    "owners": [
     "Mike L."
-   ]
+   ],
+   "ap": null
   },
   "Navy": {
    "conf": "PL",
    "salary": 6,
    "owners": [
     "Kevin B."
-   ]
+   ],
+   "ap": null
   },
   "Norfolk St.": {
    "conf": "MEAC",
    "salary": 5,
    "owners": [
     "Joe H."
-   ]
+   ],
+   "ap": null
   },
   "North Carolina": {
    "conf": "ACC",
    "salary": 13,
    "owners": [
     "Sean F."
-   ]
+   ],
+   "ap": null
   },
   "North Dakota St.": {
    "conf": "Sum",
    "salary": 7,
    "owners": [
     "Jason H."
-   ]
+   ],
+   "ap": null
   },
   "Oklahoma": {
    "conf": "SEC",
    "salary": 13,
    "owners": [
     "Sean P."
-   ]
+   ],
+   "ap": null
   },
   "Penn": {
    "conf": "Ivy",
    "salary": 8,
    "owners": [
     "Ben D."
-   ]
+   ],
+   "ap": null
   },
   "Presbyterian": {
    "conf": "BSth",
@@ -21110,28 +22730,32 @@
    "owners": [
     "Chris C.",
     "Connor C. & Conor G."
-   ]
+   ],
+   "ap": null
   },
   "Providence": {
    "conf": "BE",
    "salary": 12,
    "owners": [
     "Ben D."
-   ]
+   ],
+   "ap": null
   },
   "Queens": {
    "conf": "ASun",
    "salary": 7,
    "owners": [
     "Drew & Bob D."
-   ]
+   ],
+   "ap": null
   },
   "Robert Morris": {
    "conf": "Horz",
    "salary": 8,
    "owners": [
     "Ben D."
-   ]
+   ],
+   "ap": null
   },
   "SIUE": {
    "conf": "OVC",
@@ -21139,7 +22763,8 @@
    "owners": [
     "Mike L.",
     "Kevin B."
-   ]
+   ],
+   "ap": null
   },
   "SMU": {
    "conf": "ACC",
@@ -21147,14 +22772,16 @@
    "owners": [
     "Mike C.",
     "Dennis S."
-   ]
+   ],
+   "ap": null
   },
   "Saint Louis": {
    "conf": "A10",
    "salary": 11,
    "owners": [
     "Dennis S."
-   ]
+   ],
+   "ap": null
   },
   "Saint Mary's": {
    "conf": "WCC",
@@ -21162,21 +22789,24 @@
    "owners": [
     "Dennis S.",
     "Ben D."
-   ]
+   ],
+   "ap": null
   },
   "Samford": {
    "conf": "SC",
    "salary": 7,
    "owners": [
     "Mike L."
-   ]
+   ],
+   "ap": null
   },
   "Seton Hall": {
    "conf": "BE",
    "salary": 11,
    "owners": [
     "Dennis S."
-   ]
+   ],
+   "ap": null
   },
   "Siena": {
    "conf": "MC",
@@ -21184,14 +22814,16 @@
    "owners": [
     "Drew & Bob D.",
     "Kevin B."
-   ]
+   ],
+   "ap": null
   },
   "Southeast Missouri": {
    "conf": "OVC",
    "salary": 5,
    "owners": [
     "Joe H."
-   ]
+   ],
+   "ap": null
   },
   "Southern": {
    "conf": "SWAC",
@@ -21200,7 +22832,8 @@
     "Dennis S.",
     "Joe H.",
     "Jason H."
-   ]
+   ],
+   "ap": null
   },
   "St. John's": {
    "conf": "BE",
@@ -21209,21 +22842,24 @@
     "Marty C.",
     "Mike L.",
     "Kevin B."
-   ]
+   ],
+   "ap": 15
   },
   "Tennessee": {
    "conf": "SEC",
    "salary": 15,
    "owners": [
     "Sean F."
-   ]
+   ],
+   "ap": 11
   },
   "UC Irvine": {
    "conf": "BW",
    "salary": 9,
    "owners": [
     "Connor C. & Conor G."
-   ]
+   ],
+   "ap": null
   },
   "UCLA": {
    "conf": "B10",
@@ -21233,21 +22869,24 @@
     "Sean F.",
     "Drew & Bob D.",
     "Mike L."
-   ]
+   ],
+   "ap": 14
   },
   "UNC Wilmington": {
    "conf": "CAA",
    "salary": 9,
    "owners": [
     "Connor C. & Conor G."
-   ]
+   ],
+   "ap": null
   },
   "Vanderbilt": {
    "conf": "SEC",
    "salary": 15,
    "owners": [
     "Mike L."
-   ]
+   ],
+   "ap": 12
   },
   "Vermont": {
    "conf": "AE",
@@ -21259,35 +22898,40 @@
     "Ben D.",
     "Sean P.",
     "Drew & Bob D."
-   ]
+   ],
+   "ap": null
   },
   "Villanova": {
    "conf": "BE",
    "salary": 13,
    "owners": [
     "Sean F."
-   ]
+   ],
+   "ap": null
   },
   "Virginia Tech": {
    "conf": "ACC",
    "salary": 11,
    "owners": [
     "Ben D."
-   ]
+   ],
+   "ap": null
   },
   "Wagner": {
    "conf": "NEC",
    "salary": 5,
    "owners": [
     "Mike C."
-   ]
+   ],
+   "ap": null
   },
   "Weber St.": {
    "conf": "BSky",
    "salary": 6,
    "owners": [
     "Dan P."
-   ]
+   ],
+   "ap": null
   },
   "West Virginia": {
    "conf": "B12",
@@ -21295,21 +22939,24 @@
    "owners": [
     "Sean F.",
     "Sean P."
-   ]
+   ],
+   "ap": null
   },
   "Wisconsin": {
    "conf": "B10",
    "salary": 12,
    "owners": [
     "Dennis S."
-   ]
+   ],
+   "ap": null
   },
   "Wofford": {
    "conf": "SC",
    "salary": 5,
    "owners": [
     "Dan P."
-   ]
+   ],
+   "ap": null
   }
  },
  "history": [
@@ -22050,6 +23697,7 @@
      "opp_final": null,
      "opp_id": "2294",
      "seed": null,
+     "rank": 15,
      "record": "10-0"
     },
     "home": {
@@ -22067,10 +23715,11 @@
      "opp_final": null,
      "opp_id": "84",
      "seed": null,
+     "rank": null,
      "record": "6-2"
     },
     "time": "7:00 PM",
-    "line": "IOWA -2.5"
+    "line": "IOWA -1.5"
    },
    {
     "id": "401919832",
@@ -22100,6 +23749,7 @@
      "opp_final": null,
      "opp_id": "2154",
      "seed": null,
+     "rank": null,
      "record": "5-6"
     },
     "home": {
@@ -22109,6 +23759,7 @@
      "owners": [],
      "id": "2154",
      "seed": null,
+     "rank": null,
      "final": null,
      "won": null,
      "record": "2-8"
@@ -22134,6 +23785,7 @@
      "owners": [],
      "id": "2010",
      "seed": null,
+     "rank": null,
      "final": null,
      "won": null,
      "record": "5-3"
@@ -22153,10 +23805,11 @@
      "opp_final": null,
      "opp_id": "2010",
      "seed": null,
+     "rank": null,
      "record": "6-3"
     },
     "time": "7:00 PM",
-    "line": "MSST -26.5"
+    "line": "MSST -25.5"
    },
    {
     "id": "401920871",
@@ -22184,6 +23837,7 @@
      "opp_final": null,
      "opp_id": "2550",
      "seed": null,
+     "rank": null,
      "record": "2-9"
     },
     "home": {
@@ -22201,10 +23855,11 @@
      "opp_final": null,
      "opp_id": "2885",
      "seed": null,
+     "rank": null,
      "record": "8-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -26.5"
+    "line": "HALL -24.5"
    },
    {
     "id": "401921188",
@@ -22232,6 +23887,7 @@
      "opp_final": null,
      "opp_id": "322",
      "seed": null,
+     "rank": null,
      "record": "7-4"
     },
     "home": {
@@ -22241,12 +23897,13 @@
      "owners": [],
      "id": "322",
      "seed": null,
+     "rank": null,
      "final": null,
      "won": null,
      "record": "5-6"
     },
     "time": "7:00 PM",
-    "line": "PENN -4.5"
+    "line": "PENN -5.5"
    },
    {
     "id": "401917562",
@@ -22274,6 +23931,7 @@
      "opp_final": null,
      "opp_id": "2351",
      "seed": null,
+     "rank": null,
      "record": "4-6"
     },
     "home": {
@@ -22283,6 +23941,7 @@
      "owners": [],
      "id": "2351",
      "seed": null,
+     "rank": null,
      "final": null,
      "won": null,
      "record": "5-5"
@@ -22316,6 +23975,7 @@
      "opp_final": null,
      "opp_id": "2377",
      "seed": null,
+     "rank": null,
      "record": "1-8"
     },
     "home": {
@@ -22334,10 +23994,11 @@
      "opp_final": null,
      "opp_id": "2916",
      "seed": null,
+     "rank": null,
      "record": "5-2"
     },
     "time": "7:30 PM",
-    "line": "MCN -18.5"
+    "line": "MCN -17.5"
    },
    {
     "id": "401906810",
@@ -22367,6 +24028,7 @@
      "opp_final": null,
      "opp_id": "201",
      "seed": null,
+     "rank": null,
      "record": "3-5"
     },
     "home": {
@@ -22384,6 +24046,7 @@
      "opp_final": null,
      "opp_id": "2011",
      "seed": null,
+     "rank": null,
      "record": "5-4"
     },
     "time": "9:00 PM",
@@ -22407,6 +24070,7 @@
      "owners": [],
      "id": "110418",
      "seed": null,
+     "rank": null,
      "final": null,
      "won": null,
      "d1": false,
@@ -22427,6 +24091,7 @@
      "opp_final": null,
      "opp_id": "110418",
      "seed": null,
+     "rank": null,
      "record": "4-5"
     },
     "time": "9:00 PM",
@@ -22469,6 +24134,7 @@
      "opp_final": 87,
      "opp_id": "57",
      "seed": null,
+     "rank": null,
      "record": "3-9"
     },
     "home": {
@@ -22488,6 +24154,7 @@
      "opp_final": 47,
      "opp_id": "261",
      "seed": null,
+     "rank": 3,
      "record": "8-2"
     },
     "time": "12:00 PM",
@@ -22519,6 +24186,7 @@
      "opp_final": 65,
      "opp_id": "194",
      "seed": null,
+     "rank": null,
      "record": "5-5"
     },
     "home": {
@@ -22528,6 +24196,7 @@
      "owners": [],
      "id": "194",
      "seed": null,
+     "rank": null,
      "final": 65,
      "won": false,
      "record": "6-4"
@@ -22561,6 +24230,7 @@
      "opp_final": 64,
      "opp_id": "228",
      "seed": null,
+     "rank": null,
      "record": "4-8"
     },
     "home": {
@@ -22578,6 +24248,7 @@
      "opp_final": 40,
      "opp_id": "2330",
      "seed": null,
+     "rank": null,
      "record": "5-5"
     },
     "time": "1:00 PM",
@@ -22611,6 +24282,7 @@
      "opp_final": 57,
      "opp_id": "314",
      "seed": null,
+     "rank": null,
      "record": "3-6"
     },
     "home": {
@@ -22629,6 +24301,7 @@
      "opp_final": 55,
      "opp_id": "2368",
      "seed": null,
+     "rank": null,
      "record": "5-6"
     },
     "time": "1:00 PM",
@@ -22652,6 +24325,7 @@
      "owners": [],
      "id": "108807",
      "seed": null,
+     "rank": null,
      "final": 61,
      "won": false,
      "record": ""
@@ -22672,6 +24346,7 @@
      "opp_final": 61,
      "opp_id": "108807",
      "seed": null,
+     "rank": null,
      "record": "11-0"
     },
     "time": "2:00 PM",
@@ -22703,6 +24378,7 @@
      "opp_final": 88,
      "opp_id": "2005",
      "seed": null,
+     "rank": null,
      "record": "6-6"
     },
     "home": {
@@ -22712,6 +24388,7 @@
      "owners": [],
      "id": "2005",
      "seed": null,
+     "rank": null,
      "final": 88,
      "won": true,
      "record": "6-4"
@@ -22745,6 +24422,7 @@
      "opp_final": 98,
      "opp_id": "139",
      "seed": null,
+     "rank": null,
      "record": "4-7"
     },
     "home": {
@@ -22762,6 +24440,7 @@
      "opp_final": 73,
      "opp_id": "2546",
      "seed": null,
+     "rank": null,
      "record": "6-4"
     },
     "time": "2:00 PM",
@@ -22794,6 +24473,7 @@
      "opp_final": 78,
      "opp_id": "2514",
      "seed": null,
+     "rank": null,
      "record": "7-3"
     },
     "home": {
@@ -22803,6 +24483,7 @@
      "owners": [],
      "id": "2514",
      "seed": null,
+     "rank": null,
      "final": 78,
      "won": false,
      "record": "3-7"
@@ -22828,6 +24509,7 @@
      "owners": [],
      "id": "2086",
      "seed": null,
+     "rank": null,
      "final": 80,
      "won": false,
      "record": "6-4"
@@ -22847,6 +24529,7 @@
      "opp_final": 80,
      "opp_id": "2086",
      "seed": null,
+     "rank": null,
      "record": "6-3"
     },
     "time": "3:00 PM",
@@ -22870,6 +24553,7 @@
      "owners": [],
      "id": "2344",
      "seed": null,
+     "rank": null,
      "final": 81,
      "won": true,
      "record": "7-4"
@@ -22889,6 +24573,7 @@
      "opp_final": 81,
      "opp_id": "2344",
      "seed": null,
+     "rank": null,
      "record": "6-4"
     },
     "time": "4:00 PM",
@@ -22920,6 +24605,7 @@
      "opp_final": 86,
      "opp_id": "265",
      "seed": null,
+     "rank": null,
      "record": "4-9"
     },
     "home": {
@@ -22929,6 +24615,7 @@
      "owners": [],
      "id": "265",
      "seed": null,
+     "rank": null,
      "final": 86,
      "won": false,
      "record": "4-7"
@@ -22962,6 +24649,7 @@
      "opp_final": 78,
      "opp_id": "2633",
      "seed": null,
+     "rank": null,
      "record": "8-2"
     },
     "home": {
@@ -22979,6 +24667,7 @@
      "opp_final": 79,
      "opp_id": "152",
      "seed": null,
+     "rank": 11,
      "record": "8-2"
     },
     "time": "7:00 PM",
@@ -23010,6 +24699,7 @@
      "opp_final": 70,
      "opp_id": "25",
      "seed": null,
+     "rank": 12,
      "record": "10-0"
     },
     "home": {
@@ -23019,6 +24709,7 @@
      "owners": [],
      "id": "25",
      "seed": null,
+     "rank": null,
      "final": 70,
      "won": false,
      "record": "7-3"
