@@ -192,7 +192,8 @@ h2.withnote{margin-bottom:2px}
 .k-conf{--tagc:#2563eb}
 .k-conf_tourney{--tagc:#7c3aed}
 .seed.ap{min-width:1.6em;margin-right:3px}
-.game.ranked .side{grid-template-columns:2.4em minmax(0,1fr)}.game.ranked .gtype{margin-left:calc(2.4em + 6px)}
+/* every game reserves the rank slot beside at/vs, so names line up down the whole list */
+.side{grid-template-columns:32px minmax(0,1fr)!important}.gtype{margin-left:38px!important}.game{column-gap:6px}
 .side .at{display:flex;justify-content:space-between;gap:3px}.side .apn{margin-left:auto;font-size:11px;font-weight:650;color:var(--mute);font-variant-numeric:tabular-nums}   /* the same width on both lines, so the two names line up */
 .seed{display:inline-block;min-width:1.5em;margin-right:4px;font-size:11px;font-weight:650;color:var(--mute);font-variant-numeric:tabular-nums}
 .k-ncaa{--tagc:#a16207}
