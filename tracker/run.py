@@ -148,8 +148,11 @@ def run(get_schedule=None, get_team_list=None, now=None, docs=DOCS, get_lines=No
             games = None
         if games is None:
             continue
-        past = [g for g in games if g["date"] <= today]   # AP rank: the poll spot ESPN showed on the latest game
-        ap[name] = max(past, key=lambda g: g["date"]).get("rank") if past else None
+        # AP rank: ESPN stamps each game with the poll at game time, so the next game (today or later) carries
+        # the current poll; a team with nothing scheduled falls back to its last game
+        nxt = [g for g in games if g["date"] >= today and not g.get("completed")]
+        past = [g for g in games if g["date"] <= today]
+        ap[name] = (min(nxt, key=lambda g: g["date"]) if nxt else max(past, key=lambda g: g["date"]) if past else {}).get("rank")
         for g in games:   # league-list name for D-I opponents ("Loyola Marymount"), ESPN's short name otherwise
             g["opp_name"] = name_of.get(g["opp_id"]) or g.get("opp_short") or g["opp_name"]
         # Standings count only games before today (Eastern), so a full run at any hour matches the morning
