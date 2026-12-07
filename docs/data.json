@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 21:13 EST",
- "scores_updated": "9:13 PM",
+ "updated": "2026-12-06 21:23 EST",
+ "scores_updated": "9:23 PM",
  "through": "Sat, Dec 5",
  "season": 2027,
  "standings": [
@@ -22079,7 +22079,7 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -22091,16 +22091,15 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Tennessee",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 79,
      "opp_final": null,
      "opp_id": "2633",
      "seed": null,
-     "record": "7-2",
-     "live": 78
+     "record": "8-2"
     },
     "home": {
      "team": "Tennessee",
@@ -22109,23 +22108,18 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "N.C. State",
      "pts": 0,
-     "final": null,
+     "final": 78,
      "opp_final": null,
      "opp_id": "152",
      "seed": null,
-     "record": "8-1",
-     "live": 76
+     "record": "8-2"
     },
     "time": "7:00 PM",
-    "line": "TENN -5.5",
-    "live": {
-     "detail": "1:03 2nd",
-     "as_of": "9:13 PM"
-    }
+    "line": "TENN -5.5"
    },
    {
     "id": "401918059",
@@ -22154,7 +22148,7 @@
      "opp_id": "25",
      "seed": null,
      "record": "9-0",
-     "live": 44
+     "live": 52
     },
     "home": {
      "team": "California",
@@ -22166,13 +22160,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 42
+     "live": 44
     },
     "time": "8:00 PM",
     "line": "VAN -9.5",
     "live": {
-     "detail": "15:58 2nd",
-     "as_of": "9:13 PM"
+     "detail": "11:48 2nd",
+     "as_of": "9:23 PM"
     }
    }
   ]
