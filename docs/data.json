@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 20:50 EST",
- "scores_updated": "8:50 PM",
+ "updated": "2026-12-07 21:00 EST",
+ "scores_updated": "9:00 PM",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -23678,7 +23678,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -23690,17 +23690,16 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Iowa",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 91,
      "opp_final": null,
      "opp_id": "2294",
      "seed": null,
      "rank": 15,
-     "record": "10-0",
-     "live": 85
+     "record": "11-0"
     },
     "home": {
      "team": "Iowa",
@@ -23709,24 +23708,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Indiana",
      "pts": 0,
-     "final": null,
+     "final": 71,
      "opp_final": null,
      "opp_id": "84",
      "seed": null,
      "rank": null,
-     "record": "6-2",
-     "live": 63
+     "record": "6-3"
     },
     "time": "7:00 PM",
-    "line": "IOWA -1.5",
-    "live": {
-     "detail": "3:49 2nd",
-     "as_of": "8:50 PM"
-    }
+    "line": "IOWA -1.5"
    },
    {
     "id": "401919832",
@@ -23758,7 +23752,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 63
+     "live": 68
     },
     "home": {
      "team": "Coppin St.",
@@ -23771,13 +23765,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 63
+     "live": 65
     },
     "time": "7:00 PM",
     "line": "MERC -1.5",
     "live": {
-     "detail": "0:01 2nd",
-     "as_of": "8:50 PM"
+     "detail": "1:42 OT",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -23821,13 +23815,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 81
+     "live": 89
     },
     "time": "7:00 PM",
     "line": "MSST -25.5",
     "live": {
-     "detail": "3:59 2nd",
-     "as_of": "8:50 PM"
+     "detail": "0:59 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -23858,7 +23852,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 32
+     "live": 33
     },
     "home": {
      "team": "Seton Hall",
@@ -23877,13 +23871,13 @@
      "seed": null,
      "rank": null,
      "record": "8-1",
-     "live": 60
+     "live": 70
     },
     "time": "7:00 PM",
     "line": "HALL -23.5",
     "live": {
-     "detail": "5:04 2nd",
-     "as_of": "8:50 PM"
+     "detail": "0:13 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -23892,7 +23886,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -23904,17 +23898,16 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Lafayette",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 82,
      "opp_final": null,
      "opp_id": "322",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 78
+     "record": "8-4"
     },
     "home": {
      "team": "Lafayette",
@@ -23924,17 +23917,12 @@
      "id": "322",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-6",
-     "live": 70
+     "final": 75,
+     "won": false,
+     "record": "5-7"
     },
     "time": "7:00 PM",
-    "line": "PENN -4.5",
-    "live": {
-     "detail": "0:27 2nd",
-     "as_of": "8:50 PM"
-    }
+    "line": "PENN -4.5"
    },
    {
     "id": "401917562",
@@ -23964,7 +23952,7 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 42
+     "live": 58
     },
     "home": {
      "team": "Loyola Marymount",
@@ -23977,13 +23965,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 49
+     "live": 54
     },
     "time": "7:30 PM",
     "line": "LMU -6.5",
     "live": {
-     "detail": "12:02 2nd",
-     "as_of": "8:50 PM"
+     "detail": "8:46 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -24014,7 +24002,7 @@
      "seed": null,
      "rank": null,
      "record": "1-8",
-     "live": 39
+     "live": 46
     },
     "home": {
      "team": "McNeese",
@@ -24034,13 +24022,13 @@
      "seed": null,
      "rank": null,
      "record": "5-2",
-     "live": 36
+     "live": 44
     },
     "time": "7:30 PM",
     "line": "MCN -17.5",
     "live": {
-     "detail": "14:01 2nd",
-     "as_of": "8:50 PM"
+     "detail": "10:16 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
