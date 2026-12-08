@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 23:11 EST",
- "scores_updated": "11:11 PM",
+ "updated": "2026-12-07 23:21 EST",
+ "scores_updated": "11:21 PM",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -24007,7 +24007,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -24021,17 +24021,16 @@
       "Jason H.",
       "Sean P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Oklahoma",
      "pts": 0,
-     "final": null,
+     "final": 45,
      "opp_final": null,
      "opp_id": "201",
      "seed": null,
      "rank": null,
-     "record": "3-5",
-     "live": 45
+     "record": "3-6"
     },
     "home": {
      "team": "Oklahoma",
@@ -24040,24 +24039,19 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Alabama St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "2011",
      "seed": null,
      "rank": null,
-     "record": "5-4",
-     "live": 84
+     "record": "6-4"
     },
     "time": "9:00 PM",
-    "line": "OU -23.5",
-    "live": {
-     "detail": "1:44 2nd",
-     "as_of": "11:11 PM"
-    }
+    "line": "OU -23.5"
    },
    {
     "id": "401925882",
