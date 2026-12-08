@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 18:43 EST",
+ "updated": "2026-12-08 18:53 EST",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24056,7 +24056,7 @@
      "seed": null,
      "rank": null,
      "record": "2-7",
-     "live": 6
+     "live": 9
     },
     "home": {
      "team": "St. John's",
@@ -24077,13 +24077,13 @@
      "seed": null,
      "rank": 7,
      "record": "9-1",
-     "live": 14
+     "live": 25
     },
     "time": "6:30 PM",
     "line": "SJU -40.5",
     "live": {
-     "detail": "14:46 1st",
-     "as_of": "6:43 PM"
+     "detail": "10:55 1st",
+     "as_of": "6:53 PM"
     }
    },
    {
@@ -25301,5 +25301,5 @@
   "date": "2026-12-08",
   "id": "401906786"
  },
- "scores_updated": "6:43 PM"
+ "scores_updated": "6:53 PM"
 }
