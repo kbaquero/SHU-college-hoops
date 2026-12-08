@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 17:54 EST",
+ "updated": "2026-12-07 19:03 EST",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -23698,7 +23698,8 @@
      "opp_id": "2294",
      "seed": null,
      "rank": 15,
-     "record": "10-0"
+     "record": "10-0",
+     "live": 0
     },
     "home": {
      "team": "Iowa",
@@ -23716,10 +23717,15 @@
      "opp_id": "84",
      "seed": null,
      "rank": null,
-     "record": "6-2"
+     "record": "6-2",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "IOWA -1.5"
+    "line": "IOWA -1.5",
+    "live": {
+     "detail": "19:06 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401919832",
@@ -23788,7 +23794,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 0
     },
     "home": {
      "team": "Mississippi St.",
@@ -23806,10 +23813,15 @@
      "opp_id": "2010",
      "seed": null,
      "rank": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "MSST -25.5"
+    "line": "MSST -25.5",
+    "live": {
+     "detail": "19:10 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401920871",
@@ -23859,7 +23871,7 @@
      "record": "8-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -24.5"
+    "line": "HALL -23.5"
    },
    {
     "id": "401921188",
@@ -23888,7 +23900,8 @@
      "opp_id": "322",
      "seed": null,
      "rank": null,
-     "record": "7-4"
+     "record": "7-4",
+     "live": 0
     },
     "home": {
      "team": "Lafayette",
@@ -23900,10 +23913,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "PENN -4.5"
+    "line": "PENN -4.5",
+    "live": {
+     "detail": "19:40 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401917562",
@@ -23947,7 +23965,7 @@
      "record": "5-5"
     },
     "time": "7:30 PM",
-    "line": "LMU -7.5"
+    "line": "LMU -6.5"
    },
    {
     "id": "401924994",
@@ -24723,5 +24741,6 @@
  "gotd": {
   "date": "2026-12-07",
   "id": "401921882"
- }
+ },
+ "scores_updated": "7:03 PM"
 }
