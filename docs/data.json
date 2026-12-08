@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 19:13 EST",
+ "updated": "2026-12-07 19:23 EST",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -23699,7 +23699,7 @@
      "seed": null,
      "rank": 15,
      "record": "10-0",
-     "live": 7
+     "live": 21
     },
     "home": {
      "team": "Iowa",
@@ -23718,13 +23718,13 @@
      "seed": null,
      "rank": null,
      "record": "6-2",
-     "live": 11
+     "live": 15
     },
     "time": "7:00 PM",
     "line": "IOWA -1.5",
     "live": {
-     "detail": "14:16 1st",
-     "as_of": "7:13 PM"
+     "detail": "10:26 1st",
+     "as_of": "7:23 PM"
     }
    },
    {
@@ -23757,7 +23757,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 4
+     "live": 19
     },
     "home": {
      "team": "Coppin St.",
@@ -23770,13 +23770,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 8
+     "live": 14
     },
     "time": "7:00 PM",
     "line": "MERC -1.5",
     "live": {
-     "detail": "14:14 1st",
-     "as_of": "7:13 PM"
+     "detail": "9:48 1st",
+     "as_of": "7:23 PM"
     }
    },
    {
@@ -23820,13 +23820,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 7
+     "live": 12
     },
     "time": "7:00 PM",
     "line": "MSST -25.5",
     "live": {
-     "detail": "14:20 1st",
-     "as_of": "7:13 PM"
+     "detail": "11:43 1st",
+     "as_of": "7:23 PM"
     }
    },
    {
@@ -23857,7 +23857,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 4
+     "live": 9
     },
     "home": {
      "team": "Seton Hall",
@@ -23876,13 +23876,13 @@
      "seed": null,
      "rank": null,
      "record": "8-1",
-     "live": 14
+     "live": 16
     },
     "time": "7:00 PM",
     "line": "HALL -23.5",
     "live": {
-     "detail": "14:56 1st",
-     "as_of": "7:13 PM"
+     "detail": "10:53 1st",
+     "as_of": "7:23 PM"
     }
    },
    {
@@ -23913,7 +23913,7 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 13
+     "live": 19
     },
     "home": {
      "team": "Lafayette",
@@ -23926,13 +23926,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 10
+     "live": 17
     },
     "time": "7:00 PM",
     "line": "PENN -4.5",
     "live": {
-     "detail": "14:33 1st",
-     "as_of": "7:13 PM"
+     "detail": "9:12 1st",
+     "as_of": "7:23 PM"
     }
    },
    {
@@ -24754,5 +24754,5 @@
   "date": "2026-12-07",
   "id": "401921882"
  },
- "scores_updated": "7:13 PM"
+ "scores_updated": "7:23 PM"
 }
