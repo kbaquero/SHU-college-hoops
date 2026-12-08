@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 22:41 EST",
- "scores_updated": "10:41 PM",
+ "updated": "2026-12-07 22:51 EST",
+ "scores_updated": "10:51 PM",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -24031,7 +24031,7 @@
      "seed": null,
      "rank": null,
      "record": "3-5",
-     "live": 31
+     "live": 38
     },
     "home": {
      "team": "Oklahoma",
@@ -24050,13 +24050,13 @@
      "seed": null,
      "rank": null,
      "record": "5-4",
-     "live": 58
+     "live": 66
     },
     "time": "9:00 PM",
     "line": "OU -23.5",
     "live": {
-     "detail": "11:59 2nd",
-     "as_of": "10:41 PM"
+     "detail": "8:13 2nd",
+     "as_of": "10:51 PM"
     }
    },
    {
@@ -24065,7 +24065,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -24078,11 +24078,10 @@
      "id": "110418",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 49,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 49
+     "record": ""
     },
     "home": {
      "team": "Montana St.",
@@ -24091,24 +24090,19 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "West Coast Baptist",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 121,
      "opp_final": null,
      "opp_id": "110418",
      "seed": null,
      "rank": null,
-     "record": "4-5",
-     "live": 121
+     "record": "5-5"
     },
     "time": "9:00 PM",
-    "line": "",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "10:41 PM"
-    }
+    "line": ""
    }
   ]
  },
