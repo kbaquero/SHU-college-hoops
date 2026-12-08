@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 21:00 EST",
- "scores_updated": "9:00 PM",
+ "updated": "2026-12-07 21:10 EST",
+ "scores_updated": "9:10 PM",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -23752,7 +23752,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 68
+     "live": 74
     },
     "home": {
      "team": "Coppin St.",
@@ -23765,13 +23765,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 65
+     "live": 75
     },
     "time": "7:00 PM",
     "line": "MERC -1.5",
     "live": {
-     "detail": "1:42 OT",
-     "as_of": "9:00 PM"
+     "detail": "3:52 2OT",
+     "as_of": "9:10 PM"
     }
    },
    {
@@ -23780,7 +23780,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -23793,10 +23793,9 @@
      "id": "2010",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-3",
-     "live": 54
+     "final": 57,
+     "won": false,
+     "record": "5-4"
     },
     "home": {
      "team": "Mississippi St.",
@@ -23805,24 +23804,19 @@
      "owners": [
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Alabama A&M",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "2010",
      "seed": null,
      "rank": null,
-     "record": "6-3",
-     "live": 89
+     "record": "7-3"
     },
     "time": "7:00 PM",
-    "line": "MSST -25.5",
-    "live": {
-     "detail": "0:59 2nd",
-     "as_of": "9:00 PM"
-    }
+    "line": "MSST -25.5"
    },
    {
     "id": "401920871",
@@ -23830,7 +23824,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -23842,17 +23836,16 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Seton Hall",
      "pts": 0,
-     "final": null,
+     "final": 33,
      "opp_final": null,
      "opp_id": "2550",
      "seed": null,
      "rank": null,
-     "record": "2-9",
-     "live": 33
+     "record": "2-10"
     },
     "home": {
      "team": "Seton Hall",
@@ -23861,24 +23854,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "NJIT",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 70,
      "opp_final": null,
      "opp_id": "2885",
      "seed": null,
      "rank": null,
-     "record": "8-1",
-     "live": 70
+     "record": "9-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -23.5",
-    "live": {
-     "detail": "0:13 2nd",
-     "as_of": "9:00 PM"
-    }
+    "line": "HALL -23.5"
    },
    {
     "id": "401921188",
@@ -23952,7 +23940,7 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 58
+     "live": 64
     },
     "home": {
      "team": "Loyola Marymount",
@@ -23965,13 +23953,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 54
+     "live": 64
     },
     "time": "7:30 PM",
     "line": "LMU -6.5",
     "live": {
-     "detail": "8:46 2nd",
-     "as_of": "9:00 PM"
+     "detail": "4:36 2nd",
+     "as_of": "9:10 PM"
     }
    },
    {
@@ -24002,7 +23990,7 @@
      "seed": null,
      "rank": null,
      "record": "1-8",
-     "live": 46
+     "live": 49
     },
     "home": {
      "team": "McNeese",
@@ -24022,13 +24010,13 @@
      "seed": null,
      "rank": null,
      "record": "5-2",
-     "live": 44
+     "live": 55
     },
     "time": "7:30 PM",
     "line": "MCN -17.5",
     "live": {
-     "detail": "10:16 2nd",
-     "as_of": "9:00 PM"
+     "detail": "6:35 2nd",
+     "as_of": "9:10 PM"
     }
    },
    {
@@ -24060,7 +24048,8 @@
      "opp_id": "201",
      "seed": null,
      "rank": null,
-     "record": "3-5"
+     "record": "3-5",
+     "live": 3
     },
     "home": {
      "team": "Oklahoma",
@@ -24078,10 +24067,15 @@
      "opp_id": "2011",
      "seed": null,
      "rank": null,
-     "record": "5-4"
+     "record": "5-4",
+     "live": 3
     },
     "time": "9:00 PM",
-    "line": "OU -23.5"
+    "line": "OU -23.5",
+    "live": {
+     "detail": "17:07 1st",
+     "as_of": "9:10 PM"
+    }
    },
    {
     "id": "401925882",
@@ -24105,7 +24099,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 6
     },
     "home": {
      "team": "Montana St.",
@@ -24123,10 +24118,15 @@
      "opp_id": "110418",
      "seed": null,
      "rank": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 12
     },
     "time": "9:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "14:45 1st",
+     "as_of": "9:10 PM"
+    }
    }
   ]
  },
