@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 21:40 EST",
- "scores_updated": "9:40 PM",
+ "updated": "2026-12-07 21:50 EST",
+ "scores_updated": "9:50 PM",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -24050,13 +24050,13 @@
      "seed": null,
      "rank": null,
      "record": "5-4",
-     "live": 23
+     "live": 33
     },
     "time": "9:00 PM",
     "line": "OU -23.5",
     "live": {
-     "detail": "5:43 1st",
-     "as_of": "9:40 PM"
+     "detail": "3:08 1st",
+     "as_of": "9:50 PM"
     }
    },
    {
@@ -24082,7 +24082,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 23
+     "live": 25
     },
     "home": {
      "team": "Montana St.",
@@ -24101,13 +24101,13 @@
      "seed": null,
      "rank": null,
      "record": "4-5",
-     "live": 60
+     "live": 61
     },
     "time": "9:00 PM",
     "line": "",
     "live": {
-     "detail": "0:36 1st",
-     "as_of": "9:40 PM"
+     "detail": "Halftime",
+     "as_of": "9:50 PM"
     }
    }
   ]
