@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 21:10 EST",
- "scores_updated": "9:10 PM",
+ "updated": "2026-12-07 21:20 EST",
+ "scores_updated": "9:20 PM",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -23752,7 +23752,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 74
+     "live": 79
     },
     "home": {
      "team": "Coppin St.",
@@ -23765,13 +23765,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 75
+     "live": 79
     },
     "time": "7:00 PM",
     "line": "MERC -1.5",
     "live": {
-     "detail": "3:52 2OT",
-     "as_of": "9:10 PM"
+     "detail": "End of 2OT",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -23940,7 +23940,7 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 64
+     "live": 67
     },
     "home": {
      "team": "Loyola Marymount",
@@ -23953,13 +23953,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 64
+     "live": 68
     },
     "time": "7:30 PM",
     "line": "LMU -6.5",
     "live": {
-     "detail": "4:36 2nd",
-     "as_of": "9:10 PM"
+     "detail": "1:23 2nd",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -23990,7 +23990,7 @@
      "seed": null,
      "rank": null,
      "record": "1-8",
-     "live": 49
+     "live": 53
     },
     "home": {
      "team": "McNeese",
@@ -24010,13 +24010,13 @@
      "seed": null,
      "rank": null,
      "record": "5-2",
-     "live": 55
+     "live": 61
     },
     "time": "7:30 PM",
     "line": "MCN -17.5",
     "live": {
-     "detail": "6:35 2nd",
-     "as_of": "9:10 PM"
+     "detail": "3:35 2nd",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -24049,7 +24049,7 @@
      "seed": null,
      "rank": null,
      "record": "3-5",
-     "live": 3
+     "live": 10
     },
     "home": {
      "team": "Oklahoma",
@@ -24068,13 +24068,13 @@
      "seed": null,
      "rank": null,
      "record": "5-4",
-     "live": 3
+     "live": 5
     },
     "time": "9:00 PM",
     "line": "OU -23.5",
     "live": {
-     "detail": "17:07 1st",
-     "as_of": "9:10 PM"
+     "detail": "13:00 1st",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -24100,7 +24100,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 6
+     "live": 8
     },
     "home": {
      "team": "Montana St.",
@@ -24119,13 +24119,13 @@
      "seed": null,
      "rank": null,
      "record": "4-5",
-     "live": 12
+     "live": 28
     },
     "time": "9:00 PM",
     "line": "",
     "live": {
-     "detail": "14:45 1st",
-     "as_of": "9:10 PM"
+     "detail": "10:37 1st",
+     "as_of": "9:20 PM"
     }
    }
   ]
