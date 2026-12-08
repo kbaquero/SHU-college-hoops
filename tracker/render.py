@@ -193,7 +193,7 @@ h2.withnote{margin-bottom:2px}
 .k-conf_tourney{--tagc:#7c3aed}
 .seed.ap{min-width:1.6em;margin-right:3px}
 /* every game reserves the rank slot beside at/vs, so names line up down the whole list */
-.side{grid-template-columns:32px minmax(0,1fr)!important}.gtype{margin-left:38px!important}.game{column-gap:6px}
+.gtype{margin-left:38px!important}.game{column-gap:6px}
 .side .at{display:flex;justify-content:space-between;gap:3px}.side .apn{margin-left:auto;font-size:11px;font-weight:650;color:var(--mute);font-variant-numeric:tabular-nums}   /* the same width on both lines, so the two names line up */
 .seed{display:inline-block;min-width:1.5em;margin-right:4px;font-size:11px;font-weight:650;color:var(--mute);font-variant-numeric:tabular-nums}
 .k-ncaa{--tagc:#a16207}
@@ -201,13 +201,13 @@ h2.withnote{margin-bottom:2px}
 @media (prefers-color-scheme:dark){.k-conf{--tagc:#60a5fa}.k-conf_tourney{--tagc:#a78bfa}.k-ncaa{--tagc:#facc15}}
 .game>div{min-width:0}
 .trec{font-size:11px;font-weight:400;color:var(--mute);margin-left:5px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.side{display:grid;grid-template-columns:18px minmax(0,1fr);column-gap:6px;align-items:baseline}
-.side.fin{grid-template-columns:18px minmax(0,1fr) auto 2.3em}
+.side{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:6px;align-items:baseline}
+.side.fin{grid-template-columns:32px minmax(0,1fr) auto 2.3em}
 .side+.side{margin-top:4px}
 .side .own{grid-column:2 / -1;margin-top:1px}
 .side .sc{text-align:right;min-width:1.8em}
 .side .ptsb{justify-self:center}
-.game.pp2 .side.fin{grid-template-columns:18px minmax(0,1fr) auto 4.6em}.side .pp{justify-self:center;display:flex;gap:3px}
+.game.pp2 .side.fin{grid-template-columns:32px minmax(0,1fr) auto 4.6em}.side .pp{justify-self:center;display:flex;gap:3px}
 .side .nm{font-weight:400;color:var(--mute)}
 .side.pool .nm{font-weight:650;color:var(--ink)}
 .own{font-size:12px;color:var(--accent);font-weight:500}
