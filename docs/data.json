@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 20:30 EST",
- "scores_updated": "8:30 PM",
+ "updated": "2026-12-07 20:40 EST",
+ "scores_updated": "8:40 PM",
  "through": "Sun, Dec 6",
  "season": 2027,
  "standings": [
@@ -23700,7 +23700,7 @@
      "seed": null,
      "rank": 15,
      "record": "10-0",
-     "live": 69
+     "live": 82
     },
     "home": {
      "team": "Iowa",
@@ -23719,13 +23719,13 @@
      "seed": null,
      "rank": null,
      "record": "6-2",
-     "live": 48
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "IOWA -1.5",
     "live": {
-     "detail": "10:57 2nd",
-     "as_of": "8:30 PM"
+     "detail": "7:06 2nd",
+     "as_of": "8:40 PM"
     }
    },
    {
@@ -23758,7 +23758,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 52
+     "live": 59
     },
     "home": {
      "team": "Coppin St.",
@@ -23771,13 +23771,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 50
+     "live": 58
     },
     "time": "7:00 PM",
     "line": "MERC -1.5",
     "live": {
-     "detail": "5:52 2nd",
-     "as_of": "8:30 PM"
+     "detail": "2:20 2nd",
+     "as_of": "8:40 PM"
     }
    },
    {
@@ -23802,7 +23802,7 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 41
+     "live": 47
     },
     "home": {
      "team": "Mississippi St.",
@@ -23821,13 +23821,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 59
+     "live": 68
     },
     "time": "7:00 PM",
     "line": "MSST -25.5",
     "live": {
-     "detail": "11:50 2nd",
-     "as_of": "8:30 PM"
+     "detail": "7:46 2nd",
+     "as_of": "8:40 PM"
     }
    },
    {
@@ -23858,7 +23858,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 21
+     "live": 28
     },
     "home": {
      "team": "Seton Hall",
@@ -23877,13 +23877,13 @@
      "seed": null,
      "rank": null,
      "record": "8-1",
-     "live": 43
+     "live": 52
     },
     "time": "7:00 PM",
     "line": "HALL -23.5",
     "live": {
-     "detail": "11:49 2nd",
-     "as_of": "8:30 PM"
+     "detail": "8:24 2nd",
+     "as_of": "8:40 PM"
     }
    },
    {
@@ -23914,7 +23914,7 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 71
+     "live": 77
     },
     "home": {
      "team": "Lafayette",
@@ -23927,13 +23927,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 61
+     "live": 66
     },
     "time": "7:00 PM",
     "line": "PENN -4.5",
     "live": {
-     "detail": "6:51 2nd",
-     "as_of": "8:30 PM"
+     "detail": "3:38 2nd",
+     "as_of": "8:40 PM"
     }
    },
    {
@@ -23964,7 +23964,7 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 23
+     "live": 31
     },
     "home": {
      "team": "Loyola Marymount",
@@ -23977,13 +23977,13 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 35
+     "live": 37
     },
     "time": "7:30 PM",
     "line": "LMU -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:23 PM"
+     "detail": "16:31 2nd",
+     "as_of": "8:40 PM"
     }
    },
    {
@@ -24014,7 +24014,7 @@
      "seed": null,
      "rank": null,
      "record": "1-8",
-     "live": 29
+     "live": 36
     },
     "home": {
      "team": "McNeese",
@@ -24034,13 +24034,13 @@
      "seed": null,
      "rank": null,
      "record": "5-2",
-     "live": 26
+     "live": 34
     },
     "time": "7:30 PM",
     "line": "MCN -17.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:23 PM"
+     "detail": "16:32 2nd",
+     "as_of": "8:40 PM"
     }
    },
    {
