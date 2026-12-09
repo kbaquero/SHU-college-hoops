@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 23:08 EST",
- "scores_updated": "11:08 PM",
+ "updated": "2026-12-08 23:18 EST",
+ "scores_updated": "11:18 PM",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24567,7 +24567,7 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 53
+     "live": 58
     },
     "home": {
      "team": "Duke",
@@ -24587,13 +24587,13 @@
      "seed": null,
      "rank": 6,
      "record": "7-2",
-     "live": 66
+     "live": 71
     },
     "time": "9:00 PM",
     "line": "DUKE -12.5",
     "live": {
-     "detail": "5:30 2nd",
-     "as_of": "11:08 PM"
+     "detail": "2:46 2nd",
+     "as_of": "11:18 PM"
     }
    },
    {
@@ -24778,7 +24778,7 @@
     "tbd": false,
     "tv": "Peacock",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -24791,10 +24791,9 @@
      "id": "2509",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-6",
-     "live": 65
+     "final": 65,
+     "won": true,
+     "record": "5-6"
     },
     "home": {
      "team": "Wisconsin",
@@ -24803,24 +24802,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Purdue",
      "pts": 0,
-     "final": null,
+     "final": 62,
      "opp_final": null,
      "opp_id": "2509",
      "seed": null,
      "rank": null,
-     "record": "6-3",
-     "live": 62
+     "record": "6-4"
     },
     "time": "9:00 PM",
-    "line": "WIS -3.5",
-    "live": {
-     "detail": "0:01 2nd",
-     "as_of": "11:08 PM"
-    }
+    "line": "WIS -3.5"
    },
    {
     "id": "401921736",
@@ -24844,7 +24838,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 31
+     "live": 41
     },
     "home": {
      "team": "Arizona St.",
@@ -24867,13 +24861,13 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 40
+     "live": 48
     },
     "time": "10:00 PM",
     "line": "ASU -19.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "10:58 PM"
+     "detail": "15:21 2nd",
+     "as_of": "11:18 PM"
     }
    }
   ]
