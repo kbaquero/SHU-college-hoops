@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 11:13 EST",
+ "updated": "2026-12-09 14:03 EST",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24588,7 +24588,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 0
     },
     "home": {
      "team": "Weber St.",
@@ -24606,10 +24607,15 @@
      "opp_id": "265",
      "seed": null,
      "rank": null,
-     "record": "3-7"
+     "record": "3-7",
+     "live": 0
     },
     "time": "2:00 PM",
-    "line": "WSU -7.5"
+    "line": "WSU -7.5",
+    "live": {
+     "detail": "19:40 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401909712",
@@ -25240,7 +25246,7 @@
      "record": "5-5"
     },
     "time": "8:30 PM",
-    "line": "MSU -4.5"
+    "line": "MSU -3.5"
    },
    {
     "id": "401921688",
@@ -25328,7 +25334,7 @@
      "record": "6-3"
     },
     "time": "9:00 PM",
-    "line": "GONZ -36.5"
+    "line": "GONZ -37.5"
    },
    {
     "id": "401921743",
@@ -25374,7 +25380,7 @@
      "record": "8-1"
     },
     "time": "10:00 PM",
-    "line": "BYU -5.5"
+    "line": "BYU -4.5"
    },
    {
     "id": "401917564",
@@ -26262,5 +26268,6 @@
  "gotd": {
   "date": "2026-12-09",
   "id": "401921887"
- }
+ },
+ "scores_updated": "2:03 PM"
 }
