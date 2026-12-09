@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 18:13 EST",
- "scores_updated": "6:13 PM",
+ "updated": "2026-12-09 18:23 EST",
+ "scores_updated": "6:23 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24641,7 +24641,7 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 14
+     "live": 22
     },
     "home": {
      "team": "Pittsburgh",
@@ -24659,8 +24659,8 @@
     "time": "6:00 PM",
     "line": "WVU -3.5",
     "live": {
-     "detail": "15:33 1st",
-     "as_of": "6:13 PM"
+     "detail": "12:15 1st",
+     "as_of": "6:23 PM"
     }
    },
    {
@@ -24685,7 +24685,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 7
+     "live": 12
     },
     "home": {
      "team": "Wofford",
@@ -24704,13 +24704,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 10
+     "live": 17
     },
     "time": "6:00 PM",
     "line": "WOF -5.5",
     "live": {
-     "detail": "14:08 1st",
-     "as_of": "6:13 PM"
+     "detail": "11:27 1st",
+     "as_of": "6:23 PM"
     }
    },
    {
@@ -24803,7 +24803,7 @@
      "record": "5-3"
     },
     "time": "6:30 PM",
-    "line": "MICH -6.5"
+    "line": "MICH -7.5"
    },
    {
     "id": "401918998",
@@ -24935,7 +24935,7 @@
      "record": "6-5"
     },
     "time": "7:00 PM",
-    "line": "NJIT -1.5"
+    "line": "NHVN -1.5"
    },
    {
     "id": "401925900",
@@ -25165,7 +25165,7 @@
      "record": "6-3"
     },
     "time": "8:00 PM",
-    "line": "BAY -24.5"
+    "line": "BAY -23.5"
    },
    {
     "id": "401920956",
