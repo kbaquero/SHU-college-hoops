@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 23:58 EST",
- "scores_updated": "11:58 PM",
+ "updated": "2026-12-09 00:08 EST",
+ "scores_updated": "12:08 AM",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24816,7 +24816,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -24829,10 +24829,9 @@
      "id": "2382",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-5",
-     "live": 61
+     "final": 63,
+     "won": false,
+     "record": "6-6"
     },
     "home": {
      "team": "Arizona St.",
@@ -24845,24 +24844,19 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Mercer",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 88,
      "opp_final": null,
      "opp_id": "2382",
      "seed": null,
      "rank": null,
-     "record": "7-2",
-     "live": 88
+     "record": "8-2"
     },
     "time": "10:00 PM",
-    "line": "ASU -19.5",
-    "live": {
-     "detail": "0:17 2nd",
-     "as_of": "11:58 PM"
-    }
+    "line": "ASU -19.5"
    }
   ]
  },
