@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 18:23 EST",
- "scores_updated": "6:23 PM",
+ "updated": "2026-12-09 18:33 EST",
+ "scores_updated": "6:33 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24641,7 +24641,7 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 22
+     "live": 33
     },
     "home": {
      "team": "Pittsburgh",
@@ -24654,13 +24654,13 @@
      "final": null,
      "won": null,
      "record": "10-0",
-     "live": 0
+     "live": 6
     },
     "time": "6:00 PM",
     "line": "WVU -3.5",
     "live": {
-     "detail": "12:15 1st",
-     "as_of": "6:23 PM"
+     "detail": "7:10 1st",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -24685,7 +24685,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 12
+     "live": 26
     },
     "home": {
      "team": "Wofford",
@@ -24704,13 +24704,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 17
+     "live": 24
     },
     "time": "6:00 PM",
     "line": "WOF -5.5",
     "live": {
-     "detail": "11:27 1st",
-     "as_of": "6:23 PM"
+     "detail": "6:01 1st",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -24734,7 +24734,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "3-9"
+     "record": "3-9",
+     "live": 0
     },
     "home": {
      "team": "Georgetown",
@@ -24752,10 +24753,15 @@
      "opp_id": "2520",
      "seed": null,
      "rank": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 0
     },
     "time": "6:30 PM",
-    "line": "GTWN -28.5"
+    "line": "GTWN -28.5",
+    "live": {
+     "detail": "19:19 1st",
+     "as_of": "6:33 PM"
+    }
    },
    {
     "id": "401921887",
@@ -24788,7 +24794,8 @@
      "opp_id": "164",
      "seed": null,
      "rank": null,
-     "record": "6-4"
+     "record": "6-4",
+     "live": 0
     },
     "home": {
      "team": "Rutgers",
@@ -24800,10 +24807,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 0
     },
     "time": "6:30 PM",
-    "line": "MICH -7.5"
+    "line": "MICH -7.5",
+    "live": {
+     "detail": "19:40 1st",
+     "as_of": "6:33 PM"
+    }
    },
    {
     "id": "401918998",
@@ -25070,7 +25082,7 @@
      "record": "7-3"
     },
     "time": "7:00 PM",
-    "line": "SBU -2.5"
+    "line": "SBU -1.5"
    },
    {
     "id": "401909530",
