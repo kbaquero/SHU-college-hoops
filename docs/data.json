@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 18:33 EST",
- "scores_updated": "6:33 PM",
+ "updated": "2026-12-09 18:43 EST",
+ "scores_updated": "6:43 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24641,7 +24641,7 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 33
+     "live": 36
     },
     "home": {
      "team": "Pittsburgh",
@@ -24654,13 +24654,13 @@
      "final": null,
      "won": null,
      "record": "10-0",
-     "live": 6
+     "live": 8
     },
     "time": "6:00 PM",
     "line": "WVU -3.5",
     "live": {
-     "detail": "7:10 1st",
-     "as_of": "6:33 PM"
+     "detail": "4:12 1st",
+     "as_of": "6:43 PM"
     }
    },
    {
@@ -24685,7 +24685,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 26
+     "live": 31
     },
     "home": {
      "team": "Wofford",
@@ -24704,13 +24704,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 24
+     "live": 32
     },
     "time": "6:00 PM",
     "line": "WOF -5.5",
     "live": {
-     "detail": "6:01 1st",
-     "as_of": "6:33 PM"
+     "detail": "2:08 1st",
+     "as_of": "6:43 PM"
     }
    },
    {
@@ -24735,7 +24735,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 0
+     "live": 10
     },
     "home": {
      "team": "Georgetown",
@@ -24754,13 +24754,13 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 0
+     "live": 16
     },
     "time": "6:30 PM",
     "line": "GTWN -28.5",
     "live": {
-     "detail": "19:19 1st",
-     "as_of": "6:33 PM"
+     "detail": "14:10 1st",
+     "as_of": "6:43 PM"
     }
    },
    {
@@ -24795,7 +24795,7 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 0
+     "live": 8
     },
     "home": {
      "team": "Rutgers",
@@ -24808,13 +24808,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 0
+     "live": 9
     },
     "time": "6:30 PM",
     "line": "MICH -7.5",
     "live": {
-     "detail": "19:40 1st",
-     "as_of": "6:33 PM"
+     "detail": "15:14 1st",
+     "as_of": "6:43 PM"
     }
    },
    {
