@@ -284,6 +284,10 @@ svg text{fill:var(--mute);font-size:11px}
 .vinfo{border-top:1px solid var(--line);padding:9px 12px 11px;font-size:13px;color:var(--mute);min-height:20px}
 .vinfo b{color:var(--ink)}
 
+.h2row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 10px}.h2row h2{margin:0}.h2row-note{margin-top:32px;margin-bottom:2px}
+.rng{display:inline-flex;flex-shrink:0;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px;font-size:12px}
+.rng button{all:unset;cursor:pointer;padding:4px 10px;border-radius:6px;color:var(--mute);font-weight:600}
+.rng button.on{background:var(--line);color:var(--ink)}
 .legend{display:flex;flex-wrap:wrap;gap:4px 6px;font-size:12px;padding:2px 10px 12px}
 .legend button{all:unset;cursor:pointer;color:var(--ink);padding:3px 7px;border-radius:5px;border:1px solid transparent;white-space:nowrap}
 .legend button:hover{background:var(--chip)}
@@ -356,10 +360,10 @@ svg text{fill:var(--mute);font-size:11px}
 </section>
 
 <section class="panel" data-panel="trends">
-<h2>Points over time</h2>
+<div class="h2row"><h2>Points over time</h2><div class="rng" role="group" aria-label="Date range" hidden><button type="button" data-r="season">Season</button><button type="button" data-r="14">2 wks</button></div></div>
 <div class="card"><div id="chart"></div></div>
 <p class="sub">Tap names to highlight their lines, and tap again to clear.</p>
-<h2 class="withnote">Points behind the leader</h2>
+<div class="h2row h2row-note"><h2 class="withnote"><span class="xw">Points behind</span><span class="xs">Behind</span> the leader</h2><div class="rng" role="group" aria-label="Date range" hidden><button type="button" data-r="season">Season</button><button type="button" data-r="14">2 wks</button></div></div>
 <div class="h2note">The leader sits on the top line at 0</div>
 <div class="card"><div id="behind"></div></div>
 <h2>Value</h2>
@@ -754,7 +758,7 @@ window.teamsFollowMe = m => { teamsMe = m || ''; sortTeams(); };
 // chart: every entry over time. Tap names in the legend to highlight them.
 // line charts over the daily history: one line per entry, alphabetical legend, tap names to highlight
 function lineChart({el, series, value, invert, ylab, aria, empty, tipText}) {
-  const H = series;
+  let H = series;
   if (H.length < 2) { el.innerHTML = `<p class="sub" style="padding:12px">${empty}</p>`; return {follow() {}, redraw() {}}; }
   // alphabetical, so the legend is easy to scan and each entry keeps the same color as the standings change
   const ents = D.standings.map(s => s.entry).sort((a, b) => a.localeCompare(b));
@@ -766,13 +770,16 @@ function lineChart({el, series, value, invert, ylab, aria, empty, tipText}) {
   let G = null;   // the last draw's geometry, for the hover/scrub readout
   function draw() {
     const W = Math.max(280, el.clientWidth), Ht = W < 520 ? 220 : 280, P = {l: 48, r: 14, t: 14, b: 26};
-    const raw = Math.max(1, ...H.flatMap(h => ents.map(e => value(h, e))));
-    const mag = 10 ** Math.floor(Math.log10(raw / 5)), step = [1, 2, 5, 10].map(m => m * mag).find(v => v >= raw / 5) || 1;
-    const stepI = Math.max(1, Math.round(step)), max = Math.ceil(raw / stepI) * stepI;
+    // a short window zooms the points axis to the window's own range (behind-the-leader keeps 0 at the top)
+    const vals = H.flatMap(h => ents.map(e => value(h, e)));
+    const raw = Math.max(1, ...vals), low = H === series || invert ? 0 : Math.min(...vals);
+    const span = Math.max(1, raw - low);
+    const mag = 10 ** Math.floor(Math.log10(span / 5)), step = [1, 2, 5, 10].map(m => m * mag).find(v => v >= span / 5) || 1;
+    const stepI = Math.max(1, Math.round(step)), max = Math.ceil(raw / stepI) * stepI, min = Math.floor(low / stepI) * stepI;
     const x = i => P.l + (W - P.l - P.r) * i / (H.length - 1);
-    const y = v => invert ? P.t + (Ht - P.t - P.b) * v / max : Ht - P.b - (Ht - P.t - P.b) * v / max;
+    const y = v => invert ? P.t + (Ht - P.t - P.b) * (v - min) / (max - min) : Ht - P.b - (Ht - P.t - P.b) * (v - min) / (max - min);
     let s = `<svg width="${W}" height="${Ht}" viewBox="0 0 ${W} ${Ht}" role="img" aria-label="${aria}">`;
-    for (let v = 0; v <= max; v += stepI) { s += `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".08"/><text x="${P.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`; }
+    for (let v = min; v <= max; v += stepI) { s += `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".08"/><text x="${P.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`; }
     s += `<text transform="translate(13 ${(P.t + Ht - P.b) / 2}) rotate(-90)" text-anchor="middle">${ylab}</text>`;
     s += `<text x="${P.l}" y="${Ht - 6}">${fmt(H[0].date)}</text><text x="${W - P.r}" y="${Ht - 6}" text-anchor="end">${fmt(H[H.length - 1].date)}</text>`;
     // dates in between, every k days (1, 2, 3, a week, two...) so labels sit about 80px apart; none crowd the ends
@@ -828,7 +835,8 @@ function lineChart({el, series, value, invert, ylab, aria, empty, tipText}) {
   });
   let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 120); });
   draw();
-  return {follow(me) { if (touched) return; sel.clear(); if (me && ents.includes(me)) sel.add(me); draw(); }, redraw: draw};
+  return {follow(me) { if (touched) return; sel.clear(); if (me && ents.includes(me)) sel.add(me); draw(); }, redraw: draw,
+          range(n) { H = n && series.length > n + 1 ? series.slice(-(n + 1)) : series; hide(); draw(); }};
 }
 
 // Points behind the leader: day by day, like the chart above, so both tell the same story
@@ -842,7 +850,18 @@ const charts = [
     aria: 'Points behind the leader over time for every entry', empty: 'The chart fills in after a couple of daily updates.'}),
 ];
 window.chartFollowMe = me => charts.forEach(c => c.follow(me));
-window.chartRedraw = () => charts.forEach(c => c.redraw());   // the Trends tab redraws on show (a hidden panel has no width)
+window.chartRedraw = () => charts.forEach(c => c.redraw());
+// Season | 2 wks: one switch for both line charts, remembered on this device; shown once the season is longer than the window
+(() => {
+  const RK = 'shu-range', sw = [...document.querySelectorAll('.rng')], N = 14;
+  if ((D.history || []).length <= N + 7) return;
+  let r = 'season'; try { r = localStorage.getItem(RK) || 'season'; } catch (e) {}
+  const set = v => { r = v; document.querySelectorAll('.rng button').forEach(b => b.classList.toggle('on', b.dataset.r === v));
+    charts.forEach(c => c.range(v === 'season' ? 0 : N)); try { localStorage.setItem(RK, v); } catch (e) {} };
+  // a switch on each chart's heading; they stay in step, since both charts show the same window
+  sw.forEach(x => { x.hidden = false; x.onclick = e => { const b = e.target.closest('button'); if (b) set(b.dataset.r); }; });
+  set(r);
+})();   // the Trends tab redraws on show (a hidden panel has no width)
 
 // summary card for the picked entry, at the top of the Standings tab
 const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
