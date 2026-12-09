@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 21:18 EST",
- "scores_updated": "9:18 PM",
+ "updated": "2026-12-08 21:28 EST",
+ "scores_updated": "9:28 PM",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24316,7 +24316,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -24329,17 +24329,16 @@
       "Chris C.",
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "East Tennessee St.",
      "pts": 0,
-     "final": null,
+     "final": 82,
      "opp_final": null,
      "opp_id": "2193",
      "seed": null,
      "rank": null,
-     "record": "3-6",
-     "live": 78
+     "record": "3-7"
     },
     "home": {
      "team": "East Tennessee St.",
@@ -24349,17 +24348,12 @@
      "id": "2193",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-4",
-     "live": 84
+     "final": 88,
+     "won": true,
+     "record": "7-4"
     },
     "time": "7:00 PM",
-    "line": "ETSU -5.5",
-    "live": {
-     "detail": "0:50 2nd",
-     "as_of": "9:18 PM"
-    }
+    "line": "ETSU -5.5"
    },
    {
     "id": "401909539",
@@ -24435,7 +24429,7 @@
      "seed": null,
      "rank": null,
      "record": "3-6",
-     "live": 29
+     "live": 31
     },
     "home": {
      "team": "TCU",
@@ -24448,13 +24442,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 55
+     "live": 60
     },
     "time": "8:00 PM",
     "line": "TCU -32.5",
     "live": {
-     "detail": "16:09 2nd",
-     "as_of": "9:18 PM"
+     "detail": "12:47 2nd",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -24479,7 +24473,7 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 29
+     "live": 33
     },
     "home": {
      "team": "SMU",
@@ -24499,13 +24493,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 59
+     "live": 61
     },
     "time": "8:00 PM",
     "line": "SMU -17.5",
     "live": {
-     "detail": "13:13 2nd",
-     "as_of": "9:18 PM"
+     "detail": "11:43 2nd",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -24530,7 +24524,7 @@
      "final": null,
      "won": null,
      "record": "1-10",
-     "live": 19
+     "live": 28
     },
     "home": {
      "team": "Arkansas",
@@ -24554,13 +24548,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 12
+     "live": 26
     },
     "time": "9:00 PM",
     "line": "ARK -24.5",
     "live": {
-     "detail": "11:26 1st",
-     "as_of": "9:18 PM"
+     "detail": "7:51 1st",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -24590,7 +24584,8 @@
      "opp_id": "150",
      "seed": null,
      "rank": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 10
     },
     "home": {
      "team": "Duke",
@@ -24609,10 +24604,15 @@
      "opp_id": "61",
      "seed": null,
      "rank": 6,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 6
     },
     "time": "9:00 PM",
-    "line": "DUKE -12.5"
+    "line": "DUKE -12.5",
+    "live": {
+     "detail": "15:50 1st",
+     "as_of": "9:28 PM"
+    }
    },
    {
     "id": "401911351",
@@ -24636,7 +24636,7 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 5
+     "live": 12
     },
     "home": {
      "team": "Grand Canyon",
@@ -24655,13 +24655,13 @@
      "seed": null,
      "rank": null,
      "record": "8-1",
-     "live": 10
+     "live": 17
     },
     "time": "9:00 PM",
     "line": "GCU -23.5",
     "live": {
-     "detail": "12:49 1st",
-     "as_of": "9:18 PM"
+     "detail": "9:26 1st",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -24686,7 +24686,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 16
+     "live": 18
     },
     "home": {
      "team": "Kansas St.",
@@ -24705,13 +24705,13 @@
      "seed": null,
      "rank": null,
      "record": "3-6",
-     "live": 15
+     "live": 19
     },
     "time": "9:00 PM",
     "line": "KSU -15.5",
     "live": {
-     "detail": "11:45 1st",
-     "as_of": "9:18 PM"
+     "detail": "7:55 1st",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -24742,7 +24742,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 10
+     "live": 19
     },
     "home": {
      "team": "Idaho",
@@ -24755,13 +24755,13 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 17
+     "live": 26
     },
     "time": "9:00 PM",
     "line": "IDHO -1.5",
     "live": {
-     "detail": "11:35 1st",
-     "as_of": "9:18 PM"
+     "detail": "8:07 1st",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -24792,7 +24792,7 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 10
+     "live": 24
     },
     "home": {
      "team": "Colorado St.",
@@ -24805,13 +24805,13 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 16
+     "live": 28
     },
     "time": "9:00 PM",
     "line": "CSU -10.5",
     "live": {
-     "detail": "12:43 1st",
-     "as_of": "9:18 PM"
+     "detail": "7:33 1st",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -24836,7 +24836,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 9
+     "live": 16
     },
     "home": {
      "team": "Wisconsin",
@@ -24855,13 +24855,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 10
+     "live": 20
     },
     "time": "9:00 PM",
     "line": "WIS -3.5",
     "live": {
-     "detail": "13:07 1st",
-     "as_of": "9:18 PM"
+     "detail": "7:45 1st",
+     "as_of": "9:28 PM"
     }
    },
    {
