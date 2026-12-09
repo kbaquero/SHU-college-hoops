@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 16:03 EST",
- "scores_updated": "4:03 PM",
+ "updated": "2026-12-09 18:03 EST",
+ "scores_updated": "6:03 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24655,7 +24655,7 @@
      "record": "10-0"
     },
     "time": "6:00 PM",
-    "line": "WVU -2.5"
+    "line": "WVU -3.5"
    },
    {
     "id": "401921034",
@@ -24678,7 +24678,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 0
     },
     "home": {
      "team": "Wofford",
@@ -24696,10 +24697,15 @@
      "opp_id": "290",
      "seed": null,
      "rank": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 0
     },
     "time": "6:00 PM",
-    "line": "WOF -5.5"
+    "line": "WOF -5.5",
+    "live": {
+     "detail": "19:03 1st",
+     "as_of": "6:03 PM"
+    }
    },
    {
     "id": "401909519",
@@ -24835,7 +24841,7 @@
      "record": "6-3"
     },
     "time": "7:00 PM",
-    "line": "USF -18.5"
+    "line": "USF -17.5"
    },
    {
     "id": "401921161",
@@ -24923,7 +24929,7 @@
      "record": "6-5"
     },
     "time": "7:00 PM",
-    "line": "NHVN -1.5"
+    "line": "NJIT -1.5"
    },
    {
     "id": "401925900",
@@ -25013,7 +25019,7 @@
      "record": "5-6"
     },
     "time": "7:00 PM",
-    "line": "SIUE -3.5"
+    "line": "SIUE -2.5"
    },
    {
     "id": "401911266",
@@ -25102,7 +25108,7 @@
      "record": "6-4"
     },
     "time": "7:30 PM",
-    "line": "MARQ -32.5"
+    "line": "MARQ -33.5"
    },
    {
     "id": "401909755",
@@ -25153,7 +25159,7 @@
      "record": "6-3"
     },
     "time": "8:00 PM",
-    "line": "BAY -25.5"
+    "line": "BAY -24.5"
    },
    {
     "id": "401920956",
@@ -25329,7 +25335,7 @@
      "record": "6-3"
     },
     "time": "9:00 PM",
-    "line": "GONZ -37.5"
+    "line": "GONZ -36.5"
    },
    {
     "id": "401921743",
