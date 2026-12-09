@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 19:03 EST",
+ "updated": "2026-12-08 20:27 EST",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24056,7 +24056,7 @@
      "seed": null,
      "rank": null,
      "record": "2-7",
-     "live": 13
+     "live": 51
     },
     "home": {
      "team": "St. John's",
@@ -24077,13 +24077,13 @@
      "seed": null,
      "rank": 7,
      "record": "9-1",
-     "live": 28
+     "live": 78
     },
     "time": "6:30 PM",
     "line": "SJU -40.5",
     "live": {
-     "detail": "7:59 1st",
-     "as_of": "7:03 PM"
+     "detail": "2:52 2nd",
+     "as_of": "8:27 PM"
     }
    },
    {
@@ -24116,7 +24116,7 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 3
+     "live": 44
     },
     "home": {
      "team": "Syracuse",
@@ -24129,13 +24129,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 3
+     "live": 58
     },
     "time": "7:00 PM",
     "line": "SYR -13.5",
     "live": {
-     "detail": "19:23 1st",
-     "as_of": "7:03 PM"
+     "detail": "11:13 2nd",
+     "as_of": "8:27 PM"
     }
    },
    {
@@ -24159,7 +24159,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "0-8"
+     "record": "0-8",
+     "live": 40
     },
     "home": {
      "team": "Connecticut",
@@ -24182,10 +24183,15 @@
      "opp_id": "2400",
      "seed": null,
      "rank": 20,
-     "record": "5-3"
+     "record": "5-3",
+     "live": 69
     },
     "time": "7:00 PM",
-    "line": "CONN -41.5"
+    "line": "CONN -41.5",
+    "live": {
+     "detail": "8:55 2nd",
+     "as_of": "8:27 PM"
+    }
    },
    {
     "id": "401921883",
@@ -24215,7 +24221,7 @@
      "seed": null,
      "rank": 2,
      "record": "8-1",
-     "live": 2
+     "live": 74
     },
     "home": {
      "team": "Minnesota",
@@ -24228,13 +24234,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 0
+     "live": 50
     },
     "time": "7:00 PM",
     "line": "ILL -11.5",
     "live": {
-     "detail": "19:38 1st",
-     "as_of": "7:03 PM"
+     "detail": "11:09 2nd",
+     "as_of": "8:27 PM"
     }
    },
    {
@@ -24267,7 +24273,7 @@
      "seed": null,
      "rank": null,
      "record": "1-9",
-     "live": 0
+     "live": 30
     },
     "home": {
      "team": "Notre Dame",
@@ -24280,13 +24286,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 1
+     "live": 48
     },
     "time": "7:00 PM",
     "line": "ND -24.5",
     "live": {
-     "detail": "19:01 1st",
-     "as_of": "7:03 PM"
+     "detail": "11:51 2nd",
+     "as_of": "8:27 PM"
     }
    },
    {
@@ -24317,7 +24323,7 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 0
+     "live": 43
     },
     "home": {
      "team": "George Mason",
@@ -24330,13 +24336,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 0
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "GMU -28.5",
     "live": {
-     "detail": "19:57 1st",
-     "as_of": "7:03 PM"
+     "detail": "11:33 2nd",
+     "as_of": "8:27 PM"
     }
    },
    {
@@ -24367,7 +24373,8 @@
      "opp_id": "2193",
      "seed": null,
      "rank": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 49
     },
     "home": {
      "team": "East Tennessee St.",
@@ -24379,10 +24386,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-4"
+     "record": "6-4",
+     "live": 52
     },
     "time": "7:00 PM",
-    "line": "ETSU -5.5"
+    "line": "ETSU -5.5",
+    "live": {
+     "detail": "14:53 2nd",
+     "as_of": "8:27 PM"
+    }
    },
    {
     "id": "401909539",
@@ -24406,7 +24418,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 0
+     "live": 39
     },
     "home": {
      "team": "Providence",
@@ -24425,13 +24437,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 2
+     "live": 68
     },
     "time": "7:00 PM",
     "line": "PROV -24.5",
     "live": {
-     "detail": "19:41 1st",
-     "as_of": "7:03 PM"
+     "detail": "10:21 2nd",
+     "as_of": "8:27 PM"
     }
    },
    {
@@ -24463,7 +24475,8 @@
      "opp_id": "2628",
      "seed": null,
      "rank": null,
-     "record": "3-6"
+     "record": "3-6",
+     "live": 15
     },
     "home": {
      "team": "TCU",
@@ -24475,10 +24488,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 18
     },
     "time": "8:00 PM",
-    "line": "TCU -32.5"
+    "line": "TCU -32.5",
+    "live": {
+     "detail": "10:36 1st",
+     "as_of": "8:27 PM"
+    }
    },
    {
     "id": "401918974",
@@ -24501,7 +24519,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 13
     },
     "home": {
      "team": "SMU",
@@ -24520,10 +24539,15 @@
      "opp_id": "2636",
      "seed": null,
      "rank": null,
-     "record": "8-2"
+     "record": "8-2",
+     "live": 23
     },
     "time": "8:00 PM",
-    "line": "SMU -17.5"
+    "line": "SMU -17.5",
+    "live": {
+     "detail": "8:34 1st",
+     "as_of": "8:27 PM"
+    }
    },
    {
     "id": "401928815",
@@ -25331,5 +25355,5 @@
   "date": "2026-12-08",
   "id": "401906786"
  },
- "scores_updated": "7:03 PM"
+ "scores_updated": "8:27 PM"
 }
