@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-09 14:43 EST",
+ "updated": "2026-12-09 14:49 EST",
+ "scores_updated": "2:49 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24589,7 +24590,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 25
+     "live": 31
     },
     "home": {
      "team": "Weber St.",
@@ -24608,13 +24609,13 @@
      "seed": null,
      "rank": null,
      "record": "3-7",
-     "live": 38
+     "live": 42
     },
     "time": "2:00 PM",
     "line": "WSU -7.5",
     "live": {
-     "detail": "2:46 1st",
-     "as_of": "2:43 PM"
+     "detail": "0:37 1st",
+     "as_of": "2:49 PM"
     }
    },
    {
@@ -24796,7 +24797,7 @@
      "record": "5-3"
     },
     "time": "6:30 PM",
-    "line": "MICH -5.5"
+    "line": "MICH -6.5"
    },
    {
     "id": "401918998",
@@ -26268,6 +26269,5 @@
  "gotd": {
   "date": "2026-12-09",
   "id": "401921887"
- },
- "scores_updated": "2:43 PM"
+ }
 }
