@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-08 20:27 EST",
+ "updated": "2026-12-08 20:28 EST",
+ "scores_updated": "8:28 PM",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24083,7 +24084,7 @@
     "line": "SJU -40.5",
     "live": {
      "detail": "2:52 2nd",
-     "as_of": "8:27 PM"
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24116,7 +24117,7 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 44
+     "live": 46
     },
     "home": {
      "team": "Syracuse",
@@ -24129,13 +24130,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 58
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "SYR -13.5",
     "live": {
-     "detail": "11:13 2nd",
-     "as_of": "8:27 PM"
+     "detail": "10:28 2nd",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24160,7 +24161,7 @@
      "final": null,
      "won": null,
      "record": "0-8",
-     "live": 40
+     "live": 42
     },
     "home": {
      "team": "Connecticut",
@@ -24189,8 +24190,8 @@
     "time": "7:00 PM",
     "line": "CONN -41.5",
     "live": {
-     "detail": "8:55 2nd",
-     "as_of": "8:27 PM"
+     "detail": "7:55 2nd",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24221,7 +24222,7 @@
      "seed": null,
      "rank": 2,
      "record": "8-1",
-     "live": 74
+     "live": 76
     },
     "home": {
      "team": "Minnesota",
@@ -24234,13 +24235,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 50
+     "live": 52
     },
     "time": "7:00 PM",
     "line": "ILL -11.5",
     "live": {
-     "detail": "11:09 2nd",
-     "as_of": "8:27 PM"
+     "detail": "10:12 2nd",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24286,13 +24287,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 48
+     "live": 52
     },
     "time": "7:00 PM",
     "line": "ND -24.5",
     "live": {
-     "detail": "11:51 2nd",
-     "as_of": "8:27 PM"
+     "detail": "11:21 2nd",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24342,7 +24343,7 @@
     "line": "GMU -28.5",
     "live": {
      "detail": "11:33 2nd",
-     "as_of": "8:27 PM"
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24387,13 +24388,13 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 52
+     "live": 54
     },
     "time": "7:00 PM",
     "line": "ETSU -5.5",
     "live": {
-     "detail": "14:53 2nd",
-     "as_of": "8:27 PM"
+     "detail": "14:13 2nd",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24437,13 +24438,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 68
+     "live": 74
     },
     "time": "7:00 PM",
     "line": "PROV -24.5",
     "live": {
-     "detail": "10:21 2nd",
-     "as_of": "8:27 PM"
+     "detail": "9:10 2nd",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24494,8 +24495,8 @@
     "time": "8:00 PM",
     "line": "TCU -32.5",
     "live": {
-     "detail": "10:36 1st",
-     "as_of": "8:27 PM"
+     "detail": "9:10 1st",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -24520,7 +24521,7 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 13
+     "live": 15
     },
     "home": {
      "team": "SMU",
@@ -24545,8 +24546,8 @@
     "time": "8:00 PM",
     "line": "SMU -17.5",
     "live": {
-     "detail": "8:34 1st",
-     "as_of": "8:27 PM"
+     "detail": "7:35 1st",
+     "as_of": "8:28 PM"
     }
    },
    {
@@ -25354,6 +25355,5 @@
  "gotd": {
   "date": "2026-12-08",
   "id": "401906786"
- },
- "scores_updated": "8:27 PM"
+ }
 }
