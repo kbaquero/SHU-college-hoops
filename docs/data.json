@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 21:28 EST",
- "scores_updated": "9:28 PM",
+ "updated": "2026-12-08 21:38 EST",
+ "scores_updated": "9:38 PM",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24429,7 +24429,7 @@
      "seed": null,
      "rank": null,
      "record": "3-6",
-     "live": 31
+     "live": 32
     },
     "home": {
      "team": "TCU",
@@ -24442,13 +24442,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 60
+     "live": 62
     },
     "time": "8:00 PM",
     "line": "TCU -32.5",
     "live": {
-     "detail": "12:47 2nd",
-     "as_of": "9:28 PM"
+     "detail": "10:58 2nd",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24473,7 +24473,7 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 33
+     "live": 37
     },
     "home": {
      "team": "SMU",
@@ -24493,13 +24493,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 61
+     "live": 69
     },
     "time": "8:00 PM",
     "line": "SMU -17.5",
     "live": {
-     "detail": "11:43 2nd",
-     "as_of": "9:28 PM"
+     "detail": "9:01 2nd",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24524,7 +24524,7 @@
      "final": null,
      "won": null,
      "record": "1-10",
-     "live": 28
+     "live": 31
     },
     "home": {
      "team": "Arkansas",
@@ -24548,13 +24548,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 26
+     "live": 30
     },
     "time": "9:00 PM",
     "line": "ARK -24.5",
     "live": {
-     "detail": "7:51 1st",
-     "as_of": "9:28 PM"
+     "detail": "4:31 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24585,7 +24585,7 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 10
+     "live": 18
     },
     "home": {
      "team": "Duke",
@@ -24605,13 +24605,13 @@
      "seed": null,
      "rank": 6,
      "record": "7-2",
-     "live": 6
+     "live": 12
     },
     "time": "9:00 PM",
     "line": "DUKE -12.5",
     "live": {
-     "detail": "15:50 1st",
-     "as_of": "9:28 PM"
+     "detail": "11:14 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24636,7 +24636,7 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 12
+     "live": 16
     },
     "home": {
      "team": "Grand Canyon",
@@ -24655,13 +24655,13 @@
      "seed": null,
      "rank": null,
      "record": "8-1",
-     "live": 17
+     "live": 24
     },
     "time": "9:00 PM",
     "line": "GCU -23.5",
     "live": {
-     "detail": "9:26 1st",
-     "as_of": "9:28 PM"
+     "detail": "5:35 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24705,13 +24705,13 @@
      "seed": null,
      "rank": null,
      "record": "3-6",
-     "live": 19
+     "live": 24
     },
     "time": "9:00 PM",
     "line": "KSU -15.5",
     "live": {
-     "detail": "7:55 1st",
-     "as_of": "9:28 PM"
+     "detail": "4:31 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24742,7 +24742,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 19
+     "live": 27
     },
     "home": {
      "team": "Idaho",
@@ -24755,13 +24755,13 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 26
+     "live": 32
     },
     "time": "9:00 PM",
     "line": "IDHO -1.5",
     "live": {
-     "detail": "8:07 1st",
-     "as_of": "9:28 PM"
+     "detail": "5:15 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24792,7 +24792,7 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 24
+     "live": 27
     },
     "home": {
      "team": "Colorado St.",
@@ -24805,13 +24805,13 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 28
+     "live": 41
     },
     "time": "9:00 PM",
     "line": "CSU -10.5",
     "live": {
-     "detail": "7:33 1st",
-     "as_of": "9:28 PM"
+     "detail": "3:24 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -24836,7 +24836,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 16
+     "live": 27
     },
     "home": {
      "team": "Wisconsin",
@@ -24855,13 +24855,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 20
+     "live": 25
     },
     "time": "9:00 PM",
     "line": "WIS -3.5",
     "live": {
-     "detail": "7:45 1st",
-     "as_of": "9:28 PM"
+     "detail": "2:39 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
