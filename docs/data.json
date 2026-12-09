@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 23:18 EST",
- "scores_updated": "11:18 PM",
+ "updated": "2026-12-08 23:28 EST",
+ "scores_updated": "11:28 PM",
  "through": "Mon, Dec 7",
  "season": 2027,
  "standings": [
@@ -24545,7 +24545,7 @@
     "tbd": false,
     "tv": "ESPN, ERADM",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -24557,17 +24557,16 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Duke",
      "pts": 0,
-     "final": null,
+     "final": 63,
      "opp_final": null,
      "opp_id": "150",
      "seed": null,
      "rank": null,
-     "record": "7-2",
-     "live": 58
+     "record": "7-3"
     },
     "home": {
      "team": "Duke",
@@ -24577,24 +24576,19 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Georgia",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 74,
      "opp_final": null,
      "opp_id": "61",
      "seed": null,
      "rank": 6,
-     "record": "7-2",
-     "live": 71
+     "record": "8-2"
     },
     "time": "9:00 PM",
-    "line": "DUKE -12.5",
-    "live": {
-     "detail": "2:46 2nd",
-     "as_of": "11:18 PM"
-    }
+    "line": "DUKE -12.5"
    },
    {
     "id": "401911351",
@@ -24838,7 +24832,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 41
+     "live": 48
     },
     "home": {
      "team": "Arizona St.",
@@ -24861,13 +24855,13 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 48
+     "live": 61
     },
     "time": "10:00 PM",
     "line": "ASU -19.5",
     "live": {
-     "detail": "15:21 2nd",
-     "as_of": "11:18 PM"
+     "detail": "11:14 2nd",
+     "as_of": "11:28 PM"
     }
    }
   ]
