@@ -544,9 +544,9 @@ ST.forEach(s => {
   }));
 });
 const playCell = s => s.left ? `${s.liveNow ? '<i class="livedot" title="A game is live"></i>' : ''}${s.left}` : '<span class="sub">–</span>';
-// before the switch (paired with "Yest.") it previews tonight; after it (paired with "Today") it's who's still playing
+// before the switch (paired with "Yest.") it previews today; after it (paired with "Today") it's who's still playing
 $('#lastcol').innerHTML = ALIVE ? '<span title="Teams still in the NCAA tournament">Alive</span>'
-  : MORNING ? '<span title="Teams with a game today">Tonight</span>'
+  : MORNING ? '<span title="Teams with a game today">Today</span>'
   : '<span title="Teams with a game still to finish today"><span class="xw">Playing</span><span class="xs">Play</span></span>';
 const todayCell = s => MORNING ? (s.change == null ? '<span class="sub">–</span>' : pb(s.change)) : pb(s.today || 0);
 
