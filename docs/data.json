@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 19:58 EST",
- "scores_updated": "7:58 PM",
+ "updated": "2026-12-09 20:08 EST",
+ "scores_updated": "8:08 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24641,7 +24641,7 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 86
+     "live": 93
     },
     "home": {
      "team": "Pittsburgh",
@@ -24654,13 +24654,13 @@
      "final": null,
      "won": null,
      "record": "10-0",
-     "live": 49
+     "live": 59
     },
     "time": "6:00 PM",
     "line": "WVU -3.5",
     "live": {
-     "detail": "3:53 2nd",
-     "as_of": "7:58 PM"
+     "detail": "End of 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -24669,7 +24669,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -24682,10 +24682,9 @@
      "id": "290",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-7",
-     "live": 71
+     "final": 76,
+     "won": true,
+     "record": "5-7"
     },
     "home": {
      "team": "Wofford",
@@ -24694,24 +24693,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Georgia Southern",
      "pts": 0,
-     "final": null,
+     "final": 71,
      "opp_final": null,
      "opp_id": "290",
      "seed": null,
      "rank": null,
-     "record": "5-6",
-     "live": 66
+     "record": "5-7"
     },
     "time": "6:00 PM",
-    "line": "WOF -5.5",
-    "live": {
-     "detail": "0:34 2nd",
-     "as_of": "7:58 PM"
-    }
+    "line": "WOF -5.5"
    },
    {
     "id": "401909519",
@@ -24735,7 +24729,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 64
+     "live": 75
     },
     "home": {
      "team": "Georgetown",
@@ -24754,13 +24748,13 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 99
+     "live": 107
     },
     "time": "6:30 PM",
     "line": "GTWN -28.5",
     "live": {
-     "detail": "9:46 2nd",
-     "as_of": "7:58 PM"
+     "detail": "5:10 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -24795,7 +24789,7 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 51
+     "live": 54
     },
     "home": {
      "team": "Rutgers",
@@ -24808,13 +24802,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 57
+     "live": 62
     },
     "time": "6:30 PM",
     "line": "MICH -7.5",
     "live": {
-     "detail": "11:58 2nd",
-     "as_of": "7:58 PM"
+     "detail": "8:56 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -24845,7 +24839,7 @@
      "seed": null,
      "rank": null,
      "record": "3-7",
-     "live": 42
+     "live": 44
     },
     "home": {
      "team": "South Florida",
@@ -24858,13 +24852,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 39
+     "live": 43
     },
     "time": "7:00 PM",
     "line": "USF -17.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:48 PM"
+     "detail": "17:47 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -24913,8 +24907,8 @@
     "time": "7:00 PM",
     "line": "JMU -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:48 PM"
+     "detail": "18:19 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -24945,7 +24939,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 34
+     "live": 36
     },
     "home": {
      "team": "New Haven",
@@ -24958,13 +24952,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 26
+     "live": 31
     },
     "time": "7:00 PM",
     "line": "NHVN -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:48 PM"
+     "detail": "15:45 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -24990,7 +24984,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 21
+     "live": 27
     },
     "home": {
      "team": "Norfolk St.",
@@ -25009,13 +25003,13 @@
      "seed": null,
      "rank": null,
      "record": "3-9",
-     "live": 43
+     "live": 50
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "18:15 2nd",
-     "as_of": "7:58 PM"
+     "detail": "14:26 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -25040,7 +25034,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 29
+     "live": 37
     },
     "home": {
      "team": "SIUE",
@@ -25060,13 +25054,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 29
+     "live": 37
     },
     "time": "7:00 PM",
     "line": "SIUE -2.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:48 PM"
+     "detail": "15:32 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -25111,13 +25105,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 36
+     "live": 39
     },
     "time": "7:00 PM",
     "line": "SBU -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:48 PM"
+     "detail": "19:03 2nd",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -25142,7 +25136,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 7
+     "live": 11
     },
     "home": {
      "team": "Marquette",
@@ -25161,13 +25155,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 28
+     "live": 41
     },
     "time": "7:30 PM",
     "line": "MARQ -33.5",
     "live": {
-     "detail": "7:58 1st",
-     "as_of": "7:58 PM"
+     "detail": "3:40 1st",
+     "as_of": "8:08 PM"
     }
    },
    {
@@ -25197,7 +25191,8 @@
      "opp_id": "239",
      "seed": null,
      "rank": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 5
     },
     "home": {
      "team": "Baylor",
@@ -25216,10 +25211,15 @@
      "opp_id": "2511",
      "seed": null,
      "rank": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 6
     },
     "time": "8:00 PM",
-    "line": "BAY -23.5"
+    "line": "BAY -23.5",
+    "live": {
+     "detail": "16:06 1st",
+     "as_of": "8:08 PM"
+    }
    },
    {
     "id": "401920956",
@@ -25248,7 +25248,8 @@
      "opp_id": "79",
      "seed": null,
      "rank": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 8
     },
     "home": {
      "team": "Southern Illinois",
@@ -25260,10 +25261,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 8
     },
     "time": "8:00 PM",
-    "line": "SIU -10.5"
+    "line": "SIU -10.5",
+    "live": {
+     "detail": "15:58 1st",
+     "as_of": "8:08 PM"
+    }
    },
    {
     "id": "401921886",
