@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 21:09 EST",
- "scores_updated": "9:09 PM",
+ "updated": "2026-12-09 21:19 EST",
+ "scores_updated": "9:19 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24834,13 +24834,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 78
+     "live": 83
     },
     "time": "7:00 PM",
     "line": "USF -17.5",
     "live": {
-     "detail": "1:42 OT",
-     "as_of": "9:09 PM"
+     "detail": "0:05 OT",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -25088,7 +25088,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 42
+     "live": 45
     },
     "home": {
      "team": "Marquette",
@@ -25107,13 +25107,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 91
+     "live": 96
     },
     "time": "7:30 PM",
     "line": "MARQ -33.5",
     "live": {
-     "detail": "4:06 2nd",
-     "as_of": "9:09 PM"
+     "detail": "0:39 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -25144,7 +25144,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 34
+     "live": 40
     },
     "home": {
      "team": "Baylor",
@@ -25164,13 +25164,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 36
+     "live": 47
     },
     "time": "8:00 PM",
     "line": "BAY -23.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:59 PM"
+     "detail": "15:49 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -25201,7 +25201,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 30
+     "live": 32
     },
     "home": {
      "team": "Southern Illinois",
@@ -25214,13 +25214,13 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 37
+     "live": 45
     },
     "time": "8:00 PM",
     "line": "SIU -10.5",
     "live": {
-     "detail": "18:54 2nd",
-     "as_of": "9:09 PM"
+     "detail": "15:24 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -25245,7 +25245,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 10
+     "live": 14
     },
     "home": {
      "team": "Maryland",
@@ -25264,13 +25264,13 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 10
+     "live": 12
     },
     "time": "8:30 PM",
     "line": "MSU -3.5",
     "live": {
-     "detail": "10:04 1st",
-     "as_of": "9:09 PM"
+     "detail": "6:54 1st",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -25295,7 +25295,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 12
+     "live": 20
     },
     "home": {
      "team": "Robert Morris",
@@ -25319,8 +25319,8 @@
     "time": "8:30 PM",
     "line": "DUQ -9.5",
     "live": {
-     "detail": "7:55 1st",
-     "as_of": "9:09 PM"
+     "detail": "3:50 1st",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -25351,7 +25351,7 @@
      "seed": null,
      "rank": null,
      "record": "1-9",
-     "live": 0
+     "live": 6
     },
     "home": {
      "team": "Gonzaga",
@@ -25364,13 +25364,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 2
+     "live": 13
     },
     "time": "9:00 PM",
     "line": "GONZ -36.5",
     "live": {
-     "detail": "18:20 1st",
-     "as_of": "9:09 PM"
+     "detail": "14:19 1st",
+     "as_of": "9:19 PM"
     }
    },
    {
