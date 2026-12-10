@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 22:39 EST",
- "scores_updated": "10:39 PM",
+ "updated": "2026-12-09 22:49 EST",
+ "scores_updated": "10:49 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -25221,7 +25221,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 59
+     "live": 63
     },
     "home": {
      "team": "Maryland",
@@ -25240,13 +25240,13 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 52
+     "live": 61
     },
     "time": "8:30 PM",
     "line": "MSU -3.5",
     "live": {
-     "detail": "8:00 2nd",
-     "as_of": "10:39 PM"
+     "detail": "5:18 2nd",
+     "as_of": "10:49 PM"
     }
    },
    {
@@ -25321,7 +25321,7 @@
      "seed": null,
      "rank": null,
      "record": "1-9",
-     "live": 45
+     "live": 48
     },
     "home": {
      "team": "Gonzaga",
@@ -25334,13 +25334,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 69
+     "live": 74
     },
     "time": "9:00 PM",
     "line": "GONZ -36.5",
     "live": {
-     "detail": "8:57 2nd",
-     "as_of": "10:39 PM"
+     "detail": "5:00 2nd",
+     "as_of": "10:49 PM"
     }
    },
    {
@@ -25365,7 +25365,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 30
+     "live": 32
     },
     "home": {
      "team": "BYU",
@@ -25386,13 +25386,13 @@
      "seed": null,
      "rank": 19,
      "record": "8-1",
-     "live": 32
+     "live": 40
     },
     "time": "10:00 PM",
     "line": "BYU -4.5",
     "live": {
-     "detail": "4:37 1st",
-     "as_of": "10:39 PM"
+     "detail": "1:48 1st",
+     "as_of": "10:49 PM"
     }
    },
    {
@@ -25417,7 +25417,7 @@
      "final": null,
      "won": null,
      "record": "2-7",
-     "live": 30
+     "live": 32
     },
     "home": {
      "team": "Saint Mary's",
@@ -25437,13 +25437,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 35
+     "live": 39
     },
     "time": "10:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "3:34 1st",
-     "as_of": "10:39 PM"
+     "detail": "Halftime",
+     "as_of": "10:49 PM"
     }
    }
   ]
