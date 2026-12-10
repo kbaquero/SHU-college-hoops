@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 23:49 EST",
- "scores_updated": "11:49 PM",
+ "updated": "2026-12-09 23:59 EST",
+ "scores_updated": "11:59 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -25353,7 +25353,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 85
+     "live": 87
     },
     "home": {
      "team": "BYU",
@@ -25374,13 +25374,13 @@
      "seed": null,
      "rank": 19,
      "record": "8-1",
-     "live": 68
+     "live": 77
     },
     "time": "10:00 PM",
     "line": "BYU -4.5",
     "live": {
-     "detail": "6:03 2nd",
-     "as_of": "11:49 PM"
+     "detail": "3:38 2nd",
+     "as_of": "11:59 PM"
     }
    },
    {
@@ -25405,7 +25405,7 @@
      "final": null,
      "won": null,
      "record": "2-7",
-     "live": 65
+     "live": 73
     },
     "home": {
      "team": "Saint Mary's",
@@ -25425,13 +25425,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 68
+     "live": 76
     },
     "time": "10:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "2:26 2nd",
-     "as_of": "11:49 PM"
+     "detail": "0:03 2nd",
+     "as_of": "11:59 PM"
     }
    }
   ]
