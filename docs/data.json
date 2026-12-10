@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 22:29 EST",
- "scores_updated": "10:29 PM",
+ "updated": "2026-12-09 22:39 EST",
+ "scores_updated": "10:39 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -25221,7 +25221,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 57
+     "live": 59
     },
     "home": {
      "team": "Maryland",
@@ -25245,8 +25245,8 @@
     "time": "8:30 PM",
     "line": "MSU -3.5",
     "live": {
-     "detail": "9:27 2nd",
-     "as_of": "10:29 PM"
+     "detail": "8:00 2nd",
+     "as_of": "10:39 PM"
     }
    },
    {
@@ -25255,7 +25255,7 @@
     "tbd": false,
     "tv": "SportsNet PIT",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25268,10 +25268,9 @@
      "id": "2184",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-3",
-     "live": 59
+     "final": 66,
+     "won": true,
+     "record": "7-3"
     },
     "home": {
      "team": "Robert Morris",
@@ -25280,24 +25279,19 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Duquesne",
      "pts": 0,
-     "final": null,
+     "final": 43,
      "opp_final": null,
      "opp_id": "2184",
      "seed": null,
      "rank": null,
-     "record": "2-8",
-     "live": 39
+     "record": "2-9"
     },
     "time": "8:30 PM",
-    "line": "DUQ -9.5",
-    "live": {
-     "detail": "3:41 2nd",
-     "as_of": "10:29 PM"
-    }
+    "line": "DUQ -9.5"
    },
    {
     "id": "401929188",
@@ -25327,7 +25321,7 @@
      "seed": null,
      "rank": null,
      "record": "1-9",
-     "live": 39
+     "live": 45
     },
     "home": {
      "team": "Gonzaga",
@@ -25340,13 +25334,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 60
+     "live": 69
     },
     "time": "9:00 PM",
     "line": "GONZ -36.5",
     "live": {
-     "detail": "12:10 2nd",
-     "as_of": "10:29 PM"
+     "detail": "8:57 2nd",
+     "as_of": "10:39 PM"
     }
    },
    {
@@ -25371,7 +25365,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 23
+     "live": 30
     },
     "home": {
      "team": "BYU",
@@ -25392,13 +25386,13 @@
      "seed": null,
      "rank": 19,
      "record": "8-1",
-     "live": 24
+     "live": 32
     },
     "time": "10:00 PM",
     "line": "BYU -4.5",
     "live": {
-     "detail": "8:10 1st",
-     "as_of": "10:29 PM"
+     "detail": "4:37 1st",
+     "as_of": "10:39 PM"
     }
    },
    {
@@ -25423,7 +25417,7 @@
      "final": null,
      "won": null,
      "record": "2-7",
-     "live": 20
+     "live": 30
     },
     "home": {
      "team": "Saint Mary's",
@@ -25443,13 +25437,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 27
+     "live": 35
     },
     "time": "10:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "7:50 1st",
-     "as_of": "10:29 PM"
+     "detail": "3:34 1st",
+     "as_of": "10:39 PM"
     }
    }
   ]
