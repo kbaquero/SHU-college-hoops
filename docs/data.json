@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 23:59 EST",
- "scores_updated": "11:59 PM",
+ "updated": "2026-12-10 00:09 EST",
+ "scores_updated": "12:09 AM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -25337,7 +25337,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25350,10 +25350,9 @@
      "id": "328",
      "seed": null,
      "rank": 25,
-     "final": null,
-     "won": null,
-     "record": "8-1",
-     "live": 87
+     "final": 95,
+     "won": true,
+     "record": "9-1"
     },
     "home": {
      "team": "BYU",
@@ -25364,24 +25363,19 @@
       "Marty C.",
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Utah St.",
      "pts": 0,
-     "final": null,
+     "final": 82,
      "opp_final": null,
      "opp_id": "328",
      "seed": null,
      "rank": 19,
-     "record": "8-1",
-     "live": 77
+     "record": "8-2"
     },
     "time": "10:00 PM",
-    "line": "BYU -4.5",
-    "live": {
-     "detail": "3:38 2nd",
-     "as_of": "11:59 PM"
-    }
+    "line": "BYU -4.5"
    },
    {
     "id": "401917564",
@@ -25389,7 +25383,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25402,10 +25396,9 @@
      "id": "166",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "2-7",
-     "live": 73
+     "final": 73,
+     "won": false,
+     "record": "2-8"
     },
     "home": {
      "team": "Saint Mary's",
@@ -25415,24 +25408,19 @@
       "Dennis S.",
       "Ben D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "New Mexico St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 77,
      "opp_final": null,
      "opp_id": "166",
      "seed": null,
      "rank": null,
-     "record": "8-3",
-     "live": 76
+     "record": "9-3"
     },
     "time": "10:00 PM",
-    "line": "SMC -17.5",
-    "live": {
-     "detail": "0:03 2nd",
-     "as_of": "11:59 PM"
-    }
+    "line": "SMC -17.5"
    }
   ]
  },
