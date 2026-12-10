@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 22:19 EST",
- "scores_updated": "10:19 PM",
+ "updated": "2026-12-09 22:29 EST",
+ "scores_updated": "10:29 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -25221,7 +25221,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 52
+     "live": 57
     },
     "home": {
      "team": "Maryland",
@@ -25240,13 +25240,13 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 48
+     "live": 52
     },
     "time": "8:30 PM",
     "line": "MSU -3.5",
     "live": {
-     "detail": "11:33 2nd",
-     "as_of": "10:19 PM"
+     "detail": "9:27 2nd",
+     "as_of": "10:29 PM"
     }
    },
    {
@@ -25271,7 +25271,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 55
+     "live": 59
     },
     "home": {
      "team": "Robert Morris",
@@ -25290,13 +25290,13 @@
      "seed": null,
      "rank": null,
      "record": "2-8",
-     "live": 31
+     "live": 39
     },
     "time": "8:30 PM",
     "line": "DUQ -9.5",
     "live": {
-     "detail": "7:23 2nd",
-     "as_of": "10:19 PM"
+     "detail": "3:41 2nd",
+     "as_of": "10:29 PM"
     }
    },
    {
@@ -25327,7 +25327,7 @@
      "seed": null,
      "rank": null,
      "record": "1-9",
-     "live": 35
+     "live": 39
     },
     "home": {
      "team": "Gonzaga",
@@ -25340,13 +25340,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 54
+     "live": 60
     },
     "time": "9:00 PM",
     "line": "GONZ -36.5",
     "live": {
-     "detail": "15:44 2nd",
-     "as_of": "10:19 PM"
+     "detail": "12:10 2nd",
+     "as_of": "10:29 PM"
     }
    },
    {
@@ -25371,7 +25371,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 17
+     "live": 23
     },
     "home": {
      "team": "BYU",
@@ -25392,13 +25392,13 @@
      "seed": null,
      "rank": 19,
      "record": "8-1",
-     "live": 16
+     "live": 24
     },
     "time": "10:00 PM",
     "line": "BYU -4.5",
     "live": {
-     "detail": "11:34 1st",
-     "as_of": "10:19 PM"
+     "detail": "8:10 1st",
+     "as_of": "10:29 PM"
     }
    },
    {
@@ -25423,7 +25423,7 @@
      "final": null,
      "won": null,
      "record": "2-7",
-     "live": 14
+     "live": 20
     },
     "home": {
      "team": "Saint Mary's",
@@ -25443,13 +25443,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 18
+     "live": 27
     },
     "time": "10:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "11:08 1st",
-     "as_of": "10:19 PM"
+     "detail": "7:50 1st",
+     "as_of": "10:29 PM"
     }
    }
   ]
