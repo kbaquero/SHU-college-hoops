@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 19:48 EST",
- "scores_updated": "7:48 PM",
+ "updated": "2026-12-09 19:58 EST",
+ "scores_updated": "7:58 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -24641,7 +24641,7 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 79
+     "live": 86
     },
     "home": {
      "team": "Pittsburgh",
@@ -24654,13 +24654,13 @@
      "final": null,
      "won": null,
      "record": "10-0",
-     "live": 40
+     "live": 49
     },
     "time": "6:00 PM",
     "line": "WVU -3.5",
     "live": {
-     "detail": "7:14 2nd",
-     "as_of": "7:48 PM"
+     "detail": "3:53 2nd",
+     "as_of": "7:58 PM"
     }
    },
    {
@@ -24685,7 +24685,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 65
+     "live": 71
     },
     "home": {
      "team": "Wofford",
@@ -24704,13 +24704,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 62
+     "live": 66
     },
     "time": "6:00 PM",
     "line": "WOF -5.5",
     "live": {
-     "detail": "2:37 2nd",
-     "as_of": "7:48 PM"
+     "detail": "0:34 2nd",
+     "as_of": "7:58 PM"
     }
    },
    {
@@ -24735,7 +24735,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 57
+     "live": 64
     },
     "home": {
      "team": "Georgetown",
@@ -24754,13 +24754,13 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 80
+     "live": 99
     },
     "time": "6:30 PM",
     "line": "GTWN -28.5",
     "live": {
-     "detail": "13:42 2nd",
-     "as_of": "7:48 PM"
+     "detail": "9:46 2nd",
+     "as_of": "7:58 PM"
     }
    },
    {
@@ -24795,7 +24795,7 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 44
+     "live": 51
     },
     "home": {
      "team": "Rutgers",
@@ -24808,13 +24808,13 @@
      "final": null,
      "won": null,
      "record": "5-3",
-     "live": 45
+     "live": 57
     },
     "time": "6:30 PM",
     "line": "MICH -7.5",
     "live": {
-     "detail": "15:12 2nd",
-     "as_of": "7:48 PM"
+     "detail": "11:58 2nd",
+     "as_of": "7:58 PM"
     }
    },
    {
@@ -24990,7 +24990,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 20
+     "live": 21
     },
     "home": {
      "team": "Norfolk St.",
@@ -25009,13 +25009,13 @@
      "seed": null,
      "rank": null,
      "record": "3-9",
-     "live": 40
+     "live": 43
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:48 PM"
+     "detail": "18:15 2nd",
+     "as_of": "7:58 PM"
     }
    },
    {
@@ -25142,7 +25142,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 3
+     "live": 7
     },
     "home": {
      "team": "Marquette",
@@ -25161,13 +25161,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 20
+     "live": 28
     },
     "time": "7:30 PM",
     "line": "MARQ -33.5",
     "live": {
-     "detail": "12:24 1st",
-     "as_of": "7:48 PM"
+     "detail": "7:58 1st",
+     "as_of": "7:58 PM"
     }
    },
    {
