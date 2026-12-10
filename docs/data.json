@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 22:49 EST",
- "scores_updated": "10:49 PM",
+ "updated": "2026-12-09 22:59 EST",
+ "scores_updated": "10:59 PM",
  "through": "Tue, Dec 8",
  "season": 2027,
  "standings": [
@@ -25221,7 +25221,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 63
+     "live": 70
     },
     "home": {
      "team": "Maryland",
@@ -25240,13 +25240,13 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 61
+     "live": 62
     },
     "time": "8:30 PM",
     "line": "MSU -3.5",
     "live": {
-     "detail": "5:18 2nd",
-     "as_of": "10:49 PM"
+     "detail": "1:55 2nd",
+     "as_of": "10:59 PM"
     }
    },
    {
@@ -25334,13 +25334,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 74
+     "live": 80
     },
     "time": "9:00 PM",
     "line": "GONZ -36.5",
     "live": {
-     "detail": "5:00 2nd",
-     "as_of": "10:49 PM"
+     "detail": "3:48 2nd",
+     "as_of": "10:59 PM"
     }
    },
    {
@@ -25365,7 +25365,7 @@
      "final": null,
      "won": null,
      "record": "8-1",
-     "live": 32
+     "live": 40
     },
     "home": {
      "team": "BYU",
@@ -25391,8 +25391,8 @@
     "time": "10:00 PM",
     "line": "BYU -4.5",
     "live": {
-     "detail": "1:48 1st",
-     "as_of": "10:49 PM"
+     "detail": "Halftime",
+     "as_of": "10:59 PM"
     }
    },
    {
