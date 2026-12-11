@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 22:23 EST",
+ "updated": "2026-12-10 22:33 EST",
  "through": "Wed, Dec 9",
  "season": 2027,
  "standings": [
@@ -25294,7 +25294,7 @@
     "tbd": false,
     "tv": "BET",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25307,10 +25307,9 @@
      "id": "2350",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-4",
-     "live": 69
+     "final": 71,
+     "won": true,
+     "record": "6-4"
     },
     "home": {
      "team": "Howard",
@@ -25321,24 +25320,19 @@
       "Sean P.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Loyola Chicago",
      "pts": 0,
-     "final": null,
+     "final": 61,
      "opp_final": null,
      "opp_id": "2350",
      "seed": null,
      "rank": null,
-     "record": "6-4",
-     "live": 57
+     "record": "6-5"
     },
     "time": "8:00 PM",
-    "line": "LUC -1.5",
-    "live": {
-     "detail": "0:33 2nd",
-     "as_of": "10:23 PM"
-    }
+    "line": "LUC -1.5"
    }
   ]
  },
@@ -26206,5 +26200,5 @@
   "date": "2026-12-10",
   "id": "401920697"
  },
- "scores_updated": "10:23 PM"
+ "scores_updated": "10:33 PM"
 }
