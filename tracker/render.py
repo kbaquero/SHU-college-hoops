@@ -281,10 +281,22 @@ svg text{fill:var(--mute);font-size:11px}
 .vinfo .none{color:var(--mute)}
 .vinfo .vby{margin-top:3px}
 .vinfo .vtap{color:var(--mute);font-size:12px;margin-top:8px}
+.hh-pick{display:flex;align-items:center;gap:8px;padding:12px 12px 4px;font-size:13px;color:var(--mute)}
+.hh-pick select{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 8px;min-width:0;flex:1}
+.hh-pick select#hh-a{color:var(--me);border-color:var(--me)}
+#hh-chart{position:relative}#hh-chart svg{display:block;font-size:11px;fill:var(--mute)}
+#hh-chart .ctip{position:absolute;top:6px;pointer-events:none}
+#hh-info{border-top:1px solid var(--line);padding:10px 12px 12px;font-size:13px}
+.hh-cols{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
+.hh-cols h4{margin:0 0 2px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);display:flex;justify-content:space-between}
+.hh-cols h4.a{color:var(--me)}
+.hh-row{display:flex;justify-content:space-between;gap:6px;white-space:nowrap}.hh-row span:first-child{overflow:hidden;text-overflow:ellipsis}
+.hh-row b{font-variant-numeric:tabular-nums}
+.hh-sub{color:var(--mute);margin-top:8px}.hh-sub b{color:var(--ink)}
 .vinfo{border-top:1px solid var(--line);padding:9px 12px 11px;font-size:13px;color:var(--mute);min-height:20px}
 .vinfo b{color:var(--ink)}
 
-.h2row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 10px}.h2row h2{margin:0}.h2row-note{margin-top:32px;margin-bottom:2px}
+.h2row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 10px}.h2row h2{margin:0}.h2row-note{margin-top:32px;margin-bottom:2px}.h2row-hh{margin-top:32px}
 .rng{display:inline-flex;flex-shrink:0;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px;font-size:12px}
 .rng button{all:unset;cursor:pointer;padding:4px 10px;border-radius:6px;color:var(--mute);font-weight:600}
 .rng button.on{background:var(--line);color:var(--ink)}
@@ -366,6 +378,8 @@ svg text{fill:var(--mute);font-size:11px}
 <div class="h2row h2row-note"><h2 class="withnote"><span class="xw">Points behind</span><span class="xs">Behind</span> the leader</h2><div class="rng" role="group" aria-label="Date range" hidden><button type="button" data-r="season">Season</button><button type="button" data-r="14">2 wks</button></div></div>
 <div class="h2note">The leader sits on the top line at 0</div>
 <div class="card"><div id="behind"></div></div>
+<div class="h2row h2row-hh"><h2>Head to head</h2><div class="rng" role="group" aria-label="Date range" hidden><button type="button" data-r="season">Season</button><button type="button" data-r="14">2 wks</button></div></div>
+<div class="card h2h"><div class="hh-pick"><select id="hh-a" aria-label="First entry"></select><span>vs</span><select id="hh-b" aria-label="Second entry"></select></div><div id="hh-chart"></div><div id="hh-info"></div></div>
 <h2>Value</h2>
 <div class="card"><div id="value"></div><div id="value-info" class="vinfo">Tap a dot to see the team.</div></div>
 <p class="sub">Every picked team: salary vs. points so far, split at the $10 average pick and the average picked team's points. Early in the season most teams sit on top of each other, and they spread out as games pile up.</p>
@@ -849,6 +863,77 @@ const charts = [
     value: (h, e) => Math.max(...Object.values(h.totals)) - (h.totals[e] || 0),
     aria: 'Points behind the leader over time for every entry', empty: 'The chart fills in after a couple of daily updates.'}),
 ];
+// Head to head: one entry minus another, day by day (above 0 = the first one leads), then the teams that make the difference
+const h2h = (() => {
+  const H0 = D.history || [], A = $('#hh-a'), B = $('#hh-b'), el = $('#hh-chart'), info = $('#hh-info');
+  const byRank = ST.map(s => s.entry), alpha = [...byRank].sort((a, b) => a.localeCompare(b));
+  const teamsOf = e => (D.standings.find(s => s.entry === e) || {}).teams || [];
+  const opts = alpha.map(e => `<option value="${esc(e)}">${esc(e)}</option>`).join('');
+  A.innerHTML = opts; B.innerHTML = opts;
+  const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+  let H = H0, G = null;
+  // the opponent defaults to whoever sits right above (the leader gets the runner-up)
+  const nextTo = e => { const i = byRank.indexOf(e); return byRank[i > 0 ? i - 1 : 1]; };
+  A.value = byRank[0]; B.value = nextTo(A.value);
+  function draw() {
+    const a = A.value, b = B.value;
+    if (H.length < 2) { el.innerHTML = ''; return; }
+    const gap = H.map(h => (h.totals[a] || 0) - (h.totals[b] || 0));
+    const W = Math.max(280, el.clientWidth), Ht = W < 520 ? 230 : 250, P = {l: 50, r: 14, t: 12, b: 26};
+    // even above and below 0, so each side's half (and its name on the axis) is the same size
+    const m = Math.max(1, ...gap.map(Math.abs)), hi = m, lo = -m, span = hi - lo;
+    const step = [1, 2, 5, 10, 20].find(v => span / v <= 5) || 20;
+    const max = Math.ceil(hi / step) * step, min = Math.floor(lo / step) * step;
+    const x = i => P.l + (W - P.l - P.r) * i / (H.length - 1), y = v => P.t + (Ht - P.t - P.b) * (max - v) / (max - min);
+    const pts = gap.map((v, i) => `${x(i)},${y(v)}`).join(' '), z = y(0);
+    const area = `${x(0)},${z} ${pts} ${x(H.length - 1)},${z}`;
+    let s = `<svg width="${W}" height="${Ht}" viewBox="0 0 ${W} ${Ht}" role="img" aria-label="${esc(a)} minus ${esc(b)} over time">
+      <defs><clipPath id="hh-up"><rect x="0" y="0" width="${W}" height="${z}"/></clipPath><clipPath id="hh-dn"><rect x="0" y="${z}" width="${W}" height="${Ht}"/></clipPath></defs>`;
+    for (let v = min; v <= max; v += step) s += `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity="${v ? .08 : .35}"/><text x="${P.l - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' + v : v < 0 ? '−' + -v : 0}</text>`;
+    s += `<text x="${P.l}" y="${Ht - 6}">${fmt(H[0].date)}</text><text x="${W - P.r}" y="${Ht - 6}" text-anchor="end">${fmt(H[H.length - 1].date)}</text>`;
+    // the axis says whose side is whose: the first entry ahead going up, the second going down
+    const mid = (u, v) => (u + v) / 2;
+    s += `<text transform="translate(16 ${mid(y(max) + 12, z)}) rotate(-90)" text-anchor="middle" style="fill:var(--me);font-weight:600">${esc(a)}</text>`;
+    s += `<text transform="translate(16 ${mid(z, y(min) - 12)}) rotate(-90)" text-anchor="middle" style="font-weight:600">${esc(b)}</text>`;
+    s += `<text x="12" y="${y(max) + 4}" text-anchor="middle" style="fill:var(--me)">▲</text><text x="12" y="${y(min) + 4}" text-anchor="middle">▼</text>`;
+    const room = (W - P.l - P.r) / 80, k = [1, 2, 3, 7, 14, 28, 56].find(v => (H.length - 1) / v <= room) || 56;
+    for (let i = k; i < H.length - 1; i += k) if (x(i) - P.l >= 56 && W - P.r - x(i) >= 56) s += `<line x1="${x(i)}" x2="${x(i)}" y1="${P.t}" y2="${Ht - P.b}" stroke="currentColor" opacity=".06"/><text x="${x(i)}" y="${Ht - 6}" text-anchor="middle">${fmt(H[i].date)}</text>`;
+    s += `<polygon points="${area}" fill="var(--me)" opacity=".22" clip-path="url(#hh-up)"/><polygon points="${area}" fill="var(--mute)" opacity=".22" clip-path="url(#hh-dn)"/>`;
+    s += `<polyline points="${pts}" fill="none" stroke="var(--me)" stroke-width="2.5" stroke-linejoin="round" clip-path="url(#hh-up)"/><polyline points="${pts}" fill="none" stroke="var(--mute)" stroke-width="2.5" stroke-linejoin="round" clip-path="url(#hh-dn)"/>`;
+    const last = gap[gap.length - 1];
+    s += `<circle cx="${x(H.length - 1)}" cy="${y(last)}" r="4" fill="${last >= 0 ? 'var(--me)' : 'var(--mute)'}"/><g class="xh"></g></svg><div class="ctip" hidden></div>`;
+    el.innerHTML = s; G = {x, y, W, P, Ht, gap};
+    // where the gap comes from: shared teams cancel out; the rest, side by side
+    const ta = teamsOf(a), tb = teamsOf(b), shared = ta.filter(t => tb.includes(t));
+    const only = (ts, o) => ts.filter(t => !o.includes(t)).map(t => [t, T[t]?.total || 0]).sort((p, q) => q[1] - p[1] || p[0].localeCompare(q[0]));
+    const oa = only(ta, tb), ob = only(tb, ta), sum = l => l.reduce((n, [, v]) => n + v, 0);
+    const col = (e, l, cls) => `<div><h4 class="${cls}"><span>${esc(e)}</span><span>${sum(l)}</span></h4>${l.map(([t, v]) => `<div class="hh-row"><span>${esc(t)}</span><b>${v}</b></div>`).join('')}</div>`;
+    // games their teams have played against each other (shared teams left out: those count for both)
+    let w = 0, l = 0;
+    oa.forEach(([t]) => (T[t]?.games || []).forEach(g => { if (g.completed && ob.some(([u]) => u === g.opp_name)) g.won ? w++ : l++; }));
+    info.innerHTML = `<div class="hh-cols">${col(a, oa, 'a')}${col(b, ob, '')}</div>` +
+      `<div class="hh-sub">${shared.length ? `Shared: ${shared.map(esc).join(', ')} <b>(+${sum(shared.map(t => [t, T[t]?.total || 0]))} each)</b>` : 'No shared teams'}</div>` +
+      (w + l ? `<div class="hh-sub">${esc(a)}'s teams vs ${esc(b)}'s: <b>${w}-${l}</b></div>` : '');
+  }
+  const hide = () => { const g = el.querySelector('.xh'), t = el.querySelector('.ctip'); if (g) g.innerHTML = ''; if (t) t.hidden = true; };
+  const scrub = ev => {
+    const svg = el.querySelector('svg'); if (!svg || !G) return;
+    const r = svg.getBoundingClientRect(), i = Math.round((ev.clientX - r.left - G.P.l) / (G.W - G.P.l - G.P.r) * (H.length - 1));
+    if (i < 0 || i >= H.length) return hide();
+    const v = G.gap[i], cx = G.x(i);
+    el.querySelector('.xh').innerHTML = `<line x1="${cx}" x2="${cx}" y1="${G.P.t}" y2="${G.Ht - G.P.b}" stroke="currentColor" opacity=".35"/><circle cx="${cx}" cy="${G.y(v)}" r="4.5" fill="${v >= 0 ? 'var(--me)' : 'var(--mute)'}" stroke="var(--card)" stroke-width="2"/>`;
+    const t = el.querySelector('.ctip');
+    t.innerHTML = `<div class="d">${fmt(H[i].date)}</div><b>${v ? esc(v > 0 ? A.value : B.value) + ' up ' + Math.abs(v) : 'Tied'}</b>`;
+    t.hidden = false; const tw = t.offsetWidth; t.style.left = Math.max(0, cx + 12 + tw > G.W ? cx - 12 - tw : cx + 12) + 'px';
+  };
+  ['pointermove', 'pointerdown'].forEach(n => el.addEventListener(n, scrub));
+  el.addEventListener('pointerleave', hide);
+  A.onchange = () => { if (B.value === A.value) B.value = nextTo(A.value); draw(); };
+  B.onchange = () => { if (B.value === A.value) A.value = nextTo(B.value); draw(); };
+  return {follow(me) { if (me && byRank.includes(me)) { A.value = me; B.value = nextTo(me); } draw(); }, redraw: draw,
+          range(n) { H = n && H0.length > n + 1 ? H0.slice(-(n + 1)) : H0; hide(); draw(); }};
+})();
+charts.push(h2h);
 window.chartFollowMe = me => charts.forEach(c => c.follow(me));
 window.chartRedraw = () => charts.forEach(c => c.redraw());
 // Season | 2 wks: one switch for both line charts, remembered on this device; shown once the season is longer than the window
