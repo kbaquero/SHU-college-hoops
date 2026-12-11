@@ -291,7 +291,7 @@ svg text{fill:var(--mute);font-size:11px}
 .hh-cols h4{margin:0 0 2px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);display:flex;justify-content:space-between}
 .hh-cols h4.a{color:var(--me)}
 .hh-row{display:flex;justify-content:space-between;gap:6px;white-space:nowrap}.hh-row span:first-child{overflow:hidden;text-overflow:ellipsis}
-.hh-row b{font-variant-numeric:tabular-nums}
+.hh-row b{font-variant-numeric:tabular-nums}.hh-row.sh{color:var(--accent)}
 .hh-sub{color:var(--mute);margin-top:8px}.hh-sub b{color:var(--ink)}
 .vinfo{border-top:1px solid var(--line);padding:9px 12px 11px;font-size:13px;color:var(--mute);min-height:20px}
 .vinfo b{color:var(--ink)}
@@ -907,12 +907,14 @@ const h2h = (() => {
     const ta = teamsOf(a), tb = teamsOf(b), shared = ta.filter(t => tb.includes(t));
     const only = (ts, o) => ts.filter(t => !o.includes(t)).map(t => [t, T[t]?.total || 0]).sort((p, q) => q[1] - p[1] || p[0].localeCompare(q[0]));
     const oa = only(ta, tb), ob = only(tb, ta), sum = l => l.reduce((n, [, v]) => n + v, 0);
-    const col = (e, l, cls) => `<div><h4 class="${cls}"><span>${esc(e)}</span><span>${sum(l)}</span></h4>${l.map(([t, v]) => `<div class="hh-row"><span>${esc(t)}</span><b>${v}</b></div>`).join('')}</div>`;
+    // each entry's whole list by points; the teams they both own (which cancel out) in orange
+    const all = ts => ts.map(t => [t, T[t]?.total || 0]).sort((p, q) => q[1] - p[1] || p[0].localeCompare(q[0]));
+    const col = (e, ts, cls) => { const l = all(ts); return `<div><h4 class="${cls}"><span>${esc(e)}</span><span>${sum(l)}</span></h4>${l.map(([t, v]) =>
+      `<div class="hh-row${shared.includes(t) ? ' sh' : ''}"><span>${esc(t)}</span><b>${v}</b></div>`).join('')}</div>`; };
     // games their teams have played against each other (shared teams left out: those count for both)
     let w = 0, l = 0;
     oa.forEach(([t]) => (T[t]?.games || []).forEach(g => { if (g.completed && ob.some(([u]) => u === g.opp_name)) g.won ? w++ : l++; }));
-    info.innerHTML = `<div class="hh-cols">${col(a, oa, 'a')}${col(b, ob, '')}</div>` +
-      `<div class="hh-sub">${shared.length ? `Shared: ${shared.map(esc).join(', ')} <b>(+${sum(shared.map(t => [t, T[t]?.total || 0]))} each)</b>` : 'No shared teams'}</div>` +
+    info.innerHTML = `<div class="hh-cols">${col(a, ta, 'a')}${col(b, tb, '')}</div>` +
       (w + l ? `<div class="hh-sub">${esc(a)}'s teams vs ${esc(b)}'s: <b>${w}-${l}</b></div>` : '');
   }
   const hide = () => { const g = el.querySelector('.xh'), t = el.querySelector('.ctip'); if (g) g.innerHTML = ''; if (t) t.hidden = true; };
