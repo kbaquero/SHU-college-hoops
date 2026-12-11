@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 19:43 EST",
+ "updated": "2026-12-10 19:53 EST",
  "through": "Wed, Dec 9",
  "season": 2027,
  "standings": [
@@ -25128,7 +25128,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 27
+     "live": 29
     },
     "home": {
      "team": "Iowa",
@@ -25147,13 +25147,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 22
+     "live": 23
     },
     "time": "7:00 PM",
     "line": "ISU -1.5",
     "live": {
-     "detail": "3:42 1st",
-     "as_of": "7:43 PM"
+     "detail": "0:00 1st",
+     "as_of": "7:53 PM"
     }
    },
    {
@@ -25189,7 +25189,7 @@
      "seed": null,
      "rank": null,
      "record": "3-9",
-     "live": 42
+     "live": 44
     },
     "home": {
      "team": "Merrimack",
@@ -25202,13 +25202,13 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 32
+     "live": 35
     },
     "time": "7:00 PM",
     "line": "MRMK -4.5",
     "live": {
-     "detail": "1:53 1st",
-     "as_of": "7:43 PM"
+     "detail": "Halftime",
+     "as_of": "7:53 PM"
     }
    },
    {
@@ -25233,7 +25233,7 @@
      "final": null,
      "won": null,
      "record": "2-10",
-     "live": 22
+     "live": 27
     },
     "home": {
      "team": "Virginia Tech",
@@ -25252,13 +25252,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 43
+     "live": 46
     },
     "time": "7:00 PM",
     "line": "VT -36.5",
     "live": {
-     "detail": "1:45 1st",
-     "as_of": "7:43 PM"
+     "detail": "Halftime",
+     "as_of": "7:53 PM"
     }
    },
    {
@@ -25283,7 +25283,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 7
+     "live": 11
     },
     "home": {
      "team": "McNeese",
@@ -25303,13 +25303,13 @@
      "seed": null,
      "rank": null,
      "record": "6-2",
-     "live": 8
+     "live": 20
     },
     "time": "7:30 PM",
     "line": "MCN -12.5",
     "live": {
-     "detail": "15:51 1st",
-     "as_of": "7:43 PM"
+     "detail": "11:38 1st",
+     "as_of": "7:53 PM"
     }
    },
    {
@@ -26224,5 +26224,5 @@
   "date": "2026-12-10",
   "id": "401920697"
  },
- "scores_updated": "7:43 PM"
+ "scores_updated": "7:53 PM"
 }
