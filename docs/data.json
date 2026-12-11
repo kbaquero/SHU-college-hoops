@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 21:23 EST",
+ "updated": "2026-12-10 21:33 EST",
  "through": "Wed, Dec 9",
  "season": 2027,
  "standings": [
@@ -25249,7 +25249,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25262,10 +25262,9 @@
      "id": "2572",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-6",
-     "live": 68
+     "final": 68,
+     "won": false,
+     "record": "5-7"
     },
     "home": {
      "team": "McNeese",
@@ -25275,24 +25274,19 @@
       "Dennis S.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Southern Miss",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 83,
      "opp_final": null,
      "opp_id": "2572",
      "seed": null,
      "rank": null,
-     "record": "6-2",
-     "live": 79
+     "record": "7-2"
     },
     "time": "7:30 PM",
-    "line": "MCN -12.5",
-    "live": {
-     "detail": "0:57 2nd",
-     "as_of": "9:23 PM"
-    }
+    "line": "MCN -12.5"
    },
    {
     "id": "401927394",
@@ -25316,7 +25310,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 43
+     "live": 45
     },
     "home": {
      "team": "Howard",
@@ -25337,13 +25331,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 32
+     "live": 41
     },
     "time": "8:00 PM",
     "line": "LUC -1.5",
     "live": {
-     "detail": "16:08 2nd",
-     "as_of": "9:23 PM"
+     "detail": "13:18 2nd",
+     "as_of": "9:33 PM"
     }
    }
   ]
@@ -26212,5 +26206,5 @@
   "date": "2026-12-10",
   "id": "401920697"
  },
- "scores_updated": "9:23 PM"
+ "scores_updated": "9:33 PM"
 }
