@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 20:03 EST",
+ "updated": "2026-12-10 20:13 EST",
  "through": "Wed, Dec 9",
  "season": 2027,
  "standings": [
@@ -25128,7 +25128,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 32
+     "live": 36
     },
     "home": {
      "team": "Iowa",
@@ -25147,13 +25147,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 23
+     "live": 28
     },
     "time": "7:00 PM",
     "line": "ISU -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:03 PM"
+     "detail": "17:32 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -25189,7 +25189,7 @@
      "seed": null,
      "rank": null,
      "record": "3-9",
-     "live": 47
+     "live": 54
     },
     "home": {
      "team": "Merrimack",
@@ -25202,13 +25202,13 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 37
+     "live": 46
     },
     "time": "7:00 PM",
     "line": "MRMK -4.5",
     "live": {
-     "detail": "19:21 2nd",
-     "as_of": "8:03 PM"
+     "detail": "15:32 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -25233,7 +25233,7 @@
      "final": null,
      "won": null,
      "record": "2-10",
-     "live": 27
+     "live": 31
     },
     "home": {
      "team": "Virginia Tech",
@@ -25252,13 +25252,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 51
+     "live": 54
     },
     "time": "7:00 PM",
     "line": "VT -36.5",
     "live": {
-     "detail": "18:56 2nd",
-     "as_of": "8:03 PM"
+     "detail": "15:54 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -25283,7 +25283,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 20
+     "live": 25
     },
     "home": {
      "team": "McNeese",
@@ -25303,13 +25303,13 @@
      "seed": null,
      "rank": null,
      "record": "6-2",
-     "live": 29
+     "live": 38
     },
     "time": "7:30 PM",
     "line": "MCN -12.5",
     "live": {
-     "detail": "6:45 1st",
-     "as_of": "8:03 PM"
+     "detail": "2:18 1st",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -25333,7 +25333,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-4"
+     "record": "5-4",
+     "live": 10
     },
     "home": {
      "team": "Howard",
@@ -25353,10 +25354,15 @@
      "opp_id": "2350",
      "seed": null,
      "rank": null,
-     "record": "6-4"
+     "record": "6-4",
+     "live": 4
     },
     "time": "8:00 PM",
-    "line": "LUC -1.5"
+    "line": "LUC -1.5",
+    "live": {
+     "detail": "16:12 1st",
+     "as_of": "8:13 PM"
+    }
    }
   ]
  },
@@ -26224,5 +26230,5 @@
   "date": "2026-12-10",
   "id": "401920697"
  },
- "scores_updated": "8:03 PM"
+ "scores_updated": "8:13 PM"
 }
