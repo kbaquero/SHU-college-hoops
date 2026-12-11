@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 21:13 EST",
+ "updated": "2026-12-10 21:23 EST",
  "through": "Wed, Dec 9",
  "season": 2027,
  "standings": [
@@ -25112,7 +25112,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25125,10 +25125,9 @@
      "id": "66",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-3",
-     "live": 73
+     "final": 73,
+     "won": true,
+     "record": "7-3"
     },
     "home": {
      "team": "Iowa",
@@ -25137,24 +25136,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Iowa St.",
      "pts": 0,
-     "final": null,
+     "final": 61,
      "opp_final": null,
      "opp_id": "66",
      "seed": null,
      "rank": null,
-     "record": "6-3",
-     "live": 61
+     "record": "6-4"
     },
     "time": "7:00 PM",
-    "line": "ISU -1.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "9:13 PM"
-    }
+    "line": "ISU -1.5"
    },
    {
     "id": "401920697",
@@ -25271,7 +25265,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 63
+     "live": 68
     },
     "home": {
      "team": "McNeese",
@@ -25291,13 +25285,13 @@
      "seed": null,
      "rank": null,
      "record": "6-2",
-     "live": 71
+     "live": 79
     },
     "time": "7:30 PM",
     "line": "MCN -12.5",
     "live": {
-     "detail": "3:58 2nd",
-     "as_of": "9:13 PM"
+     "detail": "0:57 2nd",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -25322,7 +25316,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "Howard",
@@ -25343,13 +25337,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 26
+     "live": 32
     },
     "time": "8:00 PM",
     "line": "LUC -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:03 PM"
+     "detail": "16:08 2nd",
+     "as_of": "9:23 PM"
     }
    }
   ]
@@ -26218,5 +26212,5 @@
   "date": "2026-12-10",
   "id": "401920697"
  },
- "scores_updated": "9:13 PM"
+ "scores_updated": "9:23 PM"
 }
