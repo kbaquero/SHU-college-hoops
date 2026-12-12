@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 23:35 EST",
+ "updated": "2026-12-11 23:45 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25459,7 +25459,7 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 54
+     "live": 58
     },
     "home": {
      "team": "San Diego St.",
@@ -25472,13 +25472,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 69
+     "live": 75
     },
     "time": "10:00 PM",
     "line": "SDSU -13.5",
     "live": {
-     "detail": "5:13 2nd",
-     "as_of": "11:35 PM"
+     "detail": "2:06 2nd",
+     "as_of": "11:45 PM"
     }
    },
    {
@@ -25503,7 +25503,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 60
+     "live": 64
     },
     "home": {
      "team": "UC Irvine",
@@ -25522,13 +25522,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 66
+     "live": 74
     },
     "time": "10:00 PM",
     "line": "UCI -11.5",
     "live": {
-     "detail": "11:30 2nd",
-     "as_of": "11:35 PM"
+     "detail": "7:53 2nd",
+     "as_of": "11:45 PM"
     }
    }
   ]
@@ -25769,5 +25769,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "11:35 PM"
+ "scores_updated": "11:45 PM"
 }
