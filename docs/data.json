@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:53 EST",
+ "updated": "2026-12-11 21:03 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25261,7 +25261,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25274,10 +25274,9 @@
      "id": "2430",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-6",
-     "live": 47
+     "final": 49,
+     "won": false,
+     "record": "4-7"
     },
     "home": {
      "team": "N.C. State",
@@ -25286,24 +25285,19 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UNC Greensboro",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 80,
      "opp_final": null,
      "opp_id": "2430",
      "seed": null,
      "rank": null,
-     "record": "8-2",
-     "live": 79
+     "record": "9-2"
     },
     "time": "7:00 PM",
-    "line": "NCSU -23.5",
-    "live": {
-     "detail": "1:03 2nd",
-     "as_of": "8:53 PM"
-    }
+    "line": "NCSU -23.5"
    },
    {
     "id": "401911402",
@@ -25401,8 +25395,8 @@
     "time": "8:00 PM",
     "line": "TENN -3.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "8:53 PM"
+     "detail": "Halftime",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -25427,7 +25421,7 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 19
+     "live": 29
     },
     "home": {
      "team": "Kansas St.",
@@ -25446,13 +25440,13 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 15
+     "live": 20
     },
     "time": "8:30 PM",
     "line": "WICH -6.5",
     "live": {
-     "detail": "9:25 1st",
-     "as_of": "8:53 PM"
+     "detail": "5:22 1st",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -25781,5 +25775,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "8:53 PM"
+ "scores_updated": "9:03 PM"
 }
