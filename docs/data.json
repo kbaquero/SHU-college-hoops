@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:13 EST",
+ "updated": "2026-12-11 19:23 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25277,7 +25277,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 2
+     "live": 10
     },
     "home": {
      "team": "N.C. State",
@@ -25296,13 +25296,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 18
+     "live": 30
     },
     "time": "7:00 PM",
     "line": "NCSU -23.5",
     "live": {
-     "detail": "14:18 1st",
-     "as_of": "7:13 PM"
+     "detail": "9:47 1st",
+     "as_of": "7:23 PM"
     }
    },
    {
@@ -25763,5 +25763,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "7:13 PM"
+ "scores_updated": "7:23 PM"
 }
