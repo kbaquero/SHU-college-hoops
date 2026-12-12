@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 23:45 EST",
+ "updated": "2026-12-11 23:55 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25437,7 +25437,7 @@
     "tbd": false,
     "tv": "YouTube",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25449,17 +25449,16 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "San Diego St.",
      "pts": 0,
-     "final": null,
+     "final": 60,
      "opp_final": null,
      "opp_id": "21",
      "seed": null,
      "rank": null,
-     "record": "5-5",
-     "live": 58
+     "record": "5-6"
     },
     "home": {
      "team": "San Diego St.",
@@ -25469,17 +25468,12 @@
      "id": "21",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-2",
-     "live": 75
+     "final": 81,
+     "won": true,
+     "record": "8-2"
     },
     "time": "10:00 PM",
-    "line": "SDSU -13.5",
-    "live": {
-     "detail": "2:06 2nd",
-     "as_of": "11:45 PM"
-    }
+    "line": "SDSU -13.5"
    },
    {
     "id": "401927391",
@@ -25503,7 +25497,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 64
+     "live": 66
     },
     "home": {
      "team": "UC Irvine",
@@ -25522,13 +25516,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 74
+     "live": 81
     },
     "time": "10:00 PM",
     "line": "UCI -11.5",
     "live": {
-     "detail": "7:53 2nd",
-     "as_of": "11:45 PM"
+     "detail": "4:06 2nd",
+     "as_of": "11:55 PM"
     }
    }
   ]
@@ -25769,5 +25763,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "11:45 PM"
+ "scores_updated": "11:55 PM"
 }
