@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 21:53 EST",
+ "updated": "2026-12-11 22:03 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25327,7 +25327,7 @@
      "seed": null,
      "rank": null,
      "record": "9-1",
-     "live": 60
+     "live": 64
     },
     "home": {
      "team": "Memphis",
@@ -25340,13 +25340,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 58
+     "live": 62
     },
     "time": "8:00 PM",
     "line": "MEM -1.5",
     "live": {
-     "detail": "4:35 2nd",
-     "as_of": "9:53 PM"
+     "detail": "2:17 2nd",
+     "as_of": "10:03 PM"
     }
    },
    {
@@ -25377,7 +25377,7 @@
      "seed": null,
      "rank": 17,
      "record": "8-2",
-     "live": 57
+     "live": 63
     },
     "home": {
      "team": "Purdue",
@@ -25390,13 +25390,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 81
+     "live": 90
     },
     "time": "8:00 PM",
     "line": "TENN -3.5",
     "live": {
-     "detail": "4:20 2nd",
-     "as_of": "9:53 PM"
+     "detail": "0:04 2nd",
+     "as_of": "10:03 PM"
     }
    },
    {
@@ -25421,7 +25421,7 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 48
+     "live": 57
     },
     "home": {
      "team": "Kansas St.",
@@ -25440,13 +25440,13 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 54
+     "live": 63
     },
     "time": "8:30 PM",
     "line": "WICH -6.5",
     "live": {
-     "detail": "12:10 2nd",
-     "as_of": "9:53 PM"
+     "detail": "7:46 2nd",
+     "as_of": "10:03 PM"
     }
    },
    {
@@ -25476,7 +25476,8 @@
      "opp_id": "21",
      "seed": null,
      "rank": null,
-     "record": "5-5"
+     "record": "5-5",
+     "live": 2
     },
     "home": {
      "team": "San Diego St.",
@@ -25488,10 +25489,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 0
     },
     "time": "10:00 PM",
-    "line": "SDSU -13.5"
+    "line": "SDSU -13.5",
+    "live": {
+     "detail": "19:12 1st",
+     "as_of": "10:03 PM"
+    }
    },
    {
     "id": "401927391",
@@ -25514,7 +25520,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 0
     },
     "home": {
      "team": "UC Irvine",
@@ -25532,10 +25539,15 @@
      "opp_id": "2460",
      "seed": null,
      "rank": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 2
     },
     "time": "10:00 PM",
-    "line": "UCI -11.5"
+    "line": "UCI -11.5",
+    "live": {
+     "detail": "19:28 1st",
+     "as_of": "10:03 PM"
+    }
    }
   ]
  },
@@ -25775,5 +25787,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "9:53 PM"
+ "scores_updated": "10:03 PM"
 }
