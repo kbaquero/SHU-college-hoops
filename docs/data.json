@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 14:43 EST",
+ "updated": "2026-12-12 14:53 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -25642,7 +25642,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 59
+     "live": 64
     },
     "home": {
      "team": "High Point",
@@ -25662,13 +25662,13 @@
      "seed": null,
      "rank": null,
      "record": "11-0",
-     "live": 76
+     "live": 84
     },
     "time": "1:00 PM",
     "line": "HPU -7.5",
     "live": {
-     "detail": "7:09 2nd",
-     "as_of": "2:43 PM"
+     "detail": "3:39 2nd",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -25693,7 +25693,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 66
+     "live": 72
     },
     "home": {
      "team": "LIU",
@@ -25714,13 +25714,13 @@
      "seed": null,
      "rank": null,
      "record": "1-10",
-     "live": 65
+     "live": 72
     },
     "time": "1:00 PM",
     "line": "PRIN -6.5",
     "live": {
-     "detail": "3:50 2nd",
-     "as_of": "2:43 PM"
+     "detail": "End of 2nd",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -25729,7 +25729,7 @@
     "tbd": false,
     "tv": "NEC Front Row",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -25742,10 +25742,9 @@
      "id": "2378",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-7",
-     "live": 49
+     "final": 51,
+     "won": false,
+     "record": "6-8"
     },
     "home": {
      "team": "Wagner",
@@ -25754,24 +25753,19 @@
      "owners": [
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UMBC",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 62,
      "opp_final": null,
      "opp_id": "2378",
      "seed": null,
      "rank": null,
-     "record": "2-8",
-     "live": 51
+     "record": "3-8"
     },
     "time": "1:00 PM",
-    "line": "WAG -1.5",
-    "live": {
-     "detail": "3:39 2nd",
-     "as_of": "2:43 PM"
-    }
+    "line": "WAG -1.5"
    },
    {
     "id": "401926213",
@@ -25840,7 +25834,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 40
+     "live": 44
     },
     "home": {
      "team": "SMU",
@@ -25860,13 +25854,13 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 54
+     "live": 59
     },
     "time": "1:30 PM",
     "line": "MINN -1.5",
     "live": {
-     "detail": "16:32 2nd",
-     "as_of": "2:43 PM"
+     "detail": "14:29 2nd",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -25910,13 +25904,13 @@
      "seed": null,
      "rank": null,
      "record": "4-5",
-     "live": 32
+     "live": 37
     },
     "time": "2:00 PM",
     "line": "BUF -7.5",
     "live": {
-     "detail": "1:26 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -25941,7 +25935,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 12
+     "live": 23
     },
     "home": {
      "team": "Illinois",
@@ -25960,13 +25954,13 @@
      "seed": null,
      "rank": 2,
      "record": "9-1",
-     "live": 28
+     "live": 37
     },
     "time": "2:00 PM",
     "line": "ILL -27.5",
     "live": {
-     "detail": "8:18 1st",
-     "as_of": "2:43 PM"
+     "detail": "3:27 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26010,13 +26004,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 31
+     "live": 41
     },
     "time": "2:00 PM",
     "line": "PROV -9.5",
     "live": {
-     "detail": "3:45 1st",
-     "as_of": "2:43 PM"
+     "detail": "0:13 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26041,7 +26035,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 24
+     "live": 30
     },
     "home": {
      "team": "Vanderbilt",
@@ -26060,13 +26054,13 @@
      "seed": null,
      "rank": 10,
      "record": "10-0",
-     "live": 48
+     "live": 55
     },
     "time": "2:00 PM",
     "line": "VAN -40.5",
     "live": {
-     "detail": "1:31 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26091,7 +26085,7 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 11
+     "live": 15
     },
     "home": {
      "team": "Arizona",
@@ -26110,13 +26104,13 @@
      "seed": null,
      "rank": 13,
      "record": "8-2",
-     "live": 12
+     "live": 27
     },
     "time": "2:30 PM",
     "line": "ARIZ -22.5",
     "live": {
-     "detail": "15:54 1st",
-     "as_of": "2:43 PM"
+     "detail": "12:03 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26141,7 +26135,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 0
+     "live": 6
     },
     "home": {
      "team": "Oklahoma",
@@ -26160,13 +26154,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 0
+     "live": 4
     },
     "time": "2:30 PM",
     "line": "OKST -5.5",
     "live": {
-     "detail": "19:26 1st",
-     "as_of": "2:43 PM"
+     "detail": "15:05 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -27417,5 +27411,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "2:43 PM"
+ "scores_updated": "2:53 PM"
 }
