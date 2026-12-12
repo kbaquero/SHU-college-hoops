@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:33 EST",
+ "updated": "2026-12-11 20:43 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25277,7 +25277,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 38
+     "live": 42
     },
     "home": {
      "team": "N.C. State",
@@ -25296,13 +25296,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 68
+     "live": 72
     },
     "time": "7:00 PM",
     "line": "NCSU -23.5",
     "live": {
-     "detail": "8:23 2nd",
-     "as_of": "8:33 PM"
+     "detail": "4:45 2nd",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -25333,7 +25333,7 @@
      "seed": null,
      "rank": null,
      "record": "9-1",
-     "live": 28
+     "live": 34
     },
     "home": {
      "team": "Memphis",
@@ -25346,13 +25346,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 18
+     "live": 28
     },
     "time": "8:00 PM",
     "line": "MEM -1.5",
     "live": {
-     "detail": "7:15 1st",
-     "as_of": "8:33 PM"
+     "detail": "3:14 1st",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -25383,7 +25383,7 @@
      "seed": null,
      "rank": 17,
      "record": "8-2",
-     "live": 20
+     "live": 26
     },
     "home": {
      "team": "Purdue",
@@ -25396,13 +25396,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 20
+     "live": 35
     },
     "time": "8:00 PM",
     "line": "TENN -3.5",
     "live": {
-     "detail": "7:15 1st",
-     "as_of": "8:33 PM"
+     "detail": "2:44 1st",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -25427,7 +25427,7 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 0
+     "live": 7
     },
     "home": {
      "team": "Kansas St.",
@@ -25446,13 +25446,13 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 5
+     "live": 10
     },
     "time": "8:30 PM",
     "line": "WICH -6.5",
     "live": {
-     "detail": "19:17 1st",
-     "as_of": "8:33 PM"
+     "detail": "14:13 1st",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -25781,5 +25781,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "8:33 PM"
+ "scores_updated": "8:43 PM"
 }
