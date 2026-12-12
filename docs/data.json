@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:53 EST",
+ "updated": "2026-12-12 13:03 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -25452,7 +25452,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 28
+     "live": 38
     },
     "home": {
      "team": "Florida",
@@ -25473,13 +25473,13 @@
      "seed": null,
      "rank": 9,
      "record": "8-2",
-     "live": 33
+     "live": 45
     },
     "time": "12:00 PM",
     "line": "FLA -24.5",
     "live": {
-     "detail": "3:46 1st",
-     "as_of": "12:53 PM"
+     "detail": "0:00 1st",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -25579,13 +25579,13 @@
      "seed": null,
      "rank": 15,
      "record": "11-0",
-     "live": 37
+     "live": 42
     },
     "time": "12:00 PM",
     "line": "IU -12.5",
     "live": {
-     "detail": "0:44 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -25665,7 +25665,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-1"
+     "record": "7-1",
+     "live": 0
     },
     "home": {
      "team": "High Point",
@@ -25684,10 +25685,15 @@
      "opp_id": "193",
      "seed": null,
      "rank": null,
-     "record": "11-0"
+     "record": "11-0",
+     "live": 0
     },
     "time": "1:00 PM",
-    "line": "HPU -7.5"
+    "line": "HPU -7.5",
+    "live": {
+     "detail": "19:34 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401919813",
@@ -25756,7 +25762,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-7"
+     "record": "6-7",
+     "live": 2
     },
     "home": {
      "team": "Wagner",
@@ -25774,10 +25781,15 @@
      "opp_id": "2378",
      "seed": null,
      "rank": null,
-     "record": "2-8"
+     "record": "2-8",
+     "live": 0
     },
     "time": "1:00 PM",
-    "line": "WAG -1.5"
+    "line": "WAG -1.5",
+    "live": {
+     "detail": "18:50 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401926213",
@@ -25801,7 +25813,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 2
     },
     "home": {
      "team": "Wofford",
@@ -25819,10 +25832,15 @@
      "opp_id": "3229",
      "seed": null,
      "rank": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 3
     },
     "time": "1:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:30 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401916309",
@@ -27381,5 +27399,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "12:53 PM"
+ "scores_updated": "1:03 PM"
 }
