@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 22:53 EST",
+ "updated": "2026-12-11 23:03 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25459,7 +25459,7 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 28
+     "live": 30
     },
     "home": {
      "team": "San Diego St.",
@@ -25477,8 +25477,8 @@
     "time": "10:00 PM",
     "line": "SDSU -13.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "10:53 PM"
+     "detail": "18:09 2nd",
+     "as_of": "11:03 PM"
     }
    },
    {
@@ -25769,5 +25769,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "10:53 PM"
+ "scores_updated": "11:03 PM"
 }
