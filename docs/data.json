@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 21:33 EST",
+ "updated": "2026-12-11 21:43 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25327,7 +25327,7 @@
      "seed": null,
      "rank": null,
      "record": "9-1",
-     "live": 48
+     "live": 51
     },
     "home": {
      "team": "Memphis",
@@ -25340,13 +25340,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 50
+     "live": 52
     },
     "time": "8:00 PM",
     "line": "MEM -1.5",
     "live": {
-     "detail": "10:15 2nd",
-     "as_of": "9:33 PM"
+     "detail": "7:53 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -25377,7 +25377,7 @@
      "seed": null,
      "rank": 17,
      "record": "8-2",
-     "live": 49
+     "live": 51
     },
     "home": {
      "team": "Purdue",
@@ -25390,13 +25390,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 61
+     "live": 68
     },
     "time": "8:00 PM",
     "line": "TENN -3.5",
     "live": {
-     "detail": "10:57 2nd",
-     "as_of": "9:33 PM"
+     "detail": "8:55 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -25421,7 +25421,7 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 36
+     "live": 46
     },
     "home": {
      "team": "Kansas St.",
@@ -25440,13 +25440,13 @@
      "seed": null,
      "rank": null,
      "record": "4-6",
-     "live": 36
+     "live": 45
     },
     "time": "8:30 PM",
     "line": "WICH -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:23 PM"
+     "detail": "15:23 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -25775,5 +25775,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "9:33 PM"
+ "scores_updated": "9:43 PM"
 }
