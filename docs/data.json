@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:23 EST",
+ "updated": "2026-12-12 13:33 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -25452,7 +25452,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 38
+     "live": 45
     },
     "home": {
      "team": "Florida",
@@ -25473,13 +25473,13 @@
      "seed": null,
      "rank": 9,
      "record": "8-2",
-     "live": 52
+     "live": 60
     },
     "time": "12:00 PM",
     "line": "FLA -24.5",
     "live": {
-     "detail": "18:34 2nd",
-     "as_of": "1:23 PM"
+     "detail": "15:20 2nd",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -25510,7 +25510,7 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 52
+     "live": 57
     },
     "home": {
      "team": "Georgetown",
@@ -25529,13 +25529,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 46
+     "live": 54
     },
     "time": "12:00 PM",
     "line": "GTWN -1.5",
     "live": {
-     "detail": "14:41 2nd",
-     "as_of": "1:23 PM"
+     "detail": "11:31 2nd",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -25560,7 +25560,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 45
+     "live": 52
     },
     "home": {
      "team": "Indiana",
@@ -25579,13 +25579,13 @@
      "seed": null,
      "rank": 15,
      "record": "11-0",
-     "live": 46
+     "live": 58
     },
     "time": "12:00 PM",
     "line": "IU -12.5",
     "live": {
-     "detail": "15:46 2nd",
-     "as_of": "1:23 PM"
+     "detail": "11:42 2nd",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -25616,7 +25616,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 44
+     "live": 48
     },
     "home": {
      "team": "Wisconsin",
@@ -25635,13 +25635,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 38
+     "live": 40
     },
     "time": "12:00 PM",
     "line": "VILL -3.5",
     "live": {
-     "detail": "13:32 2nd",
-     "as_of": "1:23 PM"
+     "detail": "11:30 2nd",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -25666,7 +25666,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 22
+     "live": 30
     },
     "home": {
      "team": "High Point",
@@ -25686,13 +25686,13 @@
      "seed": null,
      "rank": null,
      "record": "11-0",
-     "live": 13
+     "live": 26
     },
     "time": "1:00 PM",
     "line": "HPU -7.5",
     "live": {
-     "detail": "10:18 1st",
-     "as_of": "1:23 PM"
+     "detail": "6:20 1st",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -25717,7 +25717,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 7
+     "live": 12
     },
     "home": {
      "team": "LIU",
@@ -25738,13 +25738,13 @@
      "seed": null,
      "rank": null,
      "record": "1-10",
-     "live": 20
+     "live": 30
     },
     "time": "1:00 PM",
     "line": "PRIN -6.5",
     "live": {
-     "detail": "10:38 1st",
-     "as_of": "1:23 PM"
+     "detail": "7:00 1st",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -25769,7 +25769,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 20
+     "live": 24
     },
     "home": {
      "team": "Wagner",
@@ -25788,13 +25788,13 @@
      "seed": null,
      "rank": null,
      "record": "2-8",
-     "live": 20
+     "live": 26
     },
     "time": "1:00 PM",
     "line": "WAG -1.5",
     "live": {
-     "detail": "6:51 1st",
-     "as_of": "1:23 PM"
+     "detail": "3:24 1st",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -25820,7 +25820,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 12
+     "live": 14
     },
     "home": {
      "team": "Wofford",
@@ -25839,13 +25839,13 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 40
+     "live": 57
     },
     "time": "1:00 PM",
     "line": "",
     "live": {
-     "detail": "8:20 1st",
-     "as_of": "1:23 PM"
+     "detail": "4:05 1st",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -27405,5 +27405,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "1:23 PM"
+ "scores_updated": "1:33 PM"
 }
