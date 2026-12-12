@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 22:43 EST",
+ "updated": "2026-12-11 22:53 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25305,10 +25305,10 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final OT",
     "event": "",
     "away": {
      "team": "Grand Canyon",
@@ -25317,17 +25317,16 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Memphis",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 84,
      "opp_final": null,
      "opp_id": "235",
      "seed": null,
      "rank": null,
-     "record": "9-1",
-     "live": 80
+     "record": "10-1"
     },
     "home": {
      "team": "Memphis",
@@ -25337,17 +25336,12 @@
      "id": "235",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-3",
-     "live": 78
+     "final": 78,
+     "won": false,
+     "record": "7-4"
     },
     "time": "8:00 PM",
-    "line": "MEM -1.5",
-    "live": {
-     "detail": "0:21 OT",
-     "as_of": "10:43 PM"
-    }
+    "line": "MEM -1.5"
    },
    {
     "id": "401906856",
@@ -25478,13 +25472,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 42
+     "live": 44
     },
     "time": "10:00 PM",
     "line": "SDSU -13.5",
     "live": {
-     "detail": "0:41 1st",
-     "as_of": "10:43 PM"
+     "detail": "Halftime",
+     "as_of": "10:53 PM"
     }
    },
    {
@@ -25509,7 +25503,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 34
+     "live": 39
     },
     "home": {
      "team": "UC Irvine",
@@ -25528,13 +25522,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 36
+     "live": 41
     },
     "time": "10:00 PM",
     "line": "UCI -11.5",
     "live": {
-     "detail": "3:06 1st",
-     "as_of": "10:43 PM"
+     "detail": "Halftime",
+     "as_of": "10:53 PM"
     }
    }
   ]
@@ -25775,5 +25769,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "10:43 PM"
+ "scores_updated": "10:53 PM"
 }
