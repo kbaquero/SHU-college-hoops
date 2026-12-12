@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 22:33 EST",
+ "updated": "2026-12-11 22:43 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25327,7 +25327,7 @@
      "seed": null,
      "rank": null,
      "record": "9-1",
-     "live": 75
+     "live": 80
     },
     "home": {
      "team": "Memphis",
@@ -25340,13 +25340,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 75
+     "live": 78
     },
     "time": "8:00 PM",
     "line": "MEM -1.5",
     "live": {
-     "detail": "2:26 OT",
-     "as_of": "10:33 PM"
+     "detail": "0:21 OT",
+     "as_of": "10:43 PM"
     }
    },
    {
@@ -25465,7 +25465,7 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 26
+     "live": 28
     },
     "home": {
      "team": "San Diego St.",
@@ -25478,13 +25478,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 34
+     "live": 42
     },
     "time": "10:00 PM",
     "line": "SDSU -13.5",
     "live": {
-     "detail": "4:01 1st",
-     "as_of": "10:33 PM"
+     "detail": "0:41 1st",
+     "as_of": "10:43 PM"
     }
    },
    {
@@ -25509,7 +25509,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 28
+     "live": 34
     },
     "home": {
      "team": "UC Irvine",
@@ -25528,13 +25528,13 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 32
+     "live": 36
     },
     "time": "10:00 PM",
     "line": "UCI -11.5",
     "live": {
-     "detail": "7:02 1st",
-     "as_of": "10:33 PM"
+     "detail": "3:06 1st",
+     "as_of": "10:43 PM"
     }
    }
   ]
@@ -25775,5 +25775,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "10:33 PM"
+ "scores_updated": "10:43 PM"
 }
