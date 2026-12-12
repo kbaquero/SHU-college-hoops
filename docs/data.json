@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 16:23 EST",
+ "updated": "2026-12-12 16:30 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -26027,7 +26027,7 @@
     "tbd": false,
     "tv": "CBSSN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26040,10 +26040,9 @@
      "id": "2635",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "10-2",
-     "live": 95
+     "final": 101,
+     "won": false,
+     "record": "10-3"
     },
     "home": {
      "team": "Arizona",
@@ -26052,24 +26051,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Tennessee Tech",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 132,
      "opp_final": null,
      "opp_id": "2635",
      "seed": null,
      "rank": 13,
-     "record": "8-2",
-     "live": 128
+     "record": "9-2"
     },
     "time": "2:30 PM",
-    "line": "ARIZ -22.5",
-    "live": {
-     "detail": "2:28 2nd",
-     "as_of": "4:23 PM"
-    }
+    "line": "ARIZ -22.5"
    },
    {
     "id": "401906811",
@@ -26093,7 +26087,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 60
+     "live": 62
     },
     "home": {
      "team": "Oklahoma",
@@ -26112,13 +26106,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 55
+     "live": 57
     },
     "time": "2:30 PM",
     "line": "OKST -5.5",
     "live": {
-     "detail": "8:34 2nd",
-     "as_of": "4:23 PM"
+     "detail": "7:17 2nd",
+     "as_of": "4:30 PM"
     }
    },
    {
@@ -26149,7 +26143,7 @@
      "seed": null,
      "rank": null,
      "record": "0-10",
-     "live": 32
+     "live": 37
     },
     "home": {
      "team": "Tulsa",
@@ -26162,13 +26156,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 54
+     "live": 59
     },
     "time": "3:00 PM",
     "line": "TLSA -33.5",
     "live": {
-     "detail": "12:49 2nd",
-     "as_of": "4:23 PM"
+     "detail": "10:38 2nd",
+     "as_of": "4:30 PM"
     }
    },
    {
@@ -26213,13 +26207,13 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 83
+     "live": 91
     },
     "time": "3:00 PM",
     "line": "",
     "live": {
-     "detail": "11:43 2nd",
-     "as_of": "4:23 PM"
+     "detail": "7:56 2nd",
+     "as_of": "4:30 PM"
     }
    },
    {
@@ -26303,7 +26297,7 @@
      "seed": null,
      "rank": 18,
      "record": "7-3",
-     "live": 18
+     "live": 22
     },
     "home": {
      "team": "Kentucky",
@@ -26316,13 +26310,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 13
+     "live": 21
     },
     "time": "4:00 PM",
     "line": "LOU -3.5",
     "live": {
-     "detail": "11:19 1st",
-     "as_of": "4:23 PM"
+     "detail": "7:23 1st",
+     "as_of": "4:30 PM"
     }
    },
    {
@@ -26353,7 +26347,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 5
+     "live": 14
     },
     "home": {
      "team": "Hampton",
@@ -26366,13 +26360,13 @@
      "final": null,
      "won": null,
      "record": "1-9",
-     "live": 12
+     "live": 16
     },
     "time": "4:00 PM",
     "line": "HAMP -4.5",
     "live": {
-     "detail": "14:11 1st",
-     "as_of": "4:23 PM"
+     "detail": "11:32 1st",
+     "as_of": "4:30 PM"
     }
    },
    {
@@ -26511,7 +26505,7 @@
      "record": "6-5"
     },
     "time": "4:30 PM",
-    "line": "MICH -17.5"
+    "line": "MICH -18.5"
    },
    {
     "id": "401920891",
@@ -27399,5 +27393,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "4:23 PM"
+ "scores_updated": "4:30 PM"
 }
