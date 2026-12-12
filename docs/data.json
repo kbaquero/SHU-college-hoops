@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 17:40 EST",
+ "updated": "2026-12-12 17:50 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -26204,7 +26204,7 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26218,17 +26218,16 @@
       "Mike L.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Alabama",
      "pts": 0,
-     "final": null,
+     "final": 83,
      "opp_final": null,
      "opp_id": "333",
      "seed": null,
      "rank": 7,
-     "record": "10-1",
-     "live": 81
+     "record": "10-2"
     },
     "home": {
      "team": "Alabama",
@@ -26238,17 +26237,12 @@
      "id": "333",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-4",
-     "live": 88
+     "final": 90,
+     "won": true,
+     "record": "7-4"
     },
     "time": "3:30 PM",
-    "line": "SJU -3.5",
-    "live": {
-     "detail": "0:17 2nd",
-     "as_of": "5:40 PM"
-    }
+    "line": "SJU -3.5"
    },
    {
     "id": "401918952",
@@ -26279,7 +26273,7 @@
      "seed": null,
      "rank": 18,
      "record": "7-3",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "Kentucky",
@@ -26292,13 +26286,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 60
+     "live": 62
     },
     "time": "4:00 PM",
     "line": "LOU -3.5",
     "live": {
-     "detail": "11:18 2nd",
-     "as_of": "5:40 PM"
+     "detail": "7:15 2nd",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26329,7 +26323,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 39
+     "live": 46
     },
     "home": {
      "team": "Hampton",
@@ -26342,13 +26336,13 @@
      "final": null,
      "won": null,
      "record": "1-9",
-     "live": 59
+     "live": 66
     },
     "time": "4:00 PM",
     "line": "HAMP -4.5",
     "live": {
-     "detail": "11:30 2nd",
-     "as_of": "5:40 PM"
+     "detail": "7:57 2nd",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26373,7 +26367,7 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 29
+     "live": 32
     },
     "home": {
      "team": "BYU",
@@ -26394,13 +26388,13 @@
      "seed": null,
      "rank": 19,
      "record": "8-2",
-     "live": 63
+     "live": 68
     },
     "time": "4:30 PM",
     "line": "BYU -22.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:30 PM"
+     "detail": "17:22 2nd",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26431,7 +26425,7 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 30
+     "live": 33
     },
     "home": {
      "team": "TCU",
@@ -26444,13 +26438,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 29
+     "live": 40
     },
     "time": "4:30 PM",
     "line": "TCU -9.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:30 PM"
+     "detail": "16:01 2nd",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26475,7 +26469,7 @@
      "final": null,
      "won": null,
      "record": "5-5",
-     "live": 33
+     "live": 45
     },
     "home": {
      "team": "Michigan",
@@ -26498,13 +26492,13 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 47
+     "live": 55
     },
     "time": "4:30 PM",
     "line": "MICH -18.5",
     "live": {
-     "detail": "18:56 2nd",
-     "as_of": "5:40 PM"
+     "detail": "14:46 2nd",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26535,7 +26529,7 @@
      "seed": null,
      "rank": null,
      "record": "9-1",
-     "live": 35
+     "live": 40
     },
     "home": {
      "team": "Rutgers",
@@ -26548,13 +26542,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 27
+     "live": 32
     },
     "time": "4:30 PM",
     "line": "RUTG -2.5",
     "live": {
-     "detail": "17:34 2nd",
-     "as_of": "5:40 PM"
+     "detail": "13:36 2nd",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26579,7 +26573,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 46
+     "live": 54
     },
     "home": {
      "team": "Southeast Missouri",
@@ -26598,13 +26592,13 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 34
+     "live": 40
     },
     "time": "4:30 PM",
     "line": "SEMO -1.5",
     "live": {
-     "detail": "18:50 2nd",
-     "as_of": "5:40 PM"
+     "detail": "13:59 2nd",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26637,7 +26631,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 17
+     "live": 19
     },
     "home": {
      "team": "Syracuse",
@@ -26650,13 +26644,13 @@
      "final": null,
      "won": null,
      "record": "7-2",
-     "live": 40
+     "live": 48
     },
     "time": "5:00 PM",
     "line": "SYR -23.5",
     "live": {
-     "detail": "3:41 1st",
-     "as_of": "5:40 PM"
+     "detail": "Halftime",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26687,7 +26681,7 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 32
+     "live": 34
     },
     "home": {
      "team": "Georgia Southern",
@@ -26700,13 +26694,13 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 26
+     "live": 30
     },
     "time": "5:00 PM",
     "line": "UNCW -5.5",
     "live": {
-     "detail": "4:12 1st",
-     "as_of": "5:40 PM"
+     "detail": "0:19 1st",
+     "as_of": "5:50 PM"
     }
    },
    {
@@ -26946,7 +26940,7 @@
      "record": "5-6"
     },
     "time": "7:00 PM",
-    "line": "COLG -1.5"
+    "line": "COLG -2.5"
    },
    {
     "id": "401924798",
@@ -27417,5 +27411,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "5:40 PM"
+ "scores_updated": "5:50 PM"
 }
