@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:43 EST",
+ "updated": "2026-12-12 13:53 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -25452,7 +25452,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 48
+     "live": 55
     },
     "home": {
      "team": "Florida",
@@ -25473,13 +25473,13 @@
      "seed": null,
      "rank": 9,
      "record": "8-2",
-     "live": 66
+     "live": 76
     },
     "time": "12:00 PM",
     "line": "FLA -24.5",
     "live": {
-     "detail": "12:50 2nd",
-     "as_of": "1:43 PM"
+     "detail": "9:12 2nd",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -25510,7 +25510,7 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 62
+     "live": 69
     },
     "home": {
      "team": "Georgetown",
@@ -25529,13 +25529,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 61
+     "live": 65
     },
     "time": "12:00 PM",
     "line": "GTWN -1.5",
     "live": {
-     "detail": "7:43 2nd",
-     "as_of": "1:43 PM"
+     "detail": "3:33 2nd",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -25560,7 +25560,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 62
+     "live": 74
     },
     "home": {
      "team": "Indiana",
@@ -25579,13 +25579,13 @@
      "seed": null,
      "rank": 15,
      "record": "11-0",
-     "live": 64
+     "live": 73
     },
     "time": "12:00 PM",
     "line": "IU -12.5",
     "live": {
-     "detail": "7:46 2nd",
-     "as_of": "1:43 PM"
+     "detail": "3:43 2nd",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -25616,7 +25616,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 52
+     "live": 54
     },
     "home": {
      "team": "Wisconsin",
@@ -25635,13 +25635,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 46
+     "live": 52
     },
     "time": "12:00 PM",
     "line": "VILL -3.5",
     "live": {
-     "detail": "7:17 2nd",
-     "as_of": "1:43 PM"
+     "detail": "3:10 2nd",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -25666,7 +25666,7 @@
      "final": null,
      "won": null,
      "record": "7-1",
-     "live": 36
+     "live": 40
     },
     "home": {
      "team": "High Point",
@@ -25686,13 +25686,13 @@
      "seed": null,
      "rank": null,
      "record": "11-0",
-     "live": 37
+     "live": 42
     },
     "time": "1:00 PM",
     "line": "HPU -7.5",
     "live": {
-     "detail": "2:44 1st",
-     "as_of": "1:43 PM"
+     "detail": "Halftime",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -25717,7 +25717,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 22
+     "live": 28
     },
     "home": {
      "team": "LIU",
@@ -25738,13 +25738,13 @@
      "seed": null,
      "rank": null,
      "record": "1-10",
-     "live": 37
+     "live": 41
     },
     "time": "1:00 PM",
     "line": "PRIN -6.5",
     "live": {
-     "detail": "2:18 1st",
-     "as_of": "1:43 PM"
+     "detail": "Halftime",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -25870,7 +25870,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 10
+     "live": 11
     },
     "home": {
      "team": "SMU",
@@ -25890,13 +25890,13 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 16
+     "live": 20
     },
     "time": "1:30 PM",
     "line": "MINN -1.5",
     "live": {
-     "detail": "14:05 1st",
-     "as_of": "1:43 PM"
+     "detail": "11:54 1st",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -27411,5 +27411,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "1:43 PM"
+ "scores_updated": "1:53 PM"
 }
