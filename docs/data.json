@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 21:23 EST",
+ "updated": "2026-12-11 21:33 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25340,13 +25340,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 44
+     "live": 50
     },
     "time": "8:00 PM",
     "line": "MEM -1.5",
     "live": {
-     "detail": "13:54 2nd",
-     "as_of": "9:23 PM"
+     "detail": "10:15 2nd",
+     "as_of": "9:33 PM"
     }
    },
    {
@@ -25377,7 +25377,7 @@
      "seed": null,
      "rank": 17,
      "record": "8-2",
-     "live": 39
+     "live": 49
     },
     "home": {
      "team": "Purdue",
@@ -25390,13 +25390,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 53
+     "live": 61
     },
     "time": "8:00 PM",
     "line": "TENN -3.5",
     "live": {
-     "detail": "15:35 2nd",
-     "as_of": "9:23 PM"
+     "detail": "10:57 2nd",
+     "as_of": "9:33 PM"
     }
    },
    {
@@ -25775,5 +25775,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "9:23 PM"
+ "scores_updated": "9:33 PM"
 }
