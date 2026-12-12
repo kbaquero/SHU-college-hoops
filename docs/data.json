@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:53 EST",
+ "updated": "2026-12-11 20:03 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25332,7 +25332,8 @@
      "opp_id": "235",
      "seed": null,
      "rank": null,
-     "record": "9-1"
+     "record": "9-1",
+     "live": 0
     },
     "home": {
      "team": "Memphis",
@@ -25344,10 +25345,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-3"
+     "record": "7-3",
+     "live": 0
     },
     "time": "8:00 PM",
-    "line": "MEM -1.5"
+    "line": "MEM -1.5",
+    "live": {
+     "detail": "19:32 1st",
+     "as_of": "8:03 PM"
+    }
    },
    {
     "id": "401906856",
@@ -25763,5 +25769,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "7:53 PM"
+ "scores_updated": "8:03 PM"
 }
