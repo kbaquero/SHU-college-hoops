@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:03 EST",
+ "updated": "2026-12-11 20:13 EST",
  "through": "Thu, Dec 10",
  "season": 2027,
  "standings": [
@@ -25277,7 +25277,7 @@
      "final": null,
      "won": null,
      "record": "4-6",
-     "live": 27
+     "live": 33
     },
     "home": {
      "team": "N.C. State",
@@ -25296,13 +25296,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 48
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "NCSU -23.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:53 PM"
+     "detail": "15:20 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -25333,7 +25333,7 @@
      "seed": null,
      "rank": null,
      "record": "9-1",
-     "live": 0
+     "live": 13
     },
     "home": {
      "team": "Memphis",
@@ -25346,13 +25346,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 0
+     "live": 6
     },
     "time": "8:00 PM",
     "line": "MEM -1.5",
     "live": {
-     "detail": "19:32 1st",
-     "as_of": "8:03 PM"
+     "detail": "14:10 1st",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -25382,7 +25382,8 @@
      "opp_id": "2509",
      "seed": null,
      "rank": 17,
-     "record": "8-2"
+     "record": "8-2",
+     "live": 4
     },
     "home": {
      "team": "Purdue",
@@ -25394,10 +25395,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 7
     },
     "time": "8:00 PM",
-    "line": "TENN -3.5"
+    "line": "TENN -3.5",
+    "live": {
+     "detail": "15:58 1st",
+     "as_of": "8:13 PM"
+    }
    },
    {
     "id": "401909803",
@@ -25769,5 +25775,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "8:03 PM"
+ "scores_updated": "8:13 PM"
 }
