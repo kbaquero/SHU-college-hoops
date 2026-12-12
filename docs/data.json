@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:43 EST",
+ "updated": "2026-12-12 12:53 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -25452,7 +25452,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 24
+     "live": 28
     },
     "home": {
      "team": "Florida",
@@ -25473,13 +25473,13 @@
      "seed": null,
      "rank": 9,
      "record": "8-2",
-     "live": 29
+     "live": 33
     },
     "time": "12:00 PM",
     "line": "FLA -24.5",
     "live": {
-     "detail": "6:58 1st",
-     "as_of": "12:43 PM"
+     "detail": "3:46 1st",
+     "as_of": "12:53 PM"
     }
    },
    {
@@ -25510,7 +25510,7 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 28
+     "live": 36
     },
     "home": {
      "team": "Georgetown",
@@ -25529,13 +25529,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 28
+     "live": 32
     },
     "time": "12:00 PM",
     "line": "GTWN -1.5",
     "live": {
-     "detail": "2:40 1st",
-     "as_of": "12:43 PM"
+     "detail": "Halftime",
+     "as_of": "12:53 PM"
     }
    },
    {
@@ -25560,7 +25560,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 24
+     "live": 36
     },
     "home": {
      "team": "Indiana",
@@ -25579,13 +25579,13 @@
      "seed": null,
      "rank": 15,
      "record": "11-0",
-     "live": 33
+     "live": 37
     },
     "time": "12:00 PM",
     "line": "IU -12.5",
     "live": {
-     "detail": "3:52 1st",
-     "as_of": "12:43 PM"
+     "detail": "0:44 1st",
+     "as_of": "12:53 PM"
     }
    },
    {
@@ -25616,7 +25616,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 24
+     "live": 31
     },
     "home": {
      "team": "Wisconsin",
@@ -25635,13 +25635,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 23
+     "live": 29
     },
     "time": "12:00 PM",
     "line": "VILL -3.5",
     "live": {
-     "detail": "3:50 1st",
-     "as_of": "12:43 PM"
+     "detail": "Halftime",
+     "as_of": "12:53 PM"
     }
    },
    {
@@ -25687,7 +25687,7 @@
      "record": "11-0"
     },
     "time": "1:00 PM",
-    "line": "HPU -8.5"
+    "line": "HPU -7.5"
    },
    {
     "id": "401919813",
@@ -26043,7 +26043,7 @@
      "record": "10-0"
     },
     "time": "2:00 PM",
-    "line": "VAN -41.5"
+    "line": "VAN -40.5"
    },
    {
     "id": "401909746",
@@ -27381,5 +27381,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "12:43 PM"
+ "scores_updated": "12:53 PM"
 }
