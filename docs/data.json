@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 18:11 EST",
+ "updated": "2026-12-13 18:21 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26898,7 +26898,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 91
+     "live": 96
     },
     "home": {
      "team": "Eastern Kentucky",
@@ -26911,13 +26911,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 83
+     "live": 96
     },
     "time": "4:00 PM",
     "line": "LIP -1.5",
     "live": {
-     "detail": "2:09 OT",
-     "as_of": "6:11 PM"
+     "detail": "End of OT",
+     "as_of": "6:21 PM"
     }
    },
    {
@@ -27081,7 +27081,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 26
+     "live": 31
     },
     "home": {
      "team": "Arkansas",
@@ -27105,13 +27105,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 60
+     "live": 63
     },
     "time": "5:00 PM",
     "line": "ARK -24.5",
     "live": {
-     "detail": "16:22 2nd",
-     "as_of": "6:11 PM"
+     "detail": "13:51 2nd",
+     "as_of": "6:21 PM"
     }
    },
    {
@@ -27142,7 +27142,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 44
+     "live": 57
     },
     "home": {
      "team": "Fairfield",
@@ -27155,13 +27155,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 56
+     "live": 64
     },
     "time": "5:00 PM",
     "line": "FAIR -6.5",
     "live": {
-     "detail": "12:13 2nd",
-     "as_of": "6:11 PM"
+     "detail": "7:06 2nd",
+     "as_of": "6:21 PM"
     }
    },
    {
@@ -27192,7 +27192,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 44
+     "live": 46
     },
     "home": {
      "team": "Illinois St.",
@@ -27205,13 +27205,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 50
+     "live": 61
     },
     "time": "5:00 PM",
     "line": "ILST -14.5",
     "live": {
-     "detail": "14:53 2nd",
-     "as_of": "6:11 PM"
+     "detail": "11:27 2nd",
+     "as_of": "6:21 PM"
     }
    },
    {
@@ -27236,7 +27236,7 @@
      "final": null,
      "won": null,
      "record": "3-10",
-     "live": 10
+     "live": 16
     },
     "home": {
      "team": "Iowa",
@@ -27255,13 +27255,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 11
+     "live": 22
     },
     "time": "6:00 PM",
     "line": "IOWA -31.5",
     "live": {
-     "detail": "15:02 1st",
-     "as_of": "6:11 PM"
+     "detail": "9:50 1st",
+     "as_of": "6:21 PM"
     }
    },
    {
@@ -29016,5 +29016,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "6:11 PM"
+ "scores_updated": "6:21 PM"
 }
