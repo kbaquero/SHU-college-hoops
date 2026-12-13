@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 16:51 EST",
+ "updated": "2026-12-13 17:01 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26741,7 +26741,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26754,10 +26754,9 @@
      "id": "2154",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "3-9",
-     "live": 47
+     "final": 47,
+     "won": false,
+     "record": "3-10"
     },
     "home": {
      "team": "West Virginia",
@@ -26767,24 +26766,19 @@
       "Sean F.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Coppin St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "2154",
      "seed": null,
      "rank": null,
-     "record": "8-2",
-     "live": 87
+     "record": "9-2"
     },
     "time": "3:00 PM",
-    "line": "WVU -38.5",
-    "live": {
-     "detail": "3:30 2nd",
-     "as_of": "4:51 PM"
-    }
+    "line": "WVU -38.5"
    },
    {
     "id": "401921705",
@@ -26814,7 +26808,7 @@
      "seed": null,
      "rank": 14,
      "record": "10-0",
-     "live": 41
+     "live": 48
     },
     "home": {
      "team": "Houston",
@@ -26827,13 +26821,13 @@
      "final": null,
      "won": null,
      "record": "11-0",
-     "live": 41
+     "live": 45
     },
     "time": "3:30 PM",
     "line": "HOU -10.5",
     "live": {
-     "detail": "16:30 2nd",
-     "as_of": "4:51 PM"
+     "detail": "14:12 2nd",
+     "as_of": "5:01 PM"
     }
    },
    {
@@ -26984,8 +26978,8 @@
     "time": "4:00 PM",
     "line": "DREX -3.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "4:51 PM"
+     "detail": "Halftime",
+     "as_of": "5:01 PM"
     }
    },
    {
@@ -27062,7 +27056,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 30
+     "live": 43
     },
     "home": {
      "team": "Vermont",
@@ -27086,13 +27080,13 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 27
+     "live": 35
     },
     "time": "4:00 PM",
     "line": "UVM -3.5",
     "live": {
-     "detail": "4:12 1st",
-     "as_of": "4:51 PM"
+     "detail": "Halftime",
+     "as_of": "5:01 PM"
     }
    },
    {
@@ -27230,7 +27224,7 @@
      "record": "6-5"
     },
     "time": "5:00 PM",
-    "line": "ILST -13.5"
+    "line": "ILST -14.5"
    },
    {
     "id": "401920729",
@@ -29028,5 +29022,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "4:51 PM"
+ "scores_updated": "5:01 PM"
 }
