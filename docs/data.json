@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 19:41 EST",
+ "updated": "2026-12-12 19:51 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -26680,7 +26680,7 @@
      "seed": null,
      "rank": 16,
      "record": "9-2",
-     "live": 63
+     "live": 70
     },
     "home": {
      "team": "Texas",
@@ -26693,13 +26693,13 @@
      "final": null,
      "won": null,
      "record": "10-0",
-     "live": 62
+     "live": 66
     },
     "time": "5:30 PM",
     "line": "MIA -1.5",
     "live": {
-     "detail": "4:21 2nd",
-     "as_of": "7:41 PM"
+     "detail": "1:09 2nd",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -26780,7 +26780,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 38
+     "live": 40
     },
     "home": {
      "team": "Saint Louis",
@@ -26799,13 +26799,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 46
+     "live": 52
     },
     "time": "6:30 PM",
     "line": "SLU -2.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:41 PM"
+     "detail": "17:40 2nd",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -26914,8 +26914,8 @@
     "time": "7:00 PM",
     "line": "COLG -2.5",
     "live": {
-     "detail": "0:08 1st",
-     "as_of": "7:41 PM"
+     "detail": "Halftime",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -26967,8 +26967,8 @@
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "0:13 1st",
-     "as_of": "7:41 PM"
+     "detail": "0:00 1st",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -26999,7 +26999,7 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 22
+     "live": 27
     },
     "home": {
      "team": "Presbyterian",
@@ -27019,13 +27019,13 @@
      "seed": null,
      "rank": null,
      "record": "3-7",
-     "live": 29
+     "live": 40
     },
     "time": "7:00 PM",
     "line": "PRES -1.5",
     "live": {
-     "detail": "3:30 1st",
-     "as_of": "7:41 PM"
+     "detail": "Halftime",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -27057,7 +27057,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 36
+     "live": 50
     },
     "home": {
      "team": "Albany",
@@ -27070,13 +27070,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 20
+     "live": 23
     },
     "time": "7:00 PM",
     "line": "SIE -10.5",
     "live": {
-     "detail": "3:47 1st",
-     "as_of": "7:41 PM"
+     "detail": "Halftime",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -27405,5 +27405,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "7:41 PM"
+ "scores_updated": "7:51 PM"
 }
