@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 12:53 EST",
+ "updated": "2026-12-13 13:03 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26556,13 +26556,13 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 35
+     "live": 36
     },
     "time": "12:00 PM",
     "line": "FGCU -18.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -26592,7 +26592,8 @@
      "opp_id": "2697",
      "seed": null,
      "rank": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 0
     },
     "home": {
      "team": "West Florida",
@@ -26604,10 +26605,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 2
     },
     "time": "1:00 PM",
-    "line": "UWF -4.5"
+    "line": "UWF -4.5",
+    "live": {
+     "detail": "19:29 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401920386",
@@ -26630,7 +26636,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 0
     },
     "home": {
      "team": "Virginia Tech",
@@ -26648,10 +26655,15 @@
      "opp_id": "2515",
      "seed": null,
      "rank": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 1
     },
     "time": "1:00 PM",
-    "line": "VT -19.5"
+    "line": "VT -19.5",
+    "live": {
+     "detail": "19:29 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401906787",
@@ -28992,5 +29004,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "12:53 PM"
+ "scores_updated": "1:03 PM"
 }
