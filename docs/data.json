@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 16:21 EST",
+ "updated": "2026-12-13 16:31 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26757,7 +26757,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 38
+     "live": 40
     },
     "home": {
      "team": "West Virginia",
@@ -26777,13 +26777,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 60
+     "live": 67
     },
     "time": "3:00 PM",
     "line": "WVU -38.5",
     "live": {
-     "detail": "15:57 2nd",
-     "as_of": "4:21 PM"
+     "detail": "11:42 2nd",
+     "as_of": "4:31 PM"
     }
    },
    {
@@ -26814,7 +26814,7 @@
      "seed": null,
      "rank": 14,
      "record": "10-0",
-     "live": 29
+     "live": 34
     },
     "home": {
      "team": "Houston",
@@ -26827,13 +26827,13 @@
      "final": null,
      "won": null,
      "record": "11-0",
-     "live": 31
+     "live": 35
     },
     "time": "3:30 PM",
     "line": "HOU -10.5",
     "live": {
-     "detail": "2:10 1st",
-     "as_of": "4:21 PM"
+     "detail": "Halftime",
+     "as_of": "4:31 PM"
     }
    },
    {
@@ -26866,7 +26866,7 @@
      "seed": null,
      "rank": null,
      "record": "3-7",
-     "live": 12
+     "live": 18
     },
     "home": {
      "team": "Auburn",
@@ -26879,13 +26879,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 8
+     "live": 16
     },
     "time": "4:00 PM",
     "line": "AUB -36.5",
     "live": {
-     "detail": "11:33 1st",
-     "as_of": "4:21 PM"
+     "detail": "7:53 1st",
+     "as_of": "4:31 PM"
     }
    },
    {
@@ -26916,7 +26916,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 20
+     "live": 31
     },
     "home": {
      "team": "Eastern Kentucky",
@@ -26929,13 +26929,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 20
+     "live": 24
     },
     "time": "4:00 PM",
     "line": "LIP -1.5",
     "live": {
-     "detail": "10:18 1st",
-     "as_of": "4:21 PM"
+     "detail": "6:58 1st",
+     "as_of": "4:31 PM"
     }
    },
    {
@@ -26960,7 +26960,7 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 18
+     "live": 25
     },
     "home": {
      "team": "NJIT",
@@ -26979,13 +26979,13 @@
      "seed": null,
      "rank": null,
      "record": "3-10",
-     "live": 9
+     "live": 14
     },
     "time": "4:00 PM",
     "line": "DREX -3.5",
     "live": {
-     "detail": "11:39 1st",
-     "as_of": "4:21 PM"
+     "detail": "6:29 1st",
+     "as_of": "4:31 PM"
     }
    },
    {
@@ -27011,7 +27011,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 14
+     "live": 17
     },
     "home": {
      "team": "SIUE",
@@ -27031,13 +27031,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 31
+     "live": 35
     },
     "time": "4:00 PM",
     "line": "",
     "live": {
-     "detail": "8:52 1st",
-     "as_of": "4:21 PM"
+     "detail": "4:54 1st",
+     "as_of": "4:31 PM"
     }
    },
    {
@@ -27062,7 +27062,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 7
+     "live": 15
     },
     "home": {
      "team": "Vermont",
@@ -27086,13 +27086,13 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 4
+     "live": 14
     },
     "time": "4:00 PM",
     "line": "UVM -3.5",
     "live": {
-     "detail": "17:55 1st",
-     "as_of": "4:21 PM"
+     "detail": "12:38 1st",
+     "as_of": "4:31 PM"
     }
    },
    {
@@ -29028,5 +29028,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "4:21 PM"
+ "scores_updated": "4:31 PM"
 }
