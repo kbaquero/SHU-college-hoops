@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 15:03 EST",
+ "updated": "2026-12-13 15:13 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26669,7 +26669,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 19
+     "live": 26
     },
     "home": {
      "team": "Georgia",
@@ -26688,13 +26688,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 38
+     "live": 48
     },
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "3:03 PM"
+     "detail": "17:21 2nd",
+     "as_of": "3:13 PM"
     }
    },
    {
@@ -26719,7 +26719,7 @@
      "final": null,
      "won": null,
      "record": "1-9",
-     "live": 16
+     "live": 32
     },
     "home": {
      "team": "Robert Morris",
@@ -26738,13 +26738,13 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 38
+     "live": 48
     },
     "time": "2:00 PM",
     "line": "MONM -1.5",
     "live": {
-     "detail": "19:31 2nd",
-     "as_of": "3:03 PM"
+     "detail": "13:56 2nd",
+     "as_of": "3:13 PM"
     }
    },
    {
@@ -26769,7 +26769,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 3
+     "live": 9
     },
     "home": {
      "team": "West Virginia",
@@ -26789,13 +26789,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 0
+     "live": 12
     },
     "time": "3:00 PM",
     "line": "WVU -38.5",
     "live": {
-     "detail": "19:10 1st",
-     "as_of": "3:03 PM"
+     "detail": "14:32 1st",
+     "as_of": "3:13 PM"
     }
    },
    {
@@ -26974,7 +26974,7 @@
      "record": "3-10"
     },
     "time": "4:00 PM",
-    "line": "DREX -4.5"
+    "line": "DREX -3.5"
    },
    {
     "id": "401926149",
@@ -29004,5 +29004,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "3:03 PM"
+ "scores_updated": "3:13 PM"
 }
