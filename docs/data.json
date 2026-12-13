@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 18:51 EST",
+ "updated": "2026-12-12 19:01 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -26477,7 +26477,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26489,17 +26489,16 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Rutgers",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 67,
      "opp_final": null,
      "opp_id": "164",
      "seed": null,
      "rank": null,
-     "record": "9-1",
-     "live": 67
+     "record": "10-1"
     },
     "home": {
      "team": "Rutgers",
@@ -26509,17 +26508,12 @@
      "id": "164",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-3",
-     "live": 64
+     "final": 64,
+     "won": false,
+     "record": "6-4"
     },
     "time": "4:30 PM",
-    "line": "RUTG -2.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "6:51 PM"
-    }
+    "line": "RUTG -2.5"
    },
    {
     "id": "401921014",
@@ -26571,7 +26565,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26585,17 +26579,16 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Syracuse",
      "pts": 0,
-     "final": null,
+     "final": 51,
      "opp_final": null,
      "opp_id": "183",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 46
+     "record": "6-7"
     },
     "home": {
      "team": "Syracuse",
@@ -26605,17 +26598,12 @@
      "id": "183",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-2",
-     "live": 89
+     "final": 91,
+     "won": true,
+     "record": "8-2"
     },
     "time": "5:00 PM",
-    "line": "SYR -23.5",
-    "live": {
-     "detail": "3:29 2nd",
-     "as_of": "6:51 PM"
-    }
+    "line": "SYR -23.5"
    },
    {
     "id": "401921035",
@@ -26645,7 +26633,7 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 67
+     "live": 77
     },
     "home": {
      "team": "Georgia Southern",
@@ -26658,13 +26646,13 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 62
+     "live": 64
     },
     "time": "5:00 PM",
     "line": "UNCW -5.5",
     "live": {
-     "detail": "5:00 2nd",
-     "as_of": "6:51 PM"
+     "detail": "1:06 2nd",
+     "as_of": "7:01 PM"
     }
    },
    {
@@ -26698,7 +26686,7 @@
      "seed": null,
      "rank": 16,
      "record": "9-2",
-     "live": 39
+     "live": 45
     },
     "home": {
      "team": "Texas",
@@ -26711,13 +26699,13 @@
      "final": null,
      "won": null,
      "record": "10-0",
-     "live": 34
+     "live": 46
     },
     "time": "5:30 PM",
     "line": "MIA -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:41 PM"
+     "detail": "16:51 2nd",
+     "as_of": "7:01 PM"
     }
    },
    {
@@ -26748,7 +26736,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 5
+     "live": 9
     },
     "home": {
      "team": "Marquette",
@@ -26767,13 +26755,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 5
+     "live": 13
     },
     "time": "6:30 PM",
     "line": "MARQ -9.5",
     "live": {
-     "detail": "17:16 1st",
-     "as_of": "6:51 PM"
+     "detail": "13:14 1st",
+     "as_of": "7:01 PM"
     }
    },
    {
@@ -26798,7 +26786,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 12
+     "live": 15
     },
     "home": {
      "team": "Saint Louis",
@@ -26817,13 +26805,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 18
+     "live": 26
     },
     "time": "6:30 PM",
     "line": "SLU -2.5",
     "live": {
-     "detail": "13:45 1st",
-     "as_of": "6:51 PM"
+     "detail": "10:28 1st",
+     "as_of": "7:01 PM"
     }
    },
    {
@@ -26855,7 +26843,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 10
+     "live": 16
     },
     "home": {
      "team": "New Mexico",
@@ -26868,13 +26856,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 7
+     "live": 15
     },
     "time": "6:30 PM",
     "line": "UNM -6.5",
     "live": {
-     "detail": "15:32 1st",
-     "as_of": "6:51 PM"
+     "detail": "11:58 1st",
+     "as_of": "7:01 PM"
     }
    },
    {
@@ -27071,7 +27059,7 @@
      "record": "4-8"
     },
     "time": "7:00 PM",
-    "line": "SIE -11.5"
+    "line": "SIE -10.5"
    },
    {
     "id": "401909792",
@@ -27399,5 +27387,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "6:51 PM"
+ "scores_updated": "7:01 PM"
 }
