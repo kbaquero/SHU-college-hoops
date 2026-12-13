@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 12:43 EST",
+ "updated": "2026-12-13 12:53 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26537,7 +26537,7 @@
      "final": null,
      "won": null,
      "record": "0-10",
-     "live": 22
+     "live": 28
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -26556,13 +26556,13 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 27
+     "live": 35
     },
     "time": "12:00 PM",
     "line": "FGCU -18.5",
     "live": {
-     "detail": "3:21 1st",
-     "as_of": "12:43 PM"
+     "detail": "0:00 1st",
+     "as_of": "12:53 PM"
     }
    },
    {
@@ -28992,5 +28992,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "12:43 PM"
+ "scores_updated": "12:53 PM"
 }
