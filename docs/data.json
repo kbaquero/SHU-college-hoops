@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 21:21 EST",
+ "updated": "2026-12-12 21:31 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -27053,7 +27053,7 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 29
+     "live": 31
     },
     "home": {
      "team": "Connecticut",
@@ -27082,8 +27082,8 @@
     "time": "8:00 PM",
     "line": "CONN -5.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:21 PM"
+     "detail": "18:43 2nd",
+     "as_of": "9:31 PM"
     }
    }
   ]
@@ -27363,5 +27363,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "9:21 PM"
+ "scores_updated": "9:31 PM"
 }
