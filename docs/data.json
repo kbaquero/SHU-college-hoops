@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 14:13 EST",
+ "updated": "2026-12-13 14:23 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26521,7 +26521,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26534,10 +26534,9 @@
      "id": "2016",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "0-10",
-     "live": 76
+     "final": 76,
+     "won": false,
+     "record": "0-11"
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -26546,24 +26545,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Alcorn St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 87,
      "opp_final": null,
      "opp_id": "2016",
      "seed": null,
      "rank": null,
-     "record": "4-7",
-     "live": 87
+     "record": "5-7"
     },
     "time": "12:00 PM",
-    "line": "FGCU -18.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "2:13 PM"
-    }
+    "line": "FGCU -18.5"
    },
    {
     "id": "401921246",
@@ -26593,7 +26587,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 45
+     "live": 54
     },
     "home": {
      "team": "West Florida",
@@ -26606,13 +26600,13 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 50
+     "live": 55
     },
     "time": "1:00 PM",
     "line": "UWF -4.5",
     "live": {
-     "detail": "15:38 2nd",
-     "as_of": "2:13 PM"
+     "detail": "11:16 2nd",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -26637,7 +26631,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 29
+     "live": 35
     },
     "home": {
      "team": "Virginia Tech",
@@ -26656,13 +26650,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 46
+     "live": 52
     },
     "time": "1:00 PM",
     "line": "VT -19.5",
     "live": {
-     "detail": "15:29 2nd",
-     "as_of": "2:13 PM"
+     "detail": "12:36 2nd",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -26687,7 +26681,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 5
+     "live": 10
     },
     "home": {
      "team": "Georgia",
@@ -26706,13 +26700,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 13
+     "live": 16
     },
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "14:41 1st",
-     "as_of": "2:13 PM"
+     "detail": "10:58 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -26737,7 +26731,7 @@
      "final": null,
      "won": null,
      "record": "1-9",
-     "live": 6
+     "live": 10
     },
     "home": {
      "team": "Robert Morris",
@@ -26756,13 +26750,13 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 13
+     "live": 18
     },
     "time": "2:00 PM",
     "line": "MONM -1.5",
     "live": {
-     "detail": "13:38 1st",
-     "as_of": "2:13 PM"
+     "detail": "9:45 1st",
+     "as_of": "2:23 PM"
     }
    },
    {
@@ -26808,7 +26802,7 @@
      "record": "8-2"
     },
     "time": "3:00 PM",
-    "line": "WVU -38.5"
+    "line": "WVU -37.5"
    },
    {
     "id": "401921705",
@@ -29016,5 +29010,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "2:13 PM"
+ "scores_updated": "2:23 PM"
 }
