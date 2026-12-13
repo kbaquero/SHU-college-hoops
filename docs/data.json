@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 20:31 EST",
+ "updated": "2026-12-12 20:41 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -26724,7 +26724,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 46
+     "live": 51
     },
     "home": {
      "team": "Marquette",
@@ -26743,13 +26743,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 70
+     "live": 71
     },
     "time": "6:30 PM",
     "line": "MARQ -9.5",
     "live": {
-     "detail": "6:26 2nd",
-     "as_of": "8:31 PM"
+     "detail": "3:47 2nd",
+     "as_of": "8:41 PM"
     }
    },
    {
@@ -26774,7 +26774,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 65
+     "live": 72
     },
     "home": {
      "team": "Saint Louis",
@@ -26793,13 +26793,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 71
+     "live": 74
     },
     "time": "6:30 PM",
     "line": "SLU -2.5",
     "live": {
-     "detail": "7:45 2nd",
-     "as_of": "8:31 PM"
+     "detail": "4:55 2nd",
+     "as_of": "8:41 PM"
     }
    },
    {
@@ -26831,7 +26831,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 68
+     "live": 72
     },
     "home": {
      "team": "New Mexico",
@@ -26844,13 +26844,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 62
+     "live": 74
     },
     "time": "6:30 PM",
     "line": "UNM -6.5",
     "live": {
-     "detail": "6:38 2nd",
-     "as_of": "8:31 PM"
+     "detail": "3:44 2nd",
+     "as_of": "8:41 PM"
     }
    },
    {
@@ -26883,7 +26883,7 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 43
+     "live": 45
     },
     "home": {
      "team": "Iona",
@@ -26903,13 +26903,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 60
+     "live": 69
     },
     "time": "7:00 PM",
     "line": "COLG -2.5",
     "live": {
-     "detail": "5:25 2nd",
-     "as_of": "8:31 PM"
+     "detail": "2:34 2nd",
+     "as_of": "8:41 PM"
     }
    },
    {
@@ -26935,7 +26935,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 36
+     "live": 39
     },
     "home": {
      "team": "Marist",
@@ -26956,13 +26956,13 @@
      "seed": null,
      "rank": null,
      "record": "3-6",
-     "live": 62
+     "live": 72
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "7:25 2nd",
-     "as_of": "8:31 PM"
+     "detail": "3:21 2nd",
+     "as_of": "8:41 PM"
     }
    },
    {
@@ -26993,7 +26993,7 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 43
+     "live": 47
     },
     "home": {
      "team": "Presbyterian",
@@ -27013,13 +27013,13 @@
      "seed": null,
      "rank": null,
      "record": "3-7",
-     "live": 53
+     "live": 58
     },
     "time": "7:00 PM",
     "line": "PRES -1.5",
     "live": {
-     "detail": "9:56 2nd",
-     "as_of": "8:31 PM"
+     "detail": "6:56 2nd",
+     "as_of": "8:41 PM"
     }
    },
    {
@@ -27051,7 +27051,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 72
+     "live": 81
     },
     "home": {
      "team": "Albany",
@@ -27064,13 +27064,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 46
+     "live": 49
     },
     "time": "7:00 PM",
     "line": "SIE -10.5",
     "live": {
-     "detail": "11:58 2nd",
-     "as_of": "8:31 PM"
+     "detail": "9:14 2nd",
+     "as_of": "8:41 PM"
     }
    },
    {
@@ -27095,7 +27095,7 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 14
+     "live": 15
     },
     "home": {
      "team": "Connecticut",
@@ -27119,13 +27119,13 @@
      "seed": null,
      "rank": 20,
      "record": "6-3",
-     "live": 9
+     "live": 16
     },
     "time": "8:00 PM",
     "line": "CONN -5.5",
     "live": {
-     "detail": "11:40 1st",
-     "as_of": "8:31 PM"
+     "detail": "8:03 1st",
+     "as_of": "8:41 PM"
     }
    }
   ]
@@ -27405,5 +27405,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "8:31 PM"
+ "scores_updated": "8:41 PM"
 }
