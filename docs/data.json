@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 22:25 EST",
+ "updated": "2026-12-12 22:35 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -27037,7 +27037,7 @@
     "tbd": false,
     "tv": "Fox",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27050,10 +27050,9 @@
      "id": "2305",
      "seed": null,
      "rank": 5,
-     "final": null,
-     "won": null,
-     "record": "9-1",
-     "live": 77
+     "final": 77,
+     "won": false,
+     "record": "9-2"
     },
     "home": {
      "team": "Connecticut",
@@ -27067,24 +27066,19 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Kansas",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 84,
      "opp_final": null,
      "opp_id": "2305",
      "seed": null,
      "rank": 20,
-     "record": "6-3",
-     "live": 82
+     "record": "7-3"
     },
     "time": "8:00 PM",
-    "line": "CONN -5.5",
-    "live": {
-     "detail": "0:07 2nd",
-     "as_of": "10:25 PM"
-    }
+    "line": "CONN -5.5"
    }
   ]
  },
@@ -27363,5 +27357,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "10:25 PM"
+ "scores_updated": "10:35 PM"
 }
