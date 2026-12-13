@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 14:43 EST",
+ "updated": "2026-12-13 14:53 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26587,7 +26587,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 67
+     "live": 73
     },
     "home": {
      "team": "West Florida",
@@ -26600,13 +26600,13 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 65
+     "live": 69
     },
     "time": "1:00 PM",
     "line": "UWF -4.5",
     "live": {
-     "detail": "4:32 2nd",
-     "as_of": "2:43 PM"
+     "detail": "0:35 2nd",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26631,7 +26631,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 39
+     "live": 44
     },
     "home": {
      "team": "Virginia Tech",
@@ -26650,13 +26650,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 68
+     "live": 73
     },
     "time": "1:00 PM",
     "line": "VT -19.5",
     "live": {
-     "detail": "7:06 2nd",
-     "as_of": "2:43 PM"
+     "detail": "3:55 2nd",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26681,7 +26681,7 @@
      "final": null,
      "won": null,
      "record": "5-4",
-     "live": 13
+     "live": 19
     },
     "home": {
      "team": "Georgia",
@@ -26700,13 +26700,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 30
+     "live": 38
     },
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "3:34 1st",
-     "as_of": "2:43 PM"
+     "detail": "0:00 1st",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26731,7 +26731,7 @@
      "final": null,
      "won": null,
      "record": "1-9",
-     "live": 14
+     "live": 16
     },
     "home": {
      "team": "Robert Morris",
@@ -26755,8 +26755,8 @@
     "time": "2:00 PM",
     "line": "MONM -1.5",
     "live": {
-     "detail": "1:04 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -26802,7 +26802,7 @@
      "record": "8-2"
     },
     "time": "3:00 PM",
-    "line": "WVU -37.5"
+    "line": "WVU -38.5"
    },
    {
     "id": "401921705",
@@ -29010,5 +29010,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "2:43 PM"
+ "scores_updated": "2:53 PM"
 }
