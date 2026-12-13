@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 16:01 EST",
+ "updated": "2026-12-13 16:11 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26653,7 +26653,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26666,10 +26666,9 @@
      "id": "2010",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-4",
-     "live": 56
+     "final": 56,
+     "won": false,
+     "record": "5-5"
     },
     "home": {
      "team": "Georgia",
@@ -26678,24 +26677,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Alabama A&M",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 92,
      "opp_final": null,
      "opp_id": "2010",
      "seed": null,
      "rank": null,
-     "record": "7-3",
-     "live": 91
+     "record": "8-3"
     },
     "time": "2:00 PM",
-    "line": "UGA -29.5",
-    "live": {
-     "detail": "0:11 2nd",
-     "as_of": "4:01 PM"
-    }
+    "line": "UGA -29.5"
    },
    {
     "id": "401926832",
@@ -26788,8 +26782,8 @@
     "time": "3:00 PM",
     "line": "WVU -38.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "4:01 PM"
+     "detail": "19:09 2nd",
+     "as_of": "4:11 PM"
     }
    },
    {
@@ -26833,13 +26827,13 @@
      "final": null,
      "won": null,
      "record": "11-0",
-     "live": 19
+     "live": 21
     },
     "time": "3:30 PM",
     "line": "HOU -10.5",
     "live": {
-     "detail": "9:16 1st",
-     "as_of": "4:01 PM"
+     "detail": "6:16 1st",
+     "as_of": "4:11 PM"
     }
    },
    {
@@ -26871,7 +26865,8 @@
      "opp_id": "2",
      "seed": null,
      "rank": null,
-     "record": "3-7"
+     "record": "3-7",
+     "live": 3
     },
     "home": {
      "team": "Auburn",
@@ -26883,10 +26878,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-3"
+     "record": "6-3",
+     "live": 6
     },
     "time": "4:00 PM",
-    "line": "AUB -36.5"
+    "line": "AUB -36.5",
+    "live": {
+     "detail": "15:57 1st",
+     "as_of": "4:11 PM"
+    }
    },
    {
     "id": "401920712",
@@ -26915,7 +26915,8 @@
      "opp_id": "2198",
      "seed": null,
      "rank": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 8
     },
     "home": {
      "team": "Eastern Kentucky",
@@ -26927,10 +26928,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 11
     },
     "time": "4:00 PM",
-    "line": "LIP -1.5"
+    "line": "LIP -1.5",
+    "live": {
+     "detail": "15:07 1st",
+     "as_of": "4:11 PM"
+    }
    },
    {
     "id": "401920873",
@@ -26953,7 +26959,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-5"
+     "record": "4-5",
+     "live": 13
     },
     "home": {
      "team": "NJIT",
@@ -26971,10 +26978,15 @@
      "opp_id": "2182",
      "seed": null,
      "rank": null,
-     "record": "3-10"
+     "record": "3-10",
+     "live": 2
     },
     "time": "4:00 PM",
-    "line": "DREX -3.5"
+    "line": "DREX -3.5",
+    "live": {
+     "detail": "16:05 1st",
+     "as_of": "4:11 PM"
+    }
    },
    {
     "id": "401926149",
@@ -26998,7 +27010,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 5
     },
     "home": {
      "team": "SIUE",
@@ -27017,10 +27030,15 @@
      "opp_id": "2880",
      "seed": null,
      "rank": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 15
     },
     "time": "4:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "14:59 1st",
+     "as_of": "4:11 PM"
+    }
    },
    {
     "id": "401920698",
@@ -29004,5 +29022,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "4:01 PM"
+ "scores_updated": "4:11 PM"
 }
