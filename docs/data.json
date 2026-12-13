@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 18:41 EST",
+ "updated": "2026-12-13 18:51 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -27075,7 +27075,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 59
+     "live": 60
     },
     "home": {
      "team": "Arkansas",
@@ -27099,13 +27099,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 86
+     "live": 93
     },
     "time": "5:00 PM",
     "line": "ARK -24.5",
     "live": {
-     "detail": "5:42 2nd",
-     "as_of": "6:41 PM"
+     "detail": "3:40 2nd",
+     "as_of": "6:51 PM"
     }
    },
    {
@@ -27114,7 +27114,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27126,17 +27126,16 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Fairfield",
      "pts": 0,
-     "final": null,
+     "final": 63,
      "opp_final": null,
      "opp_id": "2217",
      "seed": null,
      "rank": null,
-     "record": "4-8",
-     "live": 63
+     "record": "4-9"
     },
     "home": {
      "team": "Fairfield",
@@ -27146,17 +27145,12 @@
      "id": "2217",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-4",
-     "live": 75
+     "final": 75,
+     "won": true,
+     "record": "8-4"
     },
     "time": "5:00 PM",
-    "line": "FAIR -6.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "6:41 PM"
-    }
+    "line": "FAIR -6.5"
    },
    {
     "id": "401927376",
@@ -27164,7 +27158,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27176,17 +27170,16 @@
      "owners": [
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Illinois St.",
      "pts": 0,
-     "final": null,
+     "final": 73,
      "opp_final": null,
      "opp_id": "2287",
      "seed": null,
      "rank": null,
-     "record": "4-10",
-     "live": 63
+     "record": "4-11"
     },
     "home": {
      "team": "Illinois St.",
@@ -27196,17 +27189,12 @@
      "id": "2287",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-5",
-     "live": 85
+     "final": 94,
+     "won": true,
+     "record": "7-5"
     },
     "time": "5:00 PM",
-    "line": "ILST -14.5",
-    "live": {
-     "detail": "3:14 2nd",
-     "as_of": "6:41 PM"
-    }
+    "line": "ILST -14.5"
    },
    {
     "id": "401920729",
@@ -29010,5 +28998,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "6:41 PM"
+ "scores_updated": "6:51 PM"
 }
