@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 17:41 EST",
+ "updated": "2026-12-13 17:51 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26786,7 +26786,7 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26798,17 +26798,16 @@
      "owners": [
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Houston",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 76,
      "opp_final": null,
      "opp_id": "248",
      "seed": null,
      "rank": 14,
-     "record": "10-0",
-     "live": 74
+     "record": "11-0"
     },
     "home": {
      "team": "Houston",
@@ -26818,17 +26817,12 @@
      "id": "248",
      "seed": null,
      "rank": 1,
-     "final": null,
-     "won": null,
-     "record": "11-0",
-     "live": 59
+     "final": 63,
+     "won": false,
+     "record": "11-1"
     },
     "time": "3:30 PM",
-    "line": "HOU -10.5",
-    "live": {
-     "detail": "1:58 2nd",
-     "as_of": "5:41 PM"
-    }
+    "line": "HOU -10.5"
    },
    {
     "id": "401920801",
@@ -26860,7 +26854,7 @@
      "seed": null,
      "rank": null,
      "record": "3-7",
-     "live": 35
+     "live": 39
     },
     "home": {
      "team": "Auburn",
@@ -26873,13 +26867,13 @@
      "final": null,
      "won": null,
      "record": "6-3",
-     "live": 68
+     "live": 78
     },
     "time": "4:00 PM",
     "line": "AUB -36.5",
     "live": {
-     "detail": "7:35 2nd",
-     "as_of": "5:41 PM"
+     "detail": "4:13 2nd",
+     "as_of": "5:51 PM"
     }
    },
    {
@@ -26910,7 +26904,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 69
+     "live": 75
     },
     "home": {
      "team": "Eastern Kentucky",
@@ -26923,13 +26917,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 72
+     "live": 77
     },
     "time": "4:00 PM",
     "line": "LIP -1.5",
     "live": {
-     "detail": "5:44 2nd",
-     "as_of": "5:41 PM"
+     "detail": "1:29 2nd",
+     "as_of": "5:51 PM"
     }
    },
    {
@@ -26954,7 +26948,7 @@
      "final": null,
      "won": null,
      "record": "4-5",
-     "live": 50
+     "live": 54
     },
     "home": {
      "team": "NJIT",
@@ -26973,13 +26967,13 @@
      "seed": null,
      "rank": null,
      "record": "3-10",
-     "live": 46
+     "live": 48
     },
     "time": "4:00 PM",
     "line": "DREX -3.5",
     "live": {
-     "detail": "6:10 2nd",
-     "as_of": "5:41 PM"
+     "detail": "2:15 2nd",
+     "as_of": "5:51 PM"
     }
    },
    {
@@ -26988,7 +26982,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27001,11 +26995,10 @@
      "id": "2880",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 38,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 36
+     "record": ""
     },
     "home": {
      "team": "SIUE",
@@ -27015,24 +27008,19 @@
       "Mike L.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Missouri Baptist",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 109,
      "opp_final": null,
      "opp_id": "2880",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 107
+     "record": "7-6"
     },
     "time": "4:00 PM",
-    "line": "",
-    "live": {
-     "detail": "1:32 2nd",
-     "as_of": "5:41 PM"
-    }
+    "line": ""
    },
    {
     "id": "401920698",
@@ -27056,7 +27044,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 68
+     "live": 71
     },
     "home": {
      "team": "Vermont",
@@ -27080,13 +27068,13 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 58
+     "live": 63
     },
     "time": "4:00 PM",
     "line": "UVM -3.5",
     "live": {
-     "detail": "6:50 2nd",
-     "as_of": "5:41 PM"
+     "detail": "3:46 2nd",
+     "as_of": "5:51 PM"
     }
    },
    {
@@ -27111,7 +27099,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 23
+     "live": 26
     },
     "home": {
      "team": "Arkansas",
@@ -27135,13 +27123,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 40
+     "live": 48
     },
     "time": "5:00 PM",
     "line": "ARK -24.5",
     "live": {
-     "detail": "2:41 1st",
-     "as_of": "5:41 PM"
+     "detail": "Halftime",
+     "as_of": "5:51 PM"
     }
    },
    {
@@ -27190,8 +27178,8 @@
     "time": "5:00 PM",
     "line": "FAIR -6.5",
     "live": {
-     "detail": "0:03 1st",
-     "as_of": "5:41 PM"
+     "detail": "Halftime",
+     "as_of": "5:51 PM"
     }
    },
    {
@@ -27222,7 +27210,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 23
+     "live": 31
     },
     "home": {
      "team": "Illinois St.",
@@ -27235,13 +27223,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 27
+     "live": 36
     },
     "time": "5:00 PM",
     "line": "ILST -14.5",
     "live": {
-     "detail": "3:03 1st",
-     "as_of": "5:41 PM"
+     "detail": "Halftime",
+     "as_of": "5:51 PM"
     }
    },
    {
@@ -29040,5 +29028,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "5:41 PM"
+ "scores_updated": "5:51 PM"
 }
