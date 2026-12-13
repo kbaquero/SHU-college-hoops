@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 20:21 EST",
+ "updated": "2026-12-12 20:31 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -26655,10 +26655,10 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final OT",
     "event": "Houston Hoopfest",
     "away": {
      "team": "Miami FL",
@@ -26670,17 +26670,16 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Texas",
      "pts": 0,
-     "final": null,
+     "final": 80,
      "opp_final": null,
      "opp_id": "251",
      "seed": null,
      "rank": 16,
-     "record": "9-2",
-     "live": 78
+     "record": "9-3"
     },
     "home": {
      "team": "Texas",
@@ -26690,17 +26689,12 @@
      "id": "251",
      "seed": null,
      "rank": 3,
-     "final": null,
-     "won": null,
-     "record": "10-0",
-     "live": 84
+     "final": 85,
+     "won": true,
+     "record": "11-0"
     },
     "time": "5:30 PM",
-    "line": "MIA -1.5",
-    "live": {
-     "detail": "0:18 OT",
-     "as_of": "8:21 PM"
-    }
+    "line": "MIA -1.5"
    },
    {
     "id": "401906797",
@@ -26730,7 +26724,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 39
+     "live": 46
     },
     "home": {
      "team": "Marquette",
@@ -26749,13 +26743,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 61
+     "live": 70
     },
     "time": "6:30 PM",
     "line": "MARQ -9.5",
     "live": {
-     "detail": "9:34 2nd",
-     "as_of": "8:21 PM"
+     "detail": "6:26 2nd",
+     "as_of": "8:31 PM"
     }
    },
    {
@@ -26780,7 +26774,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 53
+     "live": 65
     },
     "home": {
      "team": "Saint Louis",
@@ -26799,13 +26793,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 62
+     "live": 71
     },
     "time": "6:30 PM",
     "line": "SLU -2.5",
     "live": {
-     "detail": "11:24 2nd",
-     "as_of": "8:21 PM"
+     "detail": "7:45 2nd",
+     "as_of": "8:31 PM"
     }
    },
    {
@@ -26837,7 +26831,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 61
+     "live": 68
     },
     "home": {
      "team": "New Mexico",
@@ -26850,13 +26844,13 @@
      "final": null,
      "won": null,
      "record": "6-2",
-     "live": 54
+     "live": 62
     },
     "time": "6:30 PM",
     "line": "UNM -6.5",
     "live": {
-     "detail": "10:01 2nd",
-     "as_of": "8:21 PM"
+     "detail": "6:38 2nd",
+     "as_of": "8:31 PM"
     }
    },
    {
@@ -26889,7 +26883,7 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "Iona",
@@ -26909,13 +26903,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 55
+     "live": 60
     },
     "time": "7:00 PM",
     "line": "COLG -2.5",
     "live": {
-     "detail": "9:02 2nd",
-     "as_of": "8:21 PM"
+     "detail": "5:25 2nd",
+     "as_of": "8:31 PM"
     }
    },
    {
@@ -26941,7 +26935,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 31
+     "live": 36
     },
     "home": {
      "team": "Marist",
@@ -26962,13 +26956,13 @@
      "seed": null,
      "rank": null,
      "record": "3-6",
-     "live": 56
+     "live": 62
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "11:26 2nd",
-     "as_of": "8:21 PM"
+     "detail": "7:25 2nd",
+     "as_of": "8:31 PM"
     }
    },
    {
@@ -26999,7 +26993,7 @@
      "seed": null,
      "rank": null,
      "record": "6-3",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "Presbyterian",
@@ -27019,13 +27013,13 @@
      "seed": null,
      "rank": null,
      "record": "3-7",
-     "live": 47
+     "live": 53
     },
     "time": "7:00 PM",
     "line": "PRES -1.5",
     "live": {
-     "detail": "13:11 2nd",
-     "as_of": "8:21 PM"
+     "detail": "9:56 2nd",
+     "as_of": "8:31 PM"
     }
    },
    {
@@ -27057,7 +27051,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 66
+     "live": 72
     },
     "home": {
      "team": "Albany",
@@ -27070,13 +27064,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 41
+     "live": 46
     },
     "time": "7:00 PM",
     "line": "SIE -10.5",
     "live": {
-     "detail": "14:26 2nd",
-     "as_of": "8:21 PM"
+     "detail": "11:58 2nd",
+     "as_of": "8:31 PM"
     }
    },
    {
@@ -27101,7 +27095,7 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 9
+     "live": 14
     },
     "home": {
      "team": "Connecticut",
@@ -27125,13 +27119,13 @@
      "seed": null,
      "rank": 20,
      "record": "6-3",
-     "live": 5
+     "live": 9
     },
     "time": "8:00 PM",
     "line": "CONN -5.5",
     "live": {
-     "detail": "15:39 1st",
-     "as_of": "8:21 PM"
+     "detail": "11:40 1st",
+     "as_of": "8:31 PM"
     }
    }
   ]
@@ -27411,5 +27405,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "8:21 PM"
+ "scores_updated": "8:31 PM"
 }
