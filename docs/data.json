@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 14:53 EST",
+ "updated": "2026-12-13 15:03 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -26565,7 +26565,7 @@
     "tbd": false,
     "tv": "ESPN+, Patriot League TV",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26577,17 +26577,16 @@
      "owners": [
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "West Florida",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 76,
      "opp_final": null,
      "opp_id": "2697",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 73
+     "record": "7-6"
     },
     "home": {
      "team": "West Florida",
@@ -26597,17 +26596,12 @@
      "id": "2697",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-7",
-     "live": 69
+     "final": 73,
+     "won": false,
+     "record": "4-8"
     },
     "time": "1:00 PM",
-    "line": "UWF -4.5",
-    "live": {
-     "detail": "0:35 2nd",
-     "as_of": "2:53 PM"
-    }
+    "line": "UWF -4.5"
    },
    {
     "id": "401920386",
@@ -26615,7 +26609,7 @@
     "tbd": false,
     "tv": "ACCNX",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -26628,10 +26622,9 @@
      "id": "2515",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-6",
-     "live": 44
+     "final": 48,
+     "won": false,
+     "record": "5-7"
     },
     "home": {
      "team": "Virginia Tech",
@@ -26640,24 +26633,19 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Radford",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "2515",
      "seed": null,
      "rank": null,
-     "record": "8-3",
-     "live": 73
+     "record": "9-3"
     },
     "time": "1:00 PM",
-    "line": "VT -19.5",
-    "live": {
-     "detail": "3:55 2nd",
-     "as_of": "2:53 PM"
-    }
+    "line": "VT -19.5"
    },
    {
     "id": "401906787",
@@ -26705,8 +26693,8 @@
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "2:53 PM"
+     "detail": "Halftime",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -26755,8 +26743,8 @@
     "time": "2:00 PM",
     "line": "MONM -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:53 PM"
+     "detail": "19:31 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -26780,7 +26768,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "3-9"
+     "record": "3-9",
+     "live": 3
     },
     "home": {
      "team": "West Virginia",
@@ -26799,10 +26788,15 @@
      "opp_id": "2154",
      "seed": null,
      "rank": null,
-     "record": "8-2"
+     "record": "8-2",
+     "live": 0
     },
     "time": "3:00 PM",
-    "line": "WVU -38.5"
+    "line": "WVU -38.5",
+    "live": {
+     "detail": "19:10 1st",
+     "as_of": "3:03 PM"
+    }
    },
    {
     "id": "401921705",
@@ -26980,7 +26974,7 @@
      "record": "3-10"
     },
     "time": "4:00 PM",
-    "line": "DREX -3.5"
+    "line": "DREX -4.5"
    },
    {
     "id": "401926149",
@@ -29010,5 +29004,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "2:53 PM"
+ "scores_updated": "3:03 PM"
 }
