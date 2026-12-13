@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 21:11 EST",
+ "updated": "2026-12-12 21:21 EST",
  "through": "Fri, Dec 11",
  "season": 2027,
  "standings": [
@@ -26796,10 +26796,10 @@
     "tbd": false,
     "tv": "CBSSN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final OT",
     "event": "",
     "away": {
      "team": "Saint Mary's",
@@ -26809,17 +26809,16 @@
       "Dennis S.",
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "New Mexico",
      "pts": 0,
-     "final": null,
+     "final": 91,
      "opp_final": null,
      "opp_id": "167",
      "seed": null,
      "rank": null,
-     "record": "9-3",
-     "live": 89
+     "record": "9-4"
     },
     "home": {
      "team": "New Mexico",
@@ -26829,17 +26828,12 @@
      "id": "167",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-2",
-     "live": 92
+     "final": 92,
+     "won": true,
+     "record": "7-2"
     },
     "time": "6:30 PM",
-    "line": "UNM -6.5",
-    "live": {
-     "detail": "0:21 OT",
-     "as_of": "9:11 PM"
-    }
+    "line": "UNM -6.5"
    },
    {
     "id": "401920778",
@@ -27083,13 +27077,13 @@
      "seed": null,
      "rank": 20,
      "record": "6-3",
-     "live": 40
+     "live": 42
     },
     "time": "8:00 PM",
     "line": "CONN -5.5",
     "live": {
-     "detail": "0:03 1st",
-     "as_of": "9:11 PM"
+     "detail": "Halftime",
+     "as_of": "9:21 PM"
     }
    }
   ]
@@ -27369,5 +27363,5 @@
   "date": "2026-12-12",
   "id": "401920778"
  },
- "scores_updated": "9:11 PM"
+ "scores_updated": "9:21 PM"
 }
