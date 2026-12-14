@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 20:52 EST",
+ "updated": "2026-12-13 21:02 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -27240,7 +27240,7 @@
     "tbd": false,
     "tv": "BallerTV",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27253,10 +27253,9 @@
      "id": "2351",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-6",
-     "live": 48
+     "final": 56,
+     "won": false,
+     "record": "6-7"
     },
     "home": {
      "team": "McNeese",
@@ -27266,24 +27265,19 @@
       "Dennis S.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Loyola Marymount",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 75,
      "opp_final": null,
      "opp_id": "2351",
      "seed": null,
      "rank": null,
-     "record": "7-2",
-     "live": 66
+     "record": "8-2"
     },
     "time": "7:00 PM",
-    "line": "MCN -3.5",
-    "live": {
-     "detail": "3:04 2nd",
-     "as_of": "8:52 PM"
-    }
+    "line": "MCN -3.5"
    },
    {
     "id": "401921890",
@@ -27316,7 +27310,7 @@
      "seed": null,
      "rank": 12,
      "record": "9-1",
-     "live": 51
+     "live": 55
     },
     "home": {
      "team": "Washington",
@@ -27329,13 +27323,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 34
+     "live": 36
     },
     "time": "8:00 PM",
     "line": "UCLA -9.5",
     "live": {
-     "detail": "1:31 1st",
-     "as_of": "8:52 PM"
+     "detail": "Halftime",
+     "as_of": "9:02 PM"
     }
    }
   ]
@@ -28998,5 +28992,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "8:52 PM"
+ "scores_updated": "9:02 PM"
 }
