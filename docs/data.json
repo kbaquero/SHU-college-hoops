@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 14:52 EST",
+ "updated": "2026-12-14 15:02 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27069,7 +27069,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 48
+     "live": 51
     },
     "home": {
      "team": "Mercyhurst",
@@ -27090,13 +27090,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 80
+     "live": 87
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "2:22 2nd",
-     "as_of": "2:52 PM"
+     "detail": "End of 2nd",
+     "as_of": "3:02 PM"
     }
    },
    {
@@ -28061,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "2:52 PM"
+ "scores_updated": "3:02 PM"
 }
