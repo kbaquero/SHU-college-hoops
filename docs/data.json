@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 21:02 EST",
+ "updated": "2026-12-13 21:12 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -27323,13 +27323,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 36
+     "live": 37
     },
     "time": "8:00 PM",
     "line": "UCLA -9.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:02 PM"
+     "detail": "19:33 2nd",
+     "as_of": "9:12 PM"
     }
    }
   ]
@@ -28992,5 +28992,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "9:02 PM"
+ "scores_updated": "9:12 PM"
 }
