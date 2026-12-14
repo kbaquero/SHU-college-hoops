@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:52 EST",
+ "updated": "2026-12-13 20:12 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -27256,7 +27256,7 @@
      "final": null,
      "won": null,
      "record": "6-6",
-     "live": 27
+     "live": 28
     },
     "home": {
      "team": "McNeese",
@@ -27276,13 +27276,13 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 36
+     "live": 45
     },
     "time": "7:00 PM",
     "line": "MCN -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:52 PM"
+     "detail": "17:23 2nd",
+     "as_of": "8:12 PM"
     }
    },
    {
@@ -27315,7 +27315,8 @@
      "opp_id": "264",
      "seed": null,
      "rank": 12,
-     "record": "9-1"
+     "record": "9-1",
+     "live": 2
     },
     "home": {
      "team": "Washington",
@@ -27327,10 +27328,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-4"
+     "record": "7-4",
+     "live": 0
     },
     "time": "8:00 PM",
-    "line": "UCLA -9.5"
+    "line": "UCLA -9.5",
+    "live": {
+     "detail": "18:12 1st",
+     "as_of": "8:12 PM"
+    }
    }
   ]
  },
@@ -28992,5 +28998,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "7:52 PM"
+ "scores_updated": "8:12 PM"
 }
