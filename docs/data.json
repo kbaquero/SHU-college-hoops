@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 13:33 EST",
+ "updated": "2026-12-14 13:43 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27090,13 +27090,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 36
+     "live": 38
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "18:22 2nd",
-     "as_of": "1:33 PM"
+     "detail": "17:13 2nd",
+     "as_of": "1:43 PM"
     }
    },
    {
@@ -28061,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "1:33 PM"
+ "scores_updated": "1:43 PM"
 }
