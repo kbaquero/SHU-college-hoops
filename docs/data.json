@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:42 EST",
+ "updated": "2026-12-13 19:52 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -27196,7 +27196,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27209,10 +27209,9 @@
      "id": "2710",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "3-10",
-     "live": 45
+     "final": 49,
+     "won": false,
+     "record": "3-11"
     },
     "home": {
      "team": "Iowa",
@@ -27221,24 +27220,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Western Illinois",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 76,
      "opp_final": null,
      "opp_id": "2710",
      "seed": null,
      "rank": null,
-     "record": "6-4",
-     "live": 69
+     "record": "7-4"
     },
     "time": "6:00 PM",
-    "line": "IOWA -31.5",
-    "live": {
-     "detail": "2:28 2nd",
-     "as_of": "7:42 PM"
-    }
+    "line": "IOWA -31.5"
    },
    {
     "id": "401917571",
@@ -27262,7 +27256,7 @@
      "final": null,
      "won": null,
      "record": "6-6",
-     "live": 23
+     "live": 27
     },
     "home": {
      "team": "McNeese",
@@ -27282,13 +27276,13 @@
      "seed": null,
      "rank": null,
      "record": "7-2",
-     "live": 32
+     "live": 36
     },
     "time": "7:00 PM",
     "line": "MCN -3.5",
     "live": {
-     "detail": "2:42 1st",
-     "as_of": "7:42 PM"
+     "detail": "Halftime",
+     "as_of": "7:52 PM"
     }
    },
    {
@@ -28998,5 +28992,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "7:42 PM"
+ "scores_updated": "7:52 PM"
 }
