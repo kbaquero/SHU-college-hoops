@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:02 EST",
+ "updated": "2026-12-13 19:12 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -27212,7 +27212,7 @@
      "final": null,
      "won": null,
      "record": "3-10",
-     "live": 25
+     "live": 31
     },
     "home": {
      "team": "Iowa",
@@ -27231,13 +27231,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 41
+     "live": 49
     },
     "time": "6:00 PM",
     "line": "IOWA -31.5",
     "live": {
-     "detail": "17:40 2nd",
-     "as_of": "7:02 PM"
+     "detail": "13:19 2nd",
+     "as_of": "7:12 PM"
     }
    },
    {
@@ -27261,7 +27261,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 6
     },
     "home": {
      "team": "McNeese",
@@ -27280,10 +27281,15 @@
      "opp_id": "2351",
      "seed": null,
      "rank": null,
-     "record": "7-2"
+     "record": "7-2",
+     "live": 13
     },
     "time": "7:00 PM",
-    "line": "MCN -3.5"
+    "line": "MCN -3.5",
+    "live": {
+     "detail": "14:27 1st",
+     "as_of": "7:12 PM"
+    }
    },
    {
     "id": "401921890",
@@ -28992,5 +28998,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "7:02 PM"
+ "scores_updated": "7:12 PM"
 }
