@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 18:51 EST",
+ "updated": "2026-12-13 19:02 EST",
  "through": "Sat, Dec 12",
  "season": 2027,
  "standings": [
@@ -27059,7 +27059,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27072,10 +27072,9 @@
      "id": "250",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-4",
-     "live": 60
+     "final": 71,
+     "won": false,
+     "record": "6-5"
     },
     "home": {
      "team": "Arkansas",
@@ -27089,24 +27088,19 @@
       "Ben D.",
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UT Arlington",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 101,
      "opp_final": null,
      "opp_id": "250",
      "seed": null,
      "rank": null,
-     "record": "7-3",
-     "live": 93
+     "record": "8-3"
     },
     "time": "5:00 PM",
-    "line": "ARK -24.5",
-    "live": {
-     "detail": "3:40 2nd",
-     "as_of": "6:51 PM"
-    }
+    "line": "ARK -24.5"
    },
    {
     "id": "401919789",
@@ -27218,7 +27212,7 @@
      "final": null,
      "won": null,
      "record": "3-10",
-     "live": 21
+     "live": 25
     },
     "home": {
      "team": "Iowa",
@@ -27237,13 +27231,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 35
+     "live": 41
     },
     "time": "6:00 PM",
     "line": "IOWA -31.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:41 PM"
+     "detail": "17:40 2nd",
+     "as_of": "7:02 PM"
     }
    },
    {
@@ -27289,7 +27283,7 @@
      "record": "7-2"
     },
     "time": "7:00 PM",
-    "line": "MCN -4.5"
+    "line": "MCN -3.5"
    },
    {
     "id": "401921890",
@@ -28998,5 +28992,5 @@
   "date": "2026-12-13",
   "id": "401921890"
  },
- "scores_updated": "6:51 PM"
+ "scores_updated": "7:02 PM"
 }
