@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 05:45 EST",
+ "updated": "2026-12-14 11:03 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27029,7 +27029,8 @@
      "opp_id": "2529",
      "seed": null,
      "rank": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 0
     },
     "home": {
      "team": "Sacred Heart",
@@ -27041,10 +27042,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-6"
+     "record": "4-6",
+     "live": 0
     },
     "time": "11:00 AM",
-    "line": "QUC -5.5"
+    "line": "QUC -5.5",
+    "live": {
+     "detail": "19:42 1st",
+     "as_of": "11:03 AM"
+    }
    },
    {
     "id": "401919833",
@@ -27182,7 +27188,7 @@
      "record": "8-2"
     },
     "time": "9:00 PM",
-    "line": "SCU -4.5"
+    "line": "SCU -3.5"
    },
    {
     "id": "401921737",
@@ -28054,5 +28060,6 @@
  "gotd": {
   "date": "2026-12-14",
   "id": "401921737"
- }
+ },
+ "scores_updated": "11:03 AM"
 }
