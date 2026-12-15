@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 13:43 EST",
+ "updated": "2026-12-15 13:53 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27174,7 +27174,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "Presbyterian",
@@ -27194,13 +27194,13 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 85
+     "live": 96
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "7:17 2nd",
-     "as_of": "1:43 PM"
+     "detail": "3:09 2nd",
+     "as_of": "1:53 PM"
     }
    },
    {
@@ -28141,5 +28141,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "1:43 PM"
+ "scores_updated": "1:53 PM"
 }
