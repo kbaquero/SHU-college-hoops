@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 12:53 EST",
+ "updated": "2026-12-15 13:03 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27199,8 +27199,8 @@
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "12:53 PM"
+     "detail": "19:42 2nd",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -27226,7 +27226,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 12
+     "live": 21
     },
     "home": {
      "team": "Samford",
@@ -27245,13 +27245,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 41
+     "live": 50
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "12:43 PM"
+     "detail": "16:41 2nd",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -28147,5 +28147,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "12:53 PM"
+ "scores_updated": "1:03 PM"
 }
