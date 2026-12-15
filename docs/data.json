@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 23:58 EST",
+ "updated": "2026-12-15 00:08 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27216,7 +27216,7 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 73
+     "live": 79
     },
     "home": {
      "team": "Oregon St.",
@@ -27229,13 +27229,13 @@
      "final": null,
      "won": null,
      "record": "11-0",
-     "live": 75
+     "live": 81
     },
     "time": "10:00 PM",
     "line": "ASU -1.5",
     "live": {
-     "detail": "2:30 2nd",
-     "as_of": "11:58 PM"
+     "detail": "1:01 2nd",
+     "as_of": "12:08 AM"
     }
    }
   ]
@@ -28061,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "11:58 PM"
+ "scores_updated": "12:08 AM"
 }
