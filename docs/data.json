@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 13:32 EST",
+ "updated": "2026-12-15 13:43 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27174,7 +27174,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 46
+     "live": 50
     },
     "home": {
      "team": "Presbyterian",
@@ -27194,13 +27194,13 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 78
+     "live": 85
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "11:32 2nd",
-     "as_of": "1:32 PM"
+     "detail": "7:17 2nd",
+     "as_of": "1:43 PM"
     }
    },
    {
@@ -27209,7 +27209,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27222,11 +27222,10 @@
      "id": "2081",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 51,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 51
+     "record": ""
     },
     "home": {
      "team": "Samford",
@@ -27235,24 +27234,19 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Bryan",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "2081",
      "seed": null,
      "rank": null,
-     "record": "6-4",
-     "live": 84
+     "record": "7-4"
     },
     "time": "12:00 PM",
-    "line": "",
-    "live": {
-     "detail": "1:24 2nd",
-     "as_of": "1:32 PM"
-    }
+    "line": ""
    },
    {
     "id": "401920968",
@@ -28147,5 +28141,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "1:32 PM"
+ "scores_updated": "1:43 PM"
 }
