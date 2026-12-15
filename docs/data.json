@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 14:03 EST",
+ "updated": "2026-12-15 14:13 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27157,7 +27157,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27170,11 +27170,10 @@
      "id": "2019",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 65,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 61
+     "record": ""
     },
     "home": {
      "team": "Presbyterian",
@@ -27184,24 +27183,19 @@
       "Chris C.",
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Allen",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 107,
      "opp_final": null,
      "opp_id": "2019",
      "seed": null,
      "rank": null,
-     "record": "4-7",
-     "live": 102
+     "record": "5-7"
     },
     "time": "12:00 PM",
-    "line": "",
-    "live": {
-     "detail": "1:07 2nd",
-     "as_of": "2:03 PM"
-    }
+    "line": ""
    },
    {
     "id": "401926119",
@@ -28141,5 +28135,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "2:03 PM"
+ "scores_updated": "2:13 PM"
 }
