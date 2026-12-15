@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 00:08 EST",
+ "updated": "2026-12-15 00:18 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27190,7 +27190,7 @@
     "tbd": false,
     "tv": "CBSSN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27206,17 +27206,16 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Oregon St.",
      "pts": 0,
-     "final": null,
+     "final": 81,
      "opp_final": null,
      "opp_id": "204",
      "seed": null,
      "rank": null,
-     "record": "8-2",
-     "live": 79
+     "record": "8-3"
     },
     "home": {
      "team": "Oregon St.",
@@ -27226,17 +27225,12 @@
      "id": "204",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "11-0",
-     "live": 81
+     "final": 83,
+     "won": true,
+     "record": "12-0"
     },
     "time": "10:00 PM",
-    "line": "ASU -1.5",
-    "live": {
-     "detail": "1:01 2nd",
-     "as_of": "12:08 AM"
-    }
+    "line": "ASU -1.5"
    }
   ]
  },
@@ -28061,5 +28055,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "12:08 AM"
+ "scores_updated": "12:18 AM"
 }
