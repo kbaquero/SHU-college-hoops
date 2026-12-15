@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 21:17 EST",
+ "updated": "2026-12-14 21:27 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27161,7 +27161,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 23
+     "live": 28
     },
     "home": {
      "team": "McNeese",
@@ -27181,13 +27181,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 19
+     "live": 29
     },
     "time": "9:00 PM",
     "line": "SCU -2.5",
     "live": {
-     "detail": "11:28 1st",
-     "as_of": "9:17 PM"
+     "detail": "7:10 1st",
+     "as_of": "9:27 PM"
     }
    },
    {
@@ -28061,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "9:17 PM"
+ "scores_updated": "9:27 PM"
 }
