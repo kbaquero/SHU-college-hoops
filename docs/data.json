@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 17:53 EST",
+ "updated": "2026-12-15 18:03 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27264,7 +27264,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 26
+     "live": 28
     },
     "home": {
      "team": "Morehead St.",
@@ -27288,8 +27288,8 @@
     "time": "5:00 PM",
     "line": "MORE -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:53 PM"
+     "detail": "18:05 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -27334,13 +27334,13 @@
      "final": null,
      "won": null,
      "record": "1-10",
-     "live": 38
+     "live": 40
     },
     "time": "5:00 PM",
     "line": "SIE -6.5",
     "live": {
-     "detail": "0:38 1st",
-     "as_of": "5:53 PM"
+     "detail": "Halftime",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -27390,7 +27390,7 @@
      "record": "7-3"
     },
     "time": "7:00 PM",
-    "line": "CONN -42.5"
+    "line": "CONN -41.5"
    },
    {
     "id": "401909570",
@@ -28147,5 +28147,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "5:53 PM"
+ "scores_updated": "6:03 PM"
 }
