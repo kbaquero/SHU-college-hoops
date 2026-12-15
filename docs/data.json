@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 22:57 EST",
+ "updated": "2026-12-14 23:08 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27145,7 +27145,7 @@
     "tbd": false,
     "tv": "BallerTV",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27158,10 +27158,9 @@
      "id": "2541",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-4",
-     "live": 81
+     "final": 84,
+     "won": false,
+     "record": "8-5"
     },
     "home": {
      "team": "McNeese",
@@ -27171,24 +27170,19 @@
       "Dennis S.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Santa Clara",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "2541",
      "seed": null,
      "rank": null,
-     "record": "8-2",
-     "live": 83
+     "record": "9-2"
     },
     "time": "9:00 PM",
-    "line": "SCU -2.5",
-    "live": {
-     "detail": "0:23 2nd",
-     "as_of": "10:57 PM"
-    }
+    "line": "SCU -2.5"
    },
    {
     "id": "401921737",
@@ -28067,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "10:57 PM"
+ "scores_updated": "11:08 PM"
 }
