@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 13:13 EST",
+ "updated": "2026-12-15 13:23 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27174,7 +27174,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "Presbyterian",
@@ -27194,13 +27194,13 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 57
+     "live": 69
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "16:46 2nd",
-     "as_of": "1:13 PM"
+     "detail": "14:06 2nd",
+     "as_of": "1:23 PM"
     }
    },
    {
@@ -27226,7 +27226,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 32
+     "live": 42
     },
     "home": {
      "team": "Samford",
@@ -27245,13 +27245,13 @@
      "seed": null,
      "rank": null,
      "record": "6-4",
-     "live": 66
+     "live": 74
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "12:14 2nd",
-     "as_of": "1:13 PM"
+     "detail": "7:18 2nd",
+     "as_of": "1:23 PM"
     }
    },
    {
@@ -27619,7 +27619,7 @@
      "record": "10-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -20.5"
+    "line": "HALL -21.5"
    },
    {
     "id": "401921137",
@@ -28147,5 +28147,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "1:13 PM"
+ "scores_updated": "1:23 PM"
 }
