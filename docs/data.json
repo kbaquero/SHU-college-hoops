@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15 00:18 EST",
- "through": "Sun, Dec 13",
+ "updated": "2026-12-15 05:45 EST",
+ "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
   {
    "rank": 1,
    "entry": "Dennis S.",
    "full": "Dennis Sedaille",
-   "total": 80,
-   "change": 2,
+   "total": 81,
+   "change": 1,
    "move": 0,
    "salary": 100,
    "teams": [
+    "McNeese",
     "SMU",
     "Seton Hall",
-    "McNeese",
     "BYU",
     "Saint Mary's",
     "Georgia",
@@ -29,7 +29,7 @@
    "entry": "Mike L.",
    "full": "Mike LoMauro",
    "total": 79,
-   "change": 3,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -49,8 +49,8 @@
    "rank": 3,
    "entry": "Drew & Bob D.",
    "full": "Drew & Bob Derda",
-   "total": 77,
-   "change": 2,
+   "total": 78,
+   "change": 1,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -70,8 +70,8 @@
    "rank": 3,
    "entry": "Kevin B.",
    "full": "Kevin Baquero",
-   "total": 77,
-   "change": 2,
+   "total": 78,
+   "change": 1,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -81,9 +81,9 @@
     "Duke",
     "Michigan",
     "Navy",
+    "Mercyhurst",
     "SIUE",
     "Howard",
-    "Mercyhurst",
     "Kansas St."
    ]
   },
@@ -92,7 +92,7 @@
    "entry": "Marty C.",
    "full": "Marty Costello",
    "total": 75,
-   "change": 1,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -109,12 +109,12 @@
    ]
   },
   {
-   "rank": 6,
+   "rank": 5,
    "entry": "Sean P.",
    "full": "Sean Palamarik",
-   "total": 74,
-   "change": 2,
-   "move": 0,
+   "total": 75,
+   "change": 1,
+   "move": 1,
    "salary": 100,
    "teams": [
     "Illinois",
@@ -134,7 +134,7 @@
    "entry": "Connor C. & Conor G.",
    "full": "Connor Coughlin & Conor Gleba",
    "total": 72,
-   "change": 1,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -155,7 +155,7 @@
    "entry": "Ben D.",
    "full": "Ben Derda",
    "total": 71,
-   "change": 3,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -176,8 +176,8 @@
    "entry": "Sean F.",
    "full": "Sean Foy",
    "total": 66,
-   "change": 3,
-   "move": 1,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "UCLA",
@@ -197,7 +197,7 @@
    "entry": "Mike C.",
    "full": "Mike Costello",
    "total": 65,
-   "change": 2,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -215,31 +215,10 @@
   },
   {
    "rank": 11,
-   "entry": "Jason H.",
-   "full": "Jason Haines",
-   "total": 64,
-   "change": 0,
-   "move": -2,
-   "salary": 100,
-   "teams": [
-    "Miami FL",
-    "Florida",
-    "Michigan",
-    "Arizona St.",
-    "Iona",
-    "Connecticut",
-    "Colgate",
-    "North Dakota St.",
-    "Alabama St.",
-    "Southern"
-   ]
-  },
-  {
-   "rank": 12,
    "entry": "Chris C.",
    "full": "Chris Costello",
-   "total": 63,
-   "change": 3,
+   "total": 64,
+   "change": 1,
    "move": 1,
    "salary": 100,
    "teams": [
@@ -256,12 +235,33 @@
    ]
   },
   {
+   "rank": 11,
+   "entry": "Jason H.",
+   "full": "Jason Haines",
+   "total": 64,
+   "change": 0,
+   "move": 0,
+   "salary": 100,
+   "teams": [
+    "Miami FL",
+    "Florida",
+    "Michigan",
+    "Arizona St.",
+    "Iona",
+    "Connecticut",
+    "Colgate",
+    "North Dakota St.",
+    "Alabama St.",
+    "Southern"
+   ]
+  },
+  {
    "rank": 13,
    "entry": "Dan P.",
    "full": "Dan Paustian",
    "total": 62,
-   "change": 3,
-   "move": 1,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "Miami FL",
@@ -277,12 +277,12 @@
    ]
   },
   {
-   "rank": 14,
+   "rank": 13,
    "entry": "Joe H.",
    "full": "Joe Haines",
-   "total": 61,
-   "change": 0,
-   "move": -2,
+   "total": 62,
+   "change": 1,
+   "move": 1,
    "salary": 100,
    "teams": [
     "Florida",
@@ -913,7 +913,7 @@
   },
   "Arizona St.": {
    "nonconf_w": 8,
-   "nonconf_l": 2,
+   "nonconf_l": 3,
    "conf_w": 0,
    "conf_l": 0,
    "ct_w": 0,
@@ -923,7 +923,7 @@
    "ncaa_w": [],
    "ncaa_out": false,
    "w": 8,
-   "l": 2,
+   "l": 3,
    "pts_reg": 8,
    "pts_ct": 0,
    "pts_ncaa": 0,
@@ -1187,6 +1187,32 @@
      "opp_rank": null,
      "kind": "nonconf",
      "pts": 1,
+     "round": null
+    },
+    {
+     "id": "401921737",
+     "date": "2026-12-14",
+     "start": "2026-12-14T22:00:00-05:00",
+     "time_tbd": false,
+     "home": false,
+     "neutral": false,
+     "tv": "CBSSN",
+     "season_type": 2,
+     "completed": true,
+     "won": false,
+     "opp_id": "204",
+     "opp_name": "Oregon St.",
+     "opp_short": "Oregon State",
+     "score": "81-83",
+     "headline": "",
+     "conf_flag": null,
+     "status_detail": "Final",
+     "seed": null,
+     "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
+     "kind": "nonconf",
+     "pts": 0,
      "round": null
     }
    ]
@@ -5757,7 +5783,7 @@
   },
   "Howard": {
    "nonconf_w": 6,
-   "nonconf_l": 5,
+   "nonconf_l": 6,
    "conf_w": 0,
    "conf_l": 0,
    "ct_w": 0,
@@ -5767,7 +5793,7 @@
    "ncaa_w": [],
    "ncaa_out": false,
    "w": 6,
-   "l": 5,
+   "l": 6,
    "pts_reg": 6,
    "pts_ct": 0,
    "pts_ncaa": 0,
@@ -6048,6 +6074,32 @@
      "opp_name": "Loyola Chicago",
      "opp_short": "Loyola Chicago",
      "score": "61-71",
+     "headline": "",
+     "conf_flag": null,
+     "status_detail": "Final",
+     "seed": null,
+     "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
+     "kind": "nonconf",
+     "pts": 0,
+     "round": null
+    },
+    {
+     "id": "401926860",
+     "date": "2026-12-14",
+     "start": "2026-12-14T19:00:00-05:00",
+     "time_tbd": false,
+     "home": true,
+     "neutral": false,
+     "tv": "",
+     "season_type": 2,
+     "completed": true,
+     "won": false,
+     "opp_id": "119",
+     "opp_name": "Towson",
+     "opp_short": "Towson",
+     "score": "49-78",
      "headline": "",
      "conf_flag": null,
      "status_detail": "Final",
@@ -11472,7 +11524,7 @@
    ]
   },
   "McNeese": {
-   "nonconf_w": 6,
+   "nonconf_w": 7,
    "nonconf_l": 2,
    "conf_w": 2,
    "conf_l": 0,
@@ -11482,12 +11534,12 @@
    "seed": null,
    "ncaa_w": [],
    "ncaa_out": false,
-   "w": 8,
+   "w": 9,
    "l": 2,
-   "pts_reg": 10,
+   "pts_reg": 11,
    "pts_ct": 0,
    "pts_ncaa": 0,
-   "total": 10,
+   "total": 11,
    "games": [
     {
      "id": "401919014",
@@ -11748,11 +11800,37 @@
      "kind": "nonconf",
      "pts": 1,
      "round": null
+    },
+    {
+     "id": "401917573",
+     "date": "2026-12-14",
+     "start": "2026-12-14T21:00:00-05:00",
+     "time_tbd": false,
+     "home": true,
+     "neutral": true,
+     "tv": "BallerTV",
+     "season_type": 2,
+     "completed": true,
+     "won": true,
+     "opp_id": "2541",
+     "opp_name": "Santa Clara",
+     "opp_short": "Santa Clara",
+     "score": "86-84",
+     "headline": "Jack Jones Classic",
+     "conf_flag": null,
+     "status_detail": "Final",
+     "seed": null,
+     "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
+     "kind": "nonconf",
+     "pts": 1,
+     "round": null
     }
    ]
   },
   "Mercyhurst": {
-   "nonconf_w": 6,
+   "nonconf_w": 7,
    "nonconf_l": 7,
    "conf_w": 0,
    "conf_l": 0,
@@ -11762,12 +11840,12 @@
    "seed": null,
    "ncaa_w": [],
    "ncaa_out": false,
-   "w": 6,
+   "w": 7,
    "l": 7,
-   "pts_reg": 6,
+   "pts_reg": 7,
    "pts_ct": 0,
    "pts_ncaa": 0,
-   "total": 6,
+   "total": 7,
    "games": [
     {
      "id": "401909522",
@@ -12105,6 +12183,32 @@
      "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
+     "round": null
+    },
+    {
+     "id": "401919833",
+     "date": "2026-12-14",
+     "start": "2026-12-14T12:00:00-05:00",
+     "time_tbd": false,
+     "home": true,
+     "neutral": false,
+     "tv": "NEC Front Row",
+     "season_type": 2,
+     "completed": true,
+     "won": true,
+     "opp_id": "111943",
+     "opp_name": "Mount Aloysius",
+     "opp_short": "Mount Aloysius",
+     "score": "87-51",
+     "headline": "",
+     "conf_flag": null,
+     "status_detail": "Final",
+     "seed": null,
+     "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
+     "kind": "nonconf",
+     "pts": 1,
      "round": null
     }
    ]
@@ -17396,7 +17500,7 @@
    ]
   },
   "Queens": {
-   "nonconf_w": 5,
+   "nonconf_w": 6,
    "nonconf_l": 7,
    "conf_w": 0,
    "conf_l": 0,
@@ -17406,12 +17510,12 @@
    "seed": null,
    "ncaa_w": [],
    "ncaa_out": false,
-   "w": 5,
+   "w": 6,
    "l": 7,
-   "pts_reg": 5,
+   "pts_reg": 6,
    "pts_ct": 0,
    "pts_ncaa": 0,
-   "total": 5,
+   "total": 6,
    "games": [
     {
      "id": "401921423",
@@ -17723,6 +17827,32 @@
      "opp_rank": null,
      "kind": "nonconf",
      "pts": 0,
+     "round": null
+    },
+    {
+     "id": "401922235",
+     "date": "2026-12-14",
+     "start": "2026-12-14T11:00:00-05:00",
+     "time_tbd": false,
+     "home": false,
+     "neutral": false,
+     "tv": "ESPN+",
+     "season_type": 2,
+     "completed": true,
+     "won": true,
+     "opp_id": "2529",
+     "opp_name": "Sacred Heart",
+     "opp_short": "Sacred Heart",
+     "score": "89-85",
+     "headline": "",
+     "conf_flag": null,
+     "status_detail": "Final",
+     "seed": null,
+     "opp_seed": null,
+     "rank": null,
+     "opp_rank": null,
+     "kind": "nonconf",
+     "pts": 1,
      "round": null
     }
    ]
@@ -25479,7 +25609,7 @@
    "owners": [
     "Dan P."
    ],
-   "ap": 13
+   "ap": 11
   },
   "Arizona St.": {
    "conf": "B12",
@@ -25514,7 +25644,7 @@
     "Marty C.",
     "Mike L."
    ],
-   "ap": 19
+   "ap": 24
   },
   "Baylor": {
    "conf": "B12",
@@ -25562,7 +25692,7 @@
     "Jason H.",
     "Drew & Bob D."
    ],
-   "ap": 20
+   "ap": 16
   },
   "Duke": {
    "conf": "ACC",
@@ -25581,7 +25711,7 @@
     "Jason H.",
     "Kevin B."
    ],
-   "ap": 9
+   "ap": 7
   },
   "Florida A&M": {
    "conf": "SWAC",
@@ -25648,7 +25778,7 @@
    "owners": [
     "Sean P."
    ],
-   "ap": 2
+   "ap": 1
   },
   "Incarnate Word": {
    "conf": "Slnd",
@@ -25664,7 +25794,7 @@
    "owners": [
     "Marty C."
    ],
-   "ap": 15
+   "ap": 13
   },
   "Iona": {
    "conf": "MC",
@@ -25723,7 +25853,7 @@
    "owners": [
     "Mike C."
    ],
-   "ap": 14
+   "ap": 5
   },
   "Le Moyne": {
    "conf": "NEC",
@@ -25756,7 +25886,7 @@
     "Chris C.",
     "Connor C. & Conor G."
    ],
-   "ap": 18
+   "ap": null
   },
   "Marist": {
    "conf": "MC",
@@ -25812,7 +25942,7 @@
     "Jason H.",
     "Drew & Bob D."
    ],
-   "ap": 16
+   "ap": 19
   },
   "Michigan": {
    "conf": "B10",
@@ -26041,7 +26171,7 @@
     "Mike L.",
     "Kevin B."
    ],
-   "ap": 7
+   "ap": 14
   },
   "Tennessee": {
    "conf": "SEC",
@@ -26049,7 +26179,7 @@
    "owners": [
     "Sean F."
    ],
-   "ap": 17
+   "ap": 25
   },
   "UC Irvine": {
    "conf": "BW",
@@ -26068,7 +26198,7 @@
     "Drew & Bob D.",
     "Mike L."
    ],
-   "ap": 12
+   "ap": 9
   },
   "UNC Wilmington": {
    "conf": "CAA",
@@ -26084,7 +26214,7 @@
    "owners": [
     "Mike L."
    ],
-   "ap": 10
+   "ap": 8
   },
   "Vermont": {
    "conf": "AE",
@@ -26138,7 +26268,7 @@
     "Sean F.",
     "Sean P."
    ],
-   "ap": null
+   "ap": 22
   },
   "Wisconsin": {
    "conf": "B10",
@@ -26996,9 +27126,776 @@
     "Mike L.": 79,
     "Kevin B.": 77
    }
+  },
+  {
+   "date": "2026-12-15",
+   "totals": {
+    "Chris C.": 64,
+    "Mike C.": 65,
+    "Dennis S.": 81,
+    "Joe H.": 62,
+    "Sean F.": 66,
+    "Connor C. & Conor G.": 72,
+    "Marty C.": 75,
+    "Ben D.": 71,
+    "Dan P.": 62,
+    "Jason H.": 64,
+    "Sean P.": 75,
+    "Drew & Bob D.": 78,
+    "Mike L.": 79,
+    "Kevin B.": 78
+   }
   }
  ],
  "today": {
+  "date": "2026-12-15",
+  "label": "Tue, Dec 15",
+  "games": [
+   {
+    "id": "401928349",
+    "start": "2026-12-15T12:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Allen",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2019",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "d1": false,
+     "record": ""
+    },
+    "home": {
+     "team": "Presbyterian",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Chris C.",
+      "Connor C. & Conor G."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Allen",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2019",
+     "seed": null,
+     "rank": null,
+     "record": "4-7"
+    },
+    "time": "12:00 PM",
+    "line": ""
+   },
+   {
+    "id": "401926119",
+    "start": "2026-12-15T12:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Bryan",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2081",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "d1": false,
+     "record": ""
+    },
+    "home": {
+     "team": "Samford",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Mike L."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Bryan",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2081",
+     "seed": null,
+     "rank": null,
+     "record": "6-4"
+    },
+    "time": "12:00 PM",
+    "line": ""
+   },
+   {
+    "id": "401920968",
+    "start": "2026-12-15T17:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "North Alabama",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2453",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "6-5"
+    },
+    "home": {
+     "team": "Morehead St.",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Sean F."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "North Alabama",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2453",
+     "seed": null,
+     "rank": null,
+     "record": "4-7"
+    },
+    "time": "5:00 PM",
+    "line": "UNA -1.5"
+   },
+   {
+    "id": "401924885",
+    "start": "2026-12-15T17:00:00-05:00",
+    "tbd": false,
+    "tv": "FloSports",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Siena",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Drew & Bob D.",
+      "Kevin B."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Monmouth",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2405",
+     "seed": null,
+     "rank": null,
+     "record": "9-3"
+    },
+    "home": {
+     "team": "Monmouth",
+     "pool": false,
+     "home": true,
+     "owners": [],
+     "id": "2405",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "1-10"
+    },
+    "time": "5:00 PM",
+    "line": "SIE -6.5"
+   },
+   {
+    "id": "401920689",
+    "start": "2026-12-15T19:00:00-05:00",
+    "tbd": false,
+    "tv": "truTV",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Delaware St.",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2169",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "5-7"
+    },
+    "home": {
+     "team": "Connecticut",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Chris C.",
+      "Mike C.",
+      "Joe H.",
+      "Dan P.",
+      "Jason H.",
+      "Drew & Bob D."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Delaware St.",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2169",
+     "seed": null,
+     "rank": 16,
+     "record": "7-3"
+    },
+    "time": "7:00 PM",
+    "line": "CONN -43.5"
+   },
+   {
+    "id": "401909570",
+    "start": "2026-12-15T19:00:00-05:00",
+    "tbd": false,
+    "tv": "ACC Network",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Campbell",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2097",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "5-6"
+    },
+    "home": {
+     "team": "Duke",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Joe H.",
+      "Kevin B."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Campbell",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2097",
+     "seed": null,
+     "rank": 6,
+     "record": "8-2"
+    },
+    "time": "7:00 PM",
+    "line": "DUKE -32.5"
+   },
+   {
+    "id": "401920418",
+    "start": "2026-12-15T19:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "North Carolina Central",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2428",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "3-10"
+    },
+    "home": {
+     "team": "High Point",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Drew & Bob D.",
+      "Mike L."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "North Carolina Central",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2428",
+     "seed": null,
+     "rank": null,
+     "record": "12-0"
+    },
+    "time": "7:00 PM",
+    "line": "HPU -31.5"
+   },
+   {
+    "id": "401921195",
+    "start": "2026-12-15T19:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Iona",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Dennis S.",
+      "Jason H."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Charlotte",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2429",
+     "seed": null,
+     "rank": null,
+     "record": "6-6"
+    },
+    "home": {
+     "team": "Charlotte",
+     "pool": false,
+     "home": true,
+     "owners": [],
+     "id": "2429",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "9-2"
+    },
+    "time": "7:00 PM",
+    "line": "CLT -13.5"
+   },
+   {
+    "id": "401912713",
+    "start": "2026-12-15T19:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN2",
+    "neutral": true,
+    "completed": false,
+    "kind": "conf",
+    "round": null,
+    "final_label": "Final",
+    "event": "Old Dominion Freight Line Tobacco Road Classic",
+    "away": {
+     "team": "North Carolina",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Sean F."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "N.C. State",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "152",
+     "seed": null,
+     "rank": null,
+     "record": "7-3"
+    },
+    "home": {
+     "team": "N.C. State",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Sean P."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "North Carolina",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "153",
+     "seed": null,
+     "rank": null,
+     "record": "9-2"
+    },
+    "time": "7:00 PM",
+    "line": "NCSU -1.5"
+   },
+   {
+    "id": "401920892",
+    "start": "2026-12-15T19:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "UNC Greensboro",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2430",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "4-7"
+    },
+    "home": {
+     "team": "Seton Hall",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Dennis S."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "UNC Greensboro",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2430",
+     "seed": null,
+     "rank": null,
+     "record": "10-1"
+    },
+    "time": "7:00 PM",
+    "line": "HALL -22.5"
+   },
+   {
+    "id": "401921137",
+    "start": "2026-12-15T19:30:00-05:00",
+    "tbd": false,
+    "tv": "",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Incarnate Word",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Dan P."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Texas Tech",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2641",
+     "seed": null,
+     "rank": null,
+     "record": "1-10"
+    },
+    "home": {
+     "team": "Texas Tech",
+     "pool": false,
+     "home": true,
+     "owners": [],
+     "id": "2641",
+     "seed": null,
+     "rank": 17,
+     "final": null,
+     "won": null,
+     "record": "8-2"
+    },
+    "time": "7:30 PM",
+    "line": "TTU -34.5"
+   },
+   {
+    "id": "401906798",
+    "start": "2026-12-15T19:30:00-05:00",
+    "tbd": false,
+    "tv": "SECN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Mississippi Valley St.",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2400",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "0-9"
+    },
+    "home": {
+     "team": "Mississippi St.",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Drew & Bob D."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Mississippi Valley St.",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2400",
+     "seed": null,
+     "rank": null,
+     "record": "7-4"
+    },
+    "time": "7:30 PM",
+    "line": "MSST -32.5"
+   },
+   {
+    "id": "401911258",
+    "start": "2026-12-15T20:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Florida A&M",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Sean F."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Saint Louis",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "139",
+     "seed": null,
+     "rank": null,
+     "record": "0-11"
+    },
+    "home": {
+     "team": "Saint Louis",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Dennis S."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Florida A&M",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "50",
+     "seed": null,
+     "rank": null,
+     "record": "7-4"
+    },
+    "time": "8:00 PM",
+    "line": "SLU -41.5"
+   },
+   {
+    "id": "401916300",
+    "start": "2026-12-15T20:00:00-05:00",
+    "tbd": false,
+    "tv": "BTN",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Morgan St.",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Sean F."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Maryland",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "120",
+     "seed": null,
+     "rank": null,
+     "record": "4-7"
+    },
+    "home": {
+     "team": "Maryland",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Mike C."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Morgan St.",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2415",
+     "seed": null,
+     "rank": null,
+     "record": "5-6"
+    },
+    "time": "8:00 PM",
+    "line": "MD -31.5"
+   },
+   {
+    "id": "401921744",
+    "start": "2026-12-15T21:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Weber St.",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Dan P."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "BYU",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "252",
+     "seed": null,
+     "rank": null,
+     "record": "4-7"
+    },
+    "home": {
+     "team": "BYU",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Dennis S.",
+      "Marty C.",
+      "Mike L."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Weber St.",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2692",
+     "seed": null,
+     "rank": 24,
+     "record": "9-2"
+    },
+    "time": "9:00 PM",
+    "line": "BYU -33.5"
+   },
+   {
+    "id": "401918080",
+    "start": "2026-12-15T21:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN2",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Clemson",
+     "pool": true,
+     "home": false,
+     "owners": [
+      "Mike L."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "South Carolina",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2579",
+     "seed": null,
+     "rank": null,
+     "record": "5-6"
+    },
+    "home": {
+     "team": "South Carolina",
+     "pool": false,
+     "home": true,
+     "owners": [],
+     "id": "2579",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "record": "9-1"
+    },
+    "time": "9:00 PM",
+    "line": "SC -3.5"
+   }
+  ]
+ },
+ "yesterday": {
   "date": "2026-12-14",
   "label": "Mon, Dec 14",
   "games": [
@@ -27021,11 +27918,11 @@
       "Drew & Bob D."
      ],
      "won": true,
-     "score": "",
+     "score": "89-85",
      "opp": "Sacred Heart",
      "pts": 1,
      "final": 89,
-     "opp_final": null,
+     "opp_final": 85,
      "opp_id": "2529",
      "seed": null,
      "rank": null,
@@ -27067,7 +27964,6 @@
      "rank": null,
      "final": 51,
      "won": false,
-     "d1": false,
      "record": ""
     },
     "home": {
@@ -27080,11 +27976,11 @@
       "Kevin B."
      ],
      "won": true,
-     "score": "",
+     "score": "87-51",
      "opp": "Mount Aloysius",
      "pts": 1,
      "final": 87,
-     "opp_final": null,
+     "opp_final": 51,
      "opp_id": "111943",
      "seed": null,
      "rank": null,
@@ -27126,11 +28022,11 @@
       "Kevin B."
      ],
      "won": false,
-     "score": "",
+     "score": "49-78",
      "opp": "Towson",
      "pts": 0,
      "final": 49,
-     "opp_final": null,
+     "opp_final": 78,
      "opp_id": "119",
      "seed": null,
      "rank": null,
@@ -27171,11 +28067,11 @@
       "Sean P."
      ],
      "won": true,
-     "score": "",
+     "score": "86-84",
      "opp": "Santa Clara",
      "pts": 1,
      "final": 86,
-     "opp_final": null,
+     "opp_final": 84,
      "opp_id": "2541",
      "seed": null,
      "rank": null,
@@ -27207,11 +28103,11 @@
       "Drew & Bob D."
      ],
      "won": false,
-     "score": "",
+     "score": "81-83",
      "opp": "Oregon St.",
      "pts": 0,
      "final": 81,
-     "opp_final": null,
+     "opp_final": 83,
      "opp_id": "204",
      "seed": null,
      "rank": null,
@@ -27234,826 +28130,9 @@
    }
   ]
  },
- "yesterday": {
-  "date": "2026-12-13",
-  "label": "Sun, Dec 13",
-  "games": [
-   {
-    "id": "401922214",
-    "start": "2026-12-13T12:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Alcorn St.",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2016",
-     "seed": null,
-     "rank": null,
-     "final": 76,
-     "won": false,
-     "record": "0-11"
-    },
-    "home": {
-     "team": "Florida Gulf Coast",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Dan P."
-     ],
-     "won": true,
-     "score": "87-76",
-     "opp": "Alcorn St.",
-     "pts": 1,
-     "final": 87,
-     "opp_final": 76,
-     "opp_id": "2016",
-     "seed": null,
-     "rank": null,
-     "record": "5-7"
-    },
-    "time": "12:00 PM",
-    "line": "FGCU -18.5"
-   },
-   {
-    "id": "401921246",
-    "start": "2026-12-13T13:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+, Patriot League TV",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Navy",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Kevin B."
-     ],
-     "won": true,
-     "score": "76-73",
-     "opp": "West Florida",
-     "pts": 1,
-     "final": 76,
-     "opp_final": 73,
-     "opp_id": "2697",
-     "seed": null,
-     "rank": null,
-     "record": "7-6"
-    },
-    "home": {
-     "team": "West Florida",
-     "pool": false,
-     "home": true,
-     "owners": [],
-     "id": "2697",
-     "seed": null,
-     "rank": null,
-     "final": 73,
-     "won": false,
-     "record": "4-8"
-    },
-    "time": "1:00 PM",
-    "line": "UWF -4.5"
-   },
-   {
-    "id": "401920386",
-    "start": "2026-12-13T13:00:00-05:00",
-    "tbd": false,
-    "tv": "ACCNX",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Radford",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2515",
-     "seed": null,
-     "rank": null,
-     "final": 48,
-     "won": false,
-     "record": "5-7"
-    },
-    "home": {
-     "team": "Virginia Tech",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Ben D."
-     ],
-     "won": true,
-     "score": "86-48",
-     "opp": "Radford",
-     "pts": 1,
-     "final": 86,
-     "opp_final": 48,
-     "opp_id": "2515",
-     "seed": null,
-     "rank": null,
-     "record": "9-3"
-    },
-    "time": "1:00 PM",
-    "line": "VT -19.5"
-   },
-   {
-    "id": "401906787",
-    "start": "2026-12-13T14:00:00-05:00",
-    "tbd": false,
-    "tv": "SECN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Alabama A&M",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2010",
-     "seed": null,
-     "rank": null,
-     "final": 56,
-     "won": false,
-     "record": "5-5"
-    },
-    "home": {
-     "team": "Georgia",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Dennis S."
-     ],
-     "won": true,
-     "score": "92-56",
-     "opp": "Alabama A&M",
-     "pts": 1,
-     "final": 92,
-     "opp_final": 56,
-     "opp_id": "2010",
-     "seed": null,
-     "rank": null,
-     "record": "8-3"
-    },
-    "time": "2:00 PM",
-    "line": "UGA -29.5"
-   },
-   {
-    "id": "401926832",
-    "start": "2026-12-13T14:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Monmouth",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2405",
-     "seed": null,
-     "rank": null,
-     "final": 57,
-     "won": false,
-     "record": "1-10"
-    },
-    "home": {
-     "team": "Robert Morris",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Ben D."
-     ],
-     "won": true,
-     "score": "76-57",
-     "opp": "Monmouth",
-     "pts": 1,
-     "final": 76,
-     "opp_final": 57,
-     "opp_id": "2405",
-     "seed": null,
-     "rank": null,
-     "record": "3-9"
-    },
-    "time": "2:00 PM",
-    "line": "MONM -1.5"
-   },
-   {
-    "id": "401921769",
-    "start": "2026-12-13T15:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Coppin St.",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2154",
-     "seed": null,
-     "rank": null,
-     "final": 47,
-     "won": false,
-     "record": "3-10"
-    },
-    "home": {
-     "team": "West Virginia",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Sean F.",
-      "Sean P."
-     ],
-     "won": true,
-     "score": "89-47",
-     "opp": "Coppin St.",
-     "pts": 1,
-     "final": 89,
-     "opp_final": 47,
-     "opp_id": "2154",
-     "seed": null,
-     "rank": null,
-     "record": "9-2"
-    },
-    "time": "3:00 PM",
-    "line": "WVU -38.5"
-   },
-   {
-    "id": "401921705",
-    "start": "2026-12-13T15:30:00-05:00",
-    "tbd": false,
-    "tv": "ESPN",
-    "neutral": true,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "Houston Hoopfest",
-    "away": {
-     "team": "LSU",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Mike C."
-     ],
-     "won": true,
-     "score": "76-63",
-     "opp": "Houston",
-     "pts": 1,
-     "final": 76,
-     "opp_final": 63,
-     "opp_id": "248",
-     "seed": null,
-     "rank": 14,
-     "record": "11-0"
-    },
-    "home": {
-     "team": "Houston",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "248",
-     "seed": null,
-     "rank": 1,
-     "final": 63,
-     "won": false,
-     "record": "11-1"
-    },
-    "time": "3:30 PM",
-    "line": "HOU -10.5"
-   },
-   {
-    "id": "401920801",
-    "start": "2026-12-13T16:00:00-05:00",
-    "tbd": false,
-    "tv": "SECN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Alabama St.",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Mike C.",
-      "Jason H.",
-      "Sean P."
-     ],
-     "won": false,
-     "score": "44-88",
-     "opp": "Auburn",
-     "pts": 0,
-     "final": 44,
-     "opp_final": 88,
-     "opp_id": "2",
-     "seed": null,
-     "rank": null,
-     "record": "3-8"
-    },
-    "home": {
-     "team": "Auburn",
-     "pool": false,
-     "home": true,
-     "owners": [],
-     "id": "2",
-     "seed": null,
-     "rank": null,
-     "final": 88,
-     "won": true,
-     "record": "7-3"
-    },
-    "time": "4:00 PM",
-    "line": "AUB -36.5"
-   },
-   {
-    "id": "401920712",
-    "start": "2026-12-13T16:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final 2OT",
-    "event": "",
-    "away": {
-     "team": "Lipscomb",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Ben D."
-     ],
-     "won": false,
-     "score": "103-105",
-     "opp": "Eastern Kentucky",
-     "pts": 0,
-     "final": 103,
-     "opp_final": 105,
-     "opp_id": "2198",
-     "seed": null,
-     "rank": null,
-     "record": "5-8"
-    },
-    "home": {
-     "team": "Eastern Kentucky",
-     "pool": false,
-     "home": true,
-     "owners": [],
-     "id": "2198",
-     "seed": null,
-     "rank": null,
-     "final": 105,
-     "won": true,
-     "record": "6-6"
-    },
-    "time": "4:00 PM",
-    "line": "LIP -1.5"
-   },
-   {
-    "id": "401920873",
-    "start": "2026-12-13T16:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Drexel",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2182",
-     "seed": null,
-     "rank": null,
-     "final": 62,
-     "won": true,
-     "record": "5-5"
-    },
-    "home": {
-     "team": "NJIT",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Mike L."
-     ],
-     "won": false,
-     "score": "50-62",
-     "opp": "Drexel",
-     "pts": 0,
-     "final": 50,
-     "opp_final": 62,
-     "opp_id": "2182",
-     "seed": null,
-     "rank": null,
-     "record": "3-11"
-    },
-    "time": "4:00 PM",
-    "line": "DREX -3.5"
-   },
-   {
-    "id": "401926149",
-    "start": "2026-12-13T16:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Missouri Baptist",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2880",
-     "seed": null,
-     "rank": null,
-     "final": 38,
-     "won": false,
-     "record": ""
-    },
-    "home": {
-     "team": "SIUE",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Mike L.",
-      "Kevin B."
-     ],
-     "won": true,
-     "score": "109-38",
-     "opp": "Missouri Baptist",
-     "pts": 1,
-     "final": 109,
-     "opp_final": 38,
-     "opp_id": "2880",
-     "seed": null,
-     "rank": null,
-     "record": "7-6"
-    },
-    "time": "4:00 PM",
-    "line": ""
-   },
-   {
-    "id": "401920698",
-    "start": "2026-12-13T16:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Northeastern",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "111",
-     "seed": null,
-     "rank": null,
-     "final": 76,
-     "won": true,
-     "record": "5-7"
-    },
-    "home": {
-     "team": "Vermont",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Mike C.",
-      "Sean F.",
-      "Marty C.",
-      "Ben D.",
-      "Sean P.",
-      "Drew & Bob D."
-     ],
-     "won": false,
-     "score": "69-76",
-     "opp": "Northeastern",
-     "pts": 0,
-     "final": 69,
-     "opp_final": 76,
-     "opp_id": "111",
-     "seed": null,
-     "rank": null,
-     "record": "4-10"
-    },
-    "time": "4:00 PM",
-    "line": "UVM -3.5"
-   },
-   {
-    "id": "401929360",
-    "start": "2026-12-13T17:00:00-05:00",
-    "tbd": false,
-    "tv": "SECN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "UT Arlington",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "250",
-     "seed": null,
-     "rank": null,
-     "final": 71,
-     "won": false,
-     "record": "6-5"
-    },
-    "home": {
-     "team": "Arkansas",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Chris C.",
-      "Mike C.",
-      "Connor C. & Conor G.",
-      "Marty C.",
-      "Ben D.",
-      "Dan P."
-     ],
-     "won": true,
-     "score": "101-71",
-     "opp": "UT Arlington",
-     "pts": 1,
-     "final": 101,
-     "opp_final": 71,
-     "opp_id": "250",
-     "seed": null,
-     "rank": null,
-     "record": "8-3"
-    },
-    "time": "5:00 PM",
-    "line": "ARK -24.5"
-   },
-   {
-    "id": "401919789",
-    "start": "2026-12-13T17:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Le Moyne",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Joe H."
-     ],
-     "won": false,
-     "score": "63-75",
-     "opp": "Fairfield",
-     "pts": 0,
-     "final": 63,
-     "opp_final": 75,
-     "opp_id": "2217",
-     "seed": null,
-     "rank": null,
-     "record": "4-9"
-    },
-    "home": {
-     "team": "Fairfield",
-     "pool": false,
-     "home": true,
-     "owners": [],
-     "id": "2217",
-     "seed": null,
-     "rank": null,
-     "final": 75,
-     "won": true,
-     "record": "8-4"
-    },
-    "time": "5:00 PM",
-    "line": "FAIR -6.5"
-   },
-   {
-    "id": "401927376",
-    "start": "2026-12-13T17:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "North Dakota St.",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Jason H."
-     ],
-     "won": false,
-     "score": "73-94",
-     "opp": "Illinois St.",
-     "pts": 0,
-     "final": 73,
-     "opp_final": 94,
-     "opp_id": "2287",
-     "seed": null,
-     "rank": null,
-     "record": "4-11"
-    },
-    "home": {
-     "team": "Illinois St.",
-     "pool": false,
-     "home": true,
-     "owners": [],
-     "id": "2287",
-     "seed": null,
-     "rank": null,
-     "final": 94,
-     "won": true,
-     "record": "7-5"
-    },
-    "time": "5:00 PM",
-    "line": "ILST -14.5"
-   },
-   {
-    "id": "401920729",
-    "start": "2026-12-13T18:00:00-05:00",
-    "tbd": false,
-    "tv": "BTN",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Western Illinois",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2710",
-     "seed": null,
-     "rank": null,
-     "final": 49,
-     "won": false,
-     "record": "3-11"
-    },
-    "home": {
-     "team": "Iowa",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Dan P."
-     ],
-     "won": true,
-     "score": "76-49",
-     "opp": "Western Illinois",
-     "pts": 1,
-     "final": 76,
-     "opp_final": 49,
-     "opp_id": "2710",
-     "seed": null,
-     "rank": null,
-     "record": "7-4"
-    },
-    "time": "6:00 PM",
-    "line": "IOWA -31.5"
-   },
-   {
-    "id": "401917571",
-    "start": "2026-12-13T19:00:00-05:00",
-    "tbd": false,
-    "tv": "BallerTV",
-    "neutral": true,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "Jack Jones Classic",
-    "away": {
-     "team": "McNeese",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Dennis S.",
-      "Sean P."
-     ],
-     "won": true,
-     "score": "75-56",
-     "opp": "Loyola Marymount",
-     "pts": 1,
-     "final": 75,
-     "opp_final": 56,
-     "opp_id": "2351",
-     "seed": null,
-     "rank": null,
-     "record": "8-2"
-    },
-    "home": {
-     "team": "Loyola Marymount",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "2351",
-     "seed": null,
-     "rank": null,
-     "final": 56,
-     "won": false,
-     "record": "6-7"
-    },
-    "time": "7:00 PM",
-    "line": "MCN -3.5"
-   },
-   {
-    "id": "401921890",
-    "start": "2026-12-13T20:00:00-05:00",
-    "tbd": false,
-    "tv": "BTN",
-    "neutral": false,
-    "completed": true,
-    "kind": "conf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "UCLA",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Chris C.",
-      "Sean F.",
-      "Drew & Bob D.",
-      "Mike L."
-     ],
-     "won": true,
-     "score": "91-78",
-     "opp": "Washington",
-     "pts": 2,
-     "final": 91,
-     "opp_final": 78,
-     "opp_id": "264",
-     "seed": null,
-     "rank": 12,
-     "record": "10-1"
-    },
-    "home": {
-     "team": "Washington",
-     "pool": false,
-     "home": true,
-     "owners": [],
-     "id": "264",
-     "seed": null,
-     "rank": null,
-     "final": 78,
-     "won": false,
-     "record": "7-5"
-    },
-    "time": "8:00 PM",
-    "line": "UCLA -9.5"
-   }
-  ]
- },
  "warnings": [],
  "gotd": {
-  "date": "2026-12-14",
-  "id": "401921737"
- },
- "scores_updated": "12:18 AM"
+  "date": "2026-12-15",
+  "id": "401912713"
+ }
 }
