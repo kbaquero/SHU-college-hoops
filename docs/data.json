@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 05:45 EST",
+ "updated": "2026-12-15 12:03 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27173,7 +27173,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "Presbyterian",
@@ -27192,10 +27193,15 @@
      "opp_id": "2019",
      "seed": null,
      "rank": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 3
     },
     "time": "12:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:38 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401926119",
@@ -27219,7 +27225,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "Samford",
@@ -27237,10 +27244,15 @@
      "opp_id": "2081",
      "seed": null,
      "rank": null,
-     "record": "6-4"
+     "record": "6-4",
+     "live": 0
     },
     "time": "12:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:40 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401920968",
@@ -27284,7 +27296,7 @@
      "record": "4-7"
     },
     "time": "5:00 PM",
-    "line": "UNA -1.5"
+    "line": "MORE -1.5"
    },
    {
     "id": "401924885",
@@ -27329,7 +27341,7 @@
      "record": "1-10"
     },
     "time": "5:00 PM",
-    "line": "SIE -6.5"
+    "line": "SIE -7.5"
    },
    {
     "id": "401920689",
@@ -27378,7 +27390,7 @@
      "record": "7-3"
     },
     "time": "7:00 PM",
-    "line": "CONN -43.5"
+    "line": "CONN -41.5"
    },
    {
     "id": "401909570",
@@ -27423,7 +27435,7 @@
      "record": "8-2"
     },
     "time": "7:00 PM",
-    "line": "DUKE -32.5"
+    "line": "DUKE -31.5"
    },
    {
     "id": "401920418",
@@ -27468,7 +27480,7 @@
      "record": "12-0"
     },
     "time": "7:00 PM",
-    "line": "HPU -31.5"
+    "line": "HPU -30.5"
    },
    {
     "id": "401921195",
@@ -27607,7 +27619,7 @@
      "record": "10-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -22.5"
+    "line": "HALL -20.5"
    },
    {
     "id": "401921137",
@@ -27745,7 +27757,7 @@
      "record": "7-4"
     },
     "time": "8:00 PM",
-    "line": "SLU -41.5"
+    "line": "SLU -40.5"
    },
    {
     "id": "401916300",
@@ -28134,5 +28146,6 @@
  "gotd": {
   "date": "2026-12-15",
   "id": "401912713"
- }
+ },
+ "scores_updated": "12:03 PM"
 }
