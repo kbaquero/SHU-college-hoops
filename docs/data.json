@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 22:17 EST",
+ "updated": "2026-12-14 22:27 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27161,7 +27161,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 58
+     "live": 63
     },
     "home": {
      "team": "McNeese",
@@ -27181,13 +27181,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 69
+     "live": 76
     },
     "time": "9:00 PM",
     "line": "SCU -2.5",
     "live": {
-     "detail": "11:31 2nd",
-     "as_of": "10:17 PM"
+     "detail": "7:55 2nd",
+     "as_of": "10:27 PM"
     }
    },
    {
@@ -27222,7 +27222,7 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 10
+     "live": 17
     },
     "home": {
      "team": "Oregon St.",
@@ -27235,13 +27235,13 @@
      "final": null,
      "won": null,
      "record": "11-0",
-     "live": 10
+     "live": 18
     },
     "time": "10:00 PM",
     "line": "ASU -1.5",
     "live": {
-     "detail": "14:08 1st",
-     "as_of": "10:17 PM"
+     "detail": "11:00 1st",
+     "as_of": "10:27 PM"
     }
    }
   ]
@@ -28067,5 +28067,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "10:17 PM"
+ "scores_updated": "10:27 PM"
 }
