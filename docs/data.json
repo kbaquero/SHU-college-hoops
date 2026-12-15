@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 19:13 EST",
+ "updated": "2026-12-14 19:23 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27115,7 +27115,7 @@
      "final": null,
      "won": null,
      "record": "6-4",
-     "live": 10
+     "live": 15
     },
     "home": {
      "team": "Howard",
@@ -27136,13 +27136,13 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 9
+     "live": 14
     },
     "time": "7:00 PM",
     "line": "TOW -1.5",
     "live": {
-     "detail": "15:39 1st",
-     "as_of": "7:13 PM"
+     "detail": "11:58 1st",
+     "as_of": "7:23 PM"
     }
    },
    {
@@ -28061,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "7:13 PM"
+ "scores_updated": "7:23 PM"
 }
