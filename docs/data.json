@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 17:33 EST",
+ "updated": "2026-12-15 17:43 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27264,7 +27264,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 14
+     "live": 24
     },
     "home": {
      "team": "Morehead St.",
@@ -27283,13 +27283,13 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 31
+     "live": 42
     },
     "time": "5:00 PM",
     "line": "MORE -1.5",
     "live": {
-     "detail": "5:33 1st",
-     "as_of": "5:33 PM"
+     "detail": "0:30 1st",
+     "as_of": "5:43 PM"
     }
    },
    {
@@ -27321,7 +27321,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 18
+     "live": 25
     },
     "home": {
      "team": "Monmouth",
@@ -27334,13 +27334,13 @@
      "final": null,
      "won": null,
      "record": "1-10",
-     "live": 16
+     "live": 25
     },
     "time": "5:00 PM",
     "line": "SIE -6.5",
     "live": {
-     "detail": "7:41 1st",
-     "as_of": "5:33 PM"
+     "detail": "4:00 1st",
+     "as_of": "5:43 PM"
     }
    },
    {
@@ -27619,7 +27619,7 @@
      "record": "10-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -21.5"
+    "line": "HALL -20.5"
    },
    {
     "id": "401921137",
@@ -27707,7 +27707,7 @@
      "record": "7-4"
     },
     "time": "7:30 PM",
-    "line": "MSST -31.5"
+    "line": "MSST -30.5"
    },
    {
     "id": "401911258",
@@ -28147,5 +28147,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "5:33 PM"
+ "scores_updated": "5:43 PM"
 }
