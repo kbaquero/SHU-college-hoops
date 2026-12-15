@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 19:53 EST",
+ "updated": "2026-12-14 20:03 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27141,8 +27141,8 @@
     "time": "7:00 PM",
     "line": "TOW -1.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "7:53 PM"
+     "detail": "Halftime",
+     "as_of": "8:03 PM"
     }
    },
    {
@@ -28061,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "7:53 PM"
+ "scores_updated": "8:03 PM"
 }
