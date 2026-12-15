@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 14:13 EST",
+ "updated": "2026-12-15 17:03 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27263,7 +27263,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-5"
+     "record": "6-5",
+     "live": 0
     },
     "home": {
      "team": "Morehead St.",
@@ -27281,10 +27282,15 @@
      "opp_id": "2453",
      "seed": null,
      "rank": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 0
     },
     "time": "5:00 PM",
-    "line": "MORE -1.5"
+    "line": "MORE -1.5",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "5:03 PM"
+    }
    },
    {
     "id": "401924885",
@@ -27329,7 +27335,7 @@
      "record": "1-10"
     },
     "time": "5:00 PM",
-    "line": "SIE -7.5"
+    "line": "SIE -6.5"
    },
    {
     "id": "401920689",
@@ -27378,7 +27384,7 @@
      "record": "7-3"
     },
     "time": "7:00 PM",
-    "line": "CONN -41.5"
+    "line": "CONN -42.5"
    },
    {
     "id": "401909570",
@@ -27468,7 +27474,7 @@
      "record": "12-0"
     },
     "time": "7:00 PM",
-    "line": "HPU -30.5"
+    "line": "HPU -29.5"
    },
    {
     "id": "401921195",
@@ -27651,7 +27657,7 @@
      "record": "8-2"
     },
     "time": "7:30 PM",
-    "line": "TTU -34.5"
+    "line": "TTU -35.5"
    },
    {
     "id": "401906798",
@@ -27745,7 +27751,7 @@
      "record": "7-4"
     },
     "time": "8:00 PM",
-    "line": "SLU -40.5"
+    "line": "SLU -39.5"
    },
    {
     "id": "401916300",
@@ -27847,7 +27853,7 @@
      "record": "9-2"
     },
     "time": "9:00 PM",
-    "line": "BYU -33.5"
+    "line": "BYU -34.5"
    },
    {
     "id": "401918080",
@@ -28135,5 +28141,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "2:13 PM"
+ "scores_updated": "5:03 PM"
 }
