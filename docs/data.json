@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 21:07 EST",
+ "updated": "2026-12-14 21:17 EST",
  "through": "Sun, Dec 13",
  "season": 2027,
  "standings": [
@@ -27099,7 +27099,7 @@
     "tbd": false,
     "tv": "",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27112,10 +27112,9 @@
      "id": "119",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-4",
-     "live": 76
+     "final": 78,
+     "won": true,
+     "record": "7-4"
     },
     "home": {
      "team": "Howard",
@@ -27126,24 +27125,19 @@
       "Sean P.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Towson",
      "pts": 0,
-     "final": null,
+     "final": 49,
      "opp_final": null,
      "opp_id": "119",
      "seed": null,
      "rank": null,
-     "record": "6-5",
-     "live": 49
+     "record": "6-6"
     },
     "time": "7:00 PM",
-    "line": "TOW -1.5",
-    "live": {
-     "detail": "0:58 2nd",
-     "as_of": "9:07 PM"
-    }
+    "line": "TOW -1.5"
    },
    {
     "id": "401917573",
@@ -27167,7 +27161,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 14
+     "live": 23
     },
     "home": {
      "team": "McNeese",
@@ -27187,13 +27181,13 @@
      "seed": null,
      "rank": null,
      "record": "8-2",
-     "live": 10
+     "live": 19
     },
     "time": "9:00 PM",
     "line": "SCU -2.5",
     "live": {
-     "detail": "15:28 1st",
-     "as_of": "9:07 PM"
+     "detail": "11:28 1st",
+     "as_of": "9:17 PM"
     }
    },
    {
@@ -28067,5 +28061,5 @@
   "date": "2026-12-14",
   "id": "401921737"
  },
- "scores_updated": "9:07 PM"
+ "scores_updated": "9:17 PM"
 }
