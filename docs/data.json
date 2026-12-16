@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:49 EST",
+ "updated": "2026-12-16 18:59 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27782,8 +27782,8 @@
     "time": "6:00 PM",
     "line": "UGA -30.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "6:49 PM"
+     "detail": "Halftime",
+     "as_of": "6:59 PM"
     }
    },
    {
@@ -27814,7 +27814,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 35
+     "live": 37
     },
     "home": {
      "team": "Columbia",
@@ -27827,13 +27827,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 41
+     "live": 43
     },
     "time": "6:00 PM",
     "line": "COLU -10.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:49 PM"
+     "detail": "18:28 2nd",
+     "as_of": "6:59 PM"
     }
    },
    {
@@ -27858,7 +27858,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 10
+     "live": 15
     },
     "home": {
      "team": "Buffalo",
@@ -27877,13 +27877,13 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 13
+     "live": 19
     },
     "time": "6:30 PM",
     "line": "AKR -4.5",
     "live": {
-     "detail": "12:06 1st",
-     "as_of": "6:49 PM"
+     "detail": "8:06 1st",
+     "as_of": "6:59 PM"
     }
    },
    {
@@ -27908,7 +27908,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 18
+     "live": 31
     },
     "home": {
      "team": "Georgetown",
@@ -27927,13 +27927,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 25
+     "live": 28
     },
     "time": "6:30 PM",
     "line": "GTWN -21.5",
     "live": {
-     "detail": "12:16 1st",
-     "as_of": "6:49 PM"
+     "detail": "7:53 1st",
+     "as_of": "6:59 PM"
     }
    },
    {
@@ -29152,5 +29152,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "6:49 PM"
+ "scores_updated": "6:59 PM"
 }
