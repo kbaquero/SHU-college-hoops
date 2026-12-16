@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:58 EST",
+ "updated": "2026-12-15 22:08 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27703,7 +27703,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27715,17 +27715,16 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Saint Louis",
      "pts": 0,
-     "final": null,
+     "final": 51,
      "opp_final": null,
      "opp_id": "139",
      "seed": null,
      "rank": null,
-     "record": "0-11",
-     "live": 51
+     "record": "0-12"
     },
     "home": {
      "team": "Saint Louis",
@@ -27734,24 +27733,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Florida A&M",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 93,
      "opp_final": null,
      "opp_id": "50",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 93
+     "record": "8-4"
     },
     "time": "8:00 PM",
-    "line": "SLU -38.5",
-    "live": {
-     "detail": "0:32 2nd",
-     "as_of": "9:58 PM"
-    }
+    "line": "SLU -38.5"
    },
    {
     "id": "401916300",
@@ -27759,7 +27753,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27771,17 +27765,16 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Maryland",
      "pts": 0,
-     "final": null,
+     "final": 51,
      "opp_final": null,
      "opp_id": "120",
      "seed": null,
      "rank": null,
-     "record": "4-7",
-     "live": 48
+     "record": "4-8"
     },
     "home": {
      "team": "Maryland",
@@ -27790,24 +27783,19 @@
      "owners": [
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Morgan St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 95,
      "opp_final": null,
      "opp_id": "2415",
      "seed": null,
      "rank": null,
-     "record": "5-6",
-     "live": 93
+     "record": "6-6"
     },
     "time": "8:00 PM",
-    "line": "MD -31.5",
-    "live": {
-     "detail": "2:09 2nd",
-     "as_of": "9:58 PM"
-    }
+    "line": "MD -31.5"
    },
    {
     "id": "401921744",
@@ -27895,7 +27883,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 27
+     "live": 32
     },
     "home": {
      "team": "South Carolina",
@@ -27908,13 +27896,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 27
+     "live": 31
     },
     "time": "9:00 PM",
     "line": "SC -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:58 PM"
+     "detail": "17:26 2nd",
+     "as_of": "10:08 PM"
     }
    }
   ]
@@ -28159,5 +28147,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "9:58 PM"
+ "scores_updated": "10:08 PM"
 }
