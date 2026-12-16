@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:08 EST",
+ "updated": "2026-12-15 21:18 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27543,7 +27543,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 74
+     "live": 82
     },
     "home": {
      "team": "N.C. State",
@@ -27562,13 +27562,13 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 68
+     "live": 78
     },
     "time": "7:00 PM",
     "line": "NCSU -1.5",
     "live": {
-     "detail": "1:58 2nd",
-     "as_of": "9:08 PM"
+     "detail": "0:12 2nd",
+     "as_of": "9:18 PM"
     }
    },
    {
@@ -27577,7 +27577,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27590,10 +27590,9 @@
      "id": "2430",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-7",
-     "live": 59
+     "final": 61,
+     "won": false,
+     "record": "4-8"
     },
     "home": {
      "team": "Seton Hall",
@@ -27602,24 +27601,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UNC Greensboro",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 76,
      "opp_final": null,
      "opp_id": "2430",
      "seed": null,
      "rank": null,
-     "record": "10-1",
-     "live": 72
+     "record": "11-1"
     },
     "time": "7:00 PM",
-    "line": "HALL -20.5",
-    "live": {
-     "detail": "1:12 2nd",
-     "as_of": "9:08 PM"
-    }
+    "line": "HALL -20.5"
    },
    {
     "id": "401921137",
@@ -27649,7 +27643,7 @@
      "seed": null,
      "rank": null,
      "record": "1-10",
-     "live": 30
+     "live": 31
     },
     "home": {
      "team": "Texas Tech",
@@ -27662,13 +27656,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 63
+     "live": 72
     },
     "time": "7:30 PM",
     "line": "TTU -34.5",
     "live": {
-     "detail": "7:49 2nd",
-     "as_of": "9:08 PM"
+     "detail": "3:38 2nd",
+     "as_of": "9:18 PM"
     }
    },
    {
@@ -27677,7 +27671,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27690,10 +27684,9 @@
      "id": "2400",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "0-9",
-     "live": 37
+     "final": 47,
+     "won": false,
+     "record": "0-10"
     },
     "home": {
      "team": "Mississippi St.",
@@ -27702,24 +27695,19 @@
      "owners": [
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Mississippi Valley St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 85,
      "opp_final": null,
      "opp_id": "2400",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 79
+     "record": "8-4"
     },
     "time": "7:30 PM",
-    "line": "MSST -30.5",
-    "live": {
-     "detail": "3:56 2nd",
-     "as_of": "9:08 PM"
-    }
+    "line": "MSST -30.5"
    },
    {
     "id": "401911258",
@@ -27749,7 +27737,7 @@
      "seed": null,
      "rank": null,
      "record": "0-11",
-     "live": 32
+     "live": 36
     },
     "home": {
      "team": "Saint Louis",
@@ -27768,13 +27756,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 53
+     "live": 56
     },
     "time": "8:00 PM",
     "line": "SLU -38.5",
     "live": {
-     "detail": "17:49 2nd",
-     "as_of": "9:08 PM"
+     "detail": "15:44 2nd",
+     "as_of": "9:18 PM"
     }
    },
    {
@@ -27805,7 +27793,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 34
+     "live": 36
     },
     "home": {
      "team": "Maryland",
@@ -27824,13 +27812,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 31
+     "live": 48
     },
     "time": "8:00 PM",
     "line": "MD -31.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:58 PM"
+     "detail": "15:28 2nd",
+     "as_of": "9:18 PM"
     }
    },
    {
@@ -27861,7 +27849,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 2
+     "live": 5
     },
     "home": {
      "team": "BYU",
@@ -27882,13 +27870,13 @@
      "seed": null,
      "rank": 24,
      "record": "9-2",
-     "live": 12
+     "live": 21
     },
     "time": "9:00 PM",
     "line": "BYU -34.5",
     "live": {
-     "detail": "16:40 1st",
-     "as_of": "9:08 PM"
+     "detail": "13:32 1st",
+     "as_of": "9:18 PM"
     }
    },
    {
@@ -27919,7 +27907,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 2
+     "live": 12
     },
     "home": {
      "team": "South Carolina",
@@ -27932,13 +27920,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 6
+     "live": 13
     },
     "time": "9:00 PM",
     "line": "SC -3.5",
     "live": {
-     "detail": "17:13 1st",
-     "as_of": "9:08 PM"
+     "detail": "12:52 1st",
+     "as_of": "9:18 PM"
     }
    }
   ]
@@ -28183,5 +28171,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "9:08 PM"
+ "scores_updated": "9:18 PM"
 }
