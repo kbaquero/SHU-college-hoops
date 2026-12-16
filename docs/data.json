@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:18 EST",
+ "updated": "2026-12-15 21:28 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27521,7 +27521,7 @@
     "tbd": false,
     "tv": "ESPN2",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -27533,17 +27533,16 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "N.C. State",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 86,
      "opp_final": null,
      "opp_id": "152",
      "seed": null,
      "rank": null,
-     "record": "7-3",
-     "live": 82
+     "record": "8-3"
     },
     "home": {
      "team": "N.C. State",
@@ -27552,24 +27551,19 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "North Carolina",
      "pts": 0,
-     "final": null,
+     "final": 84,
      "opp_final": null,
      "opp_id": "153",
      "seed": null,
      "rank": null,
-     "record": "9-2",
-     "live": 78
+     "record": "9-3"
     },
     "time": "7:00 PM",
-    "line": "NCSU -1.5",
-    "live": {
-     "detail": "0:12 2nd",
-     "as_of": "9:18 PM"
-    }
+    "line": "NCSU -1.5"
    },
    {
     "id": "401920892",
@@ -27621,7 +27615,7 @@
     "tbd": false,
     "tv": "",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27633,17 +27627,16 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Texas Tech",
      "pts": 0,
-     "final": null,
+     "final": 35,
      "opp_final": null,
      "opp_id": "2641",
      "seed": null,
      "rank": null,
-     "record": "1-10",
-     "live": 31
+     "record": "1-11"
     },
     "home": {
      "team": "Texas Tech",
@@ -27653,17 +27646,12 @@
      "id": "2641",
      "seed": null,
      "rank": 17,
-     "final": null,
-     "won": null,
-     "record": "8-2",
-     "live": 72
+     "final": 79,
+     "won": true,
+     "record": "9-2"
     },
     "time": "7:30 PM",
-    "line": "TTU -34.5",
-    "live": {
-     "detail": "3:38 2nd",
-     "as_of": "9:18 PM"
-    }
+    "line": "TTU -34.5"
    },
    {
     "id": "401906798",
@@ -27737,7 +27725,7 @@
      "seed": null,
      "rank": null,
      "record": "0-11",
-     "live": 36
+     "live": 41
     },
     "home": {
      "team": "Saint Louis",
@@ -27756,13 +27744,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 56
+     "live": 67
     },
     "time": "8:00 PM",
     "line": "SLU -38.5",
     "live": {
-     "detail": "15:44 2nd",
-     "as_of": "9:18 PM"
+     "detail": "11:29 2nd",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -27812,13 +27800,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 48
+     "live": 56
     },
     "time": "8:00 PM",
     "line": "MD -31.5",
     "live": {
-     "detail": "15:28 2nd",
-     "as_of": "9:18 PM"
+     "detail": "13:36 2nd",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -27849,7 +27837,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 5
+     "live": 16
     },
     "home": {
      "team": "BYU",
@@ -27870,13 +27858,13 @@
      "seed": null,
      "rank": 24,
      "record": "9-2",
-     "live": 21
+     "live": 26
     },
     "time": "9:00 PM",
     "line": "BYU -34.5",
     "live": {
-     "detail": "13:32 1st",
-     "as_of": "9:18 PM"
+     "detail": "10:09 1st",
+     "as_of": "9:28 PM"
     }
    },
    {
@@ -27907,7 +27895,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 12
+     "live": 19
     },
     "home": {
      "team": "South Carolina",
@@ -27920,13 +27908,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 13
+     "live": 20
     },
     "time": "9:00 PM",
     "line": "SC -3.5",
     "live": {
-     "detail": "12:52 1st",
-     "as_of": "9:18 PM"
+     "detail": "8:09 1st",
+     "as_of": "9:28 PM"
     }
    }
   ]
@@ -28171,5 +28159,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "9:18 PM"
+ "scores_updated": "9:28 PM"
 }
