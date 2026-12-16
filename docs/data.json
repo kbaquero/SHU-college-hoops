@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 19:28 EST",
+ "updated": "2026-12-15 19:38 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27353,7 +27353,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 9
+     "live": 14
     },
     "home": {
      "team": "Connecticut",
@@ -27377,13 +27377,13 @@
      "seed": null,
      "rank": 16,
      "record": "7-3",
-     "live": 31
+     "live": 47
     },
     "time": "7:00 PM",
     "line": "CONN -42.5",
     "live": {
-     "detail": "9:46 1st",
-     "as_of": "7:28 PM"
+     "detail": "4:31 1st",
+     "as_of": "7:38 PM"
     }
    },
    {
@@ -27408,7 +27408,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 18
+     "live": 23
     },
     "home": {
      "team": "Duke",
@@ -27428,13 +27428,13 @@
      "seed": null,
      "rank": 6,
      "record": "8-2",
-     "live": 24
+     "live": 35
     },
     "time": "7:00 PM",
     "line": "DUKE -31.5",
     "live": {
-     "detail": "7:12 1st",
-     "as_of": "7:28 PM"
+     "detail": "3:44 1st",
+     "as_of": "7:38 PM"
     }
    },
    {
@@ -27479,13 +27479,13 @@
      "seed": null,
      "rank": null,
      "record": "12-0",
-     "live": 25
+     "live": 38
     },
     "time": "7:00 PM",
     "line": "HPU -30.5",
     "live": {
-     "detail": "7:14 1st",
-     "as_of": "7:28 PM"
+     "detail": "3:23 1st",
+     "as_of": "7:38 PM"
     }
    },
    {
@@ -27517,7 +27517,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 19
+     "live": 29
     },
     "home": {
      "team": "Charlotte",
@@ -27530,13 +27530,13 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 31
+     "live": 39
     },
     "time": "7:00 PM",
     "line": "CLT -13.5",
     "live": {
-     "detail": "7:25 1st",
-     "as_of": "7:28 PM"
+     "detail": "3:41 1st",
+     "as_of": "7:38 PM"
     }
    },
    {
@@ -27567,7 +27567,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 15
+     "live": 22
     },
     "home": {
      "team": "N.C. State",
@@ -27586,13 +27586,13 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 20
+     "live": 21
     },
     "time": "7:00 PM",
     "line": "NCSU -1.5",
     "live": {
-     "detail": "9:08 1st",
-     "as_of": "7:28 PM"
+     "detail": "5:41 1st",
+     "as_of": "7:38 PM"
     }
    },
    {
@@ -27617,7 +27617,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 15
+     "live": 29
     },
     "home": {
      "team": "Seton Hall",
@@ -27636,13 +27636,13 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 23
+     "live": 28
     },
     "time": "7:00 PM",
     "line": "HALL -20.5",
     "live": {
-     "detail": "7:53 1st",
-     "as_of": "7:28 PM"
+     "detail": "2:20 1st",
+     "as_of": "7:38 PM"
     }
    },
    {
@@ -27672,7 +27672,8 @@
      "opp_id": "2641",
      "seed": null,
      "rank": null,
-     "record": "1-10"
+     "record": "1-10",
+     "live": 3
     },
     "home": {
      "team": "Texas Tech",
@@ -27684,10 +27685,15 @@
      "rank": 17,
      "final": null,
      "won": null,
-     "record": "8-2"
+     "record": "8-2",
+     "live": 7
     },
     "time": "7:30 PM",
-    "line": "TTU -34.5"
+    "line": "TTU -34.5",
+    "live": {
+     "detail": "15:36 1st",
+     "as_of": "7:38 PM"
+    }
    },
    {
     "id": "401906798",
@@ -27710,7 +27716,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "0-9"
+     "record": "0-9",
+     "live": 2
     },
     "home": {
      "team": "Mississippi St.",
@@ -27728,10 +27735,15 @@
      "opp_id": "2400",
      "seed": null,
      "rank": null,
-     "record": "7-4"
+     "record": "7-4",
+     "live": 10
     },
     "time": "7:30 PM",
-    "line": "MSST -30.5"
+    "line": "MSST -30.5",
+    "live": {
+     "detail": "15:53 1st",
+     "as_of": "7:38 PM"
+    }
    },
    {
     "id": "401911258",
@@ -28171,5 +28183,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "7:28 PM"
+ "scores_updated": "7:38 PM"
 }
