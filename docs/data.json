@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:29 EST",
+ "updated": "2026-12-16 18:39 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27758,7 +27758,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 23
+     "live": 27
     },
     "home": {
      "team": "Georgia",
@@ -27777,13 +27777,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 29
+     "live": 38
     },
     "time": "6:00 PM",
     "line": "UGA -30.5",
     "live": {
-     "detail": "7:37 1st",
-     "as_of": "6:29 PM"
+     "detail": "2:45 1st",
+     "as_of": "6:39 PM"
     }
    },
    {
@@ -27814,7 +27814,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 24
+     "live": 33
     },
     "home": {
      "team": "Columbia",
@@ -27827,13 +27827,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 26
+     "live": 38
     },
     "time": "6:00 PM",
     "line": "COLU -10.5",
     "live": {
-     "detail": "5:22 1st",
-     "as_of": "6:29 PM"
+     "detail": "0:58 1st",
+     "as_of": "6:39 PM"
     }
    },
    {
@@ -27857,7 +27857,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-3"
+     "record": "7-3",
+     "live": 6
     },
     "home": {
      "team": "Buffalo",
@@ -27875,10 +27876,15 @@
      "opp_id": "2006",
      "seed": null,
      "rank": null,
-     "record": "5-5"
+     "record": "5-5",
+     "live": 5
     },
     "time": "6:30 PM",
-    "line": "AKR -4.5"
+    "line": "AKR -4.5",
+    "live": {
+     "detail": "16:19 1st",
+     "as_of": "6:39 PM"
+    }
    },
    {
     "id": "401909521",
@@ -27901,7 +27907,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 10
     },
     "home": {
      "team": "Georgetown",
@@ -27919,10 +27926,15 @@
      "opp_id": "2529",
      "seed": null,
      "rank": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 16
     },
     "time": "6:30 PM",
-    "line": "GTWN -21.5"
+    "line": "GTWN -21.5",
+    "live": {
+     "detail": "15:30 1st",
+     "as_of": "6:39 PM"
+    }
    },
    {
     "id": "401909702",
@@ -29140,5 +29152,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "6:29 PM"
+ "scores_updated": "6:39 PM"
 }
