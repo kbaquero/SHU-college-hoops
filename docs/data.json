@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 18:53 EST",
+ "updated": "2026-12-15 19:03 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27248,7 +27248,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27261,10 +27261,9 @@
      "id": "2453",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-5",
-     "live": 67
+     "final": 69,
+     "won": false,
+     "record": "6-6"
     },
     "home": {
      "team": "Morehead St.",
@@ -27273,24 +27272,19 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "North Alabama",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 80,
      "opp_final": null,
      "opp_id": "2453",
      "seed": null,
      "rank": null,
-     "record": "4-7",
-     "live": 79
+     "record": "5-7"
     },
     "time": "5:00 PM",
-    "line": "MORE -1.5",
-    "live": {
-     "detail": "0:10 2nd",
-     "as_of": "6:53 PM"
-    }
+    "line": "MORE -1.5"
    },
    {
     "id": "401924885",
@@ -27321,7 +27315,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 72
+     "live": 78
     },
     "home": {
      "team": "Monmouth",
@@ -27334,13 +27328,13 @@
      "final": null,
      "won": null,
      "record": "1-10",
-     "live": 70
+     "live": 77
     },
     "time": "5:00 PM",
     "line": "SIE -6.5",
     "live": {
-     "detail": "4:27 2nd",
-     "as_of": "6:53 PM"
+     "detail": "1:08 2nd",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -27364,7 +27358,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 0
     },
     "home": {
      "team": "Connecticut",
@@ -27387,10 +27382,15 @@
      "opp_id": "2169",
      "seed": null,
      "rank": 16,
-     "record": "7-3"
+     "record": "7-3",
+     "live": 3
     },
     "time": "7:00 PM",
-    "line": "CONN -42.5"
+    "line": "CONN -42.5",
+    "live": {
+     "detail": "19:39 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401909570",
@@ -27413,7 +27413,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 0
     },
     "home": {
      "team": "Duke",
@@ -27432,10 +27433,15 @@
      "opp_id": "2097",
      "seed": null,
      "rank": 6,
-     "record": "8-2"
+     "record": "8-2",
+     "live": 3
     },
     "time": "7:00 PM",
-    "line": "DUKE -31.5"
+    "line": "DUKE -31.5",
+    "live": {
+     "detail": "19:00 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401920418",
@@ -27458,7 +27464,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "3-10"
+     "record": "3-10",
+     "live": 0
     },
     "home": {
      "team": "High Point",
@@ -27477,10 +27484,15 @@
      "opp_id": "2428",
      "seed": null,
      "rank": null,
-     "record": "12-0"
+     "record": "12-0",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "HPU -30.5"
+    "line": "HPU -30.5",
+    "live": {
+     "detail": "19:57 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401921195",
@@ -27510,7 +27522,8 @@
      "opp_id": "2429",
      "seed": null,
      "rank": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 2
     },
     "home": {
      "team": "Charlotte",
@@ -27522,10 +27535,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-2"
+     "record": "9-2",
+     "live": 3
     },
     "time": "7:00 PM",
-    "line": "CLT -13.5"
+    "line": "CLT -13.5",
+    "live": {
+     "detail": "19:16 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401912713",
@@ -27554,7 +27572,8 @@
      "opp_id": "152",
      "seed": null,
      "rank": null,
-     "record": "7-3"
+     "record": "7-3",
+     "live": 0
     },
     "home": {
      "team": "N.C. State",
@@ -27572,10 +27591,15 @@
      "opp_id": "153",
      "seed": null,
      "rank": null,
-     "record": "9-2"
+     "record": "9-2",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "NCSU -1.5"
+    "line": "NCSU -1.5",
+    "live": {
+     "detail": "19:42 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401920892",
@@ -27598,7 +27622,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 0
     },
     "home": {
      "team": "Seton Hall",
@@ -27616,10 +27641,15 @@
      "opp_id": "2430",
      "seed": null,
      "rank": null,
-     "record": "10-1"
+     "record": "10-1",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "HALL -20.5"
+    "line": "HALL -20.5",
+    "live": {
+     "detail": "19:54 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401921137",
@@ -27663,7 +27693,7 @@
      "record": "8-2"
     },
     "time": "7:30 PM",
-    "line": "TTU -35.5"
+    "line": "TTU -34.5"
    },
    {
     "id": "401906798",
@@ -27757,7 +27787,7 @@
      "record": "7-4"
     },
     "time": "8:00 PM",
-    "line": "SLU -39.5"
+    "line": "SLU -38.5"
    },
    {
     "id": "401916300",
@@ -27859,7 +27889,7 @@
      "record": "9-2"
     },
     "time": "9:00 PM",
-    "line": "BYU -33.5"
+    "line": "BYU -34.5"
    },
    {
     "id": "401918080",
@@ -28147,5 +28177,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "6:53 PM"
+ "scores_updated": "7:03 PM"
 }
