@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 05:45 EST",
+ "updated": "2026-12-16 18:03 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27757,7 +27757,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 6
     },
     "home": {
      "team": "Georgia",
@@ -27775,10 +27776,15 @@
      "opp_id": "2698",
      "seed": null,
      "rank": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 2
     },
     "time": "6:00 PM",
-    "line": "UGA -30.5"
+    "line": "UGA -30.5",
+    "live": {
+     "detail": "18:39 1st",
+     "as_of": "6:03 PM"
+    }
    },
    {
     "id": "401924708",
@@ -27807,7 +27813,8 @@
      "opp_id": "171",
      "seed": null,
      "rank": null,
-     "record": "4-10"
+     "record": "4-10",
+     "live": 0
     },
     "home": {
      "team": "Columbia",
@@ -27819,10 +27826,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-4"
+     "record": "8-4",
+     "live": 0
     },
     "time": "6:00 PM",
-    "line": "COLU -10.5"
+    "line": "COLU -10.5",
+    "live": {
+     "detail": "19:59 1st",
+     "as_of": "6:03 PM"
+    }
    },
    {
     "id": "401911053",
@@ -27910,7 +27922,7 @@
      "record": "8-3"
     },
     "time": "6:30 PM",
-    "line": "GTWN -22.5"
+    "line": "GTWN -21.5"
    },
    {
     "id": "401909702",
@@ -27954,7 +27966,7 @@
      "record": "8-3"
     },
     "time": "7:00 PM",
-    "line": "FSU -23.5"
+    "line": "FSU -22.5"
    },
    {
     "id": "401911946",
@@ -28089,7 +28101,7 @@
      "record": "6-7"
     },
     "time": "7:00 PM",
-    "line": "QUC -9.5"
+    "line": "QUC -8.5"
    },
    {
     "id": "401921770",
@@ -28134,7 +28146,7 @@
      "record": "9-2"
     },
     "time": "7:00 PM",
-    "line": "WVU -28.5"
+    "line": "WVU -29.5"
    },
    {
     "id": "401920713",
@@ -28178,7 +28190,7 @@
      "record": "7-4"
     },
     "time": "7:30 PM",
-    "line": "WKU -14.5"
+    "line": "WKU -15.5"
    },
    {
     "id": "401919834",
@@ -28224,7 +28236,7 @@
      "record": "5-6"
     },
     "time": "8:00 PM",
-    "line": "NU -16.5"
+    "line": "NU -15.5"
    },
    {
     "id": "401906857",
@@ -28373,7 +28385,7 @@
      "record": "6-5"
     },
     "time": "10:30 PM",
-    "line": "ORE -29.5"
+    "line": "ORE -26.5"
    }
   ]
  },
@@ -29127,5 +29139,6 @@
  "gotd": {
   "date": "2026-12-16",
   "id": "401922256"
- }
+ },
+ "scores_updated": "6:03 PM"
 }
