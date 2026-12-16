@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:28 EST",
+ "updated": "2026-12-15 21:38 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27725,7 +27725,7 @@
      "seed": null,
      "rank": null,
      "record": "0-11",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "Saint Louis",
@@ -27744,13 +27744,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 67
+     "live": 74
     },
     "time": "8:00 PM",
     "line": "SLU -38.5",
     "live": {
-     "detail": "11:29 2nd",
-     "as_of": "9:28 PM"
+     "detail": "7:57 2nd",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -27781,7 +27781,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 36
+     "live": 40
     },
     "home": {
      "team": "Maryland",
@@ -27800,13 +27800,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 56
+     "live": 74
     },
     "time": "8:00 PM",
     "line": "MD -31.5",
     "live": {
-     "detail": "13:36 2nd",
-     "as_of": "9:28 PM"
+     "detail": "9:33 2nd",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -27837,7 +27837,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 16
+     "live": 20
     },
     "home": {
      "team": "BYU",
@@ -27858,13 +27858,13 @@
      "seed": null,
      "rank": 24,
      "record": "9-2",
-     "live": 26
+     "live": 36
     },
     "time": "9:00 PM",
     "line": "BYU -34.5",
     "live": {
-     "detail": "10:09 1st",
-     "as_of": "9:28 PM"
+     "detail": "7:15 1st",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -27895,7 +27895,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 19
+     "live": 25
     },
     "home": {
      "team": "South Carolina",
@@ -27908,13 +27908,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 20
+     "live": 24
     },
     "time": "9:00 PM",
     "line": "SC -3.5",
     "live": {
-     "detail": "8:09 1st",
-     "as_of": "9:28 PM"
+     "detail": "4:23 1st",
+     "as_of": "9:38 PM"
     }
    }
   ]
@@ -28159,5 +28159,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "9:28 PM"
+ "scores_updated": "9:38 PM"
 }
