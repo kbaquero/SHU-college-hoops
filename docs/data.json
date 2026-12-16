@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 20:08 EST",
+ "updated": "2026-12-15 20:18 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27353,7 +27353,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 21
+     "live": 31
     },
     "home": {
      "team": "Connecticut",
@@ -27377,13 +27377,13 @@
      "seed": null,
      "rank": 16,
      "record": "7-3",
-     "live": 58
+     "live": 68
     },
     "time": "7:00 PM",
     "line": "CONN -42.5",
     "live": {
-     "detail": "19:04 2nd",
-     "as_of": "8:08 PM"
+     "detail": "15:44 2nd",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27408,7 +27408,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 34
+     "live": 37
     },
     "home": {
      "team": "Duke",
@@ -27428,13 +27428,13 @@
      "seed": null,
      "rank": 6,
      "record": "8-2",
-     "live": 42
+     "live": 48
     },
     "time": "7:00 PM",
     "line": "DUKE -31.5",
     "live": {
-     "detail": "19:07 2nd",
-     "as_of": "8:08 PM"
+     "detail": "15:52 2nd",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27459,7 +27459,7 @@
      "final": null,
      "won": null,
      "record": "3-10",
-     "live": 25
+     "live": 29
     },
     "home": {
      "team": "High Point",
@@ -27479,13 +27479,13 @@
      "seed": null,
      "rank": null,
      "record": "12-0",
-     "live": 49
+     "live": 55
     },
     "time": "7:00 PM",
     "line": "HPU -30.5",
     "live": {
-     "detail": "16:25 2nd",
-     "as_of": "8:08 PM"
+     "detail": "12:54 2nd",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27517,7 +27517,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 41
+     "live": 47
     },
     "home": {
      "team": "Charlotte",
@@ -27530,13 +27530,13 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 50
+     "live": 54
     },
     "time": "7:00 PM",
     "line": "CLT -13.5",
     "live": {
-     "detail": "17:35 2nd",
-     "as_of": "8:08 PM"
+     "detail": "13:57 2nd",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27567,7 +27567,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 36
+     "live": 49
     },
     "home": {
      "team": "N.C. State",
@@ -27586,13 +27586,13 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 29
+     "live": 40
     },
     "time": "7:00 PM",
     "line": "NCSU -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:58 PM"
+     "detail": "15:25 2nd",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27617,7 +27617,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 35
+     "live": 44
     },
     "home": {
      "team": "Seton Hall",
@@ -27636,13 +27636,13 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 35
+     "live": 40
     },
     "time": "7:00 PM",
     "line": "HALL -20.5",
     "live": {
-     "detail": "16:30 2nd",
-     "as_of": "8:08 PM"
+     "detail": "12:31 2nd",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27673,7 +27673,7 @@
      "seed": null,
      "rank": null,
      "record": "1-10",
-     "live": 16
+     "live": 21
     },
     "home": {
      "team": "Texas Tech",
@@ -27686,13 +27686,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 25
+     "live": 31
     },
     "time": "7:30 PM",
     "line": "TTU -34.5",
     "live": {
-     "detail": "3:18 1st",
-     "as_of": "8:08 PM"
+     "detail": "Halftime",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27717,7 +27717,7 @@
      "final": null,
      "won": null,
      "record": "0-9",
-     "live": 13
+     "live": 17
     },
     "home": {
      "team": "Mississippi St.",
@@ -27736,13 +27736,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 37
+     "live": 45
     },
     "time": "7:30 PM",
     "line": "MSST -30.5",
     "live": {
-     "detail": "2:40 1st",
-     "as_of": "8:08 PM"
+     "detail": "Halftime",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27773,7 +27773,7 @@
      "seed": null,
      "rank": null,
      "record": "0-11",
-     "live": 3
+     "live": 16
     },
     "home": {
      "team": "Saint Louis",
@@ -27792,13 +27792,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 3
+     "live": 16
     },
     "time": "8:00 PM",
     "line": "SLU -38.5",
     "live": {
-     "detail": "17:59 1st",
-     "as_of": "8:08 PM"
+     "detail": "12:51 1st",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -27829,7 +27829,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 0
+     "live": 11
     },
     "home": {
      "team": "Maryland",
@@ -27848,13 +27848,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 2
+     "live": 10
     },
     "time": "8:00 PM",
     "line": "MD -31.5",
     "live": {
-     "detail": "17:53 1st",
-     "as_of": "8:08 PM"
+     "detail": "11:48 1st",
+     "as_of": "8:18 PM"
     }
    },
    {
@@ -28195,5 +28195,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "8:08 PM"
+ "scores_updated": "8:18 PM"
 }
