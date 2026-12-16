@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 22:48 EST",
+ "updated": "2026-12-15 22:58 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27803,7 +27803,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27815,17 +27815,16 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "BYU",
      "pts": 0,
-     "final": null,
+     "final": 57,
      "opp_final": null,
      "opp_id": "252",
      "seed": null,
      "rank": null,
-     "record": "4-7",
-     "live": 52
+     "record": "4-8"
     },
     "home": {
      "team": "BYU",
@@ -27836,24 +27835,19 @@
       "Marty C.",
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Weber St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 106,
      "opp_final": null,
      "opp_id": "2692",
      "seed": null,
      "rank": 24,
-     "record": "9-2",
-     "live": 101
+     "record": "10-2"
     },
     "time": "9:00 PM",
-    "line": "BYU -34.5",
-    "live": {
-     "detail": "4:01 2nd",
-     "as_of": "10:48 PM"
-    }
+    "line": "BYU -34.5"
    },
    {
     "id": "401918080",
@@ -27883,7 +27877,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "South Carolina",
@@ -27896,13 +27890,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 50
+     "live": 54
     },
     "time": "9:00 PM",
     "line": "SC -3.5",
     "live": {
-     "detail": "6:54 2nd",
-     "as_of": "10:48 PM"
+     "detail": "2:28 2nd",
+     "as_of": "10:58 PM"
     }
    }
   ]
@@ -28147,5 +28141,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "10:48 PM"
+ "scores_updated": "10:58 PM"
 }
