@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 19:18 EST",
+ "updated": "2026-12-15 19:28 EST",
  "through": "Mon, Dec 14",
  "season": 2027,
  "standings": [
@@ -27353,7 +27353,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 6
+     "live": 9
     },
     "home": {
      "team": "Connecticut",
@@ -27377,13 +27377,13 @@
      "seed": null,
      "rank": 16,
      "record": "7-3",
-     "live": 25
+     "live": 31
     },
     "time": "7:00 PM",
     "line": "CONN -42.5",
     "live": {
-     "detail": "13:27 1st",
-     "as_of": "7:18 PM"
+     "detail": "9:46 1st",
+     "as_of": "7:28 PM"
     }
    },
    {
@@ -27408,7 +27408,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 5
+     "live": 18
     },
     "home": {
      "team": "Duke",
@@ -27428,13 +27428,13 @@
      "seed": null,
      "rank": 6,
      "record": "8-2",
-     "live": 16
+     "live": 24
     },
     "time": "7:00 PM",
     "line": "DUKE -31.5",
     "live": {
-     "detail": "11:35 1st",
-     "as_of": "7:18 PM"
+     "detail": "7:12 1st",
+     "as_of": "7:28 PM"
     }
    },
    {
@@ -27459,7 +27459,7 @@
      "final": null,
      "won": null,
      "record": "3-10",
-     "live": 9
+     "live": 15
     },
     "home": {
      "team": "High Point",
@@ -27479,13 +27479,13 @@
      "seed": null,
      "rank": null,
      "record": "12-0",
-     "live": 10
+     "live": 25
     },
     "time": "7:00 PM",
     "line": "HPU -30.5",
     "live": {
-     "detail": "12:33 1st",
-     "as_of": "7:18 PM"
+     "detail": "7:14 1st",
+     "as_of": "7:28 PM"
     }
    },
    {
@@ -27517,7 +27517,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 6
+     "live": 19
     },
     "home": {
      "team": "Charlotte",
@@ -27530,13 +27530,13 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 20
+     "live": 31
     },
     "time": "7:00 PM",
     "line": "CLT -13.5",
     "live": {
-     "detail": "11:34 1st",
-     "as_of": "7:18 PM"
+     "detail": "7:25 1st",
+     "as_of": "7:28 PM"
     }
    },
    {
@@ -27567,7 +27567,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 6
+     "live": 15
     },
     "home": {
      "team": "N.C. State",
@@ -27586,13 +27586,13 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 15
+     "live": 20
     },
     "time": "7:00 PM",
     "line": "NCSU -1.5",
     "live": {
-     "detail": "12:58 1st",
-     "as_of": "7:18 PM"
+     "detail": "9:08 1st",
+     "as_of": "7:28 PM"
     }
    },
    {
@@ -27636,13 +27636,13 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 15
+     "live": 23
     },
     "time": "7:00 PM",
     "line": "HALL -20.5",
     "live": {
-     "detail": "11:45 1st",
-     "as_of": "7:18 PM"
+     "detail": "7:53 1st",
+     "as_of": "7:28 PM"
     }
    },
    {
@@ -28171,5 +28171,5 @@
   "date": "2026-12-15",
   "id": "401912713"
  },
- "scores_updated": "7:18 PM"
+ "scores_updated": "7:28 PM"
 }
