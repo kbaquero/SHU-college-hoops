@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:03 EST",
+ "updated": "2026-12-16 18:13 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27758,7 +27758,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 6
+     "live": 11
     },
     "home": {
      "team": "Georgia",
@@ -27777,13 +27777,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 2
+     "live": 10
     },
     "time": "6:00 PM",
     "line": "UGA -30.5",
     "live": {
-     "detail": "18:39 1st",
-     "as_of": "6:03 PM"
+     "detail": "15:27 1st",
+     "as_of": "6:13 PM"
     }
    },
    {
@@ -27814,7 +27814,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 0
+     "live": 8
     },
     "home": {
      "team": "Columbia",
@@ -27827,13 +27827,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 0
+     "live": 10
     },
     "time": "6:00 PM",
     "line": "COLU -10.5",
     "live": {
-     "detail": "19:59 1st",
-     "as_of": "6:03 PM"
+     "detail": "13:52 1st",
+     "as_of": "6:13 PM"
     }
    },
    {
@@ -29140,5 +29140,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "6:03 PM"
+ "scores_updated": "6:13 PM"
 }
