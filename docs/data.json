@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 22:09 EST",
+ "updated": "2026-12-16 22:19 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28306,7 +28306,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 26
+     "live": 34
     },
     "home": {
      "team": "Louisville",
@@ -28326,13 +28326,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 37
+     "live": 46
     },
     "time": "9:00 PM",
     "line": "LOU -34.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:59 PM"
+     "detail": "15:54 2nd",
+     "as_of": "10:19 PM"
     }
    },
    {
@@ -29134,5 +29134,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "10:09 PM"
+ "scores_updated": "10:19 PM"
 }
