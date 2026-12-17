@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 21:49 EST",
+ "updated": "2026-12-16 21:59 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28210,7 +28210,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 65
+     "live": 67
     },
     "home": {
      "team": "Northwestern",
@@ -28223,13 +28223,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 63
+     "live": 69
     },
     "time": "8:00 PM",
     "line": "NU -14.5",
     "live": {
-     "detail": "0:25 2nd",
-     "as_of": "9:49 PM"
+     "detail": "2:59 OT",
+     "as_of": "9:59 PM"
     }
    },
    {
@@ -28238,7 +28238,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28250,17 +28250,16 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Tennessee",
      "pts": 0,
-     "final": null,
+     "final": 41,
      "opp_final": null,
      "opp_id": "2633",
      "seed": null,
      "rank": null,
-     "record": "5-7",
-     "live": 38
+     "record": "5-8"
     },
     "home": {
      "team": "Tennessee",
@@ -28269,24 +28268,19 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Morehead St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 82,
      "opp_final": null,
      "opp_id": "2413",
      "seed": null,
      "rank": 25,
-     "record": "8-3",
-     "live": 78
+     "record": "9-3"
     },
     "time": "8:00 PM",
-    "line": "TENN -31.5",
-    "live": {
-     "detail": "1:52 2nd",
-     "as_of": "9:49 PM"
-    }
+    "line": "TENN -31.5"
    },
    {
     "id": "401918953",
@@ -28318,7 +28312,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 24
+     "live": 26
     },
     "home": {
      "team": "Louisville",
@@ -28343,8 +28337,8 @@
     "time": "9:00 PM",
     "line": "LOU -34.5",
     "live": {
-     "detail": "1:19 1st",
-     "as_of": "9:49 PM"
+     "detail": "Halftime",
+     "as_of": "9:59 PM"
     }
    },
    {
@@ -28391,7 +28385,7 @@
      "record": "6-5"
     },
     "time": "10:30 PM",
-    "line": "ORE -26.5"
+    "line": "ORE -27.5"
    }
   ]
  },
@@ -29146,5 +29140,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "9:49 PM"
+ "scores_updated": "9:59 PM"
 }
