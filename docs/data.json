@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 19:59 EST",
+ "updated": "2026-12-16 20:09 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27720,7 +27720,7 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 29
+     "live": 35
     },
     "home": {
      "team": "West Florida",
@@ -27733,13 +27733,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 30
+     "live": 33
     },
     "time": "6:00 PM",
     "line": "UWF -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:49 PM"
+     "detail": "17:27 2nd",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -27852,7 +27852,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 62
+     "live": 64
     },
     "home": {
      "team": "Buffalo",
@@ -27871,13 +27871,13 @@
      "seed": null,
      "rank": null,
      "record": "5-5",
-     "live": 50
+     "live": 55
     },
     "time": "6:30 PM",
     "line": "AKR -4.5",
     "live": {
-     "detail": "10:44 2nd",
-     "as_of": "7:59 PM"
+     "detail": "7:33 2nd",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -27902,7 +27902,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 61
+     "live": 64
     },
     "home": {
      "team": "Georgetown",
@@ -27921,13 +27921,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 62
+     "live": 70
     },
     "time": "6:30 PM",
     "line": "GTWN -21.5",
     "live": {
-     "detail": "11:19 2nd",
-     "as_of": "7:59 PM"
+     "detail": "8:34 2nd",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -27958,7 +27958,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 27
+     "live": 29
     },
     "home": {
      "team": "Florida St.",
@@ -27976,8 +27976,8 @@
     "time": "7:00 PM",
     "line": "FSU -22.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:59 PM"
+     "detail": "19:01 2nd",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -28002,7 +28002,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 30
+     "live": 36
     },
     "home": {
      "team": "James Madison",
@@ -28021,13 +28021,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 47
+     "live": 53
     },
     "time": "7:00 PM",
     "line": "JMU -7.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:49 PM"
+     "detail": "15:31 2nd",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -28079,8 +28079,8 @@
     "time": "7:00 PM",
     "line": "MIA -47.5",
     "live": {
-     "detail": "0:36 1st",
-     "as_of": "7:59 PM"
+     "detail": "Halftime",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -28124,13 +28124,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 34
+     "live": 35
     },
     "time": "7:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:59 PM"
+     "detail": "19:48 2nd",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -28155,7 +28155,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 32
+     "live": 34
     },
     "home": {
      "team": "West Virginia",
@@ -28175,13 +28175,13 @@
      "seed": null,
      "rank": 22,
      "record": "9-2",
-     "live": 37
+     "live": 43
     },
     "time": "7:00 PM",
     "line": "WVU -29.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:59 PM"
+     "detail": "17:40 2nd",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -28212,7 +28212,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 21
+     "live": 29
     },
     "home": {
      "team": "Western Kentucky",
@@ -28225,13 +28225,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 35
+     "live": 46
     },
     "time": "7:30 PM",
     "line": "WKU -15.5",
     "live": {
-     "detail": "7:31 1st",
-     "as_of": "7:59 PM"
+     "detail": "3:06 1st",
+     "as_of": "8:09 PM"
     }
    },
    {
@@ -28263,7 +28263,8 @@
      "opp_id": "77",
      "seed": null,
      "rank": null,
-     "record": "7-7"
+     "record": "7-7",
+     "live": 3
     },
     "home": {
      "team": "Northwestern",
@@ -28275,10 +28276,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-6"
+     "record": "5-6",
+     "live": 6
     },
     "time": "8:00 PM",
-    "line": "NU -14.5"
+    "line": "NU -14.5",
+    "live": {
+     "detail": "15:48 1st",
+     "as_of": "8:09 PM"
+    }
    },
    {
     "id": "401906857",
@@ -28307,7 +28313,8 @@
      "opp_id": "2633",
      "seed": null,
      "rank": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 2
     },
     "home": {
      "team": "Tennessee",
@@ -28325,10 +28332,15 @@
      "opp_id": "2413",
      "seed": null,
      "rank": 25,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 8
     },
     "time": "8:00 PM",
-    "line": "TENN -31.5"
+    "line": "TENN -31.5",
+    "live": {
+     "detail": "16:43 1st",
+     "as_of": "8:09 PM"
+    }
    },
    {
     "id": "401918953",
@@ -29182,5 +29194,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "7:59 PM"
+ "scores_updated": "8:09 PM"
 }
