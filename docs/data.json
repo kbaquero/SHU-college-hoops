@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:59 EST",
+ "updated": "2026-12-16 21:09 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27696,7 +27696,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27710,17 +27710,16 @@
       "Jason H.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "West Florida",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 58,
      "opp_final": null,
      "opp_id": "2697",
      "seed": null,
      "rank": null,
-     "record": "3-8",
-     "live": 56
+     "record": "4-8"
     },
     "home": {
      "team": "West Florida",
@@ -27730,17 +27729,12 @@
      "id": "2697",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-8",
-     "live": 57
+     "final": 57,
+     "won": false,
+     "record": "4-9"
     },
     "time": "6:00 PM",
-    "line": "UWF -4.5",
-    "live": {
-     "detail": "1:41 2nd",
-     "as_of": "8:59 PM"
-    }
+    "line": "UWF -4.5"
    },
    {
     "id": "401906788",
@@ -27946,7 +27940,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 64
+     "live": 71
     },
     "home": {
      "team": "Florida St.",
@@ -27959,13 +27953,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 74
+     "live": 81
     },
     "time": "7:00 PM",
     "line": "FSU -22.5",
     "live": {
-     "detail": "3:04 2nd",
-     "as_of": "8:59 PM"
+     "detail": "0:53 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -28034,7 +28028,7 @@
      "final": null,
      "won": null,
      "record": "0-11",
-     "live": 41
+     "live": 48
     },
     "home": {
      "team": "Miami FL",
@@ -28056,13 +28050,13 @@
      "seed": null,
      "rank": 19,
      "record": "9-3",
-     "live": 95
+     "live": 110
     },
     "time": "7:00 PM",
     "line": "MIA -47.5",
     "live": {
-     "detail": "7:26 2nd",
-     "as_of": "8:59 PM"
+     "detail": "3:30 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -28071,7 +28065,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28084,10 +28078,9 @@
      "id": "2427",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-7",
-     "live": 55
+     "final": 58,
+     "won": false,
+     "record": "5-8"
     },
     "home": {
      "team": "Queens",
@@ -28096,24 +28089,19 @@
      "owners": [
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UNC Asheville",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 76,
      "opp_final": null,
      "opp_id": "2427",
      "seed": null,
      "rank": null,
-     "record": "6-7",
-     "live": 74
+     "record": "7-7"
     },
     "time": "7:00 PM",
-    "line": "QUC -8.5",
-    "live": {
-     "detail": "0:44 2nd",
-     "as_of": "8:59 PM"
-    }
+    "line": "QUC -8.5"
    },
    {
     "id": "401921770",
@@ -28121,7 +28109,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28134,10 +28122,9 @@
      "id": "2464",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-6",
-     "live": 65
+     "final": 65,
+     "won": false,
+     "record": "5-7"
     },
     "home": {
      "team": "West Virginia",
@@ -28147,24 +28134,19 @@
       "Sean F.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Northern Arizona",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 82,
      "opp_final": null,
      "opp_id": "2464",
      "seed": null,
      "rank": 22,
-     "record": "9-2",
-     "live": 80
+     "record": "10-2"
     },
     "time": "7:00 PM",
-    "line": "WVU -29.5",
-    "live": {
-     "detail": "1:42 2nd",
-     "as_of": "8:59 PM"
-    }
+    "line": "WVU -29.5"
    },
    {
     "id": "401920713",
@@ -28194,7 +28176,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 58
+     "live": 60
     },
     "home": {
      "team": "Western Kentucky",
@@ -28207,13 +28189,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 72
+     "live": 77
     },
     "time": "7:30 PM",
     "line": "WKU -15.5",
     "live": {
-     "detail": "10:23 2nd",
-     "as_of": "8:59 PM"
+     "detail": "9:00 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -28246,7 +28228,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 23
+     "live": 26
     },
     "home": {
      "team": "Northwestern",
@@ -28259,13 +28241,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 32
+     "live": 40
     },
     "time": "8:00 PM",
     "line": "NU -14.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:49 PM"
+     "detail": "17:06 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -28296,7 +28278,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 16
+     "live": 19
     },
     "home": {
      "team": "Tennessee",
@@ -28315,13 +28297,13 @@
      "seed": null,
      "rank": 25,
      "record": "8-3",
-     "live": 47
+     "live": 55
     },
     "time": "8:00 PM",
     "line": "TENN -31.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:59 PM"
+     "detail": "16:58 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -28353,7 +28335,8 @@
      "opp_id": "97",
      "seed": null,
      "rank": null,
-     "record": "2-10"
+     "record": "2-10",
+     "live": 3
     },
     "home": {
      "team": "Louisville",
@@ -28372,10 +28355,15 @@
      "opp_id": "112358",
      "seed": null,
      "rank": null,
-     "record": "7-4"
+     "record": "7-4",
+     "live": 6
     },
     "time": "9:00 PM",
-    "line": "LOU -34.5"
+    "line": "LOU -34.5",
+    "live": {
+     "detail": "16:32 1st",
+     "as_of": "9:09 PM"
+    }
    },
    {
     "id": "401926075",
@@ -29176,5 +29164,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "8:59 PM"
+ "scores_updated": "9:09 PM"
 }
