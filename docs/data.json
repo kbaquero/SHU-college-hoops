@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 00:34 EST",
+ "updated": "2026-12-17 00:44 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28335,7 +28335,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28349,17 +28349,16 @@
       "Joe H.",
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Oregon",
      "pts": 0,
-     "final": null,
+     "final": 85,
      "opp_final": null,
      "opp_id": "2483",
      "seed": null,
      "rank": null,
-     "record": "2-8",
-     "live": 75
+     "record": "2-9"
     },
     "home": {
      "team": "Oregon",
@@ -28369,17 +28368,12 @@
      "id": "2483",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-5",
-     "live": 94
+     "final": 100,
+     "won": true,
+     "record": "7-5"
     },
     "time": "10:30 PM",
-    "line": "ORE -26.5",
-    "live": {
-     "detail": "3:16 2nd",
-     "as_of": "12:34 AM"
-    }
+    "line": "ORE -26.5"
    }
   ]
  },
@@ -29134,5 +29128,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "12:34 AM"
+ "scores_updated": "12:44 AM"
 }
