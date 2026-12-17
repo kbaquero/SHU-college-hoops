@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:29 EST",
+ "updated": "2026-12-16 20:39 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27720,7 +27720,7 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 40
+     "live": 46
     },
     "home": {
      "team": "West Florida",
@@ -27733,13 +27733,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 42
+     "live": 45
     },
     "time": "6:00 PM",
     "line": "UWF -4.5",
     "live": {
-     "detail": "11:05 2nd",
-     "as_of": "8:29 PM"
+     "detail": "7:42 2nd",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -27836,7 +27836,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -27849,10 +27849,9 @@
      "id": "2006",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-3",
-     "live": 78
+     "final": 85,
+     "won": true,
+     "record": "8-3"
     },
     "home": {
      "team": "Buffalo",
@@ -27861,24 +27860,19 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Akron",
      "pts": 0,
-     "final": null,
+     "final": 73,
      "opp_final": null,
      "opp_id": "2006",
      "seed": null,
      "rank": null,
-     "record": "5-5",
-     "live": 73
+     "record": "5-6"
     },
     "time": "6:30 PM",
-    "line": "AKR -4.5",
-    "live": {
-     "detail": "0:47 2nd",
-     "as_of": "8:29 PM"
-    }
+    "line": "AKR -4.5"
    },
    {
     "id": "401909521",
@@ -27886,7 +27880,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27899,10 +27893,9 @@
      "id": "2529",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-7",
-     "live": 78
+     "final": 79,
+     "won": false,
+     "record": "4-8"
     },
     "home": {
      "team": "Georgetown",
@@ -27911,24 +27904,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Sacred Heart",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 97,
      "opp_final": null,
      "opp_id": "2529",
      "seed": null,
      "rank": null,
-     "record": "8-3",
-     "live": 95
+     "record": "9-3"
     },
     "time": "6:30 PM",
-    "line": "GTWN -21.5",
-    "live": {
-     "detail": "0:10 2nd",
-     "as_of": "8:29 PM"
-    }
+    "line": "GTWN -21.5"
    },
    {
     "id": "401909702",
@@ -27958,7 +27946,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 43
+     "live": 48
     },
     "home": {
      "team": "Florida St.",
@@ -27971,13 +27959,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 57
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "FSU -22.5",
     "live": {
-     "detail": "11:07 2nd",
-     "as_of": "8:29 PM"
+     "detail": "8:45 2nd",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -28002,7 +27990,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 54
+     "live": 58
     },
     "home": {
      "team": "James Madison",
@@ -28021,13 +28009,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 62
+     "live": 67
     },
     "time": "7:00 PM",
     "line": "JMU -7.5",
     "live": {
-     "detail": "7:37 2nd",
-     "as_of": "8:29 PM"
+     "detail": "3:15 2nd",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -28052,7 +28040,7 @@
      "final": null,
      "won": null,
      "record": "0-11",
-     "live": 25
+     "live": 27
     },
     "home": {
      "team": "Miami FL",
@@ -28074,13 +28062,13 @@
      "seed": null,
      "rank": 19,
      "record": "9-3",
-     "live": 58
+     "live": 68
     },
     "time": "7:00 PM",
     "line": "MIA -47.5",
     "live": {
-     "detail": "16:12 2nd",
-     "as_of": "8:29 PM"
+     "detail": "13:49 2nd",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -28105,7 +28093,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 43
+     "live": 48
     },
     "home": {
      "team": "Queens",
@@ -28124,13 +28112,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 55
+     "live": 60
     },
     "time": "7:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "10:44 2nd",
-     "as_of": "8:29 PM"
+     "detail": "7:13 2nd",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -28155,7 +28143,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 47
+     "live": 50
     },
     "home": {
      "team": "West Virginia",
@@ -28175,13 +28163,13 @@
      "seed": null,
      "rank": 22,
      "record": "9-2",
-     "live": 60
+     "live": 63
     },
     "time": "7:00 PM",
     "line": "WVU -29.5",
     "live": {
-     "detail": "9:19 2nd",
-     "as_of": "8:29 PM"
+     "detail": "7:54 2nd",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -28212,7 +28200,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 36
+     "live": 41
     },
     "home": {
      "team": "Western Kentucky",
@@ -28225,13 +28213,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 51
+     "live": 56
     },
     "time": "7:30 PM",
     "line": "WKU -15.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:19 PM"
+     "detail": "16:44 2nd",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -28264,7 +28252,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 12
+     "live": 18
     },
     "home": {
      "team": "Northwestern",
@@ -28277,13 +28265,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 19
+     "live": 26
     },
     "time": "8:00 PM",
     "line": "NU -14.5",
     "live": {
-     "detail": "7:49 1st",
-     "as_of": "8:29 PM"
+     "detail": "3:44 1st",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -28314,7 +28302,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 7
+     "live": 14
     },
     "home": {
      "team": "Tennessee",
@@ -28333,13 +28321,13 @@
      "seed": null,
      "rank": 25,
      "record": "8-3",
-     "live": 22
+     "live": 37
     },
     "time": "8:00 PM",
     "line": "TENN -31.5",
     "live": {
-     "detail": "9:02 1st",
-     "as_of": "8:29 PM"
+     "detail": "4:57 1st",
+     "as_of": "8:39 PM"
     }
    },
    {
@@ -29194,5 +29182,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "8:29 PM"
+ "scores_updated": "8:39 PM"
 }
