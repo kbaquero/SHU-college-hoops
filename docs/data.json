@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 21:09 EST",
+ "updated": "2026-12-16 21:19 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27918,7 +27918,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -27930,17 +27930,16 @@
      "owners": [
       "Chris C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Florida St.",
      "pts": 0,
-     "final": null,
+     "final": 71,
      "opp_final": null,
      "opp_id": "52",
      "seed": null,
      "rank": null,
-     "record": "4-8",
-     "live": 71
+     "record": "4-9"
     },
     "home": {
      "team": "Florida St.",
@@ -27950,17 +27949,12 @@
      "id": "52",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-3",
-     "live": 81
+     "final": 84,
+     "won": true,
+     "record": "9-3"
     },
     "time": "7:00 PM",
-    "line": "FSU -22.5",
-    "live": {
-     "detail": "0:53 2nd",
-     "as_of": "9:09 PM"
-    }
+    "line": "FSU -22.5"
    },
    {
     "id": "401911946",
@@ -28028,7 +28022,7 @@
      "final": null,
      "won": null,
      "record": "0-11",
-     "live": 48
+     "live": 56
     },
     "home": {
      "team": "Miami FL",
@@ -28050,13 +28044,13 @@
      "seed": null,
      "rank": 19,
      "record": "9-3",
-     "live": 110
+     "live": 119
     },
     "time": "7:00 PM",
     "line": "MIA -47.5",
     "live": {
-     "detail": "3:30 2nd",
-     "as_of": "9:09 PM"
+     "detail": "0:13 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -28176,7 +28170,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 60
+     "live": 71
     },
     "home": {
      "team": "Western Kentucky",
@@ -28189,13 +28183,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 77
+     "live": 88
     },
     "time": "7:30 PM",
     "line": "WKU -15.5",
     "live": {
-     "detail": "9:00 2nd",
-     "as_of": "9:09 PM"
+     "detail": "3:42 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -28228,7 +28222,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 26
+     "live": 38
     },
     "home": {
      "team": "Northwestern",
@@ -28241,13 +28235,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 40
+     "live": 50
     },
     "time": "8:00 PM",
     "line": "NU -14.5",
     "live": {
-     "detail": "17:06 2nd",
-     "as_of": "9:09 PM"
+     "detail": "12:16 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -28278,7 +28272,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 19
+     "live": 23
     },
     "home": {
      "team": "Tennessee",
@@ -28297,13 +28291,13 @@
      "seed": null,
      "rank": 25,
      "record": "8-3",
-     "live": 55
+     "live": 64
     },
     "time": "8:00 PM",
     "line": "TENN -31.5",
     "live": {
-     "detail": "16:58 2nd",
-     "as_of": "9:09 PM"
+     "detail": "13:31 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -28336,7 +28330,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 3
+     "live": 12
     },
     "home": {
      "team": "Louisville",
@@ -28356,13 +28350,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 6
+     "live": 12
     },
     "time": "9:00 PM",
     "line": "LOU -34.5",
     "live": {
-     "detail": "16:32 1st",
-     "as_of": "9:09 PM"
+     "detail": "13:10 1st",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -29164,5 +29158,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "9:09 PM"
+ "scores_updated": "9:19 PM"
 }
