@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:39 EST",
+ "updated": "2026-12-16 20:49 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27720,7 +27720,7 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 46
+     "live": 50
     },
     "home": {
      "team": "West Florida",
@@ -27733,13 +27733,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 45
+     "live": 49
     },
     "time": "6:00 PM",
     "line": "UWF -4.5",
     "live": {
-     "detail": "7:42 2nd",
-     "as_of": "8:39 PM"
+     "detail": "4:55 2nd",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -27946,7 +27946,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 48
+     "live": 61
     },
     "home": {
      "team": "Florida St.",
@@ -27959,13 +27959,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 61
+     "live": 71
     },
     "time": "7:00 PM",
     "line": "FSU -22.5",
     "live": {
-     "detail": "8:45 2nd",
-     "as_of": "8:39 PM"
+     "detail": "5:05 2nd",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -27990,7 +27990,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 58
+     "live": 66
     },
     "home": {
      "team": "James Madison",
@@ -28009,13 +28009,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 67
+     "live": 71
     },
     "time": "7:00 PM",
     "line": "JMU -7.5",
     "live": {
-     "detail": "3:15 2nd",
-     "as_of": "8:39 PM"
+     "detail": "End of 2nd",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -28040,7 +28040,7 @@
      "final": null,
      "won": null,
      "record": "0-11",
-     "live": 27
+     "live": 37
     },
     "home": {
      "team": "Miami FL",
@@ -28062,13 +28062,13 @@
      "seed": null,
      "rank": 19,
      "record": "9-3",
-     "live": 68
+     "live": 83
     },
     "time": "7:00 PM",
     "line": "MIA -47.5",
     "live": {
-     "detail": "13:49 2nd",
-     "as_of": "8:39 PM"
+     "detail": "10:27 2nd",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -28093,7 +28093,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 48
+     "live": 51
     },
     "home": {
      "team": "Queens",
@@ -28112,13 +28112,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 60
+     "live": 66
     },
     "time": "7:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "7:13 2nd",
-     "as_of": "8:39 PM"
+     "detail": "4:07 2nd",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -28143,7 +28143,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 50
+     "live": 59
     },
     "home": {
      "team": "West Virginia",
@@ -28163,13 +28163,13 @@
      "seed": null,
      "rank": 22,
      "record": "9-2",
-     "live": 63
+     "live": 72
     },
     "time": "7:00 PM",
     "line": "WVU -29.5",
     "live": {
-     "detail": "7:54 2nd",
-     "as_of": "8:39 PM"
+     "detail": "4:32 2nd",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -28200,7 +28200,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 41
+     "live": 50
     },
     "home": {
      "team": "Western Kentucky",
@@ -28213,13 +28213,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 56
+     "live": 63
     },
     "time": "7:30 PM",
     "line": "WKU -15.5",
     "live": {
-     "detail": "16:44 2nd",
-     "as_of": "8:39 PM"
+     "detail": "13:36 2nd",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -28252,7 +28252,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 18
+     "live": 23
     },
     "home": {
      "team": "Northwestern",
@@ -28265,13 +28265,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 26
+     "live": 32
     },
     "time": "8:00 PM",
     "line": "NU -14.5",
     "live": {
-     "detail": "3:44 1st",
-     "as_of": "8:39 PM"
+     "detail": "Halftime",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -28302,7 +28302,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 14
+     "live": 16
     },
     "home": {
      "team": "Tennessee",
@@ -28321,13 +28321,13 @@
      "seed": null,
      "rank": 25,
      "record": "8-3",
-     "live": 37
+     "live": 47
     },
     "time": "8:00 PM",
     "line": "TENN -31.5",
     "live": {
-     "detail": "4:57 1st",
-     "as_of": "8:39 PM"
+     "detail": "0:11 1st",
+     "as_of": "8:49 PM"
     }
    },
    {
@@ -29182,5 +29182,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "8:39 PM"
+ "scores_updated": "8:49 PM"
 }
