@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 19:19 EST",
+ "updated": "2026-12-16 19:29 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27733,13 +27733,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 9
+     "live": 15
     },
     "time": "6:00 PM",
     "line": "UWF -4.5",
     "live": {
-     "detail": "11:23 1st",
-     "as_of": "7:19 PM"
+     "detail": "7:40 1st",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -27820,7 +27820,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 49
+     "live": 54
     },
     "home": {
      "team": "Columbia",
@@ -27833,13 +27833,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 58
+     "live": 68
     },
     "time": "6:00 PM",
     "line": "COLU -10.5",
     "live": {
-     "detail": "11:59 2nd",
-     "as_of": "7:19 PM"
+     "detail": "8:39 2nd",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -27864,7 +27864,7 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 36
+     "live": 39
     },
     "home": {
      "team": "Buffalo",
@@ -27888,8 +27888,8 @@
     "time": "6:30 PM",
     "line": "AKR -4.5",
     "live": {
-     "detail": "0:48 1st",
-     "as_of": "7:19 PM"
+     "detail": "0:00 1st",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -27933,13 +27933,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 40
+     "live": 42
     },
     "time": "6:30 PM",
     "line": "GTWN -21.5",
     "live": {
-     "detail": "0:30 1st",
-     "as_of": "7:19 PM"
+     "detail": "Halftime",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -27970,7 +27970,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 7
+     "live": 13
     },
     "home": {
      "team": "Florida St.",
@@ -27983,13 +27983,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 14
+     "live": 18
     },
     "time": "7:00 PM",
     "line": "FSU -22.5",
     "live": {
-     "detail": "12:22 1st",
-     "as_of": "7:19 PM"
+     "detail": "8:31 1st",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -28014,7 +28014,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 12
+     "live": 20
     },
     "home": {
      "team": "James Madison",
@@ -28033,13 +28033,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 14
+     "live": 24
     },
     "time": "7:00 PM",
     "line": "JMU -7.5",
     "live": {
-     "detail": "11:06 1st",
-     "as_of": "7:19 PM"
+     "detail": "6:51 1st",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -28064,7 +28064,7 @@
      "final": null,
      "won": null,
      "record": "0-11",
-     "live": 7
+     "live": 12
     },
     "home": {
      "team": "Miami FL",
@@ -28086,13 +28086,13 @@
      "seed": null,
      "rank": 19,
      "record": "9-3",
-     "live": 10
+     "live": 20
     },
     "time": "7:00 PM",
     "line": "MIA -47.5",
     "live": {
-     "detail": "13:33 1st",
-     "as_of": "7:19 PM"
+     "detail": "9:51 1st",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -28117,7 +28117,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 20
+     "live": 24
     },
     "home": {
      "team": "Queens",
@@ -28136,13 +28136,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 9
+     "live": 20
     },
     "time": "7:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "12:00 1st",
-     "as_of": "7:19 PM"
+     "detail": "8:34 1st",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -28167,7 +28167,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 14
+     "live": 21
     },
     "home": {
      "team": "West Virginia",
@@ -28187,13 +28187,13 @@
      "seed": null,
      "rank": 22,
      "record": "9-2",
-     "live": 20
+     "live": 28
     },
     "time": "7:00 PM",
     "line": "WVU -29.5",
     "live": {
-     "detail": "11:08 1st",
-     "as_of": "7:19 PM"
+     "detail": "7:44 1st",
+     "as_of": "7:29 PM"
     }
    },
    {
@@ -29188,5 +29188,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "7:19 PM"
+ "scores_updated": "7:29 PM"
 }
