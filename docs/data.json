@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 21:39 EST",
+ "updated": "2026-12-16 21:49 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28210,7 +28210,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 60
+     "live": 65
     },
     "home": {
      "team": "Northwestern",
@@ -28223,13 +28223,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 59
+     "live": 63
     },
     "time": "8:00 PM",
     "line": "NU -14.5",
     "live": {
-     "detail": "3:34 2nd",
-     "as_of": "9:39 PM"
+     "detail": "0:25 2nd",
+     "as_of": "9:49 PM"
     }
    },
    {
@@ -28260,7 +28260,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 35
+     "live": 38
     },
     "home": {
      "team": "Tennessee",
@@ -28279,13 +28279,13 @@
      "seed": null,
      "rank": 25,
      "record": "8-3",
-     "live": 70
+     "live": 78
     },
     "time": "8:00 PM",
     "line": "TENN -31.5",
     "live": {
-     "detail": "5:10 2nd",
-     "as_of": "9:39 PM"
+     "detail": "1:52 2nd",
+     "as_of": "9:49 PM"
     }
    },
    {
@@ -28318,7 +28318,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 20
+     "live": 24
     },
     "home": {
      "team": "Louisville",
@@ -28338,13 +28338,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 29
+     "live": 37
     },
     "time": "9:00 PM",
     "line": "LOU -34.5",
     "live": {
-     "detail": "4:35 1st",
-     "as_of": "9:39 PM"
+     "detail": "1:19 1st",
+     "as_of": "9:49 PM"
     }
    },
    {
@@ -29146,5 +29146,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "9:39 PM"
+ "scores_updated": "9:49 PM"
 }
