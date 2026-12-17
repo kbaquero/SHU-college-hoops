@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 23:10 EST",
+ "updated": "2026-12-16 23:20 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28282,7 +28282,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28296,17 +28296,16 @@
       "Connor C. & Conor G.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Louisville",
      "pts": 0,
-     "final": null,
+     "final": 57,
      "opp_final": null,
      "opp_id": "97",
      "seed": null,
      "rank": null,
-     "record": "2-10",
-     "live": 57
+     "record": "2-11"
     },
     "home": {
      "team": "Louisville",
@@ -28316,24 +28315,19 @@
       "Chris C.",
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "LIU",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 73,
      "opp_final": null,
      "opp_id": "112358",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 73
+     "record": "8-4"
     },
     "time": "9:00 PM",
-    "line": "LOU -34.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "11:10 PM"
-    }
+    "line": "LOU -34.5"
    },
    {
     "id": "401926075",
@@ -28365,7 +28359,7 @@
      "seed": null,
      "rank": null,
      "record": "2-8",
-     "live": 28
+     "live": 34
     },
     "home": {
      "team": "Oregon",
@@ -28378,13 +28372,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 30
+     "live": 44
     },
     "time": "10:30 PM",
     "line": "ORE -26.5",
     "live": {
-     "detail": "7:20 1st",
-     "as_of": "11:10 PM"
+     "detail": "3:55 1st",
+     "as_of": "11:20 PM"
     }
    }
   ]
@@ -29140,5 +29134,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "11:10 PM"
+ "scores_updated": "11:20 PM"
 }
