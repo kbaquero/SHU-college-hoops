@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:49 EST",
+ "updated": "2026-12-16 20:59 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -27720,7 +27720,7 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "West Florida",
@@ -27733,13 +27733,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 49
+     "live": 57
     },
     "time": "6:00 PM",
     "line": "UWF -4.5",
     "live": {
-     "detail": "4:55 2nd",
-     "as_of": "8:49 PM"
+     "detail": "1:41 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -27946,7 +27946,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 61
+     "live": 64
     },
     "home": {
      "team": "Florida St.",
@@ -27959,13 +27959,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 71
+     "live": 74
     },
     "time": "7:00 PM",
     "line": "FSU -22.5",
     "live": {
-     "detail": "5:05 2nd",
-     "as_of": "8:49 PM"
+     "detail": "3:04 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -27974,7 +27974,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -27987,10 +27987,9 @@
      "id": "2247",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-7",
-     "live": 66
+     "final": 66,
+     "won": false,
+     "record": "5-8"
     },
     "home": {
      "team": "James Madison",
@@ -27999,24 +27998,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Georgia St.",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 71,
      "opp_final": null,
      "opp_id": "2247",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 71
+     "record": "8-4"
     },
     "time": "7:00 PM",
-    "line": "JMU -7.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "8:49 PM"
-    }
+    "line": "JMU -7.5"
    },
    {
     "id": "401921725",
@@ -28040,7 +28034,7 @@
      "final": null,
      "won": null,
      "record": "0-11",
-     "live": 37
+     "live": 41
     },
     "home": {
      "team": "Miami FL",
@@ -28062,13 +28056,13 @@
      "seed": null,
      "rank": 19,
      "record": "9-3",
-     "live": 83
+     "live": 95
     },
     "time": "7:00 PM",
     "line": "MIA -47.5",
     "live": {
-     "detail": "10:27 2nd",
-     "as_of": "8:49 PM"
+     "detail": "7:26 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -28093,7 +28087,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 51
+     "live": 55
     },
     "home": {
      "team": "Queens",
@@ -28112,13 +28106,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 66
+     "live": 74
     },
     "time": "7:00 PM",
     "line": "QUC -8.5",
     "live": {
-     "detail": "4:07 2nd",
-     "as_of": "8:49 PM"
+     "detail": "0:44 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -28143,7 +28137,7 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 59
+     "live": 65
     },
     "home": {
      "team": "West Virginia",
@@ -28163,13 +28157,13 @@
      "seed": null,
      "rank": 22,
      "record": "9-2",
-     "live": 72
+     "live": 80
     },
     "time": "7:00 PM",
     "line": "WVU -29.5",
     "live": {
-     "detail": "4:32 2nd",
-     "as_of": "8:49 PM"
+     "detail": "1:42 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -28200,7 +28194,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 50
+     "live": 58
     },
     "home": {
      "team": "Western Kentucky",
@@ -28213,13 +28207,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 63
+     "live": 72
     },
     "time": "7:30 PM",
     "line": "WKU -15.5",
     "live": {
-     "detail": "13:36 2nd",
-     "as_of": "8:49 PM"
+     "detail": "10:23 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -28326,8 +28320,8 @@
     "time": "8:00 PM",
     "line": "TENN -31.5",
     "live": {
-     "detail": "0:11 1st",
-     "as_of": "8:49 PM"
+     "detail": "Halftime",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -29182,5 +29176,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "8:49 PM"
+ "scores_updated": "8:59 PM"
 }
