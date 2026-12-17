@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 23:00 EST",
+ "updated": "2026-12-16 23:10 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28306,7 +28306,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 56
+     "live": 57
     },
     "home": {
      "team": "Louisville",
@@ -28331,8 +28331,8 @@
     "time": "9:00 PM",
     "line": "LOU -34.5",
     "live": {
-     "detail": "3:24 2nd",
-     "as_of": "11:00 PM"
+     "detail": "End of 2nd",
+     "as_of": "11:10 PM"
     }
    },
    {
@@ -28365,7 +28365,7 @@
      "seed": null,
      "rank": null,
      "record": "2-8",
-     "live": 27
+     "live": 28
     },
     "home": {
      "team": "Oregon",
@@ -28378,13 +28378,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 20
+     "live": 30
     },
     "time": "10:30 PM",
     "line": "ORE -26.5",
     "live": {
-     "detail": "10:17 1st",
-     "as_of": "11:00 PM"
+     "detail": "7:20 1st",
+     "as_of": "11:10 PM"
     }
    }
   ]
@@ -29140,5 +29140,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "11:00 PM"
+ "scores_updated": "11:10 PM"
 }
