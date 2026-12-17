@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 21:19 EST",
+ "updated": "2026-12-16 21:29 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28006,7 +28006,7 @@
     "tbd": false,
     "tv": "ACCNX",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28019,10 +28019,9 @@
      "id": "2016",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "0-11",
-     "live": 56
+     "final": 56,
+     "won": false,
+     "record": "0-12"
     },
     "home": {
      "team": "Miami FL",
@@ -28034,24 +28033,19 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Alcorn St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 119,
      "opp_final": null,
      "opp_id": "2016",
      "seed": null,
      "rank": 19,
-     "record": "9-3",
-     "live": 119
+     "record": "10-3"
     },
     "time": "7:00 PM",
-    "line": "MIA -47.5",
-    "live": {
-     "detail": "0:13 2nd",
-     "as_of": "9:19 PM"
-    }
+    "line": "MIA -47.5"
    },
    {
     "id": "401922236",
@@ -28148,7 +28142,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28160,17 +28154,16 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Western Kentucky",
      "pts": 0,
-     "final": null,
+     "final": 81,
      "opp_final": null,
      "opp_id": "98",
      "seed": null,
      "rank": null,
-     "record": "5-8",
-     "live": 71
+     "record": "5-9"
     },
     "home": {
      "team": "Western Kentucky",
@@ -28180,17 +28173,12 @@
      "id": "98",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-4",
-     "live": 88
+     "final": 97,
+     "won": true,
+     "record": "8-4"
     },
     "time": "7:30 PM",
-    "line": "WKU -15.5",
-    "live": {
-     "detail": "3:42 2nd",
-     "as_of": "9:19 PM"
-    }
+    "line": "WKU -15.5"
    },
    {
     "id": "401919834",
@@ -28222,7 +28210,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 38
+     "live": 49
     },
     "home": {
      "team": "Northwestern",
@@ -28235,13 +28223,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 50
+     "live": 53
     },
     "time": "8:00 PM",
     "line": "NU -14.5",
     "live": {
-     "detail": "12:16 2nd",
-     "as_of": "9:19 PM"
+     "detail": "8:33 2nd",
+     "as_of": "9:29 PM"
     }
    },
    {
@@ -28272,7 +28260,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 23
+     "live": 33
     },
     "home": {
      "team": "Tennessee",
@@ -28291,13 +28279,13 @@
      "seed": null,
      "rank": 25,
      "record": "8-3",
-     "live": 64
+     "live": 66
     },
     "time": "8:00 PM",
     "line": "TENN -31.5",
     "live": {
-     "detail": "13:31 2nd",
-     "as_of": "9:19 PM"
+     "detail": "9:22 2nd",
+     "as_of": "9:29 PM"
     }
    },
    {
@@ -28330,7 +28318,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 12
+     "live": 16
     },
     "home": {
      "team": "Louisville",
@@ -28350,13 +28338,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 12
+     "live": 18
     },
     "time": "9:00 PM",
     "line": "LOU -34.5",
     "live": {
-     "detail": "13:10 1st",
-     "as_of": "9:19 PM"
+     "detail": "9:11 1st",
+     "as_of": "9:29 PM"
     }
    },
    {
@@ -29158,5 +29146,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "9:19 PM"
+ "scores_updated": "9:29 PM"
 }
