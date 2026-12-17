@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 00:24 EST",
+ "updated": "2026-12-17 00:34 EST",
  "through": "Tue, Dec 15",
  "season": 2027,
  "standings": [
@@ -28359,7 +28359,7 @@
      "seed": null,
      "rank": null,
      "record": "2-8",
-     "live": 70
+     "live": 75
     },
     "home": {
      "team": "Oregon",
@@ -28372,13 +28372,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 87
+     "live": 94
     },
     "time": "10:30 PM",
     "line": "ORE -26.5",
     "live": {
-     "detail": "5:49 2nd",
-     "as_of": "12:24 AM"
+     "detail": "3:16 2nd",
+     "as_of": "12:34 AM"
     }
    }
   ]
@@ -29134,5 +29134,5 @@
   "date": "2026-12-16",
   "id": "401922256"
  },
- "scores_updated": "12:24 AM"
+ "scores_updated": "12:34 AM"
 }
