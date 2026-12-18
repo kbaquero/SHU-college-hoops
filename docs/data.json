@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 19:23 EST",
+ "updated": "2026-12-17 19:33 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28173,7 +28173,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 21
+     "live": 27
     },
     "home": {
      "team": "Wagner",
@@ -28192,13 +28192,13 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 19
+     "live": 23
     },
     "time": "7:00 PM",
     "line": "WAG -1.5",
     "live": {
-     "detail": "8:27 1st",
-     "as_of": "7:23 PM"
+     "detail": "4:34 1st",
+     "as_of": "7:33 PM"
     }
    },
    {
@@ -29078,5 +29078,5 @@
   "date": "2026-12-17",
   "id": "401921163"
  },
- "scores_updated": "7:23 PM"
+ "scores_updated": "7:33 PM"
 }
