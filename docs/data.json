@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 22:13 EST",
+ "updated": "2026-12-17 22:23 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28308,7 +28308,7 @@
      "final": null,
      "won": null,
      "record": "1-9",
-     "live": 21
+     "live": 28
     },
     "home": {
      "team": "Iowa",
@@ -28327,13 +28327,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 44
+     "live": 48
     },
     "time": "9:00 PM",
     "line": "IOWA -24.5",
     "live": {
-     "detail": "15:49 2nd",
-     "as_of": "10:13 PM"
+     "detail": "12:16 2nd",
+     "as_of": "10:23 PM"
     }
    },
    {
@@ -28358,7 +28358,7 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 33
+     "live": 38
     },
     "home": {
      "team": "Oklahoma",
@@ -28377,13 +28377,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 64
+     "live": 75
     },
     "time": "9:00 PM",
     "line": "OU -25.5",
     "live": {
-     "detail": "15:48 2nd",
-     "as_of": "10:13 PM"
+     "detail": "11:56 2nd",
+     "as_of": "10:23 PM"
     }
    }
   ]
@@ -29084,5 +29084,5 @@
   "date": "2026-12-17",
   "id": "401921163"
  },
- "scores_updated": "10:13 PM"
+ "scores_updated": "10:23 PM"
 }
