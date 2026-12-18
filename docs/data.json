@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 22:53 EST",
+ "updated": "2026-12-17 23:04 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28292,7 +28292,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28305,10 +28305,9 @@
      "id": "2065",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "1-9",
-     "live": 53
+     "final": 58,
+     "won": false,
+     "record": "1-10"
     },
     "home": {
      "team": "Iowa",
@@ -28317,24 +28316,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Bethune Cookman",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 66,
      "opp_final": null,
      "opp_id": "2065",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 61
+     "record": "8-4"
     },
     "time": "9:00 PM",
-    "line": "IOWA -24.5",
-    "live": {
-     "detail": "1:25 2nd",
-     "as_of": "10:53 PM"
-    }
+    "line": "IOWA -24.5"
    },
    {
     "id": "401906812",
@@ -28342,7 +28336,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28355,10 +28349,9 @@
      "id": "2296",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "2-8",
-     "live": 52
+     "final": 58,
+     "won": false,
+     "record": "2-9"
     },
     "home": {
      "team": "Oklahoma",
@@ -28367,24 +28360,19 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Jackson St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 100,
      "opp_final": null,
      "opp_id": "2296",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 98
+     "record": "8-4"
     },
     "time": "9:00 PM",
-    "line": "OU -25.5",
-    "live": {
-     "detail": "1:52 2nd",
-     "as_of": "10:53 PM"
-    }
+    "line": "OU -25.5"
    }
   ]
  },
@@ -29084,5 +29072,5 @@
   "date": "2026-12-17",
   "id": "401921163"
  },
- "scores_updated": "10:53 PM"
+ "scores_updated": "11:04 PM"
 }
