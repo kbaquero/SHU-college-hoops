@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 22:03 EST",
+ "updated": "2026-12-17 22:13 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28201,7 +28201,7 @@
     "tbd": false,
     "tv": "ACC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28214,10 +28214,9 @@
      "id": "2755",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-5",
-     "live": 62
+     "final": 64,
+     "won": false,
+     "record": "6-6"
     },
     "home": {
      "team": "Duke",
@@ -28227,24 +28226,19 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Grambling St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 99,
      "opp_final": null,
      "opp_id": "2755",
      "seed": null,
      "rank": 6,
-     "record": "9-2",
-     "live": 90
+     "record": "10-2"
     },
     "time": "8:00 PM",
-    "line": "DUKE -35.5",
-    "live": {
-     "detail": "2:13 2nd",
-     "as_of": "10:03 PM"
-    }
+    "line": "DUKE -35.5"
    },
    {
     "id": "401921163",
@@ -28252,7 +28246,7 @@
     "tbd": false,
     "tv": "BET",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28265,10 +28259,9 @@
      "id": "2448",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-4",
-     "live": 54
+     "final": 56,
+     "won": false,
+     "record": "7-5"
     },
     "home": {
      "team": "Howard",
@@ -28279,24 +28272,19 @@
       "Sean P.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "North Carolina A&T",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 82,
      "opp_final": null,
      "opp_id": "2448",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 78
+     "record": "7-6"
     },
     "time": "8:00 PM",
-    "line": "HOW -7.5",
-    "live": {
-     "detail": "1:26 2nd",
-     "as_of": "10:03 PM"
-    }
+    "line": "HOW -7.5"
    },
    {
     "id": "401920730",
@@ -28339,13 +28327,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 35
+     "live": 44
     },
     "time": "9:00 PM",
     "line": "IOWA -24.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:53 PM"
+     "detail": "15:49 2nd",
+     "as_of": "10:13 PM"
     }
    },
    {
@@ -28370,7 +28358,7 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 30
+     "live": 33
     },
     "home": {
      "team": "Oklahoma",
@@ -28389,13 +28377,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 51
+     "live": 64
     },
     "time": "9:00 PM",
     "line": "OU -25.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:53 PM"
+     "detail": "15:48 2nd",
+     "as_of": "10:13 PM"
     }
    }
   ]
@@ -29096,5 +29084,5 @@
   "date": "2026-12-17",
   "id": "401921163"
  },
- "scores_updated": "10:03 PM"
+ "scores_updated": "10:13 PM"
 }
