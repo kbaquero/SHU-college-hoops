@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 20:43 EST",
+ "updated": "2026-12-17 20:53 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28173,7 +28173,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 58
+     "live": 60
     },
     "home": {
      "team": "Wagner",
@@ -28192,13 +28192,13 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 59
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "WAG -1.5",
     "live": {
-     "detail": "3:54 2nd",
-     "as_of": "8:43 PM"
+     "detail": "1:03 2nd",
+     "as_of": "8:53 PM"
     }
    },
    {
@@ -28223,7 +28223,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 23
+     "live": 28
     },
     "home": {
      "team": "Duke",
@@ -28243,13 +28243,13 @@
      "seed": null,
      "rank": 6,
      "record": "9-2",
-     "live": 27
+     "live": 39
     },
     "time": "8:00 PM",
     "line": "DUKE -35.5",
     "live": {
-     "detail": "6:06 1st",
-     "as_of": "8:43 PM"
+     "detail": "2:33 1st",
+     "as_of": "8:53 PM"
     }
    },
    {
@@ -28274,7 +28274,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 26
+     "live": 28
     },
     "home": {
      "team": "Howard",
@@ -28295,13 +28295,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 27
+     "live": 35
     },
     "time": "8:00 PM",
     "line": "HOW -7.5",
     "live": {
-     "detail": "3:35 1st",
-     "as_of": "8:43 PM"
+     "detail": "Halftime",
+     "as_of": "8:53 PM"
     }
    },
    {
@@ -29090,5 +29090,5 @@
   "date": "2026-12-17",
   "id": "401921163"
  },
- "scores_updated": "8:43 PM"
+ "scores_updated": "8:53 PM"
 }
