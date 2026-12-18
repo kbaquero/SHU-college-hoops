@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 21:03 EST",
+ "updated": "2026-12-17 21:13 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28173,7 +28173,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 64
+     "live": 77
     },
     "home": {
      "team": "Wagner",
@@ -28192,13 +28192,13 @@
      "seed": null,
      "rank": null,
      "record": "3-8",
-     "live": 67
+     "live": 69
     },
     "time": "7:00 PM",
     "line": "WAG -1.5",
     "live": {
-     "detail": "0:02 2nd",
-     "as_of": "9:03 PM"
+     "detail": "1:30 OT",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -28274,7 +28274,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 28
+     "live": 30
     },
     "home": {
      "team": "Howard",
@@ -28300,8 +28300,8 @@
     "time": "8:00 PM",
     "line": "HOW -7.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:53 PM"
+     "detail": "18:42 2nd",
+     "as_of": "9:13 PM"
     }
    },
    {
@@ -28325,7 +28325,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "1-9"
+     "record": "1-9",
+     "live": 0
     },
     "home": {
      "team": "Iowa",
@@ -28343,10 +28344,15 @@
      "opp_id": "2065",
      "seed": null,
      "rank": null,
-     "record": "7-4"
+     "record": "7-4",
+     "live": 9
     },
     "time": "9:00 PM",
-    "line": "IOWA -24.5"
+    "line": "IOWA -24.5",
+    "live": {
+     "detail": "15:48 1st",
+     "as_of": "9:13 PM"
+    }
    },
    {
     "id": "401906812",
@@ -28369,7 +28375,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "2-8"
+     "record": "2-8",
+     "live": 5
     },
     "home": {
      "team": "Oklahoma",
@@ -28387,10 +28394,15 @@
      "opp_id": "2296",
      "seed": null,
      "rank": null,
-     "record": "7-4"
+     "record": "7-4",
+     "live": 13
     },
     "time": "9:00 PM",
-    "line": "OU -25.5"
+    "line": "OU -25.5",
+    "live": {
+     "detail": "15:24 1st",
+     "as_of": "9:13 PM"
+    }
    }
   ]
  },
@@ -29090,5 +29102,5 @@
   "date": "2026-12-17",
   "id": "401921163"
  },
- "scores_updated": "9:03 PM"
+ "scores_updated": "9:13 PM"
 }
