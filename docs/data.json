@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 05:45 EST",
+ "updated": "2026-12-17 19:03 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28172,7 +28172,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 2
     },
     "home": {
      "team": "Wagner",
@@ -28190,10 +28191,15 @@
      "opp_id": "2363",
      "seed": null,
      "rank": null,
-     "record": "3-8"
+     "record": "3-8",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "WAG -1.5"
+    "line": "WAG -1.5",
+    "live": {
+     "detail": "19:03 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401909691",
@@ -28238,7 +28244,7 @@
      "record": "9-2"
     },
     "time": "8:00 PM",
-    "line": "DUKE -34.5"
+    "line": "DUKE -35.5"
    },
    {
     "id": "401921163",
@@ -28284,7 +28290,7 @@
      "record": "6-6"
     },
     "time": "8:00 PM",
-    "line": "HOW -6.5"
+    "line": "HOW -7.5"
    },
    {
     "id": "401920730",
@@ -28328,7 +28334,7 @@
      "record": "7-4"
     },
     "time": "9:00 PM",
-    "line": "IOWA -27.5"
+    "line": "IOWA -24.5"
    },
    {
     "id": "401906812",
@@ -28372,7 +28378,7 @@
      "record": "7-4"
     },
     "time": "9:00 PM",
-    "line": "OU -26.5"
+    "line": "OU -24.5"
    }
   ]
  },
@@ -29071,5 +29077,6 @@
  "gotd": {
   "date": "2026-12-17",
   "id": "401921163"
- }
+ },
+ "scores_updated": "7:03 PM"
 }
