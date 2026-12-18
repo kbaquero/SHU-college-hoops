@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 21:53 EST",
+ "updated": "2026-12-17 22:03 EST",
  "through": "Wed, Dec 16",
  "season": 2027,
  "standings": [
@@ -28217,7 +28217,7 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 58
+     "live": 62
     },
     "home": {
      "team": "Duke",
@@ -28237,13 +28237,13 @@
      "seed": null,
      "rank": 6,
      "record": "9-2",
-     "live": 85
+     "live": 90
     },
     "time": "8:00 PM",
     "line": "DUKE -35.5",
     "live": {
-     "detail": "5:34 2nd",
-     "as_of": "9:53 PM"
+     "detail": "2:13 2nd",
+     "as_of": "10:03 PM"
     }
    },
    {
@@ -28268,7 +28268,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 48
+     "live": 54
     },
     "home": {
      "team": "Howard",
@@ -28289,13 +28289,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 73
+     "live": 78
     },
     "time": "8:00 PM",
     "line": "HOW -7.5",
     "live": {
-     "detail": "3:19 2nd",
-     "as_of": "9:53 PM"
+     "detail": "1:26 2nd",
+     "as_of": "10:03 PM"
     }
    },
    {
@@ -29096,5 +29096,5 @@
   "date": "2026-12-17",
   "id": "401921163"
  },
- "scores_updated": "9:53 PM"
+ "scores_updated": "10:03 PM"
 }
