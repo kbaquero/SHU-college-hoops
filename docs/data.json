@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 23:56 EST",
+ "updated": "2026-12-19 00:06 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28765,7 +28765,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28778,17 +28778,16 @@
       "Dennis S.",
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Saint Mary's",
      "pts": 0,
-     "final": null,
+     "final": 75,
      "opp_final": null,
      "opp_id": "2608",
      "seed": null,
      "rank": null,
-     "record": "6-7",
-     "live": 75
+     "record": "6-8"
     },
     "home": {
      "team": "Saint Mary's",
@@ -28798,24 +28797,19 @@
       "Dennis S.",
       "Ben D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Iona",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 83,
      "opp_final": null,
      "opp_id": "314",
      "seed": null,
      "rank": null,
-     "record": "9-4",
-     "live": 83
+     "record": "10-4"
     },
     "time": "10:00 PM",
-    "line": "SMC -21.5",
-    "live": {
-     "detail": "0:28 2nd",
-     "as_of": "11:56 PM"
-    }
+    "line": "SMC -21.5"
    },
    {
     "id": "401929626",
@@ -28839,7 +28833,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 62
+     "live": 71
     },
     "home": {
      "team": "UC Irvine",
@@ -28858,13 +28852,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 72
+     "live": 77
     },
     "time": "10:00 PM",
     "line": "UNM -4.5",
     "live": {
-     "detail": "3:44 2nd",
-     "as_of": "11:56 PM"
+     "detail": "1:40 2nd",
+     "as_of": "12:06 AM"
     }
    },
    {
@@ -28897,7 +28891,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 41
+     "live": 48
     },
     "home": {
      "team": "Pacific",
@@ -28910,13 +28904,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 41
+     "live": 50
     },
     "time": "11:00 PM",
     "line": "PAC -13.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "11:46 PM"
+     "detail": "16:05 2nd",
+     "as_of": "12:06 AM"
     }
    }
   ]
@@ -29155,5 +29149,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "11:56 PM"
+ "scores_updated": "12:06 AM"
 }
