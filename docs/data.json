@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 22:06 EST",
+ "updated": "2026-12-18 22:16 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28699,7 +28699,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 55
+     "live": 61
     },
     "home": {
      "team": "Air Force",
@@ -28712,13 +28712,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 77
+     "live": 84
     },
     "time": "8:30 PM",
     "line": "AF -11.5",
     "live": {
-     "detail": "13:05 2nd",
-     "as_of": "10:06 PM"
+     "detail": "8:43 2nd",
+     "as_of": "10:16 PM"
     }
    },
    {
@@ -28800,7 +28800,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 6
+     "live": 16
     },
     "home": {
      "team": "Saint Mary's",
@@ -28820,13 +28820,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 5
+     "live": 12
     },
     "time": "10:00 PM",
     "line": "SMC -21.5",
     "live": {
-     "detail": "17:08 1st",
-     "as_of": "10:06 PM"
+     "detail": "13:10 1st",
+     "as_of": "10:16 PM"
     }
    },
    {
@@ -28851,7 +28851,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 2
+     "live": 6
     },
     "home": {
      "team": "UC Irvine",
@@ -28870,13 +28870,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 4
+     "live": 7
     },
     "time": "10:00 PM",
     "line": "UNM -4.5",
     "live": {
-     "detail": "18:00 1st",
-     "as_of": "10:06 PM"
+     "detail": "14:13 1st",
+     "as_of": "10:16 PM"
     }
    },
    {
@@ -29161,5 +29161,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "10:06 PM"
+ "scores_updated": "10:16 PM"
 }
