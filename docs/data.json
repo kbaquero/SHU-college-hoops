@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 00:26 EST",
+ "updated": "2026-12-19 00:36 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28885,7 +28885,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 66
+     "live": 71
     },
     "home": {
      "team": "Pacific",
@@ -28898,13 +28898,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 68
+     "live": 76
     },
     "time": "11:00 PM",
     "line": "PAC -13.5",
     "live": {
-     "detail": "9:33 2nd",
-     "as_of": "12:26 AM"
+     "detail": "4:35 2nd",
+     "as_of": "12:36 AM"
     }
    }
   ]
@@ -29143,5 +29143,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "12:26 AM"
+ "scores_updated": "12:36 AM"
 }
