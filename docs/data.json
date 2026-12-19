@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 00:06 EST",
+ "updated": "2026-12-19 00:16 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28833,7 +28833,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 71
+     "live": 77
     },
     "home": {
      "team": "UC Irvine",
@@ -28852,13 +28852,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 77
+     "live": 83
     },
     "time": "10:00 PM",
     "line": "UNM -4.5",
     "live": {
-     "detail": "1:40 2nd",
-     "as_of": "12:06 AM"
+     "detail": "0:27 2nd",
+     "as_of": "12:16 AM"
     }
    },
    {
@@ -28891,7 +28891,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 48
+     "live": 59
     },
     "home": {
      "team": "Pacific",
@@ -28904,13 +28904,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 50
+     "live": 63
     },
     "time": "11:00 PM",
     "line": "PAC -13.5",
     "live": {
-     "detail": "16:05 2nd",
-     "as_of": "12:06 AM"
+     "detail": "12:28 2nd",
+     "as_of": "12:16 AM"
     }
    }
   ]
@@ -29149,5 +29149,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "12:06 AM"
+ "scores_updated": "12:16 AM"
 }
