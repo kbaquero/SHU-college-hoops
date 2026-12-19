@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 19:33 EST",
+ "updated": "2026-12-18 19:43 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28416,7 +28416,7 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 50
+     "live": 54
     },
     "home": {
      "team": "Florida",
@@ -28437,13 +28437,13 @@
      "seed": null,
      "rank": 7,
      "record": "9-2",
-     "live": 54
+     "live": 61
     },
     "time": "6:00 PM",
     "line": "FLA -11.5",
     "live": {
-     "detail": "13:33 2nd",
-     "as_of": "7:33 PM"
+     "detail": "12:00 2nd",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -28474,7 +28474,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 17
+     "live": 21
     },
     "home": {
      "team": "Saint Peter's",
@@ -28487,13 +28487,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 14
+     "live": 16
     },
     "time": "7:00 PM",
     "line": "SPU -4.5",
     "live": {
-     "detail": "5:52 1st",
-     "as_of": "7:33 PM"
+     "detail": "2:38 1st",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -28519,7 +28519,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 33
+     "live": 38
     },
     "home": {
      "team": "Norfolk St.",
@@ -28538,13 +28538,13 @@
      "seed": null,
      "rank": null,
      "record": "4-11",
-     "live": 47
+     "live": 61
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "4:10 1st",
-     "as_of": "7:33 PM"
+     "detail": "Halftime",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -28576,7 +28576,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 19
+     "live": 24
     },
     "home": {
      "team": "Valparaiso",
@@ -28589,13 +28589,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 20
+     "live": 27
     },
     "time": "7:00 PM",
     "line": "VAL -11.5",
     "live": {
-     "detail": "7:54 1st",
-     "as_of": "7:33 PM"
+     "detail": "4:05 1st",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -29161,5 +29161,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "7:33 PM"
+ "scores_updated": "7:43 PM"
 }
