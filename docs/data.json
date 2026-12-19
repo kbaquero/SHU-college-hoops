@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 23:06 EST",
+ "updated": "2026-12-18 23:16 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28721,7 +28721,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28733,17 +28733,16 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "UC Santa Barbara",
      "pts": 0,
-     "final": null,
+     "final": 79,
      "opp_final": null,
      "opp_id": "2540",
      "seed": null,
      "rank": null,
-     "record": "4-8",
-     "live": 74
+     "record": "4-9"
     },
     "home": {
      "team": "UC Santa Barbara",
@@ -28753,17 +28752,12 @@
      "id": "2540",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "9-1",
-     "live": 98
+     "final": 103,
+     "won": true,
+     "record": "10-1"
     },
     "time": "9:00 PM",
-    "line": "UCSB -19.5",
-    "live": {
-     "detail": "1:53 2nd",
-     "as_of": "11:06 PM"
-    }
+    "line": "UCSB -19.5"
    },
    {
     "id": "401917577",
@@ -28794,7 +28788,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 42
+     "live": 49
     },
     "home": {
      "team": "Saint Mary's",
@@ -28814,13 +28808,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 45
+     "live": 55
     },
     "time": "10:00 PM",
     "line": "SMC -21.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "10:56 PM"
+     "detail": "15:30 2nd",
+     "as_of": "11:16 PM"
     }
    },
    {
@@ -28864,13 +28858,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 38
+     "live": 39
     },
     "time": "10:00 PM",
     "line": "UNM -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "11:06 PM"
+     "detail": "18:43 2nd",
+     "as_of": "11:16 PM"
     }
    },
    {
@@ -28903,7 +28897,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 5
+     "live": 18
     },
     "home": {
      "team": "Pacific",
@@ -28916,13 +28910,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 9
+     "live": 14
     },
     "time": "11:00 PM",
     "line": "PAC -13.5",
     "live": {
-     "detail": "17:13 1st",
-     "as_of": "11:06 PM"
+     "detail": "12:51 1st",
+     "as_of": "11:16 PM"
     }
    }
   ]
@@ -29161,5 +29155,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "11:06 PM"
+ "scores_updated": "11:16 PM"
 }
