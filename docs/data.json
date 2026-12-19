@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 18:53 EST",
+ "updated": "2026-12-18 19:03 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28306,7 +28306,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28319,10 +28319,9 @@
      "id": "88",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-8",
-     "live": 66
+     "final": 66,
+     "won": false,
+     "record": "4-9"
     },
     "home": {
      "team": "Vanderbilt",
@@ -28331,24 +28330,19 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Southern Indiana",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 93,
      "opp_final": null,
      "opp_id": "88",
      "seed": null,
      "rank": 8,
-     "record": "11-0",
-     "live": 93
+     "record": "12-0"
     },
     "time": "5:00 PM",
-    "line": "VAN -39.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "6:53 PM"
-    }
+    "line": "VAN -39.5"
    },
    {
     "id": "401916294",
@@ -28372,7 +28366,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 41
+     "live": 45
     },
     "home": {
      "team": "Indiana",
@@ -28391,13 +28385,13 @@
      "seed": null,
      "rank": 13,
      "record": "12-0",
-     "live": 70
+     "live": 79
     },
     "time": "5:30 PM",
     "line": "IU -8.5",
     "live": {
-     "detail": "11:09 2nd",
-     "as_of": "6:53 PM"
+     "detail": "7:52 2nd",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -28428,7 +28422,7 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 37
+     "live": 39
     },
     "home": {
      "team": "Florida",
@@ -28449,13 +28443,13 @@
      "seed": null,
      "rank": 7,
      "record": "9-2",
-     "live": 35
+     "live": 38
     },
     "time": "6:00 PM",
     "line": "FLA -11.5",
     "live": {
-     "detail": "0:48 1st",
-     "as_of": "6:53 PM"
+     "detail": "Halftime",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -28485,7 +28479,8 @@
      "opp_id": "2612",
      "seed": null,
      "rank": null,
-     "record": "4-9"
+     "record": "4-9",
+     "live": 0
     },
     "home": {
      "team": "Saint Peter's",
@@ -28497,10 +28492,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "2-8"
+     "record": "2-8",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "SPU -4.5"
+    "line": "SPU -4.5",
+    "live": {
+     "detail": "19:38 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401925902",
@@ -28524,7 +28524,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 2
     },
     "home": {
      "team": "Norfolk St.",
@@ -28542,10 +28543,15 @@
      "opp_id": "3229",
      "seed": null,
      "rank": null,
-     "record": "4-11"
+     "record": "4-11",
+     "live": 1
     },
     "time": "7:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "18:06 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401926150",
@@ -28575,7 +28581,8 @@
      "opp_id": "2674",
      "seed": null,
      "rank": null,
-     "record": "7-6"
+     "record": "7-6",
+     "live": 0
     },
     "home": {
      "team": "Valparaiso",
@@ -28587,10 +28594,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-4"
+     "record": "7-4",
+     "live": 2
     },
     "time": "7:00 PM",
-    "line": "VAL -11.5"
+    "line": "VAL -11.5",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401920419",
@@ -29155,5 +29167,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "6:53 PM"
+ "scores_updated": "7:03 PM"
 }
