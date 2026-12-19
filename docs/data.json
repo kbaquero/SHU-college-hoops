@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 20:53 EST",
+ "updated": "2026-12-18 21:03 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28468,7 +28468,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 59
+     "live": 62
     },
     "home": {
      "team": "Saint Peter's",
@@ -28481,13 +28481,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 57
+     "live": 62
     },
     "time": "7:00 PM",
     "line": "SPU -4.5",
     "live": {
-     "detail": "0:29 2nd",
-     "as_of": "8:53 PM"
+     "detail": "3:59 OT",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -28564,7 +28564,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 59
+     "live": 67
     },
     "home": {
      "team": "Valparaiso",
@@ -28577,13 +28577,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 65
+     "live": 70
     },
     "time": "7:00 PM",
     "line": "VAL -11.5",
     "live": {
-     "detail": "4:57 2nd",
-     "as_of": "8:53 PM"
+     "detail": "1:25 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -28689,8 +28689,8 @@
     "time": "8:00 PM",
     "line": "KSU -13.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:53 PM"
+     "detail": "20:00 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -28723,7 +28723,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 15
+     "live": 23
     },
     "home": {
      "team": "Air Force",
@@ -28736,13 +28736,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 17
+     "live": 26
     },
     "time": "8:30 PM",
     "line": "AF -11.5",
     "live": {
-     "detail": "12:15 1st",
-     "as_of": "8:53 PM"
+     "detail": "9:27 1st",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -28772,7 +28772,8 @@
      "opp_id": "2540",
      "seed": null,
      "rank": null,
-     "record": "4-8"
+     "record": "4-8",
+     "live": 0
     },
     "home": {
      "team": "UC Santa Barbara",
@@ -28784,10 +28785,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-1"
+     "record": "9-1",
+     "live": 0
     },
     "time": "9:00 PM",
-    "line": "UCSB -19.5"
+    "line": "UCSB -19.5",
+    "live": {
+     "detail": "19:04 1st",
+     "as_of": "9:03 PM"
+    }
    },
    {
     "id": "401917577",
@@ -29167,5 +29173,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "8:53 PM"
+ "scores_updated": "9:03 PM"
 }
