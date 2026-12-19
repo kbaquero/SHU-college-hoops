@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:43 EST",
+ "updated": "2026-12-18 21:54 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28603,7 +28603,7 @@
      "seed": null,
      "rank": null,
      "record": "13-0",
-     "live": 68
+     "live": 71
     },
     "home": {
      "team": "LSU",
@@ -28622,13 +28622,13 @@
      "seed": null,
      "rank": 5,
      "record": "11-0",
-     "live": 90
+     "live": 101
     },
     "time": "8:00 PM",
     "line": "LSU -8.5",
     "live": {
-     "detail": "5:54 2nd",
-     "as_of": "9:43 PM"
+     "detail": "3:31 2nd",
+     "as_of": "9:54 PM"
     }
    },
    {
@@ -28653,7 +28653,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 65
+     "live": 67
     },
     "home": {
      "team": "Kansas St.",
@@ -28672,13 +28672,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 73
+     "live": 81
     },
     "time": "8:00 PM",
     "line": "KSU -13.5",
     "live": {
-     "detail": "6:17 2nd",
-     "as_of": "9:43 PM"
+     "detail": "3:48 2nd",
+     "as_of": "9:54 PM"
     }
    },
    {
@@ -28711,7 +28711,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 46
+     "live": 48
     },
     "home": {
      "team": "Air Force",
@@ -28724,13 +28724,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 58
+     "live": 66
     },
     "time": "8:30 PM",
     "line": "AF -11.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:43 PM"
+     "detail": "17:29 2nd",
+     "as_of": "9:54 PM"
     }
    },
    {
@@ -28761,7 +28761,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 32
+     "live": 39
     },
     "home": {
      "team": "UC Santa Barbara",
@@ -28774,13 +28774,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 46
+     "live": 51
     },
     "time": "9:00 PM",
     "line": "UCSB -19.5",
     "live": {
-     "detail": "3:43 1st",
-     "as_of": "9:43 PM"
+     "detail": "0:03 1st",
+     "as_of": "9:54 PM"
     }
    },
    {
@@ -28923,7 +28923,7 @@
      "record": "8-5"
     },
     "time": "11:00 PM",
-    "line": "PAC -14.5"
+    "line": "PAC -13.5"
    }
   ]
  },
@@ -29161,5 +29161,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "9:43 PM"
+ "scores_updated": "9:54 PM"
 }
