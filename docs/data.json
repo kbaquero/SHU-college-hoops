@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 00:46 EST",
+ "updated": "2026-12-19 00:56 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28861,7 +28861,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28875,17 +28875,16 @@
       "Joe H.",
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Pacific",
      "pts": 0,
-     "final": null,
+     "final": 83,
      "opp_final": null,
      "opp_id": "279",
      "seed": null,
      "rank": null,
-     "record": "2-9",
-     "live": 76
+     "record": "2-10"
     },
     "home": {
      "team": "Pacific",
@@ -28895,17 +28894,12 @@
      "id": "279",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-5",
-     "live": 80
+     "final": 88,
+     "won": true,
+     "record": "9-5"
     },
     "time": "11:00 PM",
-    "line": "PAC -13.5",
-    "live": {
-     "detail": "1:43 2nd",
-     "as_of": "12:46 AM"
-    }
+    "line": "PAC -13.5"
    }
   ]
  },
@@ -29143,5 +29137,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "12:46 AM"
+ "scores_updated": "12:56 AM"
 }
