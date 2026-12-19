@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 15:13 EST",
+ "updated": "2026-12-19 15:22 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -28985,7 +28985,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 40
+     "live": 44
     },
     "home": {
      "team": "Louisville",
@@ -29005,13 +29005,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 48
+     "live": 51
     },
     "time": "1:30 PM",
     "line": "LOU -23.5",
     "live": {
-     "detail": "10:51 2nd",
-     "as_of": "3:13 PM"
+     "detail": "7:46 2nd",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29042,7 +29042,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 37
+     "live": 42
     },
     "home": {
      "team": "Ohio",
@@ -29055,13 +29055,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 45
+     "live": 49
     },
     "time": "2:00 PM",
     "line": "OHIO -5.5",
     "live": {
-     "detail": "16:57 2nd",
-     "as_of": "3:13 PM"
+     "detail": "13:21 2nd",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29105,13 +29105,13 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 54
+     "live": 60
     },
     "time": "2:00 PM",
     "line": "FGCU -4.5",
     "live": {
-     "detail": "16:04 2nd",
-     "as_of": "3:13 PM"
+     "detail": "14:14 2nd",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29143,7 +29143,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 32
+     "live": 40
     },
     "home": {
      "team": "Navy",
@@ -29162,13 +29162,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 33
+     "live": 40
     },
     "time": "2:00 PM",
     "line": "PRES -4.5",
     "live": {
-     "detail": "15:29 2nd",
-     "as_of": "3:13 PM"
+     "detail": "12:16 2nd",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29193,7 +29193,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 29
+     "live": 31
     },
     "home": {
      "team": "UNC Wilmington",
@@ -29212,13 +29212,13 @@
      "seed": null,
      "rank": null,
      "record": "11-1",
-     "live": 47
+     "live": 57
     },
     "time": "2:00 PM",
     "line": "UNCW -11.5",
     "live": {
-     "detail": "18:21 2nd",
-     "as_of": "3:13 PM"
+     "detail": "15:34 2nd",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29249,7 +29249,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 23
+     "live": 31
     },
     "home": {
      "team": "Kentucky",
@@ -29262,13 +29262,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 18
+     "live": 23
     },
     "time": "2:30 PM",
     "line": "UK -1.5",
     "live": {
-     "detail": "10:47 1st",
-     "as_of": "3:13 PM"
+     "detail": "7:51 1st",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29299,7 +29299,7 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 12
+     "live": 14
     },
     "home": {
      "team": "Southern Miss",
@@ -29312,13 +29312,13 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 7
+     "live": 8
     },
     "time": "3:00 PM",
     "line": "JMU -3.5",
     "live": {
-     "detail": "13:40 1st",
-     "as_of": "3:13 PM"
+     "detail": "10:29 1st",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29343,7 +29343,7 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 12
+     "live": 21
     },
     "home": {
      "team": "Mississippi St.",
@@ -29362,13 +29362,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 12
+     "live": 20
     },
     "time": "3:00 PM",
     "line": "VCU -1.5",
     "live": {
-     "detail": "15:35 1st",
-     "as_of": "3:13 PM"
+     "detail": "11:52 1st",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -29399,7 +29399,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 8
+     "live": 12
     },
     "home": {
      "team": "Longwood",
@@ -29412,13 +29412,13 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 13
+     "live": 23
     },
     "time": "3:00 PM",
     "line": "LONG -12.5",
     "live": {
-     "detail": "15:16 1st",
-     "as_of": "3:13 PM"
+     "detail": "10:48 1st",
+     "as_of": "3:22 PM"
     }
    },
    {
@@ -30948,5 +30948,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "3:13 PM"
+ "scores_updated": "3:22 PM"
 }
