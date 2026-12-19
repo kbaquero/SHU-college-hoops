@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 20:03 EST",
+ "updated": "2026-12-18 20:13 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28416,7 +28416,7 @@
      "seed": null,
      "rank": null,
      "record": "10-1",
-     "live": 68
+     "live": 73
     },
     "home": {
      "team": "Florida",
@@ -28437,13 +28437,13 @@
      "seed": null,
      "rank": 7,
      "record": "9-2",
-     "live": 77
+     "live": 82
     },
     "time": "6:00 PM",
     "line": "FLA -11.5",
     "live": {
-     "detail": "5:24 2nd",
-     "as_of": "8:03 PM"
+     "detail": "3:07 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -28474,7 +28474,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 25
+     "live": 30
     },
     "home": {
      "team": "Saint Peter's",
@@ -28487,13 +28487,13 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 20
+     "live": 28
     },
     "time": "7:00 PM",
     "line": "SPU -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:53 PM"
+     "detail": "15:37 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -28519,7 +28519,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 43
+     "live": 49
     },
     "home": {
      "team": "Norfolk St.",
@@ -28538,13 +28538,13 @@
      "seed": null,
      "rank": null,
      "record": "4-11",
-     "live": 66
+     "live": 83
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "15:58 2nd",
-     "as_of": "8:03 PM"
+     "detail": "12:58 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -28594,8 +28594,8 @@
     "time": "7:00 PM",
     "line": "VAL -11.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:03 PM"
+     "detail": "18:28 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -28627,7 +28627,7 @@
      "seed": null,
      "rank": null,
      "record": "13-0",
-     "live": 2
+     "live": 11
     },
     "home": {
      "team": "LSU",
@@ -28646,13 +28646,13 @@
      "seed": null,
      "rank": 5,
      "record": "11-0",
-     "live": 3
+     "live": 19
     },
     "time": "8:00 PM",
     "line": "LSU -8.5",
     "live": {
-     "detail": "18:47 1st",
-     "as_of": "8:03 PM"
+     "detail": "14:09 1st",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -28677,7 +28677,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 5
+     "live": 10
     },
     "home": {
      "team": "Kansas St.",
@@ -28696,13 +28696,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 5
+     "live": 14
     },
     "time": "8:00 PM",
     "line": "KSU -13.5",
     "live": {
-     "detail": "18:24 1st",
-     "as_of": "8:03 PM"
+     "detail": "13:17 1st",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -29173,5 +29173,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "8:03 PM"
+ "scores_updated": "8:13 PM"
 }
