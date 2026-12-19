@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 15:52 EST",
+ "updated": "2026-12-19 16:02 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29036,7 +29036,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 58
+     "live": 65
     },
     "home": {
      "team": "Ohio",
@@ -29049,13 +29049,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 65
+     "live": 74
     },
     "time": "2:00 PM",
     "line": "OHIO -5.5",
     "live": {
-     "detail": "3:52 2nd",
-     "as_of": "3:52 PM"
+     "detail": "1:05 2nd",
+     "as_of": "4:02 PM"
     }
    },
    {
@@ -29064,7 +29064,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29077,10 +29077,9 @@
      "id": "2627",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-4",
-     "live": 61
+     "final": 68,
+     "won": false,
+     "record": "8-5"
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -29089,24 +29088,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Tarleton St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 99,
      "opp_final": null,
      "opp_id": "2627",
      "seed": null,
      "rank": null,
-     "record": "5-7",
-     "live": 92
+     "record": "6-7"
     },
     "time": "2:00 PM",
-    "line": "FGCU -4.5",
-    "live": {
-     "detail": "3:58 2nd",
-     "as_of": "3:52 PM"
-    }
+    "line": "FGCU -4.5"
    },
    {
     "id": "401921247",
@@ -29137,7 +29131,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 62
+     "live": 66
     },
     "home": {
      "team": "Navy",
@@ -29156,13 +29150,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 53
+     "live": 58
     },
     "time": "2:00 PM",
     "line": "PRES -4.5",
     "live": {
-     "detail": "3:19 2nd",
-     "as_of": "3:52 PM"
+     "detail": "1:09 2nd",
+     "as_of": "4:02 PM"
     }
    },
    {
@@ -29187,7 +29181,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 51
+     "live": 56
     },
     "home": {
      "team": "UNC Wilmington",
@@ -29206,13 +29200,13 @@
      "seed": null,
      "rank": null,
      "record": "11-1",
-     "live": 78
+     "live": 85
     },
     "time": "2:00 PM",
     "line": "UNCW -11.5",
     "live": {
-     "detail": "5:13 2nd",
-     "as_of": "3:52 PM"
+     "detail": "2:27 2nd",
+     "as_of": "4:02 PM"
     }
    },
    {
@@ -29306,13 +29300,13 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 24
+     "live": 28
     },
     "time": "3:00 PM",
     "line": "JMU -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "3:52 PM"
+     "detail": "18:55 2nd",
+     "as_of": "4:02 PM"
     }
    },
    {
@@ -29393,7 +29387,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 28
+     "live": 30
     },
     "home": {
      "team": "Longwood",
@@ -29406,13 +29400,13 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 53
+     "live": 55
     },
     "time": "3:00 PM",
     "line": "LONG -12.5",
     "live": {
-     "detail": "0:30 1st",
-     "as_of": "3:52 PM"
+     "detail": "Halftime",
+     "as_of": "4:02 PM"
     }
    },
    {
@@ -29444,7 +29438,7 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 6
+     "live": 14
     },
     "home": {
      "team": "UNLV",
@@ -29457,13 +29451,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 2
+     "live": 8
     },
     "time": "3:30 PM",
     "line": "SMU -6.5",
     "live": {
-     "detail": "15:58 1st",
-     "as_of": "3:52 PM"
+     "detail": "11:51 1st",
+     "as_of": "4:02 PM"
     }
    },
    {
@@ -29495,7 +29489,7 @@
      "seed": null,
      "rank": 22,
      "record": "10-2",
-     "live": 5
+     "live": 13
     },
     "home": {
      "team": "Wake Forest",
@@ -29508,13 +29502,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 2
+     "live": 15
     },
     "time": "3:45 PM",
     "line": "WVU -6.5",
     "live": {
-     "detail": "17:02 1st",
-     "as_of": "3:52 PM"
+     "detail": "11:21 1st",
+     "as_of": "4:02 PM"
     }
    },
    {
@@ -29588,7 +29582,8 @@
      "opp_id": "2",
      "seed": null,
      "rank": null,
-     "record": "6-5"
+     "record": "6-5",
+     "live": 0
     },
     "home": {
      "team": "Auburn",
@@ -29600,10 +29595,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 0
     },
     "time": "4:00 PM",
-    "line": "AUB -6.5"
+    "line": "AUB -6.5",
+    "live": {
+     "detail": "19:59 1st",
+     "as_of": "4:02 PM"
+    }
    },
    {
     "id": "401920883",
@@ -30954,5 +30954,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "3:52 PM"
+ "scores_updated": "4:02 PM"
 }
