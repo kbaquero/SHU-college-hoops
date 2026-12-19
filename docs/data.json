@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 18:42 EST",
+ "updated": "2026-12-19 18:52 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29640,7 +29640,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29652,17 +29652,16 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UNC Asheville",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 93,
      "opp_final": null,
      "opp_id": "2427",
      "seed": null,
      "rank": null,
-     "record": "5-8",
-     "live": 91
+     "record": "6-8"
     },
     "home": {
      "team": "UNC Asheville",
@@ -29672,17 +29671,12 @@
      "id": "2427",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-8",
-     "live": 56
+     "final": 63,
+     "won": false,
+     "record": "5-9"
     },
     "time": "4:30 PM",
-    "line": "UNCA -6.5",
-    "live": {
-     "detail": "2:06 2nd",
-     "as_of": "6:42 PM"
-    }
+    "line": "UNCA -6.5"
    },
    {
     "id": "401924862",
@@ -29797,7 +29791,7 @@
      "final": null,
      "won": null,
      "record": "2-10",
-     "live": 43
+     "live": 50
     },
     "home": {
      "team": "Incarnate Word",
@@ -29816,13 +29810,13 @@
      "seed": null,
      "rank": null,
      "record": "1-11",
-     "live": 52
+     "live": 57
     },
     "time": "5:00 PM",
     "line": "UIW -4.5",
     "live": {
-     "detail": "7:25 2nd",
-     "as_of": "6:42 PM"
+     "detail": "4:37 2nd",
+     "as_of": "6:52 PM"
     }
    },
    {
@@ -29853,7 +29847,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 63
+     "live": 67
     },
     "home": {
      "team": "Lipscomb",
@@ -29872,13 +29866,13 @@
      "seed": null,
      "rank": null,
      "record": "5-9",
-     "live": 46
+     "live": 58
     },
     "time": "5:00 PM",
     "line": "LIP -4.5",
     "live": {
-     "detail": "11:30 2nd",
-     "as_of": "6:42 PM"
+     "detail": "7:56 2nd",
+     "as_of": "6:52 PM"
     }
    },
    {
@@ -29909,7 +29903,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 64
+     "live": 71
     },
     "home": {
      "team": "Samford",
@@ -29928,13 +29922,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 64
+     "live": 71
     },
     "time": "5:00 PM",
     "line": "SAM -4.5",
     "live": {
-     "detail": "4:56 2nd",
-     "as_of": "6:42 PM"
+     "detail": "0:39 2nd",
+     "as_of": "6:52 PM"
     }
    },
    {
@@ -29970,7 +29964,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 13
+     "live": 21
     },
     "home": {
      "team": "Arizona",
@@ -29989,13 +29983,13 @@
      "seed": null,
      "rank": 11,
      "record": "9-2",
-     "live": 8
+     "live": 18
     },
     "time": "6:30 PM",
     "line": "ARIZ -6.5",
     "live": {
-     "detail": "15:04 1st",
-     "as_of": "6:42 PM"
+     "detail": "11:17 1st",
+     "as_of": "6:52 PM"
     }
    },
    {
@@ -30020,7 +30014,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 2
+     "live": 10
     },
     "home": {
      "team": "Marquette",
@@ -30039,13 +30033,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 7
+     "live": 17
     },
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "15:57 1st",
-     "as_of": "6:42 PM"
+     "detail": "11:17 1st",
+     "as_of": "6:52 PM"
     }
    },
    {
@@ -30930,5 +30924,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "6:42 PM"
+ "scores_updated": "6:52 PM"
 }
