@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 12:33 EST",
+ "updated": "2026-12-19 12:43 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -28782,13 +28782,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 22
+     "live": 30
     },
     "time": "12:00 PM",
     "line": "GTWN -2.5",
     "live": {
-     "detail": "7:46 1st",
-     "as_of": "12:33 PM"
+     "detail": "4:58 1st",
+     "as_of": "12:43 PM"
     }
    },
    {
@@ -28821,7 +28821,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 23
+     "live": 29
     },
     "home": {
      "team": "St. Bonaventure",
@@ -28834,13 +28834,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 27
+     "live": 34
     },
     "time": "12:00 PM",
     "line": "SBU -13.5",
     "live": {
-     "detail": "3:14 1st",
-     "as_of": "12:33 PM"
+     "detail": "Halftime",
+     "as_of": "12:43 PM"
     }
    },
    {
@@ -28865,7 +28865,7 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 15
+     "live": 21
     },
     "home": {
      "team": "Providence",
@@ -28884,13 +28884,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 12
+     "live": 16
     },
     "time": "12:00 PM",
     "line": "PROV -4.5",
     "live": {
-     "detail": "9:47 1st",
-     "as_of": "12:33 PM"
+     "detail": "5:32 1st",
+     "as_of": "12:43 PM"
     }
    },
    {
@@ -30912,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "12:33 PM"
+ "scores_updated": "12:43 PM"
 }
