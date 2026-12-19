@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 23:26 EST",
+ "updated": "2026-12-18 23:36 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28788,7 +28788,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 59
+     "live": 67
     },
     "home": {
      "team": "Saint Mary's",
@@ -28808,13 +28808,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 68
+     "live": 75
     },
     "time": "10:00 PM",
     "line": "SMC -21.5",
     "live": {
-     "detail": "11:17 2nd",
-     "as_of": "11:26 PM"
+     "detail": "7:16 2nd",
+     "as_of": "11:36 PM"
     }
    },
    {
@@ -28839,7 +28839,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 39
+     "live": 46
     },
     "home": {
      "team": "UC Irvine",
@@ -28858,13 +28858,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 49
+     "live": 57
     },
     "time": "10:00 PM",
     "line": "UNM -4.5",
     "live": {
-     "detail": "14:46 2nd",
-     "as_of": "11:26 PM"
+     "detail": "12:00 2nd",
+     "as_of": "11:36 PM"
     }
    },
    {
@@ -28897,7 +28897,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 20
+     "live": 37
     },
     "home": {
      "team": "Pacific",
@@ -28910,13 +28910,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 23
+     "live": 32
     },
     "time": "11:00 PM",
     "line": "PAC -13.5",
     "live": {
-     "detail": "8:13 1st",
-     "as_of": "11:26 PM"
+     "detail": "3:27 1st",
+     "as_of": "11:36 PM"
     }
    }
   ]
@@ -29155,5 +29155,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "11:26 PM"
+ "scores_updated": "11:36 PM"
 }
