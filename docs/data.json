@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 12:53 EST",
+ "updated": "2026-12-19 13:03 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -28763,7 +28763,7 @@
      "seed": null,
      "rank": null,
      "record": "11-1",
-     "live": 25
+     "live": 27
     },
     "home": {
      "team": "Georgetown",
@@ -28782,13 +28782,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 32
+     "live": 36
     },
     "time": "12:00 PM",
     "line": "GTWN -2.5",
     "live": {
-     "detail": "1:19 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -28821,7 +28821,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 29
+     "live": 35
     },
     "home": {
      "team": "St. Bonaventure",
@@ -28834,13 +28834,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 34
+     "live": 39
     },
     "time": "12:00 PM",
     "line": "SBU -13.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "12:43 PM"
+     "detail": "15:31 2nd",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -28865,7 +28865,7 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 32
+     "live": 38
     },
     "home": {
      "team": "Providence",
@@ -28884,13 +28884,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 17
+     "live": 22
     },
     "time": "12:00 PM",
     "line": "PROV -4.5",
     "live": {
-     "detail": "2:31 1st",
-     "as_of": "12:53 PM"
+     "detail": "Halftime",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -28914,7 +28914,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-2"
+     "record": "9-2",
+     "live": 0
     },
     "home": {
      "team": "Maryland",
@@ -28932,10 +28933,15 @@
      "opp_id": "2579",
      "seed": null,
      "rank": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 0
     },
     "time": "1:00 PM",
-    "line": "MD -4.5"
+    "line": "MD -4.5",
+    "live": {
+     "detail": "19:14 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401921189",
@@ -28958,7 +28964,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "1-11"
+     "record": "1-11",
+     "live": 0
     },
     "home": {
      "team": "Penn",
@@ -28976,10 +28983,15 @@
      "opp_id": "2405",
      "seed": null,
      "rank": null,
-     "record": "8-4"
+     "record": "8-4",
+     "live": 0
     },
     "time": "1:00 PM",
-    "line": "PENN -7.5"
+    "line": "PENN -7.5",
+    "live": {
+     "detail": "19:59 1st",
+     "as_of": "1:03 PM"
+    }
    },
    {
     "id": "401918954",
@@ -30912,5 +30924,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "12:53 PM"
+ "scores_updated": "1:03 PM"
 }
