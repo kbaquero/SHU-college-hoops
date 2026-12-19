@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 00:16 EST",
+ "updated": "2026-12-19 00:26 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28817,7 +28817,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28830,10 +28830,9 @@
      "id": "167",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-2",
-     "live": 77
+     "final": 79,
+     "won": false,
+     "record": "8-3"
     },
     "home": {
      "team": "UC Irvine",
@@ -28842,24 +28841,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "New Mexico",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 88,
      "opp_final": null,
      "opp_id": "167",
      "seed": null,
      "rank": null,
-     "record": "7-3",
-     "live": 83
+     "record": "8-3"
     },
     "time": "10:00 PM",
-    "line": "UNM -4.5",
-    "live": {
-     "detail": "0:27 2nd",
-     "as_of": "12:16 AM"
-    }
+    "line": "UNM -4.5"
    },
    {
     "id": "401917578",
@@ -28891,7 +28885,7 @@
      "seed": null,
      "rank": null,
      "record": "2-9",
-     "live": 59
+     "live": 66
     },
     "home": {
      "team": "Pacific",
@@ -28904,13 +28898,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 63
+     "live": 68
     },
     "time": "11:00 PM",
     "line": "PAC -13.5",
     "live": {
-     "detail": "12:28 2nd",
-     "as_of": "12:16 AM"
+     "detail": "9:33 2nd",
+     "as_of": "12:26 AM"
     }
    }
   ]
@@ -29149,5 +29143,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "12:16 AM"
+ "scores_updated": "12:26 AM"
 }
