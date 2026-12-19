@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 12:03 EST",
+ "updated": "2026-12-19 12:13 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -28762,7 +28762,8 @@
      "opp_id": "46",
      "seed": null,
      "rank": null,
-     "record": "11-1"
+     "record": "11-1",
+     "live": 9
     },
     "home": {
      "team": "Georgetown",
@@ -28780,10 +28781,15 @@
      "opp_id": "2550",
      "seed": null,
      "rank": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 13
     },
     "time": "12:00 PM",
-    "line": "GTWN -2.5"
+    "line": "GTWN -2.5",
+    "live": {
+     "detail": "15:08 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401911268",
@@ -28814,7 +28820,8 @@
      "opp_id": "179",
      "seed": null,
      "rank": null,
-     "record": "7-8"
+     "record": "7-8",
+     "live": 8
     },
     "home": {
      "team": "St. Bonaventure",
@@ -28826,10 +28833,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 4
     },
     "time": "12:00 PM",
-    "line": "SBU -13.5"
+    "line": "SBU -13.5",
+    "live": {
+     "detail": "14:48 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401909540",
@@ -28852,7 +28864,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-2"
+     "record": "9-2",
+     "live": 7
     },
     "home": {
      "team": "Providence",
@@ -28870,10 +28883,15 @@
      "opp_id": "183",
      "seed": null,
      "rank": null,
-     "record": "8-4"
+     "record": "8-4",
+     "live": 5
     },
     "time": "12:00 PM",
-    "line": "PROV -4.5"
+    "line": "PROV -4.5",
+    "live": {
+     "detail": "15:47 1st",
+     "as_of": "12:13 PM"
+    }
    },
    {
     "id": "401916301",
@@ -30894,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "12:03 PM"
+ "scores_updated": "12:13 PM"
 }
