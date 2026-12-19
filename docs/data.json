@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 17:32 EST",
+ "updated": "2026-12-19 17:42 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29396,7 +29396,7 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 62
+     "live": 67
     },
     "home": {
      "team": "UNLV",
@@ -29409,13 +29409,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 62
+     "live": 66
     },
     "time": "3:30 PM",
     "line": "SMU -6.5",
     "live": {
-     "detail": "4:55 2nd",
-     "as_of": "5:32 PM"
+     "detail": "2:01 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29447,7 +29447,7 @@
      "seed": null,
      "rank": 22,
      "record": "10-2",
-     "live": 74
+     "live": 82
     },
     "home": {
      "team": "Wake Forest",
@@ -29460,13 +29460,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 64
+     "live": 66
     },
     "time": "3:45 PM",
     "line": "WVU -6.5",
     "live": {
-     "detail": "5:20 2nd",
-     "as_of": "5:32 PM"
+     "detail": "1:45 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29497,7 +29497,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 57
+     "live": 62
     },
     "home": {
      "team": "North Alabama",
@@ -29510,13 +29510,13 @@
      "final": null,
      "won": null,
      "record": "6-6",
-     "live": 52
+     "live": 53
     },
     "time": "4:00 PM",
     "line": "QUC -6.5",
     "live": {
-     "detail": "12:44 2nd",
-     "as_of": "5:32 PM"
+     "detail": "10:09 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29547,7 +29547,7 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 49
+     "live": 55
     },
     "home": {
      "team": "Auburn",
@@ -29560,13 +29560,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 31
+     "live": 41
     },
     "time": "4:00 PM",
     "line": "AUB -6.5",
     "live": {
-     "detail": "13:19 2nd",
-     "as_of": "5:32 PM"
+     "detail": "9:00 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29597,7 +29597,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 23
+     "live": 29
     },
     "home": {
      "team": "USC",
@@ -29610,13 +29610,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 45
+     "live": 52
     },
     "time": "4:30 PM",
     "line": "USC -26.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:22 PM"
+     "detail": "16:53 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29648,7 +29648,7 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 33
+     "live": 36
     },
     "home": {
      "team": "Northwestern St.",
@@ -29661,13 +29661,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 36
+     "live": 39
     },
     "time": "4:30 PM",
     "line": "MCN -8.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:32 PM"
+     "detail": "18:55 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29698,7 +29698,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "UNC Asheville",
@@ -29716,8 +29716,8 @@
     "time": "4:30 PM",
     "line": "UNCA -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:32 PM"
+     "detail": "19:09 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29742,7 +29742,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 20
+     "live": 23
     },
     "home": {
      "team": "UCLA",
@@ -29764,13 +29764,13 @@
      "seed": null,
      "rank": 9,
      "record": "10-1",
-     "live": 54
+     "live": 65
     },
     "time": "4:30 PM",
     "line": "UCLA -32.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:22 PM"
+     "detail": "16:38 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29801,7 +29801,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 29
+     "live": 44
     },
     "home": {
      "team": "UCF",
@@ -29814,13 +29814,13 @@
      "final": null,
      "won": null,
      "record": "7-5",
-     "live": 29
+     "live": 36
     },
     "time": "4:30 PM",
     "line": "VT -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:22 PM"
+     "detail": "15:26 2nd",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29845,7 +29845,7 @@
      "final": null,
      "won": null,
      "record": "2-10",
-     "live": 13
+     "live": 24
     },
     "home": {
      "team": "Incarnate Word",
@@ -29864,13 +29864,13 @@
      "seed": null,
      "rank": null,
      "record": "1-11",
-     "live": 15
+     "live": 28
     },
     "time": "5:00 PM",
     "line": "UIW -4.5",
     "live": {
-     "detail": "7:01 1st",
-     "as_of": "5:32 PM"
+     "detail": "2:56 1st",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29901,7 +29901,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 20
+     "live": 26
     },
     "home": {
      "team": "Lipscomb",
@@ -29920,13 +29920,13 @@
      "seed": null,
      "rank": null,
      "record": "5-9",
-     "live": 12
+     "live": 15
     },
     "time": "5:00 PM",
     "line": "LIP -4.5",
     "live": {
-     "detail": "11:23 1st",
-     "as_of": "5:32 PM"
+     "detail": "7:57 1st",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -29957,7 +29957,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 24
+     "live": 29
     },
     "home": {
      "team": "Samford",
@@ -29976,13 +29976,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 27
+     "live": 34
     },
     "time": "5:00 PM",
     "line": "SAM -4.5",
     "live": {
-     "detail": "4:31 1st",
-     "as_of": "5:32 PM"
+     "detail": "1:54 1st",
+     "as_of": "5:42 PM"
     }
    },
    {
@@ -30966,5 +30966,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "5:32 PM"
+ "scores_updated": "5:42 PM"
 }
