@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:54 EST",
+ "updated": "2026-12-18 22:04 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28580,7 +28580,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28593,17 +28593,16 @@
       "Drew & Bob D.",
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "LSU",
      "pts": 0,
-     "final": null,
+     "final": 74,
      "opp_final": null,
      "opp_id": "99",
      "seed": null,
      "rank": null,
-     "record": "13-0",
-     "live": 71
+     "record": "13-1"
     },
     "home": {
      "team": "LSU",
@@ -28612,24 +28611,19 @@
      "owners": [
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "High Point",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 113,
      "opp_final": null,
      "opp_id": "2272",
      "seed": null,
      "rank": 5,
-     "record": "11-0",
-     "live": 101
+     "record": "12-0"
     },
     "time": "8:00 PM",
-    "line": "LSU -8.5",
-    "live": {
-     "detail": "3:31 2nd",
-     "as_of": "9:54 PM"
-    }
+    "line": "LSU -8.5"
    },
    {
     "id": "401909804",
@@ -28637,7 +28631,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28650,10 +28644,9 @@
      "id": "2031",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-7",
-     "live": 67
+     "final": 76,
+     "won": false,
+     "record": "5-8"
     },
     "home": {
      "team": "Kansas St.",
@@ -28662,24 +28655,19 @@
      "owners": [
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Little Rock",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 88,
      "opp_final": null,
      "opp_id": "2031",
      "seed": null,
      "rank": null,
-     "record": "5-6",
-     "live": 81
+     "record": "6-6"
     },
     "time": "8:00 PM",
-    "line": "KSU -13.5",
-    "live": {
-     "detail": "3:48 2nd",
-     "as_of": "9:54 PM"
-    }
+    "line": "KSU -13.5"
    },
    {
     "id": "401911342",
@@ -28711,7 +28699,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 48
+     "live": 53
     },
     "home": {
      "team": "Air Force",
@@ -28724,13 +28712,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 66
+     "live": 70
     },
     "time": "8:30 PM",
     "line": "AF -11.5",
     "live": {
-     "detail": "17:29 2nd",
-     "as_of": "9:54 PM"
+     "detail": "14:08 2nd",
+     "as_of": "10:04 PM"
     }
    },
    {
@@ -28761,7 +28749,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 39
+     "live": 41
     },
     "home": {
      "team": "UC Santa Barbara",
@@ -28774,13 +28762,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 51
+     "live": 54
     },
     "time": "9:00 PM",
     "line": "UCSB -19.5",
     "live": {
-     "detail": "0:03 1st",
-     "as_of": "9:54 PM"
+     "detail": "Halftime",
+     "as_of": "10:04 PM"
     }
    },
    {
@@ -28811,7 +28799,8 @@
      "opp_id": "2608",
      "seed": null,
      "rank": null,
-     "record": "6-7"
+     "record": "6-7",
+     "live": 0
     },
     "home": {
      "team": "Saint Mary's",
@@ -28830,10 +28819,15 @@
      "opp_id": "314",
      "seed": null,
      "rank": null,
-     "record": "9-4"
+     "record": "9-4",
+     "live": 2
     },
     "time": "10:00 PM",
-    "line": "SMC -21.5"
+    "line": "SMC -21.5",
+    "live": {
+     "detail": "18:39 1st",
+     "as_of": "10:04 PM"
+    }
    },
    {
     "id": "401929626",
@@ -28856,7 +28850,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-2"
+     "record": "8-2",
+     "live": 0
     },
     "home": {
      "team": "UC Irvine",
@@ -28874,10 +28869,15 @@
      "opp_id": "167",
      "seed": null,
      "rank": null,
-     "record": "7-3"
+     "record": "7-3",
+     "live": 0
     },
     "time": "10:00 PM",
-    "line": "UNM -4.5"
+    "line": "UNM -4.5",
+    "live": {
+     "detail": "19:30 1st",
+     "as_of": "10:04 PM"
+    }
    },
    {
     "id": "401917578",
@@ -29161,5 +29161,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "9:54 PM"
+ "scores_updated": "10:04 PM"
 }
