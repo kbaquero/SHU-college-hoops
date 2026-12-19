@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 13:03 EST",
+ "updated": "2026-12-19 13:13 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -28763,7 +28763,7 @@
      "seed": null,
      "rank": null,
      "record": "11-1",
-     "live": 27
+     "live": 30
     },
     "home": {
      "team": "Georgetown",
@@ -28787,8 +28787,8 @@
     "time": "12:00 PM",
     "line": "GTWN -2.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "1:03 PM"
+     "detail": "19:06 2nd",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -28821,7 +28821,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 35
+     "live": 40
     },
     "home": {
      "team": "St. Bonaventure",
@@ -28834,13 +28834,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 39
+     "live": 46
     },
     "time": "12:00 PM",
     "line": "SBU -13.5",
     "live": {
-     "detail": "15:31 2nd",
-     "as_of": "1:03 PM"
+     "detail": "11:42 2nd",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -28915,7 +28915,7 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 0
+     "live": 6
     },
     "home": {
      "team": "Maryland",
@@ -28934,13 +28934,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 0
+     "live": 6
     },
     "time": "1:00 PM",
     "line": "MD -4.5",
     "live": {
-     "detail": "19:14 1st",
-     "as_of": "1:03 PM"
+     "detail": "13:48 1st",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -28965,7 +28965,7 @@
      "final": null,
      "won": null,
      "record": "1-11",
-     "live": 0
+     "live": 14
     },
     "home": {
      "team": "Penn",
@@ -28984,13 +28984,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 0
+     "live": 10
     },
     "time": "1:00 PM",
     "line": "PENN -7.5",
     "live": {
-     "detail": "19:59 1st",
-     "as_of": "1:03 PM"
+     "detail": "13:24 1st",
+     "as_of": "1:13 PM"
     }
    },
    {
@@ -30924,5 +30924,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "1:03 PM"
+ "scores_updated": "1:13 PM"
 }
