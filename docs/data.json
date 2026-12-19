@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:13 EST",
+ "updated": "2026-12-18 21:23 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28446,10 +28446,10 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
-    "final_label": "Final",
+    "final_label": "Final OT",
     "event": "",
     "away": {
      "team": "Le Moyne",
@@ -28458,17 +28458,16 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Saint Peter's",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 77,
      "opp_final": null,
      "opp_id": "2612",
      "seed": null,
      "rank": null,
-     "record": "4-9",
-     "live": 77
+     "record": "5-9"
     },
     "home": {
      "team": "Saint Peter's",
@@ -28478,17 +28477,12 @@
      "id": "2612",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "2-8",
-     "live": 67
+     "final": 67,
+     "won": false,
+     "record": "2-9"
     },
     "time": "7:00 PM",
-    "line": "SPU -4.5",
-    "live": {
-     "detail": "0:29 OT",
-     "as_of": "9:13 PM"
-    }
+    "line": "SPU -4.5"
    },
    {
     "id": "401925902",
@@ -28609,7 +28603,7 @@
      "seed": null,
      "rank": null,
      "record": "13-0",
-     "live": 43
+     "live": 48
     },
     "home": {
      "team": "LSU",
@@ -28628,13 +28622,13 @@
      "seed": null,
      "rank": 5,
      "record": "11-0",
-     "live": 58
+     "live": 71
     },
     "time": "8:00 PM",
     "line": "LSU -8.5",
     "live": {
-     "detail": "16:39 2nd",
-     "as_of": "9:13 PM"
+     "detail": "12:42 2nd",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -28659,7 +28653,7 @@
      "final": null,
      "won": null,
      "record": "5-7",
-     "live": 40
+     "live": 51
     },
     "home": {
      "team": "Kansas St.",
@@ -28678,13 +28672,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 53
+     "live": 59
     },
     "time": "8:00 PM",
     "line": "KSU -13.5",
     "live": {
-     "detail": "15:38 2nd",
-     "as_of": "9:13 PM"
+     "detail": "11:55 2nd",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -28717,7 +28711,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 33
+     "live": 39
     },
     "home": {
      "team": "Air Force",
@@ -28730,13 +28724,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 37
+     "live": 43
     },
     "time": "8:30 PM",
     "line": "AF -11.5",
     "live": {
-     "detail": "5:18 1st",
-     "as_of": "9:13 PM"
+     "detail": "3:32 1st",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -28767,7 +28761,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 7
+     "live": 10
     },
     "home": {
      "team": "UC Santa Barbara",
@@ -28780,13 +28774,13 @@
      "final": null,
      "won": null,
      "record": "9-1",
-     "live": 12
+     "live": 23
     },
     "time": "9:00 PM",
     "line": "UCSB -19.5",
     "live": {
-     "detail": "14:29 1st",
-     "as_of": "9:13 PM"
+     "detail": "11:34 1st",
+     "as_of": "9:23 PM"
     }
    },
    {
@@ -29167,5 +29161,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "9:13 PM"
+ "scores_updated": "9:23 PM"
 }
