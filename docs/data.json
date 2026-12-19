@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 13:53 EST",
+ "updated": "2026-12-19 14:03 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -28763,7 +28763,7 @@
      "seed": null,
      "rank": null,
      "record": "11-1",
-     "live": 59
+     "live": 62
     },
     "home": {
      "team": "Georgetown",
@@ -28782,13 +28782,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 53
+     "live": 60
     },
     "time": "12:00 PM",
     "line": "GTWN -2.5",
     "live": {
-     "detail": "4:48 2nd",
-     "as_of": "1:53 PM"
+     "detail": "2:32 2nd",
+     "as_of": "2:03 PM"
     }
    },
    {
@@ -28797,7 +28797,7 @@
     "tbd": false,
     "tv": "ESPN+, YES",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -28811,17 +28811,16 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "St. Bonaventure",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 67,
      "opp_final": null,
      "opp_id": "179",
      "seed": null,
      "rank": null,
-     "record": "7-8",
-     "live": 67
+     "record": "8-8"
     },
     "home": {
      "team": "St. Bonaventure",
@@ -28831,17 +28830,12 @@
      "id": "179",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "9-3",
-     "live": 64
+     "final": 64,
+     "won": false,
+     "record": "9-4"
     },
     "time": "12:00 PM",
-    "line": "SBU -13.5",
-    "live": {
-     "detail": "0:01 2nd",
-     "as_of": "1:53 PM"
-    }
+    "line": "SBU -13.5"
    },
    {
     "id": "401909540",
@@ -28865,7 +28859,7 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 60
+     "live": 65
     },
     "home": {
      "team": "Providence",
@@ -28884,13 +28878,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 45
+     "live": 47
     },
     "time": "12:00 PM",
     "line": "PROV -4.5",
     "live": {
-     "detail": "8:01 2nd",
-     "as_of": "1:53 PM"
+     "detail": "5:20 2nd",
+     "as_of": "2:03 PM"
     }
    },
    {
@@ -29015,7 +29009,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 11
+     "live": 18
     },
     "home": {
      "team": "Louisville",
@@ -29035,13 +29029,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 14
+     "live": 19
     },
     "time": "1:30 PM",
     "line": "LOU -23.5",
     "live": {
-     "detail": "11:47 1st",
-     "as_of": "1:53 PM"
+     "detail": "9:11 1st",
+     "as_of": "2:03 PM"
     }
    },
    {
@@ -29160,7 +29154,8 @@
      "opp_id": "2426",
      "seed": null,
      "rank": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 0
     },
     "home": {
      "team": "Navy",
@@ -29178,10 +29173,15 @@
      "opp_id": "2506",
      "seed": null,
      "rank": null,
-     "record": "7-6"
+     "record": "7-6",
+     "live": 0
     },
     "time": "2:00 PM",
-    "line": "PRES -4.5"
+    "line": "PRES -4.5",
+    "live": {
+     "detail": "20:00 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401922058",
@@ -29225,7 +29225,7 @@
      "record": "11-1"
     },
     "time": "2:00 PM",
-    "line": "UNCW -10.5"
+    "line": "UNCW -11.5"
    },
    {
     "id": "401912714",
@@ -30930,5 +30930,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "1:53 PM"
+ "scores_updated": "2:03 PM"
 }
