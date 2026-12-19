@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 23:46 EST",
+ "updated": "2026-12-18 23:56 EST",
  "through": "Thu, Dec 17",
  "season": 2027,
  "standings": [
@@ -28788,7 +28788,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 73
+     "live": 75
     },
     "home": {
      "team": "Saint Mary's",
@@ -28808,13 +28808,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 77
+     "live": 83
     },
     "time": "10:00 PM",
     "line": "SMC -21.5",
     "live": {
-     "detail": "3:44 2nd",
-     "as_of": "11:46 PM"
+     "detail": "0:28 2nd",
+     "as_of": "11:56 PM"
     }
    },
    {
@@ -28839,7 +28839,7 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 53
+     "live": 62
     },
     "home": {
      "team": "UC Irvine",
@@ -28858,13 +28858,13 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 64
+     "live": 72
     },
     "time": "10:00 PM",
     "line": "UNM -4.5",
     "live": {
-     "detail": "7:53 2nd",
-     "as_of": "11:46 PM"
+     "detail": "3:44 2nd",
+     "as_of": "11:56 PM"
     }
    },
    {
@@ -29155,5 +29155,5 @@
   "date": "2026-12-18",
   "id": "401911353"
  },
- "scores_updated": "11:46 PM"
+ "scores_updated": "11:56 PM"
 }
