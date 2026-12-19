@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 15:32 EST",
+ "updated": "2026-12-19 15:42 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -28985,7 +28985,7 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 51
+     "live": 53
     },
     "home": {
      "team": "Louisville",
@@ -29005,13 +29005,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 54
+     "live": 58
     },
     "time": "1:30 PM",
     "line": "LOU -23.5",
     "live": {
-     "detail": "3:54 2nd",
-     "as_of": "3:32 PM"
+     "detail": "1:32 2nd",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29042,7 +29042,7 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 44
+     "live": 50
     },
     "home": {
      "team": "Ohio",
@@ -29055,13 +29055,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 49
+     "live": 56
     },
     "time": "2:00 PM",
     "line": "OHIO -5.5",
     "live": {
-     "detail": "11:02 2nd",
-     "as_of": "3:32 PM"
+     "detail": "7:25 2nd",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29086,7 +29086,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 52
+     "live": 55
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -29105,13 +29105,13 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 66
+     "live": 77
     },
     "time": "2:00 PM",
     "line": "FGCU -4.5",
     "live": {
-     "detail": "11:15 2nd",
-     "as_of": "3:32 PM"
+     "detail": "7:03 2nd",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29143,7 +29143,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 48
+     "live": 54
     },
     "home": {
      "team": "Navy",
@@ -29162,13 +29162,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 47
+     "live": 49
     },
     "time": "2:00 PM",
     "line": "PRES -4.5",
     "live": {
-     "detail": "7:31 2nd",
-     "as_of": "3:32 PM"
+     "detail": "5:29 2nd",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29193,7 +29193,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 35
+     "live": 43
     },
     "home": {
      "team": "UNC Wilmington",
@@ -29212,13 +29212,13 @@
      "seed": null,
      "rank": null,
      "record": "11-1",
-     "live": 65
+     "live": 74
     },
     "time": "2:00 PM",
     "line": "UNCW -11.5",
     "live": {
-     "detail": "12:58 2nd",
-     "as_of": "3:32 PM"
+     "detail": "9:37 2nd",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29249,7 +29249,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 35
+     "live": 39
     },
     "home": {
      "team": "Kentucky",
@@ -29262,13 +29262,13 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 30
+     "live": 40
     },
     "time": "2:30 PM",
     "line": "UK -1.5",
     "live": {
-     "detail": "5:37 1st",
-     "as_of": "3:32 PM"
+     "detail": "2:29 1st",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29299,7 +29299,7 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 27
+     "live": 35
     },
     "home": {
      "team": "Southern Miss",
@@ -29312,13 +29312,13 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 13
+     "live": 22
     },
     "time": "3:00 PM",
     "line": "JMU -3.5",
     "live": {
-     "detail": "6:12 1st",
-     "as_of": "3:32 PM"
+     "detail": "2:06 1st",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29343,7 +29343,7 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 25
+     "live": 36
     },
     "home": {
      "team": "Mississippi St.",
@@ -29362,13 +29362,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 24
+     "live": 39
     },
     "time": "3:00 PM",
     "line": "VCU -1.5",
     "live": {
-     "detail": "7:52 1st",
-     "as_of": "3:32 PM"
+     "detail": "3:34 1st",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29399,7 +29399,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 17
+     "live": 20
     },
     "home": {
      "team": "Longwood",
@@ -29412,13 +29412,13 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 37
+     "live": 45
     },
     "time": "3:00 PM",
     "line": "LONG -12.5",
     "live": {
-     "detail": "7:00 1st",
-     "as_of": "3:32 PM"
+     "detail": "3:52 1st",
+     "as_of": "3:42 PM"
     }
    },
    {
@@ -29449,7 +29449,8 @@
      "opp_id": "2439",
      "seed": null,
      "rank": null,
-     "record": "10-2"
+     "record": "10-2",
+     "live": 0
     },
     "home": {
      "team": "UNLV",
@@ -29461,10 +29462,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-5"
+     "record": "6-5",
+     "live": 0
     },
     "time": "3:30 PM",
-    "line": "SMU -6.5"
+    "line": "SMU -6.5",
+    "live": {
+     "detail": "19:27 1st",
+     "as_of": "3:42 PM"
+    }
    },
    {
     "id": "401909735",
@@ -30948,5 +30954,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "3:32 PM"
+ "scores_updated": "3:42 PM"
 }
