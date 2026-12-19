@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 18:12 EST",
+ "updated": "2026-12-19 18:22 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29573,7 +29573,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 43
+     "live": 46
     },
     "home": {
      "team": "USC",
@@ -29586,13 +29586,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 74
+     "live": 84
     },
     "time": "4:30 PM",
     "line": "USC -26.5",
     "live": {
-     "detail": "6:59 2nd",
-     "as_of": "6:12 PM"
+     "detail": "2:53 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -29624,7 +29624,7 @@
      "seed": null,
      "rank": null,
      "record": "9-2",
-     "live": 56
+     "live": 67
     },
     "home": {
      "team": "Northwestern St.",
@@ -29637,13 +29637,13 @@
      "final": null,
      "won": null,
      "record": "5-6",
-     "live": 61
+     "live": 65
     },
     "time": "4:30 PM",
     "line": "MCN -8.5",
     "live": {
-     "detail": "7:15 2nd",
-     "as_of": "6:12 PM"
+     "detail": "3:39 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -29674,7 +29674,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 60
+     "live": 70
     },
     "home": {
      "team": "UNC Asheville",
@@ -29687,13 +29687,13 @@
      "final": null,
      "won": null,
      "record": "5-8",
-     "live": 45
+     "live": 47
     },
     "time": "4:30 PM",
     "line": "UNCA -6.5",
     "live": {
-     "detail": "11:06 2nd",
-     "as_of": "6:12 PM"
+     "detail": "9:06 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -29718,7 +29718,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 38
+     "live": 45
     },
     "home": {
      "team": "UCLA",
@@ -29740,13 +29740,13 @@
      "seed": null,
      "rank": 9,
      "record": "10-1",
-     "live": 93
+     "live": 101
     },
     "time": "4:30 PM",
     "line": "UCLA -32.5",
     "live": {
-     "detail": "7:24 2nd",
-     "as_of": "6:12 PM"
+     "detail": "3:45 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -29777,7 +29777,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 65
+     "live": 67
     },
     "home": {
      "team": "UCF",
@@ -29790,13 +29790,13 @@
      "final": null,
      "won": null,
      "record": "7-5",
-     "live": 62
+     "live": 66
     },
     "time": "4:30 PM",
     "line": "VT -3.5",
     "live": {
-     "detail": "4:58 2nd",
-     "as_of": "6:12 PM"
+     "detail": "2:23 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -29821,7 +29821,7 @@
      "final": null,
      "won": null,
      "record": "2-10",
-     "live": 28
+     "live": 33
     },
     "home": {
      "team": "Incarnate Word",
@@ -29840,13 +29840,13 @@
      "seed": null,
      "rank": null,
      "record": "1-11",
-     "live": 33
+     "live": 41
     },
     "time": "5:00 PM",
     "line": "UIW -4.5",
     "live": {
-     "detail": "17:48 2nd",
-     "as_of": "6:12 PM"
+     "detail": "14:29 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -29877,7 +29877,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 46
+     "live": 51
     },
     "home": {
      "team": "Lipscomb",
@@ -29896,13 +29896,13 @@
      "seed": null,
      "rank": null,
      "record": "5-9",
-     "live": 29
+     "live": 33
     },
     "time": "5:00 PM",
     "line": "LIP -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:02 PM"
+     "detail": "16:26 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -29933,7 +29933,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 44
+     "live": 51
     },
     "home": {
      "team": "Samford",
@@ -29952,13 +29952,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 43
+     "live": 47
     },
     "time": "5:00 PM",
     "line": "SAM -4.5",
     "live": {
-     "detail": "15:36 2nd",
-     "as_of": "6:12 PM"
+     "detail": "12:57 2nd",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -30942,5 +30942,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "6:12 PM"
+ "scores_updated": "6:22 PM"
 }
