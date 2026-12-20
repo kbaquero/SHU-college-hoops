@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:53 EST",
+ "updated": "2026-12-20 15:03 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29862,13 +29862,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 34
+     "live": 42
     },
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:53 PM"
+     "detail": "18:35 2nd",
+     "as_of": "3:03 PM"
     }
    },
    {
@@ -30154,7 +30154,8 @@
      "opp_id": "25",
      "seed": null,
      "rank": null,
-     "record": "2-10"
+     "record": "2-10",
+     "live": 0
     },
     "home": {
      "team": "California",
@@ -30166,10 +30167,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 3
     },
     "time": "3:00 PM",
-    "line": "CAL -23.5"
+    "line": "CAL -23.5",
+    "live": {
+     "detail": "19:36 1st",
+     "as_of": "3:03 PM"
+    }
    },
    {
     "id": "401906858",
@@ -32008,5 +32014,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "2:53 PM"
+ "scores_updated": "3:03 PM"
 }
