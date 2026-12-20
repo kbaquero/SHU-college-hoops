@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 19:12 EST",
+ "updated": "2026-12-19 19:22 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29819,7 +29819,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29831,17 +29831,16 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Lipscomb",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 84,
      "opp_final": null,
      "opp_id": "288",
      "seed": null,
      "rank": null,
-     "record": "5-8",
-     "live": 81
+     "record": "6-8"
     },
     "home": {
      "team": "Lipscomb",
@@ -29850,24 +29849,19 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Southeast Missouri",
      "pts": 0,
-     "final": null,
+     "final": 81,
      "opp_final": null,
      "opp_id": "2546",
      "seed": null,
      "rank": null,
-     "record": "5-9",
-     "live": 76
+     "record": "5-10"
     },
     "time": "5:00 PM",
-    "line": "LIP -4.5",
-    "live": {
-     "detail": "0:42 2nd",
-     "as_of": "7:12 PM"
-    }
+    "line": "LIP -4.5"
    },
    {
     "id": "401911829",
@@ -29952,7 +29946,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 31
+     "live": 37
     },
     "home": {
      "team": "Arizona",
@@ -29971,13 +29965,13 @@
      "seed": null,
      "rank": 11,
      "record": "9-2",
-     "live": 36
+     "live": 44
     },
     "time": "6:30 PM",
     "line": "ARIZ -6.5",
     "live": {
-     "detail": "3:19 1st",
-     "as_of": "7:12 PM"
+     "detail": "Halftime",
+     "as_of": "7:22 PM"
     }
    },
    {
@@ -30002,7 +29996,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 14
+     "live": 19
     },
     "home": {
      "team": "Marquette",
@@ -30021,13 +30015,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 29
+     "live": 40
     },
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "4:35 1st",
-     "as_of": "7:12 PM"
+     "detail": "0:44 1st",
+     "as_of": "7:22 PM"
     }
    },
    {
@@ -30058,7 +30052,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 0
+     "live": 2
     },
     "home": {
      "team": "Mississippi",
@@ -30071,13 +30065,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 0
+     "live": 9
     },
     "time": "7:00 PM",
     "line": "MISS -5.5",
     "live": {
-     "detail": "17:54 1st",
-     "as_of": "7:12 PM"
+     "detail": "14:16 1st",
+     "as_of": "7:22 PM"
     }
    },
    {
@@ -30918,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "7:12 PM"
+ "scores_updated": "7:22 PM"
 }
