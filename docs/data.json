@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:13 EST",
+ "updated": "2026-12-19 20:23 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29946,7 +29946,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 65
+     "live": 69
     },
     "home": {
      "team": "Arizona",
@@ -29965,13 +29965,13 @@
      "seed": null,
      "rank": 11,
      "record": "9-2",
-     "live": 64
+     "live": 72
     },
     "time": "6:30 PM",
     "line": "ARIZ -6.5",
     "live": {
-     "detail": "7:34 2nd",
-     "as_of": "8:13 PM"
+     "detail": "3:42 2nd",
+     "as_of": "8:23 PM"
     }
    },
    {
@@ -29996,7 +29996,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 39
+     "live": 46
     },
     "home": {
      "team": "Marquette",
@@ -30015,13 +30015,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 65
+     "live": 67
     },
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "8:07 2nd",
-     "as_of": "8:13 PM"
+     "detail": "5:17 2nd",
+     "as_of": "8:23 PM"
     }
    },
    {
@@ -30052,7 +30052,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 32
+     "live": 37
     },
     "home": {
      "team": "Mississippi",
@@ -30065,13 +30065,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 41
+     "live": 51
     },
     "time": "7:00 PM",
     "line": "MISS -5.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:03 PM"
+     "detail": "16:16 2nd",
+     "as_of": "8:23 PM"
     }
    },
    {
@@ -30102,7 +30102,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 9
+     "live": 16
     },
     "home": {
      "team": "Creighton",
@@ -30115,13 +30115,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 10
+     "live": 20
     },
     "time": "8:00 PM",
     "line": "CREI -5.5",
     "live": {
-     "detail": "15:07 1st",
-     "as_of": "8:13 PM"
+     "detail": "11:40 1st",
+     "as_of": "8:23 PM"
     }
    },
    {
@@ -30918,5 +30918,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "8:13 PM"
+ "scores_updated": "8:23 PM"
 }
