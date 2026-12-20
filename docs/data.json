@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 05:45 EST",
+ "updated": "2026-12-20 12:03 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29796,7 +29796,8 @@
      "opp_id": "2142",
      "seed": null,
      "rank": null,
-     "record": "10-3"
+     "record": "10-3",
+     "live": 0
     },
     "home": {
      "team": "Colgate",
@@ -29816,10 +29817,15 @@
      "opp_id": "2561",
      "seed": null,
      "rank": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 0
     },
     "time": "12:00 PM",
-    "line": "SIE -3.5"
+    "line": "SIE -3.5",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401906789",
@@ -29863,7 +29869,7 @@
      "record": "9-3"
     },
     "time": "2:00 PM",
-    "line": "UGA -30.5"
+    "line": "UGA -29.5"
    },
    {
     "id": "401926760",
@@ -30197,7 +30203,7 @@
      "record": "9-3"
     },
     "time": "4:00 PM",
-    "line": "TENN -29.5"
+    "line": "TENN -28.5"
    },
    {
     "id": "401925884",
@@ -30333,7 +30339,7 @@
      "record": "7-5"
     },
     "time": "7:30 PM",
-    "line": "ILL -20.5"
+    "line": "ILL -19.5"
    },
    {
     "id": "401930158",
@@ -30379,7 +30385,7 @@
      "record": "7-3"
     },
     "time": "9:00 PM",
-    "line": "UTEP -7.5"
+    "line": "UTEP -6.5"
    },
    {
     "id": "401929008",
@@ -30423,7 +30429,7 @@
      "record": "7-3"
     },
     "time": "10:00 PM",
-    "line": "UCI -1.5"
+    "line": "HAW -1.5"
    }
   ]
  },
@@ -31983,5 +31989,6 @@
  "gotd": {
   "date": "2026-12-20",
   "id": "401920779"
- }
+ },
+ "scores_updated": "12:03 PM"
 }
