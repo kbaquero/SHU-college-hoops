@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 15:53 EST",
+ "updated": "2026-12-20 16:03 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29827,7 +29827,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29840,10 +29840,9 @@
      "id": "2241",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-9",
-     "live": 50
+     "final": 50,
+     "won": false,
+     "record": "4-10"
     },
     "home": {
      "team": "Georgia",
@@ -29852,24 +29851,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Gardner Webb",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 71,
      "opp_final": null,
      "opp_id": "2241",
      "seed": null,
      "rank": null,
-     "record": "9-3",
-     "live": 71
+     "record": "10-3"
     },
     "time": "2:00 PM",
-    "line": "UGA -29.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "3:53 PM"
-    }
+    "line": "UGA -29.5"
    },
    {
     "id": "401926760",
@@ -29877,7 +29871,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29889,17 +29883,16 @@
      "owners": [
       "Chris C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "FIU",
      "pts": 0,
-     "final": null,
+     "final": 71,
      "opp_final": null,
      "opp_id": "2229",
      "seed": null,
      "rank": null,
-     "record": "6-5",
-     "live": 69
+     "record": "6-6"
     },
     "home": {
      "team": "FIU",
@@ -29909,17 +29902,12 @@
      "id": "2229",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-4",
-     "live": 93
+     "final": 93,
+     "won": true,
+     "record": "8-4"
     },
     "time": "2:00 PM",
-    "line": "FIU -10.5",
-    "live": {
-     "detail": "0:30 2nd",
-     "as_of": "3:53 PM"
-    }
+    "line": "FIU -10.5"
    },
    {
     "id": "401922026",
@@ -30071,8 +30059,8 @@
     "time": "3:00 PM",
     "line": "CONN -3.5",
     "live": {
-     "detail": "0:33 1st",
-     "as_of": "3:53 PM"
+     "detail": "Halftime",
+     "as_of": "4:03 PM"
     }
    },
    {
@@ -30121,8 +30109,8 @@
     "time": "3:00 PM",
     "line": "SLU -29.5",
     "live": {
-     "detail": "0:04 1st",
-     "as_of": "3:53 PM"
+     "detail": "Halftime",
+     "as_of": "4:03 PM"
     }
    },
    {
@@ -30155,7 +30143,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 18
+     "live": 21
     },
     "home": {
      "team": "California",
@@ -30168,13 +30156,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 49
+     "live": 53
     },
     "time": "3:00 PM",
     "line": "CAL -23.5",
     "live": {
-     "detail": "1:41 1st",
-     "as_of": "3:53 PM"
+     "detail": "Halftime",
+     "as_of": "4:03 PM"
     }
    },
    {
@@ -32014,5 +32002,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "3:53 PM"
+ "scores_updated": "4:03 PM"
 }
