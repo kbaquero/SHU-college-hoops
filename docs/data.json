@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:03 EST",
+ "updated": "2026-12-19 20:13 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29946,7 +29946,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 57
+     "live": 65
     },
     "home": {
      "team": "Arizona",
@@ -29965,13 +29965,13 @@
      "seed": null,
      "rank": 11,
      "record": "9-2",
-     "live": 57
+     "live": 64
     },
     "time": "6:30 PM",
     "line": "ARIZ -6.5",
     "live": {
-     "detail": "10:49 2nd",
-     "as_of": "8:03 PM"
+     "detail": "7:34 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -29996,7 +29996,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 33
+     "live": 39
     },
     "home": {
      "team": "Marquette",
@@ -30015,13 +30015,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 53
+     "live": 65
     },
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "12:11 2nd",
-     "as_of": "8:03 PM"
+     "detail": "8:07 2nd",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -30101,7 +30101,8 @@
      "opp_id": "156",
      "seed": null,
      "rank": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 9
     },
     "home": {
      "team": "Creighton",
@@ -30113,10 +30114,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 10
     },
     "time": "8:00 PM",
-    "line": "CREI -5.5"
+    "line": "CREI -5.5",
+    "live": {
+     "detail": "15:07 1st",
+     "as_of": "8:13 PM"
+    }
    },
    {
     "id": "401920466",
@@ -30912,5 +30918,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "8:03 PM"
+ "scores_updated": "8:13 PM"
 }
