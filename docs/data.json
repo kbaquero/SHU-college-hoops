@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 17:03 EST",
+ "updated": "2026-12-20 17:13 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30041,7 +30041,7 @@
      "seed": null,
      "rank": 16,
      "record": "8-3",
-     "live": 52
+     "live": 56
     },
     "home": {
      "team": "Virginia",
@@ -30054,13 +30054,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 62
+     "live": 66
     },
     "time": "3:00 PM",
     "line": "CONN -3.5",
     "live": {
-     "detail": "3:24 2nd",
-     "as_of": "5:03 PM"
+     "detail": "1:37 2nd",
+     "as_of": "5:13 PM"
     }
    },
    {
@@ -30069,7 +30069,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30082,10 +30082,9 @@
      "id": "2296",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "2-9",
-     "live": 63
+     "final": 63,
+     "won": false,
+     "record": "2-10"
     },
     "home": {
      "team": "Saint Louis",
@@ -30094,24 +30093,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Jackson St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 79,
      "opp_final": null,
      "opp_id": "2296",
      "seed": null,
      "rank": null,
-     "record": "8-4",
-     "live": 75
+     "record": "9-4"
     },
     "time": "3:00 PM",
-    "line": "SLU -29.5",
-    "live": {
-     "detail": "1:08 2nd",
-     "as_of": "5:03 PM"
-    }
+    "line": "SLU -29.5"
    },
    {
     "id": "401918062",
@@ -30119,7 +30113,7 @@
     "tbd": false,
     "tv": "ACCNX",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30133,17 +30127,16 @@
       "Joe H.",
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "California",
      "pts": 0,
-     "final": null,
+     "final": 57,
      "opp_final": null,
      "opp_id": "25",
      "seed": null,
      "rank": null,
-     "record": "2-10",
-     "live": 57
+     "record": "2-11"
     },
     "home": {
      "team": "California",
@@ -30153,17 +30146,12 @@
      "id": "25",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "9-3",
-     "live": 89
+     "final": 101,
+     "won": true,
+     "record": "10-3"
     },
     "time": "3:00 PM",
-    "line": "CAL -23.5",
-    "live": {
-     "detail": "3:32 2nd",
-     "as_of": "5:03 PM"
-    }
+    "line": "CAL -23.5"
    },
    {
     "id": "401906858",
@@ -32008,5 +31996,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "5:03 PM"
+ "scores_updated": "5:13 PM"
 }
