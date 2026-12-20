@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 00:17 EST",
+ "updated": "2026-12-20 00:28 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30196,7 +30196,7 @@
     "tbd": false,
     "tv": "USA Net",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30210,17 +30210,16 @@
       "Marty C.",
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "San Diego St.",
      "pts": 0,
-     "final": null,
+     "final": 69,
      "opp_final": null,
      "opp_id": "21",
      "seed": null,
      "rank": 24,
-     "record": "10-2",
-     "live": 69
+     "record": "10-3"
     },
     "home": {
      "team": "San Diego St.",
@@ -30230,17 +30229,12 @@
      "id": "21",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-2",
-     "live": 68
+     "final": 70,
+     "won": true,
+     "record": "9-2"
     },
     "time": "10:00 PM",
-    "line": "BYU -6.5",
-    "live": {
-     "detail": "0:29 2nd",
-     "as_of": "12:17 AM"
-    }
+    "line": "BYU -6.5"
    },
    {
     "id": "401909756",
@@ -30248,7 +30242,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30261,17 +30255,16 @@
       "Chris C.",
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Washington",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 79,
      "opp_final": null,
      "opp_id": "264",
      "seed": null,
      "rank": null,
-     "record": "7-3",
-     "live": 79
+     "record": "8-3"
     },
     "home": {
      "team": "Washington",
@@ -30281,17 +30274,12 @@
      "id": "264",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-5",
-     "live": 70
+     "final": 70,
+     "won": false,
+     "record": "7-6"
     },
     "time": "10:00 PM",
-    "line": "BAY -7.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "12:17 AM"
-    }
+    "line": "BAY -7.5"
    }
   ]
  },
@@ -30906,5 +30894,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "12:17 AM"
+ "scores_updated": "12:28 AM"
 }
