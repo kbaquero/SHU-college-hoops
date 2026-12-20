@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 16:03 EST",
+ "updated": "2026-12-20 16:13 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30041,7 +30041,7 @@
      "seed": null,
      "rank": 16,
      "record": "8-3",
-     "live": 27
+     "live": 29
     },
     "home": {
      "team": "Virginia",
@@ -30054,13 +30054,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 32
+     "live": 34
     },
     "time": "3:00 PM",
     "line": "CONN -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "4:03 PM"
+     "detail": "18:30 2nd",
+     "as_of": "4:13 PM"
     }
    },
    {
@@ -30085,7 +30085,7 @@
      "final": null,
      "won": null,
      "record": "2-9",
-     "live": 17
+     "live": 22
     },
     "home": {
      "team": "Saint Louis",
@@ -30104,13 +30104,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 36
+     "live": 43
     },
     "time": "3:00 PM",
     "line": "SLU -29.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "4:03 PM"
+     "detail": "17:43 2nd",
+     "as_of": "4:13 PM"
     }
    },
    {
@@ -30194,7 +30194,8 @@
      "opp_id": "2633",
      "seed": null,
      "rank": null,
-     "record": "4-6"
+     "record": "4-6",
+     "live": 5
     },
     "home": {
      "team": "Tennessee",
@@ -30212,10 +30213,15 @@
      "opp_id": "2368",
      "seed": null,
      "rank": 25,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 4
     },
     "time": "4:00 PM",
-    "line": "TENN -28.5"
+    "line": "TENN -28.5",
+    "live": {
+     "detail": "16:23 1st",
+     "as_of": "4:13 PM"
+    }
    },
    {
     "id": "401925884",
@@ -32002,5 +32008,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "4:03 PM"
+ "scores_updated": "4:13 PM"
 }
