@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 22:27 EST",
+ "updated": "2026-12-19 22:37 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30122,7 +30122,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 56
+     "live": 58
     },
     "home": {
      "team": "St. John's",
@@ -30143,13 +30143,13 @@
      "seed": null,
      "rank": 14,
      "record": "10-2",
-     "live": 64
+     "live": 69
     },
     "time": "8:30 PM",
     "line": "SJU -11.5",
     "live": {
-     "detail": "5:49 2nd",
-     "as_of": "10:27 PM"
+     "detail": "2:12 2nd",
+     "as_of": "10:37 PM"
     }
    },
    {
@@ -30180,7 +30180,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 37
+     "live": 40
     },
     "home": {
      "team": "Cincinnati",
@@ -30193,13 +30193,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 45
+     "live": 47
     },
     "time": "9:00 PM",
     "line": "CIN -7.5",
     "live": {
-     "detail": "13:44 2nd",
-     "as_of": "10:27 PM"
+     "detail": "11:43 2nd",
+     "as_of": "10:37 PM"
     }
    },
    {
@@ -30283,7 +30283,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 11
+     "live": 18
     },
     "home": {
      "team": "Washington",
@@ -30296,13 +30296,13 @@
      "final": null,
      "won": null,
      "record": "7-5",
-     "live": 13
+     "live": 18
     },
     "time": "10:00 PM",
     "line": "BAY -7.5",
     "live": {
-     "detail": "9:17 1st",
-     "as_of": "10:27 PM"
+     "detail": "5:19 1st",
+     "as_of": "10:37 PM"
     }
    }
   ]
@@ -30918,5 +30918,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "10:27 PM"
+ "scores_updated": "10:37 PM"
 }
