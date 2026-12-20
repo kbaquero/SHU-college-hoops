@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 23:17 EST",
+ "updated": "2026-12-19 23:27 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30220,7 +30220,7 @@
      "seed": null,
      "rank": 24,
      "record": "10-2",
-     "live": 33
+     "live": 40
     },
     "home": {
      "team": "San Diego St.",
@@ -30238,8 +30238,8 @@
     "time": "10:00 PM",
     "line": "BYU -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "11:07 PM"
+     "detail": "16:28 2nd",
+     "as_of": "11:27 PM"
     }
    },
    {
@@ -30271,7 +30271,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 35
+     "live": 44
     },
     "home": {
      "team": "Washington",
@@ -30284,13 +30284,13 @@
      "final": null,
      "won": null,
      "record": "7-5",
-     "live": 36
+     "live": 38
     },
     "time": "10:00 PM",
     "line": "BAY -7.5",
     "live": {
-     "detail": "15:52 2nd",
-     "as_of": "11:17 PM"
+     "detail": "12:57 2nd",
+     "as_of": "11:27 PM"
     }
    }
   ]
@@ -30906,5 +30906,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "11:17 PM"
+ "scores_updated": "11:27 PM"
 }
