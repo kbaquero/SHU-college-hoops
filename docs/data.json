@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 18:52 EST",
+ "updated": "2026-12-19 19:02 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29791,7 +29791,7 @@
      "final": null,
      "won": null,
      "record": "2-10",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "Incarnate Word",
@@ -29810,13 +29810,13 @@
      "seed": null,
      "rank": null,
      "record": "1-11",
-     "live": 57
+     "live": 59
     },
     "time": "5:00 PM",
     "line": "UIW -4.5",
     "live": {
-     "detail": "4:37 2nd",
-     "as_of": "6:52 PM"
+     "detail": "1:56 2nd",
+     "as_of": "7:02 PM"
     }
    },
    {
@@ -29847,7 +29847,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 67
+     "live": 73
     },
     "home": {
      "team": "Lipscomb",
@@ -29866,13 +29866,13 @@
      "seed": null,
      "rank": null,
      "record": "5-9",
-     "live": 58
+     "live": 68
     },
     "time": "5:00 PM",
     "line": "LIP -4.5",
     "live": {
-     "detail": "7:56 2nd",
-     "as_of": "6:52 PM"
+     "detail": "3:59 2nd",
+     "as_of": "7:02 PM"
     }
    },
    {
@@ -29903,7 +29903,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 71
+     "live": 74
     },
     "home": {
      "team": "Samford",
@@ -29922,13 +29922,13 @@
      "seed": null,
      "rank": null,
      "record": "7-4",
-     "live": 71
+     "live": 72
     },
     "time": "5:00 PM",
     "line": "SAM -4.5",
     "live": {
-     "detail": "0:39 2nd",
-     "as_of": "6:52 PM"
+     "detail": "0:01 2nd",
+     "as_of": "7:02 PM"
     }
    },
    {
@@ -29964,7 +29964,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 21
+     "live": 25
     },
     "home": {
      "team": "Arizona",
@@ -29983,13 +29983,13 @@
      "seed": null,
      "rank": 11,
      "record": "9-2",
-     "live": 18
+     "live": 30
     },
     "time": "6:30 PM",
     "line": "ARIZ -6.5",
     "live": {
-     "detail": "11:17 1st",
-     "as_of": "6:52 PM"
+     "detail": "6:21 1st",
+     "as_of": "7:02 PM"
     }
    },
    {
@@ -30014,7 +30014,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 10
+     "live": 11
     },
     "home": {
      "team": "Marquette",
@@ -30033,13 +30033,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 17
+     "live": 23
     },
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "11:17 1st",
-     "as_of": "6:52 PM"
+     "detail": "7:45 1st",
+     "as_of": "7:02 PM"
     }
    },
    {
@@ -30924,5 +30924,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "6:52 PM"
+ "scores_updated": "7:02 PM"
 }
