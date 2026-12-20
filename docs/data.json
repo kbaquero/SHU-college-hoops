@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 16:33 EST",
+ "updated": "2026-12-20 16:43 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30041,7 +30041,7 @@
      "seed": null,
      "rank": 16,
      "record": "8-3",
-     "live": 34
+     "live": 42
     },
     "home": {
      "team": "Virginia",
@@ -30054,13 +30054,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 47
+     "live": 52
     },
     "time": "3:00 PM",
     "line": "CONN -3.5",
     "live": {
-     "detail": "12:03 2nd",
-     "as_of": "4:33 PM"
+     "detail": "10:02 2nd",
+     "as_of": "4:43 PM"
     }
    },
    {
@@ -30085,7 +30085,7 @@
      "final": null,
      "won": null,
      "record": "2-9",
-     "live": 35
+     "live": 41
     },
     "home": {
      "team": "Saint Louis",
@@ -30104,13 +30104,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 52
+     "live": 58
     },
     "time": "3:00 PM",
     "line": "SLU -29.5",
     "live": {
-     "detail": "11:20 2nd",
-     "as_of": "4:33 PM"
+     "detail": "7:42 2nd",
+     "as_of": "4:43 PM"
     }
    },
    {
@@ -30143,7 +30143,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 38
+     "live": 44
     },
     "home": {
      "team": "California",
@@ -30156,13 +30156,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 71
+     "live": 80
     },
     "time": "3:00 PM",
     "line": "CAL -23.5",
     "live": {
-     "detail": "13:14 2nd",
-     "as_of": "4:33 PM"
+     "detail": "10:02 2nd",
+     "as_of": "4:43 PM"
     }
    },
    {
@@ -30214,13 +30214,13 @@
      "seed": null,
      "rank": 25,
      "record": "9-3",
-     "live": 14
+     "live": 17
     },
     "time": "4:00 PM",
     "line": "TENN -28.5",
     "live": {
-     "detail": "8:52 1st",
-     "as_of": "4:33 PM"
+     "detail": "5:24 1st",
+     "as_of": "4:43 PM"
     }
    },
    {
@@ -32008,5 +32008,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "4:33 PM"
+ "scores_updated": "4:43 PM"
 }
