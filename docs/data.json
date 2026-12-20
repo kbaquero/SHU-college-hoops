@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 18:03 EST",
+ "updated": "2026-12-20 18:13 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30153,7 +30153,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30167,17 +30167,16 @@
       "Dan P.",
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Tennessee",
      "pts": 0,
-     "final": null,
+     "final": 33,
      "opp_final": null,
      "opp_id": "2633",
      "seed": null,
      "rank": null,
-     "record": "4-6",
-     "live": 30
+     "record": "4-7"
     },
     "home": {
      "team": "Tennessee",
@@ -30186,24 +30185,19 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Marist",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 62,
      "opp_final": null,
      "opp_id": "2368",
      "seed": null,
      "rank": 25,
-     "record": "9-3",
-     "live": 58
+     "record": "10-3"
     },
     "time": "4:00 PM",
-    "line": "TENN -28.5",
-    "live": {
-     "detail": "2:33 2nd",
-     "as_of": "6:03 PM"
-    }
+    "line": "TENN -28.5"
    },
    {
     "id": "401925884",
@@ -30227,7 +30221,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 0
+     "live": 7
     },
     "home": {
      "team": "Montana St.",
@@ -30246,13 +30240,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 3
+     "live": 19
     },
     "time": "6:00 PM",
     "line": "MTST -10.5",
     "live": {
-     "detail": "19:17 1st",
-     "as_of": "6:03 PM"
+     "detail": "14:42 1st",
+     "as_of": "6:13 PM"
     }
    },
    {
@@ -31996,5 +31990,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "6:03 PM"
+ "scores_updated": "6:13 PM"
 }
