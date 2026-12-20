@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 19:22 EST",
+ "updated": "2026-12-19 19:33 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30020,8 +30020,8 @@
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "0:44 1st",
-     "as_of": "7:22 PM"
+     "detail": "Halftime",
+     "as_of": "7:33 PM"
     }
    },
    {
@@ -30052,7 +30052,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 2
+     "live": 6
     },
     "home": {
      "team": "Mississippi",
@@ -30065,13 +30065,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 9
+     "live": 16
     },
     "time": "7:00 PM",
     "line": "MISS -5.5",
     "live": {
-     "detail": "14:16 1st",
-     "as_of": "7:22 PM"
+     "detail": "11:31 1st",
+     "as_of": "7:33 PM"
     }
    },
    {
@@ -30912,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "7:22 PM"
+ "scores_updated": "7:33 PM"
 }
