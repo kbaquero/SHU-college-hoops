@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 18:23 EST",
+ "updated": "2026-12-20 18:33 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30221,7 +30221,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 11
+     "live": 17
     },
     "home": {
      "team": "Montana St.",
@@ -30240,13 +30240,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 27
+     "live": 37
     },
     "time": "6:00 PM",
     "line": "MTST -10.5",
     "live": {
-     "detail": "9:35 1st",
-     "as_of": "6:23 PM"
+     "detail": "4:49 1st",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -31990,5 +31990,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "6:23 PM"
+ "scores_updated": "6:33 PM"
 }
