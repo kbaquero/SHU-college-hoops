@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 21:07 EST",
+ "updated": "2026-12-19 21:17 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30018,7 +30018,7 @@
     "tbd": false,
     "tv": "ESPNU",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30030,17 +30030,16 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Mississippi",
      "pts": 0,
-     "final": null,
+     "final": 66,
      "opp_final": null,
      "opp_id": "145",
      "seed": null,
      "rank": null,
-     "record": "9-3",
-     "live": 60
+     "record": "9-4"
     },
     "home": {
      "team": "Mississippi",
@@ -30050,17 +30049,12 @@
      "id": "145",
      "seed": null,
      "rank": 20,
-     "final": null,
-     "won": null,
-     "record": "10-1",
-     "live": 76
+     "final": 84,
+     "won": true,
+     "record": "11-1"
     },
     "time": "7:00 PM",
-    "line": "MISS -5.5",
-    "live": {
-     "detail": "3:22 2nd",
-     "as_of": "9:07 PM"
-    }
+    "line": "MISS -5.5"
    },
    {
     "id": "401920572",
@@ -30090,7 +30084,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 37
+     "live": 40
     },
     "home": {
      "team": "Creighton",
@@ -30108,8 +30102,8 @@
     "time": "8:00 PM",
     "line": "CREI -5.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:03 PM"
+     "detail": "18:48 2nd",
+     "as_of": "9:17 PM"
     }
    },
    {
@@ -30134,7 +30128,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 15
+     "live": 26
     },
     "home": {
      "team": "St. John's",
@@ -30155,13 +30149,13 @@
      "seed": null,
      "rank": 14,
      "record": "10-2",
-     "live": 20
+     "live": 28
     },
     "time": "8:30 PM",
     "line": "SJU -11.5",
     "live": {
-     "detail": "7:46 1st",
-     "as_of": "9:07 PM"
+     "detail": "4:18 1st",
+     "as_of": "9:17 PM"
     }
    },
    {
@@ -30191,7 +30185,8 @@
      "opp_id": "2132",
      "seed": null,
      "rank": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 10
     },
     "home": {
      "team": "Cincinnati",
@@ -30203,10 +30198,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "10-1"
+     "record": "10-1",
+     "live": 3
     },
     "time": "9:00 PM",
-    "line": "CIN -7.5"
+    "line": "CIN -7.5",
+    "live": {
+     "detail": "15:41 1st",
+     "as_of": "9:17 PM"
+    }
    },
    {
     "id": "401921677",
@@ -30252,7 +30252,7 @@
      "record": "8-2"
     },
     "time": "10:00 PM",
-    "line": "BYU -6.5"
+    "line": "BYU -5.5"
    },
    {
     "id": "401909756",
@@ -30912,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "9:07 PM"
+ "scores_updated": "9:17 PM"
 }
