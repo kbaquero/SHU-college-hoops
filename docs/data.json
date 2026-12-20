@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 19:33 EST",
+ "updated": "2026-12-19 19:43 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29946,7 +29946,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 37
+     "live": 42
     },
     "home": {
      "team": "Arizona",
@@ -29965,13 +29965,13 @@
      "seed": null,
      "rank": 11,
      "record": "9-2",
-     "live": 44
+     "live": 48
     },
     "time": "6:30 PM",
     "line": "ARIZ -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:22 PM"
+     "detail": "16:57 2nd",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -30020,8 +30020,8 @@
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:33 PM"
+     "detail": "19:40 2nd",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -30052,7 +30052,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 6
+     "live": 11
     },
     "home": {
      "team": "Mississippi",
@@ -30065,13 +30065,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 16
+     "live": 23
     },
     "time": "7:00 PM",
     "line": "MISS -5.5",
     "live": {
-     "detail": "11:31 1st",
-     "as_of": "7:33 PM"
+     "detail": "7:19 1st",
+     "as_of": "7:43 PM"
     }
    },
    {
@@ -30912,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "7:33 PM"
+ "scores_updated": "7:43 PM"
 }
