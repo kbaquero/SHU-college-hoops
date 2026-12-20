@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 22:37 EST",
+ "updated": "2026-12-19 22:47 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30106,7 +30106,7 @@
     "tbd": false,
     "tv": "Peacock",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -30119,10 +30119,9 @@
      "id": "305",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-3",
-     "live": 58
+     "final": 61,
+     "won": false,
+     "record": "8-4"
     },
     "home": {
      "team": "St. John's",
@@ -30133,24 +30132,19 @@
       "Mike L.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "DePaul",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 72,
      "opp_final": null,
      "opp_id": "305",
      "seed": null,
      "rank": 14,
-     "record": "10-2",
-     "live": 69
+     "record": "11-2"
     },
     "time": "8:30 PM",
-    "line": "SJU -11.5",
-    "live": {
-     "detail": "2:12 2nd",
-     "as_of": "10:37 PM"
-    }
+    "line": "SJU -11.5"
    },
    {
     "id": "401918081",
@@ -30180,7 +30174,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 40
+     "live": 43
     },
     "home": {
      "team": "Cincinnati",
@@ -30193,13 +30187,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 47
+     "live": 52
     },
     "time": "9:00 PM",
     "line": "CIN -7.5",
     "live": {
-     "detail": "11:43 2nd",
-     "as_of": "10:37 PM"
+     "detail": "7:14 2nd",
+     "as_of": "10:47 PM"
     }
    },
    {
@@ -30232,7 +30226,7 @@
      "seed": null,
      "rank": 24,
      "record": "10-2",
-     "live": 2
+     "live": 24
     },
     "home": {
      "team": "San Diego St.",
@@ -30245,13 +30239,13 @@
      "final": null,
      "won": null,
      "record": "8-2",
-     "live": 11
+     "live": 31
     },
     "time": "10:00 PM",
     "line": "BYU -6.5",
     "live": {
-     "detail": "15:54 1st",
-     "as_of": "10:17 PM"
+     "detail": "4:52 1st",
+     "as_of": "10:47 PM"
     }
    },
    {
@@ -30283,7 +30277,7 @@
      "seed": null,
      "rank": null,
      "record": "7-3",
-     "live": 18
+     "live": 22
     },
     "home": {
      "team": "Washington",
@@ -30296,13 +30290,13 @@
      "final": null,
      "won": null,
      "record": "7-5",
-     "live": 18
+     "live": 27
     },
     "time": "10:00 PM",
     "line": "BAY -7.5",
     "live": {
-     "detail": "5:19 1st",
-     "as_of": "10:37 PM"
+     "detail": "2:21 1st",
+     "as_of": "10:47 PM"
     }
    }
   ]
@@ -30918,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "10:37 PM"
+ "scores_updated": "10:47 PM"
 }
