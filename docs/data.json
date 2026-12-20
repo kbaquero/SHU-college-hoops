@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 15:13 EST",
+ "updated": "2026-12-20 15:23 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29843,7 +29843,7 @@
      "final": null,
      "won": null,
      "record": "4-9",
-     "live": 31
+     "live": 35
     },
     "home": {
      "team": "Georgia",
@@ -29862,13 +29862,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 44
+     "live": 50
     },
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "14:34 2nd",
-     "as_of": "3:13 PM"
+     "detail": "10:53 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -29899,7 +29899,7 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 47
+     "live": 53
     },
     "home": {
      "team": "FIU",
@@ -29912,13 +29912,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 66
+     "live": 71
     },
     "time": "2:00 PM",
     "line": "FIU -10.5",
     "live": {
-     "detail": "15:01 2nd",
-     "as_of": "3:13 PM"
+     "detail": "11:55 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -29943,7 +29943,7 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 37
+     "live": 45
     },
     "home": {
      "team": "North Dakota St.",
@@ -29962,13 +29962,13 @@
      "seed": null,
      "rank": null,
      "record": "4-11",
-     "live": 55
+     "live": 62
     },
     "time": "2:00 PM",
     "line": "NDSU -7.5",
     "live": {
-     "detail": "15:38 2nd",
-     "as_of": "3:13 PM"
+     "detail": "11:48 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -30004,7 +30004,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 38
+     "live": 51
     },
     "home": {
      "team": "Robert Morris",
@@ -30023,13 +30023,13 @@
      "seed": null,
      "rank": null,
      "record": "3-9",
-     "live": 27
+     "live": 30
     },
     "time": "2:00 PM",
     "line": "UVM -1.5",
     "live": {
-     "detail": "16:23 2nd",
-     "as_of": "3:13 PM"
+     "detail": "11:59 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -30065,7 +30065,7 @@
      "seed": null,
      "rank": 16,
      "record": "8-3",
-     "live": 7
+     "live": 13
     },
     "home": {
      "team": "Virginia",
@@ -30078,13 +30078,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 10
+     "live": 17
     },
     "time": "3:00 PM",
     "line": "CONN -3.5",
     "live": {
-     "detail": "14:30 1st",
-     "as_of": "3:13 PM"
+     "detail": "11:42 1st",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -30109,7 +30109,7 @@
      "final": null,
      "won": null,
      "record": "2-9",
-     "live": 0
+     "live": 3
     },
     "home": {
      "team": "Saint Louis",
@@ -30128,13 +30128,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 9
+     "live": 16
     },
     "time": "3:00 PM",
     "line": "SLU -29.5",
     "live": {
-     "detail": "16:25 1st",
-     "as_of": "3:13 PM"
+     "detail": "12:20 1st",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -30167,7 +30167,7 @@
      "seed": null,
      "rank": null,
      "record": "2-10",
-     "live": 1
+     "live": 5
     },
     "home": {
      "team": "California",
@@ -30180,13 +30180,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 10
+     "live": 16
     },
     "time": "3:00 PM",
     "line": "CAL -23.5",
     "live": {
-     "detail": "14:59 1st",
-     "as_of": "3:13 PM"
+     "detail": "11:37 1st",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -32026,5 +32026,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "3:13 PM"
+ "scores_updated": "3:23 PM"
 }
