@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 12:53 EST",
+ "updated": "2026-12-20 13:03 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29797,7 +29797,7 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 41
+     "live": 45
     },
     "home": {
      "team": "Colgate",
@@ -29818,13 +29818,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 54
+     "live": 62
     },
     "time": "12:00 PM",
     "line": "SIE -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "12:43 PM"
+     "detail": "16:55 2nd",
+     "as_of": "1:03 PM"
     }
    },
    {
@@ -31990,5 +31990,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "12:53 PM"
+ "scores_updated": "1:03 PM"
 }
