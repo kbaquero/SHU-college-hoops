@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:33 EST",
+ "updated": "2026-12-20 14:43 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29843,7 +29843,7 @@
      "final": null,
      "won": null,
      "record": "4-9",
-     "live": 14
+     "live": 24
     },
     "home": {
      "team": "Georgia",
@@ -29862,13 +29862,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 27
+     "live": 34
     },
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "5:38 1st",
-     "as_of": "2:33 PM"
+     "detail": "0:00 1st",
+     "as_of": "2:43 PM"
     }
    },
    {
@@ -29899,7 +29899,7 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 29
+     "live": 33
     },
     "home": {
      "team": "FIU",
@@ -29912,13 +29912,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 38
+     "live": 46
     },
     "time": "2:00 PM",
     "line": "FIU -10.5",
     "live": {
-     "detail": "5:05 1st",
-     "as_of": "2:33 PM"
+     "detail": "1:47 1st",
+     "as_of": "2:43 PM"
     }
    },
    {
@@ -29943,7 +29943,7 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 19
+     "live": 24
     },
     "home": {
      "team": "North Dakota St.",
@@ -29962,13 +29962,13 @@
      "seed": null,
      "rank": null,
      "record": "4-11",
-     "live": 25
+     "live": 36
     },
     "time": "2:00 PM",
     "line": "NDSU -7.5",
     "live": {
-     "detail": "6:01 1st",
-     "as_of": "2:33 PM"
+     "detail": "2:05 1st",
+     "as_of": "2:43 PM"
     }
    },
    {
@@ -30023,13 +30023,13 @@
      "seed": null,
      "rank": null,
      "record": "3-9",
-     "live": 21
+     "live": 24
     },
     "time": "2:00 PM",
     "line": "UVM -1.5",
     "live": {
-     "detail": "4:02 1st",
-     "as_of": "2:33 PM"
+     "detail": "2:12 1st",
+     "as_of": "2:43 PM"
     }
    },
    {
@@ -32008,5 +32008,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "2:33 PM"
+ "scores_updated": "2:43 PM"
 }
