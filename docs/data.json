@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 13:43 EST",
+ "updated": "2026-12-20 13:53 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29774,7 +29774,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29787,17 +29787,16 @@
       "Drew & Bob D.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Colgate",
      "pts": 0,
-     "final": null,
+     "final": 82,
      "opp_final": null,
      "opp_id": "2142",
      "seed": null,
      "rank": null,
-     "record": "10-3",
-     "live": 77
+     "record": "10-4"
     },
     "home": {
      "team": "Colgate",
@@ -29808,24 +29807,19 @@
       "Jason H.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Siena",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 102,
      "opp_final": null,
      "opp_id": "2561",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 94
+     "record": "7-6"
     },
     "time": "12:00 PM",
-    "line": "SIE -3.5",
-    "live": {
-     "detail": "2:45 2nd",
-     "as_of": "1:43 PM"
-    }
+    "line": "SIE -3.5"
    },
    {
     "id": "401906789",
@@ -31990,5 +31984,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "1:43 PM"
+ "scores_updated": "1:53 PM"
 }
