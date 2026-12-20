@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 19:02 EST",
+ "updated": "2026-12-19 19:12 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29775,7 +29775,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -29788,10 +29788,9 @@
      "id": "2447",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "2-10",
-     "live": 56
+     "final": 64,
+     "won": true,
+     "record": "3-10"
     },
     "home": {
      "team": "Incarnate Word",
@@ -29800,24 +29799,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Nicholls",
      "pts": 0,
-     "final": null,
+     "final": 62,
      "opp_final": null,
      "opp_id": "2447",
      "seed": null,
      "rank": null,
-     "record": "1-11",
-     "live": 59
+     "record": "1-12"
     },
     "time": "5:00 PM",
-    "line": "UIW -4.5",
-    "live": {
-     "detail": "1:56 2nd",
-     "as_of": "7:02 PM"
-    }
+    "line": "UIW -4.5"
    },
    {
     "id": "401920714",
@@ -29847,7 +29841,7 @@
      "seed": null,
      "rank": null,
      "record": "5-8",
-     "live": 73
+     "live": 81
     },
     "home": {
      "team": "Lipscomb",
@@ -29866,13 +29860,13 @@
      "seed": null,
      "rank": null,
      "record": "5-9",
-     "live": 68
+     "live": 76
     },
     "time": "5:00 PM",
     "line": "LIP -4.5",
     "live": {
-     "detail": "3:59 2nd",
-     "as_of": "7:02 PM"
+     "detail": "0:42 2nd",
+     "as_of": "7:12 PM"
     }
    },
    {
@@ -29881,7 +29875,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -29893,17 +29887,16 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Samford",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 74,
      "opp_final": null,
      "opp_id": "2535",
      "seed": null,
      "rank": null,
-     "record": "6-7",
-     "live": 74
+     "record": "7-7"
     },
     "home": {
      "team": "Samford",
@@ -29912,24 +29905,19 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Wofford",
      "pts": 0,
-     "final": null,
+     "final": 72,
      "opp_final": null,
      "opp_id": "2747",
      "seed": null,
      "rank": null,
-     "record": "7-4",
-     "live": 72
+     "record": "7-5"
     },
     "time": "5:00 PM",
-    "line": "SAM -4.5",
-    "live": {
-     "detail": "0:01 2nd",
-     "as_of": "7:02 PM"
-    }
+    "line": "SAM -4.5"
    },
    {
     "id": "401909747",
@@ -29964,7 +29952,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 25
+     "live": 31
     },
     "home": {
      "team": "Arizona",
@@ -29983,13 +29971,13 @@
      "seed": null,
      "rank": 11,
      "record": "9-2",
-     "live": 30
+     "live": 36
     },
     "time": "6:30 PM",
     "line": "ARIZ -6.5",
     "live": {
-     "detail": "6:21 1st",
-     "as_of": "7:02 PM"
+     "detail": "3:19 1st",
+     "as_of": "7:12 PM"
     }
    },
    {
@@ -30014,7 +30002,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 11
+     "live": 14
     },
     "home": {
      "team": "Marquette",
@@ -30033,13 +30021,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 23
+     "live": 29
     },
     "time": "6:30 PM",
     "line": "MARQ -6.5",
     "live": {
-     "detail": "7:45 1st",
-     "as_of": "7:02 PM"
+     "detail": "4:35 1st",
+     "as_of": "7:12 PM"
     }
    },
    {
@@ -30069,7 +30057,8 @@
      "opp_id": "145",
      "seed": null,
      "rank": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 0
     },
     "home": {
      "team": "Mississippi",
@@ -30081,10 +30070,15 @@
      "rank": 20,
      "final": null,
      "won": null,
-     "record": "10-1"
+     "record": "10-1",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "MISS -5.5"
+    "line": "MISS -5.5",
+    "live": {
+     "detail": "17:54 1st",
+     "as_of": "7:12 PM"
+    }
    },
    {
     "id": "401920572",
@@ -30924,5 +30918,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "7:02 PM"
+ "scores_updated": "7:12 PM"
 }
