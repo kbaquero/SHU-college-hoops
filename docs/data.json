@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 21:47 EST",
+ "updated": "2026-12-19 21:57 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30084,7 +30084,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 63
+     "live": 70
     },
     "home": {
      "team": "Creighton",
@@ -30097,13 +30097,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 70
+     "live": 75
     },
     "time": "8:00 PM",
     "line": "CREI -5.5",
     "live": {
-     "detail": "7:51 2nd",
-     "as_of": "9:47 PM"
+     "detail": "4:16 2nd",
+     "as_of": "9:57 PM"
     }
    },
    {
@@ -30128,7 +30128,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 38
+     "live": 40
     },
     "home": {
      "team": "St. John's",
@@ -30149,13 +30149,13 @@
      "seed": null,
      "rank": 14,
      "record": "10-2",
-     "live": 34
+     "live": 44
     },
     "time": "8:30 PM",
     "line": "SJU -11.5",
     "live": {
-     "detail": "18:48 2nd",
-     "as_of": "9:47 PM"
+     "detail": "15:22 2nd",
+     "as_of": "9:57 PM"
     }
    },
    {
@@ -30186,7 +30186,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 26
+     "live": 31
     },
     "home": {
      "team": "Cincinnati",
@@ -30199,13 +30199,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 26
+     "live": 31
     },
     "time": "9:00 PM",
     "line": "CIN -7.5",
     "live": {
-     "detail": "3:02 1st",
-     "as_of": "9:47 PM"
+     "detail": "Halftime",
+     "as_of": "9:57 PM"
     }
    },
    {
@@ -30252,7 +30252,7 @@
      "record": "8-2"
     },
     "time": "10:00 PM",
-    "line": "BYU -5.5"
+    "line": "BYU -6.5"
    },
    {
     "id": "401909756",
@@ -30912,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "9:47 PM"
+ "scores_updated": "9:57 PM"
 }
