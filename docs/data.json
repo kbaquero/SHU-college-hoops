@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:33 EST",
+ "updated": "2026-12-19 20:43 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -29919,7 +29919,7 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29936,17 +29936,16 @@
       "Ben D.",
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Arizona",
      "pts": 0,
-     "final": null,
+     "final": 72,
      "opp_final": null,
      "opp_id": "12",
      "seed": null,
      "rank": null,
-     "record": "8-3",
-     "live": 72
+     "record": "8-4"
     },
     "home": {
      "team": "Arizona",
@@ -29955,24 +29954,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Arkansas",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 81,
      "opp_final": null,
      "opp_id": "8",
      "seed": null,
      "rank": 11,
-     "record": "9-2",
-     "live": 80
+     "record": "10-2"
     },
     "time": "6:30 PM",
-    "line": "ARIZ -6.5",
-    "live": {
-     "detail": "0:33 2nd",
-     "as_of": "8:33 PM"
-    }
+    "line": "ARIZ -6.5"
    },
    {
     "id": "401920573",
@@ -29980,7 +29974,7 @@
     "tbd": false,
     "tv": "NBCSN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -29993,10 +29987,9 @@
      "id": "2752",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "9-3",
-     "live": 53
+     "final": 53,
+     "won": false,
+     "record": "9-4"
     },
     "home": {
      "team": "Marquette",
@@ -30005,24 +29998,19 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Xavier",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 75,
      "opp_final": null,
      "opp_id": "2752",
      "seed": null,
      "rank": null,
-     "record": "8-4",
-     "live": 73
+     "record": "9-4"
     },
     "time": "6:30 PM",
-    "line": "MARQ -6.5",
-    "live": {
-     "detail": "1:25 2nd",
-     "as_of": "8:33 PM"
-    }
+    "line": "MARQ -6.5"
    },
    {
     "id": "401918964",
@@ -30052,7 +30040,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 43
+     "live": 47
     },
     "home": {
      "team": "Mississippi",
@@ -30065,13 +30053,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 57
+     "live": 60
     },
     "time": "7:00 PM",
     "line": "MISS -5.5",
     "live": {
-     "detail": "12:42 2nd",
-     "as_of": "8:33 PM"
+     "detail": "11:11 2nd",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -30102,7 +30090,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 23
+     "live": 26
     },
     "home": {
      "team": "Creighton",
@@ -30115,13 +30103,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 30
+     "live": 34
     },
     "time": "8:00 PM",
     "line": "CREI -5.5",
     "live": {
-     "detail": "7:33 1st",
-     "as_of": "8:33 PM"
+     "detail": "4:31 1st",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -30146,7 +30134,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 0
+     "live": 4
     },
     "home": {
      "team": "St. John's",
@@ -30167,13 +30155,13 @@
      "seed": null,
      "rank": 14,
      "record": "10-2",
-     "live": 0
+     "live": 6
     },
     "time": "8:30 PM",
     "line": "SJU -11.5",
     "live": {
-     "detail": "19:58 1st",
-     "as_of": "8:33 PM"
+     "detail": "15:04 1st",
+     "as_of": "8:43 PM"
     }
    },
    {
@@ -30924,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "8:33 PM"
+ "scores_updated": "8:43 PM"
 }
