@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:53 EST",
+ "updated": "2026-12-19 21:03 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30040,7 +30040,7 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 52
+     "live": 60
     },
     "home": {
      "team": "Mississippi",
@@ -30053,13 +30053,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 69
+     "live": 74
     },
     "time": "7:00 PM",
     "line": "MISS -5.5",
     "live": {
-     "detail": "7:28 2nd",
-     "as_of": "8:53 PM"
+     "detail": "4:00 2nd",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -30090,7 +30090,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 34
+     "live": 37
     },
     "home": {
      "team": "Creighton",
@@ -30103,13 +30103,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 42
+     "live": 46
     },
     "time": "8:00 PM",
     "line": "CREI -5.5",
     "live": {
-     "detail": "1:14 1st",
-     "as_of": "8:53 PM"
+     "detail": "Halftime",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -30134,7 +30134,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 8
+     "live": 15
     },
     "home": {
      "team": "St. John's",
@@ -30155,13 +30155,13 @@
      "seed": null,
      "rank": 14,
      "record": "10-2",
-     "live": 15
+     "live": 17
     },
     "time": "8:30 PM",
     "line": "SJU -11.5",
     "live": {
-     "detail": "11:59 1st",
-     "as_of": "8:53 PM"
+     "detail": "8:49 1st",
+     "as_of": "9:03 PM"
     }
    },
    {
@@ -30912,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "8:53 PM"
+ "scores_updated": "9:03 PM"
 }
