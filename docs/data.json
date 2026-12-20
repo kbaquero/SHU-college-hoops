@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 21:57 EST",
+ "updated": "2026-12-19 22:07 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30084,7 +30084,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 70
+     "live": 74
     },
     "home": {
      "team": "Creighton",
@@ -30097,13 +30097,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 75
+     "live": 82
     },
     "time": "8:00 PM",
     "line": "CREI -5.5",
     "live": {
-     "detail": "4:16 2nd",
-     "as_of": "9:57 PM"
+     "detail": "0:53 2nd",
+     "as_of": "10:07 PM"
     }
    },
    {
@@ -30128,7 +30128,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 40
+     "live": 42
     },
     "home": {
      "team": "St. John's",
@@ -30149,13 +30149,13 @@
      "seed": null,
      "rank": 14,
      "record": "10-2",
-     "live": 44
+     "live": 52
     },
     "time": "8:30 PM",
     "line": "SJU -11.5",
     "live": {
-     "detail": "15:22 2nd",
-     "as_of": "9:57 PM"
+     "detail": "12:34 2nd",
+     "as_of": "10:07 PM"
     }
    },
    {
@@ -30237,7 +30237,8 @@
      "opp_id": "21",
      "seed": null,
      "rank": 24,
-     "record": "10-2"
+     "record": "10-2",
+     "live": 2
     },
     "home": {
      "team": "San Diego St.",
@@ -30249,10 +30250,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-2"
+     "record": "8-2",
+     "live": 10
     },
     "time": "10:00 PM",
-    "line": "BYU -6.5"
+    "line": "BYU -6.5",
+    "live": {
+     "detail": "17:00 1st",
+     "as_of": "10:07 PM"
+    }
    },
    {
     "id": "401909756",
@@ -30282,7 +30288,8 @@
      "opp_id": "264",
      "seed": null,
      "rank": null,
-     "record": "7-3"
+     "record": "7-3",
+     "live": 0
     },
     "home": {
      "team": "Washington",
@@ -30294,10 +30301,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-5"
+     "record": "7-5",
+     "live": 7
     },
     "time": "10:00 PM",
-    "line": "BAY -7.5"
+    "line": "BAY -7.5",
+    "live": {
+     "detail": "16:37 1st",
+     "as_of": "10:07 PM"
+    }
    }
   ]
  },
@@ -30912,5 +30924,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "9:57 PM"
+ "scores_updated": "10:07 PM"
 }
