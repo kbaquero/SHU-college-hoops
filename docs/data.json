@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 15:43 EST",
+ "updated": "2026-12-20 15:53 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -29843,7 +29843,7 @@
      "final": null,
      "won": null,
      "record": "4-9",
-     "live": 47
+     "live": 50
     },
     "home": {
      "team": "Georgia",
@@ -29862,13 +29862,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 67
+     "live": 71
     },
     "time": "2:00 PM",
     "line": "UGA -29.5",
     "live": {
-     "detail": "3:35 2nd",
-     "as_of": "3:43 PM"
+     "detail": "0:00 2nd",
+     "as_of": "3:53 PM"
     }
    },
    {
@@ -29899,7 +29899,7 @@
      "seed": null,
      "rank": null,
      "record": "6-5",
-     "live": 61
+     "live": 69
     },
     "home": {
      "team": "FIU",
@@ -29912,13 +29912,13 @@
      "final": null,
      "won": null,
      "record": "7-4",
-     "live": 89
+     "live": 93
     },
     "time": "2:00 PM",
     "line": "FIU -10.5",
     "live": {
-     "detail": "5:30 2nd",
-     "as_of": "3:43 PM"
+     "detail": "0:30 2nd",
+     "as_of": "3:53 PM"
     }
    },
    {
@@ -29927,7 +29927,7 @@
     "tbd": false,
     "tv": "WDAY, Summit League Network, Midco Sports Plus",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29940,10 +29940,9 @@
      "id": "304",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-8",
-     "live": 63
+     "final": 68,
+     "won": false,
+     "record": "4-9"
     },
     "home": {
      "team": "North Dakota St.",
@@ -29952,24 +29951,19 @@
      "owners": [
       "Jason H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Idaho St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "304",
      "seed": null,
      "rank": null,
-     "record": "4-11",
-     "live": 84
+     "record": "5-11"
     },
     "time": "2:00 PM",
-    "line": "NDSU -7.5",
-    "live": {
-     "detail": "2:55 2nd",
-     "as_of": "3:43 PM"
-    }
+    "line": "NDSU -7.5"
    },
    {
     "id": "401920699",
@@ -29977,7 +29971,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -29994,17 +29988,16 @@
       "Sean P.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Robert Morris",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 74,
      "opp_final": null,
      "opp_id": "2523",
      "seed": null,
      "rank": null,
-     "record": "4-10",
-     "live": 72
+     "record": "5-10"
     },
     "home": {
      "team": "Robert Morris",
@@ -30013,24 +30006,19 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Vermont",
      "pts": 0,
-     "final": null,
+     "final": 43,
      "opp_final": null,
      "opp_id": "261",
      "seed": null,
      "rank": null,
-     "record": "3-9",
-     "live": 40
+     "record": "3-10"
     },
     "time": "2:00 PM",
-    "line": "UVM -1.5",
-    "live": {
-     "detail": "3:38 2nd",
-     "as_of": "3:43 PM"
-    }
+    "line": "UVM -1.5"
    },
    {
     "id": "401920433",
@@ -30065,7 +30053,7 @@
      "seed": null,
      "rank": 16,
      "record": "8-3",
-     "live": 20
+     "live": 27
     },
     "home": {
      "team": "Virginia",
@@ -30078,13 +30066,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 26
+     "live": 32
     },
     "time": "3:00 PM",
     "line": "CONN -3.5",
     "live": {
-     "detail": "4:02 1st",
-     "as_of": "3:43 PM"
+     "detail": "0:33 1st",
+     "as_of": "3:53 PM"
     }
    },
    {
@@ -30109,7 +30097,7 @@
      "final": null,
      "won": null,
      "record": "2-9",
-     "live": 13
+     "live": 17
     },
     "home": {
      "team": "Saint Louis",
@@ -30128,13 +30116,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 31
+     "live": 36
     },
     "time": "3:00 PM",
     "line": "SLU -29.5",
     "live": {
-     "detail": "3:24 1st",
-     "as_of": "3:43 PM"
+     "detail": "0:04 1st",
+     "as_of": "3:53 PM"
     }
    },
    {
@@ -30180,13 +30168,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 38
+     "live": 49
     },
     "time": "3:00 PM",
     "line": "CAL -23.5",
     "live": {
-     "detail": "4:38 1st",
-     "as_of": "3:43 PM"
+     "detail": "1:41 1st",
+     "as_of": "3:53 PM"
     }
    },
    {
@@ -32026,5 +32014,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "3:43 PM"
+ "scores_updated": "3:53 PM"
 }
