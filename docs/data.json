@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 21:03 EST",
+ "updated": "2026-12-19 21:07 EST",
  "through": "Fri, Dec 18",
  "season": 2027,
  "standings": [
@@ -30053,13 +30053,13 @@
      "final": null,
      "won": null,
      "record": "10-1",
-     "live": 74
+     "live": 76
     },
     "time": "7:00 PM",
     "line": "MISS -5.5",
     "live": {
-     "detail": "4:00 2nd",
-     "as_of": "9:03 PM"
+     "detail": "3:22 2nd",
+     "as_of": "9:07 PM"
     }
    },
    {
@@ -30155,13 +30155,13 @@
      "seed": null,
      "rank": 14,
      "record": "10-2",
-     "live": 17
+     "live": 20
     },
     "time": "8:30 PM",
     "line": "SJU -11.5",
     "live": {
-     "detail": "8:49 1st",
-     "as_of": "9:03 PM"
+     "detail": "7:46 1st",
+     "as_of": "9:07 PM"
     }
    },
    {
@@ -30912,5 +30912,5 @@
   "date": "2026-12-19",
   "id": "401920571"
  },
- "scores_updated": "9:03 PM"
+ "scores_updated": "9:07 PM"
 }
