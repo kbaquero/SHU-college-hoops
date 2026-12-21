@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 23:39 EST",
+ "updated": "2026-12-20 23:49 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30365,7 +30365,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 59
+     "live": 66
     },
     "home": {
      "team": "UTEP",
@@ -30378,13 +30378,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 72
+     "live": 80
     },
     "time": "9:00 PM",
     "line": "UTEP -6.5",
     "live": {
-     "detail": "4:01 2nd",
-     "as_of": "11:39 PM"
+     "detail": "0:35 2nd",
+     "as_of": "11:49 PM"
     }
    },
    {
@@ -30415,7 +30415,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 49
+     "live": 53
     },
     "home": {
      "team": "Hawaii",
@@ -30428,13 +30428,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 44
+     "live": 54
     },
     "time": "10:00 PM",
     "line": "HAW -1.5",
     "live": {
-     "detail": "9:19 2nd",
-     "as_of": "11:39 PM"
+     "detail": "5:55 2nd",
+     "as_of": "11:49 PM"
     }
    }
   ]
@@ -31996,5 +31996,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "11:39 PM"
+ "scores_updated": "11:49 PM"
 }
