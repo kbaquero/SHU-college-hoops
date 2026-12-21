@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 15:54 EST",
+ "updated": "2026-12-21 16:04 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30393,7 +30393,7 @@
      "seed": null,
      "rank": null,
      "record": "5-9",
-     "live": 49
+     "live": 61
     },
     "home": {
      "team": "Notre Dame",
@@ -30406,13 +30406,13 @@
      "final": null,
      "won": null,
      "record": "10-3",
-     "live": 73
+     "live": 77
     },
     "time": "2:00 PM",
     "line": "ND -26.5",
     "live": {
-     "detail": "6:41 2nd",
-     "as_of": "3:54 PM"
+     "detail": "2:50 2nd",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -30514,8 +30514,8 @@
     "time": "3:00 PM",
     "line": "KC -3.5",
     "live": {
-     "detail": "1:17 1st",
-     "as_of": "3:54 PM"
+     "detail": "Halftime",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -30539,7 +30539,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "2-8"
+     "record": "2-8",
+     "live": 2
     },
     "home": {
      "team": "Michigan",
@@ -30561,10 +30562,15 @@
      "opp_id": "2174",
      "seed": null,
      "rank": null,
-     "record": "7-5"
+     "record": "7-5",
+     "live": 1
     },
     "time": "4:00 PM",
-    "line": "MICH -35.5"
+    "line": "MICH -35.5",
+    "live": {
+     "detail": "18:24 1st",
+     "as_of": "4:04 PM"
+    }
    },
    {
     "id": "401921829",
@@ -31910,5 +31916,5 @@
   "date": "2026-12-21",
   "id": "401920987"
  },
- "scores_updated": "3:54 PM"
+ "scores_updated": "4:04 PM"
 }
