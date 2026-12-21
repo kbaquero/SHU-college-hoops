@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 14:34 EST",
+ "updated": "2026-12-21 14:44 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30295,7 +30295,7 @@
      "final": null,
      "won": null,
      "record": "5-9",
-     "live": 54
+     "live": 60
     },
     "home": {
      "team": "Miami FL",
@@ -30317,13 +30317,13 @@
      "seed": null,
      "rank": 19,
      "record": "10-3",
-     "live": 75
+     "live": 86
     },
     "time": "1:00 PM",
     "line": "MIA -40.5",
     "live": {
-     "detail": "9:29 2nd",
-     "as_of": "2:34 PM"
+     "detail": "4:58 2nd",
+     "as_of": "2:44 PM"
     }
    },
    {
@@ -30349,7 +30349,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "Morehead St.",
@@ -30368,13 +30368,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 94
+     "live": 116
     },
     "time": "1:00 PM",
     "line": "",
     "live": {
-     "detail": "7:00 2nd",
-     "as_of": "2:34 PM"
+     "detail": "0:55 2nd",
+     "as_of": "2:44 PM"
     }
    },
    {
@@ -30405,7 +30405,7 @@
      "seed": null,
      "rank": null,
      "record": "5-9",
-     "live": 17
+     "live": 23
     },
     "home": {
      "team": "Notre Dame",
@@ -30418,13 +30418,13 @@
      "final": null,
      "won": null,
      "record": "10-3",
-     "live": 27
+     "live": 34
     },
     "time": "2:00 PM",
     "line": "ND -26.5",
     "live": {
-     "detail": "6:30 1st",
-     "as_of": "2:34 PM"
+     "detail": "2:37 1st",
+     "as_of": "2:44 PM"
     }
    },
    {
@@ -31910,5 +31910,5 @@
   "date": "2026-12-21",
   "id": "401920987"
  },
- "scores_updated": "2:34 PM"
+ "scores_updated": "2:44 PM"
 }
