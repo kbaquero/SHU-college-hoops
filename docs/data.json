@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 18:53 EST",
+ "updated": "2026-12-20 19:03 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30221,7 +30221,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 17
+     "live": 21
     },
     "home": {
      "team": "Montana St.",
@@ -30240,13 +30240,13 @@
      "seed": null,
      "rank": null,
      "record": "5-6",
-     "live": 52
+     "live": 59
     },
     "time": "6:00 PM",
     "line": "MTST -10.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:53 PM"
+     "detail": "17:27 2nd",
+     "as_of": "7:03 PM"
     }
    },
    {
@@ -30270,7 +30270,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 2
     },
     "home": {
      "team": "Arizona St.",
@@ -30292,10 +30293,15 @@
      "opp_id": "301",
      "seed": null,
      "rank": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "ASU -13.5"
+    "line": "ASU -13.5",
+    "live": {
+     "detail": "19:04 1st",
+     "as_of": "7:03 PM"
+    }
    },
    {
     "id": "401913533",
@@ -31990,5 +31996,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "6:53 PM"
+ "scores_updated": "7:03 PM"
 }
