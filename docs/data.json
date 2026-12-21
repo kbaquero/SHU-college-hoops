@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 23:49 EST",
+ "updated": "2026-12-20 23:59 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30341,7 +30341,7 @@
     "tbd": false,
     "tv": "MW+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30355,17 +30355,16 @@
       "Sean P.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "UTEP",
      "pts": 0,
-     "final": null,
+     "final": 67,
      "opp_final": null,
      "opp_id": "2638",
      "seed": null,
      "rank": null,
-     "record": "7-6",
-     "live": 66
+     "record": "7-7"
     },
     "home": {
      "team": "UTEP",
@@ -30375,17 +30374,12 @@
      "id": "2638",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-3",
-     "live": 80
+     "final": 80,
+     "won": true,
+     "record": "8-3"
     },
     "time": "9:00 PM",
-    "line": "UTEP -6.5",
-    "live": {
-     "detail": "0:35 2nd",
-     "as_of": "11:49 PM"
-    }
+    "line": "UTEP -6.5"
    },
    {
     "id": "401929008",
@@ -30415,7 +30409,7 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 53
+     "live": 62
     },
     "home": {
      "team": "Hawaii",
@@ -30428,13 +30422,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 54
+     "live": 64
     },
     "time": "10:00 PM",
     "line": "HAW -1.5",
     "live": {
-     "detail": "5:55 2nd",
-     "as_of": "11:49 PM"
+     "detail": "2:59 2nd",
+     "as_of": "11:59 PM"
     }
    }
   ]
@@ -31996,5 +31990,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "11:49 PM"
+ "scores_updated": "11:59 PM"
 }
