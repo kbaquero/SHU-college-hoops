@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 19:34 EST",
+ "updated": "2026-12-20 19:44 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30205,7 +30205,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30218,10 +30218,9 @@
      "id": "155",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-6",
-     "live": 43
+     "final": 55,
+     "won": false,
+     "record": "8-7"
     },
     "home": {
      "team": "Montana St.",
@@ -30230,24 +30229,19 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "North Dakota",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 82,
      "opp_final": null,
      "opp_id": "155",
      "seed": null,
      "rank": null,
-     "record": "5-6",
-     "live": 76
+     "record": "6-6"
     },
     "time": "6:00 PM",
-    "line": "MTST -10.5",
-    "live": {
-     "detail": "3:25 2nd",
-     "as_of": "7:34 PM"
-    }
+    "line": "MTST -10.5"
    },
    {
     "id": "401917582",
@@ -30271,7 +30265,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 16
+     "live": 28
     },
     "home": {
      "team": "Arizona St.",
@@ -30294,13 +30288,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 19
+     "live": 27
     },
     "time": "7:00 PM",
     "line": "ASU -13.5",
     "live": {
-     "detail": "7:24 1st",
-     "as_of": "7:34 PM"
+     "detail": "3:44 1st",
+     "as_of": "7:44 PM"
     }
    },
    {
@@ -30330,7 +30324,8 @@
      "opp_id": "142",
      "seed": null,
      "rank": 1,
-     "record": "10-1"
+     "record": "10-1",
+     "live": 12
     },
     "home": {
      "team": "Missouri",
@@ -30342,10 +30337,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-5"
+     "record": "7-5",
+     "live": 5
     },
     "time": "7:30 PM",
-    "line": "ILL -19.5"
+    "line": "ILL -19.5",
+    "live": {
+     "detail": "15:15 1st",
+     "as_of": "7:44 PM"
+    }
    },
    {
     "id": "401930158",
@@ -31996,5 +31996,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "7:34 PM"
+ "scores_updated": "7:44 PM"
 }
