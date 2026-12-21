@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 21:48 EST",
+ "updated": "2026-12-20 21:58 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30319,7 +30319,7 @@
      "seed": null,
      "rank": 1,
      "record": "10-1",
-     "live": 91
+     "live": 99
     },
     "home": {
      "team": "Missouri",
@@ -30332,13 +30332,13 @@
      "final": null,
      "won": null,
      "record": "7-5",
-     "live": 81
+     "live": 85
     },
     "time": "7:30 PM",
     "line": "ILL -19.5",
     "live": {
-     "detail": "4:39 2nd",
-     "as_of": "9:48 PM"
+     "detail": "1:33 2nd",
+     "as_of": "9:58 PM"
     }
    },
    {
@@ -30371,7 +30371,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 0
+     "live": 9
     },
     "home": {
      "team": "UTEP",
@@ -30384,13 +30384,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 5
+     "live": 8
     },
     "time": "9:00 PM",
     "line": "UTEP -6.5",
     "live": {
-     "detail": "16:41 1st",
-     "as_of": "9:48 PM"
+     "detail": "13:41 1st",
+     "as_of": "9:58 PM"
     }
    },
    {
@@ -31996,5 +31996,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "9:48 PM"
+ "scores_updated": "9:58 PM"
 }
