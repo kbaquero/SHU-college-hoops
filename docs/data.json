@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 13:33 EST",
+ "updated": "2026-12-21 13:43 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30251,7 +30251,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 51
+     "live": 57
     },
     "home": {
      "team": "Incarnate Word",
@@ -30270,13 +30270,13 @@
      "seed": null,
      "rank": null,
      "record": "1-12",
-     "live": 48
+     "live": 55
     },
     "time": "12:00 PM",
     "line": "UIW -2.5",
     "live": {
-     "detail": "8:45 2nd",
-     "as_of": "1:33 PM"
+     "detail": "5:07 2nd",
+     "as_of": "1:43 PM"
     }
    },
    {
@@ -30301,7 +30301,7 @@
      "final": null,
      "won": null,
      "record": "5-9",
-     "live": 21
+     "live": 24
     },
     "home": {
      "team": "Miami FL",
@@ -30323,13 +30323,13 @@
      "seed": null,
      "rank": 19,
      "record": "10-3",
-     "live": 37
+     "live": 47
     },
     "time": "1:00 PM",
     "line": "MIA -40.5",
     "live": {
-     "detail": "7:44 1st",
-     "as_of": "1:33 PM"
+     "detail": "3:56 1st",
+     "as_of": "1:43 PM"
     }
    },
    {
@@ -30355,7 +30355,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 17
+     "live": 23
     },
     "home": {
      "team": "Morehead St.",
@@ -30374,13 +30374,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 38
+     "live": 44
     },
     "time": "1:00 PM",
     "line": "",
     "live": {
-     "detail": "7:27 1st",
-     "as_of": "1:33 PM"
+     "detail": "2:55 1st",
+     "as_of": "1:43 PM"
     }
    },
    {
@@ -31017,7 +31017,7 @@
      "record": "11-2"
     },
     "time": "7:00 PM",
-    "line": "WVU -36.5"
+    "line": "WVU -34.5"
    },
    {
     "id": "401920987",
@@ -31910,5 +31910,5 @@
   "date": "2026-12-21",
   "id": "401920987"
  },
- "scores_updated": "1:33 PM"
+ "scores_updated": "1:43 PM"
 }
