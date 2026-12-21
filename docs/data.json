@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 21:28 EST",
+ "updated": "2026-12-20 21:38 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30319,7 +30319,7 @@
      "seed": null,
      "rank": 1,
      "record": "10-1",
-     "live": 78
+     "live": 81
     },
     "home": {
      "team": "Missouri",
@@ -30332,13 +30332,13 @@
      "final": null,
      "won": null,
      "record": "7-5",
-     "live": 71
+     "live": 76
     },
     "time": "7:30 PM",
     "line": "ILL -19.5",
     "live": {
-     "detail": "9:52 2nd",
-     "as_of": "9:28 PM"
+     "detail": "7:37 2nd",
+     "as_of": "9:38 PM"
     }
    },
    {
@@ -31990,5 +31990,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "9:28 PM"
+ "scores_updated": "9:38 PM"
 }
