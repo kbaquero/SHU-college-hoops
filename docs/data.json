@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 12:23 EST",
+ "updated": "2026-12-21 12:33 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30251,7 +30251,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 20
+     "live": 26
     },
     "home": {
      "team": "Incarnate Word",
@@ -30270,13 +30270,13 @@
      "seed": null,
      "rank": null,
      "record": "1-12",
-     "live": 23
+     "live": 24
     },
     "time": "12:00 PM",
     "line": "UIW -2.5",
     "live": {
-     "detail": "8:26 1st",
-     "as_of": "12:23 PM"
+     "detail": "4:20 1st",
+     "as_of": "12:33 PM"
     }
    },
    {
@@ -30552,7 +30552,7 @@
      "record": "7-5"
     },
     "time": "4:00 PM",
-    "line": "MICH -35.5"
+    "line": "MICH -36.5"
    },
    {
     "id": "401921829",
@@ -31898,5 +31898,5 @@
   "date": "2026-12-21",
   "id": "401920987"
  },
- "scores_updated": "12:23 PM"
+ "scores_updated": "12:33 PM"
 }
