@@ -30355,7 +30355,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 12
+     "live": 14
     },
     "home": {
      "team": "Morehead St.",
@@ -30379,7 +30379,7 @@
     "time": "1:00 PM",
     "line": "",
     "live": {
-     "detail": "10:43 1st",
+     "detail": "10:35 1st",
      "as_of": "1:23 PM"
     }
    },
@@ -31017,7 +31017,7 @@
      "record": "11-2"
     },
     "time": "7:00 PM",
-    "line": "WVU -35.5"
+    "line": "WVU -36.5"
    },
    {
     "id": "401920987",
