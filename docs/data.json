@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 17:44 EST",
+ "updated": "2026-12-21 17:54 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30522,7 +30522,7 @@
      "final": null,
      "won": null,
      "record": "2-8",
-     "live": 54
+     "live": 68
     },
     "home": {
      "team": "Michigan",
@@ -30545,13 +30545,13 @@
      "seed": null,
      "rank": null,
      "record": "7-5",
-     "live": 88
+     "live": 97
     },
     "time": "4:00 PM",
     "line": "MICH -35.5",
     "live": {
-     "detail": "7:54 2nd",
-     "as_of": "5:44 PM"
+     "detail": "4:26 2nd",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -30576,7 +30576,7 @@
      "final": null,
      "won": null,
      "record": "2-11",
-     "live": 22
+     "live": 32
     },
     "home": {
      "team": "Vanderbilt",
@@ -30595,13 +30595,13 @@
      "seed": null,
      "rank": 8,
      "record": "12-0",
-     "live": 34
+     "live": 42
     },
     "time": "5:00 PM",
     "line": "VAN -32.5",
     "live": {
-     "detail": "4:45 1st",
-     "as_of": "5:44 PM"
+     "detail": "0:02 1st",
+     "as_of": "5:54 PM"
     }
    },
    {
@@ -30646,7 +30646,7 @@
      "record": "10-3"
     },
     "time": "6:00 PM",
-    "line": "VT -27.5"
+    "line": "VT -26.5"
    },
    {
     "id": "401909692",
@@ -31904,5 +31904,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "5:44 PM"
+ "scores_updated": "5:54 PM"
 }
