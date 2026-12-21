@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 14:54 EST",
+ "updated": "2026-12-21 15:04 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30279,7 +30279,7 @@
     "tbd": false,
     "tv": "ACCNX",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30292,10 +30292,9 @@
      "id": "2908",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-9",
-     "live": 68
+     "final": 69,
+     "won": false,
+     "record": "5-10"
     },
     "home": {
      "team": "Miami FL",
@@ -30307,24 +30306,19 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "USC Upstate",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 97,
      "opp_final": null,
      "opp_id": "2908",
      "seed": null,
      "rank": 19,
-     "record": "10-3",
-     "live": 92
+     "record": "11-3"
     },
     "time": "1:00 PM",
-    "line": "MIA -40.5",
-    "live": {
-     "detail": "1:31 2nd",
-     "as_of": "2:54 PM"
-    }
+    "line": "MIA -40.5"
    },
    {
     "id": "401920970",
@@ -30443,7 +30437,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "Baylor",
@@ -30462,10 +30457,15 @@
      "opp_id": "134253",
      "seed": null,
      "rank": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 0
     },
     "time": "3:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:50 1st",
+     "as_of": "3:04 PM"
+    }
    },
    {
     "id": "401921016",
@@ -31904,5 +31904,5 @@
   "date": "2026-12-21",
   "id": "401920987"
  },
- "scores_updated": "2:54 PM"
+ "scores_updated": "3:04 PM"
 }
