@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 19:24 EST",
+ "updated": "2026-12-20 19:34 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30221,7 +30221,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 40
+     "live": 43
     },
     "home": {
      "team": "Montana St.",
@@ -30245,8 +30245,8 @@
     "time": "6:00 PM",
     "line": "MTST -10.5",
     "live": {
-     "detail": "7:31 2nd",
-     "as_of": "7:24 PM"
+     "detail": "3:25 2nd",
+     "as_of": "7:34 PM"
     }
    },
    {
@@ -30271,7 +30271,7 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 13
+     "live": 16
     },
     "home": {
      "team": "Arizona St.",
@@ -30294,13 +30294,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 14
+     "live": 19
     },
     "time": "7:00 PM",
     "line": "ASU -13.5",
     "live": {
-     "detail": "11:13 1st",
-     "as_of": "7:24 PM"
+     "detail": "7:24 1st",
+     "as_of": "7:34 PM"
     }
    },
    {
@@ -31996,5 +31996,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "7:24 PM"
+ "scores_updated": "7:34 PM"
 }
