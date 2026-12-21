@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 18:34 EST",
+ "updated": "2026-12-21 18:45 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30570,7 +30570,7 @@
      "final": null,
      "won": null,
      "record": "2-11",
-     "live": 46
+     "live": 50
     },
     "home": {
      "team": "Vanderbilt",
@@ -30589,13 +30589,13 @@
      "seed": null,
      "rank": 8,
      "record": "12-0",
-     "live": 61
+     "live": 72
     },
     "time": "5:00 PM",
     "line": "VAN -32.5",
     "live": {
-     "detail": "11:08 2nd",
-     "as_of": "6:34 PM"
+     "detail": "7:34 2nd",
+     "as_of": "6:45 PM"
     }
    },
    {
@@ -30620,7 +30620,7 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 22
+     "live": 24
     },
     "home": {
      "team": "Virginia Tech",
@@ -30639,13 +30639,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 26
+     "live": 37
     },
     "time": "6:00 PM",
     "line": "VT -26.5",
     "live": {
-     "detail": "6:55 1st",
-     "as_of": "6:34 PM"
+     "detail": "1:40 1st",
+     "as_of": "6:45 PM"
     }
    },
    {
@@ -30743,7 +30743,7 @@
      "record": "10-2"
     },
     "time": "7:00 PM",
-    "line": "FLA -47.5"
+    "line": "FLA -48.5"
    },
    {
     "id": "401917974",
@@ -31904,5 +31904,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "6:34 PM"
+ "scores_updated": "6:45 PM"
 }
