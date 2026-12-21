@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 21:58 EST",
+ "updated": "2026-12-20 22:08 EST",
  "through": "Sat, Dec 19",
  "season": 2027,
  "standings": [
@@ -30297,7 +30297,7 @@
     "tbd": false,
     "tv": "ESPN2",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30309,17 +30309,16 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Missouri",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 103,
      "opp_final": null,
      "opp_id": "142",
      "seed": null,
      "rank": 1,
-     "record": "10-1",
-     "live": 99
+     "record": "11-1"
     },
     "home": {
      "team": "Missouri",
@@ -30329,17 +30328,12 @@
      "id": "142",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-5",
-     "live": 85
+     "final": 91,
+     "won": false,
+     "record": "7-6"
     },
     "time": "7:30 PM",
-    "line": "ILL -19.5",
-    "live": {
-     "detail": "1:33 2nd",
-     "as_of": "9:58 PM"
-    }
+    "line": "ILL -19.5"
    },
    {
     "id": "401930158",
@@ -30371,7 +30365,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 9
+     "live": 14
     },
     "home": {
      "team": "UTEP",
@@ -30384,13 +30378,13 @@
      "final": null,
      "won": null,
      "record": "7-3",
-     "live": 8
+     "live": 12
     },
     "time": "9:00 PM",
     "line": "UTEP -6.5",
     "live": {
-     "detail": "13:41 1st",
-     "as_of": "9:58 PM"
+     "detail": "10:40 1st",
+     "as_of": "10:08 PM"
     }
    },
    {
@@ -30420,7 +30414,8 @@
      "opp_id": "62",
      "seed": null,
      "rank": null,
-     "record": "8-3"
+     "record": "8-3",
+     "live": 7
     },
     "home": {
      "team": "Hawaii",
@@ -30432,10 +30427,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-3"
+     "record": "7-3",
+     "live": 0
     },
     "time": "10:00 PM",
-    "line": "HAW -1.5"
+    "line": "HAW -1.5",
+    "live": {
+     "detail": "18:07 1st",
+     "as_of": "10:08 PM"
+    }
    }
   ]
  },
@@ -31996,5 +31996,5 @@
   "date": "2026-12-20",
   "id": "401920779"
  },
- "scores_updated": "9:58 PM"
+ "scores_updated": "10:08 PM"
 }
