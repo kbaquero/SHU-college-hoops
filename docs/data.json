@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 17:04 EST",
+ "updated": "2026-12-21 17:14 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30461,7 +30461,7 @@
     "tbd": false,
     "tv": "Summit League Network, Midco Sports Plus",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30474,17 +30474,16 @@
       "Mike L.",
       "Kevin B."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Kansas City",
      "pts": 0,
-     "final": null,
+     "final": 60,
      "opp_final": null,
      "opp_id": "140",
      "seed": null,
      "rank": null,
-     "record": "7-7",
-     "live": 60
+     "record": "7-8"
     },
     "home": {
      "team": "Kansas City",
@@ -30494,17 +30493,12 @@
      "id": "140",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-7",
-     "live": 64
+     "final": 64,
+     "won": true,
+     "record": "9-7"
     },
     "time": "3:00 PM",
-    "line": "KC -3.5",
-    "live": {
-     "detail": "0:03 2nd",
-     "as_of": "5:04 PM"
-    }
+    "line": "KC -3.5"
    },
    {
     "id": "401925735",
@@ -30551,13 +30545,13 @@
      "seed": null,
      "rank": null,
      "record": "7-5",
-     "live": 51
+     "live": 57
     },
     "time": "4:00 PM",
     "line": "MICH -35.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "5:04 PM"
+     "detail": "18:03 2nd",
+     "as_of": "5:14 PM"
     }
    },
    {
@@ -30581,7 +30575,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "2-11"
+     "record": "2-11",
+     "live": 7
     },
     "home": {
      "team": "Vanderbilt",
@@ -30599,10 +30594,15 @@
      "opp_id": "270",
      "seed": null,
      "rank": 8,
-     "record": "12-0"
+     "record": "12-0",
+     "live": 5
     },
     "time": "5:00 PM",
-    "line": "VAN -32.5"
+    "line": "VAN -32.5",
+    "live": {
+     "detail": "15:04 1st",
+     "as_of": "5:14 PM"
+    }
    },
    {
     "id": "401920408",
@@ -31904,5 +31904,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "5:04 PM"
+ "scores_updated": "5:14 PM"
 }
