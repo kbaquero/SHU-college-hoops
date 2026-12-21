@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 15:04 EST",
+ "updated": "2026-12-21 15:14 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30406,13 +30406,13 @@
      "final": null,
      "won": null,
      "record": "10-3",
-     "live": 37
+     "live": 42
     },
     "time": "2:00 PM",
     "line": "ND -26.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:54 PM"
+     "detail": "18:09 2nd",
+     "as_of": "3:14 PM"
     }
    },
    {
@@ -30438,7 +30438,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 0
+     "live": 7
     },
     "home": {
      "team": "Baylor",
@@ -30458,13 +30458,13 @@
      "seed": null,
      "rank": null,
      "record": "8-3",
-     "live": 0
+     "live": 11
     },
     "time": "3:00 PM",
     "line": "",
     "live": {
-     "detail": "19:50 1st",
-     "as_of": "3:04 PM"
+     "detail": "14:31 1st",
+     "as_of": "3:14 PM"
     }
    },
    {
@@ -30495,7 +30495,8 @@
      "opp_id": "140",
      "seed": null,
      "rank": null,
-     "record": "7-7"
+     "record": "7-7",
+     "live": 0
     },
     "home": {
      "team": "Kansas City",
@@ -30507,10 +30508,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-7"
+     "record": "8-7",
+     "live": 4
     },
     "time": "3:00 PM",
-    "line": "KC -3.5"
+    "line": "KC -3.5",
+    "live": {
+     "detail": "17:18 1st",
+     "as_of": "3:14 PM"
+    }
    },
    {
     "id": "401925735",
@@ -31904,5 +31910,5 @@
   "date": "2026-12-21",
   "id": "401920987"
  },
- "scores_updated": "3:04 PM"
+ "scores_updated": "3:14 PM"
 }
