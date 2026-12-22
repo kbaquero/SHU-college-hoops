@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 18:30 EST",
+ "updated": "2026-12-22 18:40 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31196,7 +31196,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 12
+     "live": 21
     },
     "home": {
      "team": "Rhode Island",
@@ -31209,13 +31209,13 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 15
+     "live": 20
     },
     "time": "6:00 PM",
     "line": "URI -6.5",
     "live": {
-     "detail": "7:47 1st",
-     "as_of": "6:30 PM"
+     "detail": "3:36 1st",
+     "as_of": "6:40 PM"
     }
    },
    {
@@ -31248,7 +31248,7 @@
      "seed": null,
      "rank": null,
      "record": "2-11",
-     "live": 23
+     "live": 31
     },
     "home": {
      "team": "San Diego St.",
@@ -31261,13 +31261,13 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 19
+     "live": 27
     },
     "time": "6:00 PM",
     "line": "SDSU -29.5",
     "live": {
-     "detail": "7:50 1st",
-     "as_of": "6:30 PM"
+     "detail": "3:00 1st",
+     "as_of": "6:40 PM"
     }
    },
    {
@@ -31292,7 +31292,7 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 22
+     "live": 23
     },
     "home": {
      "team": "LSU",
@@ -31311,13 +31311,13 @@
      "seed": null,
      "rank": 4,
      "record": "12-0",
-     "live": 15
+     "live": 20
     },
     "time": "6:00 PM",
     "line": "LSU -27.5",
     "live": {
-     "detail": "9:44 1st",
-     "as_of": "6:30 PM"
+     "detail": "6:21 1st",
+     "as_of": "6:40 PM"
     }
    },
    {
@@ -31348,7 +31348,7 @@
      "seed": null,
      "rank": null,
      "record": "5-11",
-     "live": 21
+     "live": 29
     },
     "home": {
      "team": "Drexel",
@@ -31361,13 +31361,13 @@
      "final": null,
      "won": null,
      "record": "6-6",
-     "live": 26
+     "live": 32
     },
     "time": "6:00 PM",
     "line": "DREX -6.5",
     "live": {
-     "detail": "8:12 1st",
-     "as_of": "6:30 PM"
+     "detail": "4:23 1st",
+     "as_of": "6:40 PM"
     }
    },
    {
@@ -31392,7 +31392,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 12
+     "live": 17
     },
     "home": {
      "team": "Penn",
@@ -31411,13 +31411,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 24
+     "live": 29
     },
     "time": "6:00 PM",
     "line": "PENN -5.5",
     "live": {
-     "detail": "8:30 1st",
-     "as_of": "6:30 PM"
+     "detail": "5:31 1st",
+     "as_of": "6:40 PM"
     }
    },
    {
@@ -31442,7 +31442,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 25
+     "live": 34
     },
     "home": {
      "team": "Wofford",
@@ -31461,13 +31461,13 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 17
+     "live": 22
     },
     "time": "6:00 PM",
     "line": "WCU -1.5",
     "live": {
-     "detail": "8:58 1st",
-     "as_of": "6:30 PM"
+     "detail": "4:49 1st",
+     "as_of": "6:40 PM"
     }
    },
    {
@@ -31497,7 +31497,8 @@
      "opp_id": "222",
      "seed": null,
      "rank": null,
-     "record": "8-5"
+     "record": "8-5",
+     "live": 7
     },
     "home": {
      "team": "Villanova",
@@ -31515,10 +31516,15 @@
      "opp_id": "2507",
      "seed": null,
      "rank": null,
-     "record": "8-4"
+     "record": "8-4",
+     "live": 9
     },
     "time": "6:30 PM",
-    "line": "VILL -1.5"
+    "line": "VILL -1.5",
+    "live": {
+     "detail": "14:29 1st",
+     "as_of": "6:40 PM"
+    }
    },
    {
     "id": "401911063",
@@ -33115,5 +33121,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "6:30 PM"
+ "scores_updated": "6:40 PM"
 }
