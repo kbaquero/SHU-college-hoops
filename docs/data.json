@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 22:09 EST",
+ "updated": "2026-12-21 22:19 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -31096,7 +31096,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31108,17 +31108,16 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Austin Peay",
      "pts": 0,
-     "final": null,
+     "final": 78,
      "opp_final": null,
      "opp_id": "2046",
      "seed": null,
      "rank": null,
-     "record": "5-10",
-     "live": 73
+     "record": "5-11"
     },
     "home": {
      "team": "Austin Peay",
@@ -31128,17 +31127,12 @@
      "id": "2046",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-8",
-     "live": 83
+     "final": 86,
+     "won": true,
+     "record": "5-8"
     },
     "time": "8:00 PM",
-    "line": "APSU -4.5",
-    "live": {
-     "detail": "1:18 2nd",
-     "as_of": "10:09 PM"
-    }
+    "line": "APSU -4.5"
    },
    {
     "id": "401913103",
@@ -31206,7 +31200,7 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 25
+     "live": 35
     },
     "home": {
      "team": "Arizona",
@@ -31225,13 +31219,13 @@
      "seed": null,
      "rank": 11,
      "record": "10-2",
-     "live": 40
+     "live": 48
     },
     "time": "9:00 PM",
     "line": "ARIZ -25.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:59 PM"
+     "detail": "16:24 2nd",
+     "as_of": "10:19 PM"
     }
    }
   ]
@@ -31904,5 +31898,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "10:09 PM"
+ "scores_updated": "10:19 PM"
 }
