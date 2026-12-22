@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 17:56 EST",
+ "updated": "2026-12-22 18:06 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31105,7 +31105,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 62
+     "live": 68
     },
     "home": {
      "team": "Wake Forest",
@@ -31118,13 +31118,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 76
+     "live": 86
     },
     "time": "4:00 PM",
     "line": "WAKE -18.5",
     "live": {
-     "detail": "7:34 2nd",
-     "as_of": "5:56 PM"
+     "detail": "4:03 2nd",
+     "as_of": "6:06 PM"
     }
    },
    {
@@ -31133,7 +31133,7 @@
     "tbd": false,
     "tv": "B1G+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31146,10 +31146,9 @@
      "id": "27",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-7",
-     "live": 50
+     "final": 50,
+     "won": false,
+     "record": "4-8"
     },
     "home": {
      "team": "UCLA",
@@ -31161,24 +31160,19 @@
       "Drew & Bob D.",
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UC Riverside",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 82,
      "opp_final": null,
      "opp_id": "27",
      "seed": null,
      "rank": 10,
-     "record": "11-1",
-     "live": 80
+     "record": "12-1"
     },
     "time": "4:00 PM",
-    "line": "UCLA -28.5",
-    "live": {
-     "detail": "0:38 2nd",
-     "as_of": "5:56 PM"
-    }
+    "line": "UCLA -28.5"
    },
    {
     "id": "401911062",
@@ -31207,7 +31201,8 @@
      "opp_id": "227",
      "seed": null,
      "rank": null,
-     "record": "5-7"
+     "record": "5-7",
+     "live": 2
     },
     "home": {
      "team": "Rhode Island",
@@ -31219,10 +31214,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "10-2"
+     "record": "10-2",
+     "live": 7
     },
     "time": "6:00 PM",
-    "line": "URI -6.5"
+    "line": "URI -6.5",
+    "live": {
+     "detail": "16:48 1st",
+     "as_of": "6:06 PM"
+    }
    },
    {
     "id": "401919814",
@@ -31253,7 +31253,8 @@
      "opp_id": "21",
      "seed": null,
      "rank": null,
-     "record": "2-11"
+     "record": "2-11",
+     "live": 3
     },
     "home": {
      "team": "San Diego St.",
@@ -31265,10 +31266,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-2"
+     "record": "9-2",
+     "live": 3
     },
     "time": "6:00 PM",
-    "line": "SDSU -29.5"
+    "line": "SDSU -29.5",
+    "live": {
+     "detail": "18:05 1st",
+     "as_of": "6:06 PM"
+    }
    },
    {
     "id": "401921813",
@@ -31291,7 +31297,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-8"
+     "record": "4-8",
+     "live": 5
     },
     "home": {
      "team": "LSU",
@@ -31309,10 +31316,15 @@
      "opp_id": "309",
      "seed": null,
      "rank": 4,
-     "record": "12-0"
+     "record": "12-0",
+     "live": 2
     },
     "time": "6:00 PM",
-    "line": "LSU -27.5"
+    "line": "LSU -27.5",
+    "live": {
+     "detail": "17:22 1st",
+     "as_of": "6:06 PM"
+    }
    },
    {
     "id": "401925903",
@@ -31379,7 +31391,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-6"
+     "record": "7-6",
+     "live": 3
     },
     "home": {
      "team": "Penn",
@@ -31397,10 +31410,15 @@
      "opp_id": "44",
      "seed": null,
      "rank": null,
-     "record": "9-4"
+     "record": "9-4",
+     "live": 5
     },
     "time": "6:00 PM",
-    "line": "PENN -5.5"
+    "line": "PENN -5.5",
+    "live": {
+     "detail": "17:22 1st",
+     "as_of": "6:06 PM"
+    }
    },
    {
     "id": "401911833",
@@ -31423,7 +31441,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-7"
+     "record": "6-7",
+     "live": 0
     },
     "home": {
      "team": "Wofford",
@@ -31441,10 +31460,15 @@
      "opp_id": "2717",
      "seed": null,
      "rank": null,
-     "record": "7-7"
+     "record": "7-7",
+     "live": 0
     },
     "time": "6:00 PM",
-    "line": "WCU -1.5"
+    "line": "WCU -1.5",
+    "live": {
+     "detail": "18:23 1st",
+     "as_of": "6:06 PM"
+    }
    },
    {
     "id": "401920575",
@@ -33091,5 +33115,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "5:56 PM"
+ "scores_updated": "6:06 PM"
 }
