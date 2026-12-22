@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 15:25 EST",
+ "updated": "2026-12-22 15:35 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -30965,7 +30965,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 45
+     "live": 51
     },
     "home": {
      "team": "Clemson",
@@ -30984,13 +30984,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 50
+     "live": 65
     },
     "time": "2:00 PM",
     "line": "CLEM -14.5",
     "live": {
-     "detail": "10:54 2nd",
-     "as_of": "3:25 PM"
+     "detail": "6:30 2nd",
+     "as_of": "3:35 PM"
     }
    },
    {
@@ -31015,7 +31015,7 @@
      "final": null,
      "won": null,
      "record": "3-12",
-     "live": 10
+     "live": 16
     },
     "home": {
      "team": "James Madison",
@@ -31034,13 +31034,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 22
+     "live": 32
     },
     "time": "3:00 PM",
     "line": "JMU -19.5",
     "live": {
-     "detail": "9:21 1st",
-     "as_of": "3:25 PM"
+     "detail": "5:08 1st",
+     "as_of": "3:35 PM"
     }
    },
    {
@@ -31066,7 +31066,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 15
+     "live": 19
     },
     "home": {
      "team": "Montana St.",
@@ -31085,13 +31085,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 32
+     "live": 52
     },
     "time": "3:00 PM",
     "line": "",
     "live": {
-     "detail": "8:21 1st",
-     "as_of": "3:25 PM"
+     "detail": "2:59 1st",
+     "as_of": "3:35 PM"
     }
    },
    {
@@ -33097,5 +33097,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "3:25 PM"
+ "scores_updated": "3:35 PM"
 }
