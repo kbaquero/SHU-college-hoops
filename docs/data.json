@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 17:46 EST",
+ "updated": "2026-12-22 17:56 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31105,7 +31105,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 56
+     "live": 62
     },
     "home": {
      "team": "Wake Forest",
@@ -31118,13 +31118,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 68
+     "live": 76
     },
     "time": "4:00 PM",
     "line": "WAKE -18.5",
     "live": {
-     "detail": "10:35 2nd",
-     "as_of": "5:46 PM"
+     "detail": "7:34 2nd",
+     "as_of": "5:56 PM"
     }
    },
    {
@@ -31149,7 +31149,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 43
+     "live": 50
     },
     "home": {
      "team": "UCLA",
@@ -31171,13 +31171,13 @@
      "seed": null,
      "rank": 10,
      "record": "11-1",
-     "live": 74
+     "live": 80
     },
     "time": "4:00 PM",
     "line": "UCLA -28.5",
     "live": {
-     "detail": "4:17 2nd",
-     "as_of": "5:46 PM"
+     "detail": "0:38 2nd",
+     "as_of": "5:56 PM"
     }
    },
    {
@@ -31268,7 +31268,7 @@
      "record": "9-2"
     },
     "time": "6:00 PM",
-    "line": "SDSU -27.5"
+    "line": "SDSU -29.5"
    },
    {
     "id": "401921813",
@@ -31356,7 +31356,7 @@
      "record": "6-6"
     },
     "time": "6:00 PM",
-    "line": "DREX -7.5"
+    "line": "DREX -6.5"
    },
    {
     "id": "401912219",
@@ -31853,7 +31853,7 @@
      "record": "8-4"
     },
     "time": "8:30 PM",
-    "line": "AUB -31.5"
+    "line": "AUB -29.5"
    },
    {
     "id": "401906813",
@@ -33091,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "5:46 PM"
+ "scores_updated": "5:56 PM"
 }
