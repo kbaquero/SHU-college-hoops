@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 14:25 EST",
+ "updated": "2026-12-22 14:35 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -30932,13 +30932,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 59
+     "live": 64
     },
     "time": "1:00 PM",
     "line": "NCSU -28.5",
     "live": {
-     "detail": "13:20 2nd",
-     "as_of": "2:25 PM"
+     "detail": "10:10 2nd",
+     "as_of": "2:35 PM"
     }
    },
    {
@@ -30971,7 +30971,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 18
+     "live": 24
     },
     "home": {
      "team": "Clemson",
@@ -30990,13 +30990,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 11
+     "live": 19
     },
     "time": "2:00 PM",
     "line": "CLEM -14.5",
     "live": {
-     "detail": "7:37 1st",
-     "as_of": "2:25 PM"
+     "detail": "4:46 1st",
+     "as_of": "2:35 PM"
     }
    },
    {
@@ -33091,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "2:25 PM"
+ "scores_updated": "2:35 PM"
 }
