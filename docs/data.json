@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 16:35 EST",
+ "updated": "2026-12-22 16:45 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31009,7 +31009,7 @@
      "final": null,
      "won": null,
      "record": "3-12",
-     "live": 44
+     "live": 54
     },
     "home": {
      "team": "James Madison",
@@ -31028,13 +31028,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 65
+     "live": 70
     },
     "time": "3:00 PM",
     "line": "JMU -19.5",
     "live": {
-     "detail": "7:46 2nd",
-     "as_of": "4:35 PM"
+     "detail": "2:09 2nd",
+     "as_of": "4:45 PM"
     }
    },
    {
@@ -31043,7 +31043,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31056,11 +31056,10 @@
      "id": "2465",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 50,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 48
+     "record": ""
     },
     "home": {
      "team": "Montana St.",
@@ -31069,24 +31068,19 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Northwest University",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 115,
      "opp_final": null,
      "opp_id": "2465",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 111
+     "record": "7-6"
     },
     "time": "3:00 PM",
-    "line": "",
-    "live": {
-     "detail": "1:42 2nd",
-     "as_of": "4:35 PM"
-    }
+    "line": ""
    },
    {
     "id": "401909736",
@@ -31117,7 +31111,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 25
+     "live": 34
     },
     "home": {
      "team": "Wake Forest",
@@ -31130,13 +31124,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 33
+     "live": 37
     },
     "time": "4:00 PM",
     "line": "WAKE -18.5",
     "live": {
-     "detail": "7:33 1st",
-     "as_of": "4:35 PM"
+     "detail": "3:41 1st",
+     "as_of": "4:45 PM"
     }
    },
    {
@@ -31161,7 +31155,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 12
+     "live": 13
     },
     "home": {
      "team": "UCLA",
@@ -31183,13 +31177,13 @@
      "seed": null,
      "rank": 10,
      "record": "11-1",
-     "live": 22
+     "live": 33
     },
     "time": "4:00 PM",
     "line": "UCLA -28.5",
     "live": {
-     "detail": "7:42 1st",
-     "as_of": "4:35 PM"
+     "detail": "3:35 1st",
+     "as_of": "4:45 PM"
     }
    },
    {
@@ -33103,5 +33097,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "4:35 PM"
+ "scores_updated": "4:45 PM"
 }
