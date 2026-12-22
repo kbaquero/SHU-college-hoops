@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 13:45 EST",
+ "updated": "2026-12-22 13:55 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -30852,7 +30852,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30865,11 +30865,10 @@
      "id": "126824",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 65,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 59
+     "record": ""
     },
     "home": {
      "team": "Southeast Missouri",
@@ -30878,24 +30877,19 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Saint Mary of the Woods",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 87,
      "opp_final": null,
      "opp_id": "126824",
      "seed": null,
      "rank": null,
-     "record": "6-8",
-     "live": 82
+     "record": "7-8"
     },
     "time": "12:00 PM",
-    "line": "",
-    "live": {
-     "detail": "2:00 2nd",
-     "as_of": "1:45 PM"
-    }
+    "line": ""
    },
    {
     "id": "401918965",
@@ -30938,13 +30932,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 33
+     "live": 37
     },
     "time": "1:00 PM",
     "line": "NCSU -28.5",
     "live": {
-     "detail": "2:16 1st",
-     "as_of": "1:45 PM"
+     "detail": "Halftime",
+     "as_of": "1:55 PM"
     }
    },
    {
@@ -33091,5 +33085,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "1:45 PM"
+ "scores_updated": "1:55 PM"
 }
