@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 23:00 EST",
+ "updated": "2026-12-21 23:10 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -31184,7 +31184,7 @@
     "tbd": false,
     "tv": "CBSSN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31197,10 +31197,9 @@
      "id": "2459",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "9-4",
-     "live": 55
+     "final": 60,
+     "won": false,
+     "record": "9-5"
     },
     "home": {
      "team": "Arizona",
@@ -31209,24 +31208,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Northern Illinois",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 91,
      "opp_final": null,
      "opp_id": "2459",
      "seed": null,
      "rank": 11,
-     "record": "10-2",
-     "live": 89
+     "record": "11-2"
     },
     "time": "9:00 PM",
-    "line": "ARIZ -25.5",
-    "live": {
-     "detail": "0:49 2nd",
-     "as_of": "11:00 PM"
-    }
+    "line": "ARIZ -25.5"
    }
   ]
  },
@@ -31898,5 +31892,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "11:00 PM"
+ "scores_updated": "11:10 PM"
 }
