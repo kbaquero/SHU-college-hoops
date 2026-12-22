@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 12:44 EST",
+ "updated": "2026-12-22 13:04 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -30888,13 +30888,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 32
+     "live": 38
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "12:44 PM"
+     "detail": "17:21 2nd",
+     "as_of": "1:04 PM"
     }
    },
    {
@@ -30918,7 +30918,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 2
     },
     "home": {
      "team": "N.C. State",
@@ -30936,10 +30937,15 @@
      "opp_id": "2010",
      "seed": null,
      "rank": null,
-     "record": "9-4"
+     "record": "9-4",
+     "live": 5
     },
     "time": "1:00 PM",
-    "line": "NCSU -28.5"
+    "line": "NCSU -28.5",
+    "live": {
+     "detail": "17:57 1st",
+     "as_of": "1:04 PM"
+    }
    },
    {
     "id": "401918082",
@@ -33085,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "12:44 PM"
+ "scores_updated": "1:04 PM"
 }
