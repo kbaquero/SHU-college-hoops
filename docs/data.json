@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 16:45 EST",
+ "updated": "2026-12-22 16:55 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -30993,7 +30993,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31006,10 +31006,9 @@
      "id": "2154",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "3-12",
-     "live": 54
+     "final": 57,
+     "won": false,
+     "record": "3-13"
     },
     "home": {
      "team": "James Madison",
@@ -31018,24 +31017,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Coppin St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 70,
      "opp_final": null,
      "opp_id": "2154",
      "seed": null,
      "rank": null,
-     "record": "9-4",
-     "live": 70
+     "record": "10-4"
     },
     "time": "3:00 PM",
-    "line": "JMU -19.5",
-    "live": {
-     "detail": "2:09 2nd",
-     "as_of": "4:45 PM"
-    }
+    "line": "JMU -19.5"
    },
    {
     "id": "401925885",
@@ -31111,7 +31105,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 34
+     "live": 40
     },
     "home": {
      "team": "Wake Forest",
@@ -31124,13 +31118,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 37
+     "live": 50
     },
     "time": "4:00 PM",
     "line": "WAKE -18.5",
     "live": {
-     "detail": "3:41 1st",
-     "as_of": "4:45 PM"
+     "detail": "0:20 1st",
+     "as_of": "4:55 PM"
     }
    },
    {
@@ -31155,7 +31149,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 13
+     "live": 15
     },
     "home": {
      "team": "UCLA",
@@ -31177,13 +31171,13 @@
      "seed": null,
      "rank": 10,
      "record": "11-1",
-     "live": 33
+     "live": 37
     },
     "time": "4:00 PM",
     "line": "UCLA -28.5",
     "live": {
-     "detail": "3:35 1st",
-     "as_of": "4:45 PM"
+     "detail": "Halftime",
+     "as_of": "4:55 PM"
     }
    },
    {
@@ -31549,7 +31543,7 @@
      "record": "8-4"
     },
     "time": "7:00 PM",
-    "line": "ARK -28.5"
+    "line": "ARK -29.5"
    },
    {
     "id": "401916295",
@@ -33097,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "4:45 PM"
+ "scores_updated": "4:55 PM"
 }
