@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 20:49 EST",
+ "updated": "2026-12-21 20:59 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30658,7 +30658,7 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 40
+     "live": 46
     },
     "home": {
      "team": "Duke",
@@ -30678,13 +30678,13 @@
      "seed": null,
      "rank": 6,
      "record": "10-2",
-     "live": 50
+     "live": 59
     },
     "time": "7:00 PM",
     "line": "DUKE -3.5",
     "live": {
-     "detail": "5:35 2nd",
-     "as_of": "8:49 PM"
+     "detail": "3:19 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -30693,7 +30693,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30705,17 +30705,16 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Florida",
      "pts": 0,
-     "final": null,
+     "final": 48,
      "opp_final": null,
      "opp_id": "57",
      "seed": null,
      "rank": null,
-     "record": "0-12",
-     "live": 48
+     "record": "0-13"
     },
     "home": {
      "team": "Florida",
@@ -30726,24 +30725,19 @@
       "Jason H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Florida A&M",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 109,
      "opp_final": null,
      "opp_id": "50",
      "seed": null,
      "rank": 7,
-     "record": "10-2",
-     "live": 109
+     "record": "11-2"
     },
     "time": "7:00 PM",
-    "line": "FLA -48.5",
-    "live": {
-     "detail": "0:27 2nd",
-     "as_of": "8:49 PM"
-    }
+    "line": "FLA -48.5"
    },
    {
     "id": "401917974",
@@ -30767,7 +30761,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 60
+     "live": 62
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -30786,13 +30780,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 57
+     "live": 63
     },
     "time": "7:00 PM",
     "line": "FGCU -4.5",
     "live": {
-     "detail": "6:16 2nd",
-     "as_of": "8:49 PM"
+     "detail": "2:31 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -30870,7 +30864,7 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 58
+     "live": 65
     },
     "home": {
      "team": "Nebraska Omaha",
@@ -30883,13 +30877,13 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 53
+     "live": 60
     },
     "time": "7:00 PM",
     "line": "HOW -3.5",
     "live": {
-     "detail": "3:22 2nd",
-     "as_of": "8:49 PM"
+     "detail": "0:32 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -30914,7 +30908,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 61
+     "live": 66
     },
     "home": {
      "team": "Iowa",
@@ -30933,13 +30927,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 68
+     "live": 72
     },
     "time": "7:00 PM",
     "line": "ALA -2.5",
     "live": {
-     "detail": "3:31 2nd",
-     "as_of": "8:49 PM"
+     "detail": "0:22 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -30970,7 +30964,7 @@
      "seed": null,
      "rank": null,
      "record": "8-7",
-     "live": 79
+     "live": 87
     },
     "home": {
      "team": "West Georgia",
@@ -30983,13 +30977,13 @@
      "final": null,
      "won": null,
      "record": "5-8",
-     "live": 86
+     "live": 96
     },
     "time": "7:00 PM",
     "line": "QUC -6.5",
     "live": {
-     "detail": "3:49 2nd",
-     "as_of": "8:49 PM"
+     "detail": "0:49 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -31014,7 +31008,7 @@
      "final": null,
      "won": null,
      "record": "4-9",
-     "live": 48
+     "live": 55
     },
     "home": {
      "team": "West Virginia",
@@ -31034,13 +31028,13 @@
      "seed": null,
      "rank": 22,
      "record": "11-2",
-     "live": 71
+     "live": 76
     },
     "time": "7:00 PM",
     "line": "WVU -34.5",
     "live": {
-     "detail": "8:00 2nd",
-     "as_of": "8:49 PM"
+     "detail": "5:24 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -31072,7 +31066,7 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 54
+     "live": 56
     },
     "home": {
      "team": "East Texas A&M",
@@ -31085,13 +31079,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 44
+     "live": 49
     },
     "time": "7:30 PM",
     "line": "MCN -11.5",
     "live": {
-     "detail": "11:29 2nd",
-     "as_of": "8:49 PM"
+     "detail": "9:00 2nd",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -31140,8 +31134,8 @@
     "time": "8:00 PM",
     "line": "KSU -18.5",
     "live": {
-     "detail": "0:12 1st",
-     "as_of": "8:49 PM"
+     "detail": "Halftime",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -31172,7 +31166,7 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 43
+     "live": 48
     },
     "home": {
      "team": "Austin Peay",
@@ -31185,13 +31179,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 40
+     "live": 46
     },
     "time": "8:00 PM",
     "line": "APSU -4.5",
     "live": {
-     "detail": "1:26 1st",
-     "as_of": "8:49 PM"
+     "detail": "Halftime",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -31216,7 +31210,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 19
+     "live": 22
     },
     "home": {
      "team": "North Carolina",
@@ -31235,13 +31229,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 35
+     "live": 45
     },
     "time": "8:00 PM",
     "line": "UNC -25.5",
     "live": {
-     "detail": "4:00 1st",
-     "as_of": "8:49 PM"
+     "detail": "Halftime",
+     "as_of": "8:59 PM"
     }
    },
    {
@@ -31958,5 +31952,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "8:49 PM"
+ "scores_updated": "8:59 PM"
 }
