@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 16:55 EST",
+ "updated": "2026-12-22 17:05 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31118,13 +31118,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 50
+     "live": 51
     },
     "time": "4:00 PM",
     "line": "WAKE -18.5",
     "live": {
-     "detail": "0:20 1st",
-     "as_of": "4:55 PM"
+     "detail": "Halftime",
+     "as_of": "5:05 PM"
     }
    },
    {
@@ -33091,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "4:55 PM"
+ "scores_updated": "5:05 PM"
 }
