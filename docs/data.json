@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 21:49 EST",
+ "updated": "2026-12-21 21:59 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -31052,7 +31052,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31065,10 +31065,9 @@
      "id": "2815",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-8",
-     "live": 56
+     "final": 62,
+     "won": false,
+     "record": "6-9"
     },
     "home": {
      "team": "Kansas St.",
@@ -31077,24 +31076,19 @@
      "owners": [
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Lindenwood",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "2815",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 82
+     "record": "7-6"
     },
     "time": "8:00 PM",
-    "line": "KSU -18.5",
-    "live": {
-     "detail": "3:48 2nd",
-     "as_of": "9:49 PM"
-    }
+    "line": "KSU -18.5"
    },
    {
     "id": "401917958",
@@ -31124,7 +31118,7 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 67
+     "live": 69
     },
     "home": {
      "team": "Austin Peay",
@@ -31137,13 +31131,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 74
+     "live": 81
     },
     "time": "8:00 PM",
     "line": "APSU -4.5",
     "live": {
-     "detail": "5:13 2nd",
-     "as_of": "9:49 PM"
+     "detail": "2:04 2nd",
+     "as_of": "9:59 PM"
     }
    },
    {
@@ -31168,7 +31162,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 45
+     "live": 51
     },
     "home": {
      "team": "North Carolina",
@@ -31187,13 +31181,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 74
+     "live": 80
     },
     "time": "8:00 PM",
     "line": "UNC -25.5",
     "live": {
-     "detail": "6:18 2nd",
-     "as_of": "9:49 PM"
+     "detail": "3:05 2nd",
+     "as_of": "9:59 PM"
     }
    },
    {
@@ -31218,7 +31212,7 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 19
+     "live": 25
     },
     "home": {
      "team": "Arizona",
@@ -31237,13 +31231,13 @@
      "seed": null,
      "rank": 11,
      "record": "10-2",
-     "live": 37
+     "live": 40
     },
     "time": "9:00 PM",
     "line": "ARIZ -25.5",
     "live": {
-     "detail": "1:46 1st",
-     "as_of": "9:49 PM"
+     "detail": "Halftime",
+     "as_of": "9:59 PM"
     }
    }
   ]
@@ -31916,5 +31910,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "9:49 PM"
+ "scores_updated": "9:59 PM"
 }
