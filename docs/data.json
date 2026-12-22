@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 13:35 EST",
+ "updated": "2026-12-22 13:45 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -30869,7 +30869,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 46
+     "live": 59
     },
     "home": {
      "team": "Southeast Missouri",
@@ -30888,13 +30888,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 65
+     "live": 82
     },
     "time": "12:00 PM",
     "line": "",
     "live": {
-     "detail": "6:29 2nd",
-     "as_of": "1:35 PM"
+     "detail": "2:00 2nd",
+     "as_of": "1:45 PM"
     }
    },
    {
@@ -30938,13 +30938,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 26
+     "live": 33
     },
     "time": "1:00 PM",
     "line": "NCSU -28.5",
     "live": {
-     "detail": "6:30 1st",
-     "as_of": "1:35 PM"
+     "detail": "2:16 1st",
+     "as_of": "1:45 PM"
     }
    },
    {
@@ -33091,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "1:35 PM"
+ "scores_updated": "1:45 PM"
 }
