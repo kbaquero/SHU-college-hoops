@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 20:59 EST",
+ "updated": "2026-12-21 21:09 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30642,7 +30642,7 @@
     "tbd": false,
     "tv": "Prime Video",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30655,10 +30655,9 @@
      "id": "2641",
      "seed": null,
      "rank": 17,
-     "final": null,
-     "won": null,
-     "record": "9-2",
-     "live": 46
+     "final": 48,
+     "won": false,
+     "record": "9-3"
     },
     "home": {
      "team": "Duke",
@@ -30668,24 +30667,19 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Texas Tech",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 68,
      "opp_final": null,
      "opp_id": "2641",
      "seed": null,
      "rank": 6,
-     "record": "10-2",
-     "live": 59
+     "record": "11-2"
     },
     "time": "7:00 PM",
-    "line": "DUKE -3.5",
-    "live": {
-     "detail": "3:19 2nd",
-     "as_of": "8:59 PM"
-    }
+    "line": "DUKE -3.5"
    },
    {
     "id": "401906777",
@@ -30761,7 +30755,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 62
+     "live": 73
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -30780,13 +30774,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 63
+     "live": 66
     },
     "time": "7:00 PM",
     "line": "FGCU -4.5",
     "live": {
-     "detail": "2:31 2nd",
-     "as_of": "8:59 PM"
+     "detail": "0:14 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -30840,7 +30834,7 @@
     "tbd": false,
     "tv": "",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30854,17 +30848,16 @@
       "Sean P.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Nebraska Omaha",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 68,
      "opp_final": null,
      "opp_id": "2437",
      "seed": null,
      "rank": null,
-     "record": "7-7",
-     "live": 65
+     "record": "8-7"
     },
     "home": {
      "team": "Nebraska Omaha",
@@ -30874,17 +30867,12 @@
      "id": "2437",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-8",
-     "live": 60
+     "final": 63,
+     "won": false,
+     "record": "6-9"
     },
     "time": "7:00 PM",
-    "line": "HOW -3.5",
-    "live": {
-     "detail": "0:32 2nd",
-     "as_of": "8:59 PM"
-    }
+    "line": "HOW -3.5"
    },
    {
     "id": "401906767",
@@ -30908,7 +30896,7 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 66
+     "live": 69
     },
     "home": {
      "team": "Iowa",
@@ -30927,13 +30915,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 72
+     "live": 75
     },
     "time": "7:00 PM",
     "line": "ALA -2.5",
     "live": {
-     "detail": "0:22 2nd",
-     "as_of": "8:59 PM"
+     "detail": "0:00 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -30942,7 +30930,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30954,17 +30942,16 @@
      "owners": [
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "West Georgia",
      "pts": 0,
-     "final": null,
+     "final": 92,
      "opp_final": null,
      "opp_id": "2698",
      "seed": null,
      "rank": null,
-     "record": "8-7",
-     "live": 87
+     "record": "8-8"
     },
     "home": {
      "team": "West Georgia",
@@ -30974,17 +30961,12 @@
      "id": "2698",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-8",
-     "live": 96
+     "final": 98,
+     "won": true,
+     "record": "6-8"
     },
     "time": "7:00 PM",
-    "line": "QUC -6.5",
-    "live": {
-     "detail": "0:49 2nd",
-     "as_of": "8:59 PM"
-    }
+    "line": "QUC -6.5"
    },
    {
     "id": "401921771",
@@ -31008,7 +30990,7 @@
      "final": null,
      "won": null,
      "record": "4-9",
-     "live": 55
+     "live": 63
     },
     "home": {
      "team": "West Virginia",
@@ -31028,13 +31010,13 @@
      "seed": null,
      "rank": 22,
      "record": "11-2",
-     "live": 76
+     "live": 88
     },
     "time": "7:00 PM",
     "line": "WVU -34.5",
     "live": {
-     "detail": "5:24 2nd",
-     "as_of": "8:59 PM"
+     "detail": "1:15 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -31066,7 +31048,7 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 56
+     "live": 64
     },
     "home": {
      "team": "East Texas A&M",
@@ -31079,13 +31061,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 49
+     "live": 60
     },
     "time": "7:30 PM",
     "line": "MCN -11.5",
     "live": {
-     "detail": "9:00 2nd",
-     "as_of": "8:59 PM"
+     "detail": "4:50 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -31110,7 +31092,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 35
+     "live": 37
     },
     "home": {
      "team": "Kansas St.",
@@ -31129,13 +31111,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 45
+     "live": 50
     },
     "time": "8:00 PM",
     "line": "KSU -18.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:59 PM"
+     "detail": "16:21 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -31184,8 +31166,8 @@
     "time": "8:00 PM",
     "line": "APSU -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:59 PM"
+     "detail": "19:27 2nd",
+     "as_of": "9:09 PM"
     }
    },
    {
@@ -31259,7 +31241,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-4"
+     "record": "9-4",
+     "live": 3
     },
     "home": {
      "team": "Arizona",
@@ -31277,10 +31260,15 @@
      "opp_id": "2459",
      "seed": null,
      "rank": 11,
-     "record": "10-2"
+     "record": "10-2",
+     "live": 4
     },
     "time": "9:00 PM",
-    "line": "ARIZ -25.5"
+    "line": "ARIZ -25.5",
+    "live": {
+     "detail": "18:08 1st",
+     "as_of": "9:09 PM"
+    }
    }
   ]
  },
@@ -31952,5 +31940,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "8:59 PM"
+ "scores_updated": "9:09 PM"
 }
