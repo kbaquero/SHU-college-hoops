@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 19:49 EST",
+ "updated": "2026-12-21 19:59 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30614,7 +30614,7 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 44
+     "live": 54
     },
     "home": {
      "team": "Virginia Tech",
@@ -30633,13 +30633,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 73
+     "live": 74
     },
     "time": "6:00 PM",
     "line": "VT -26.5",
     "live": {
-     "detail": "3:41 2nd",
-     "as_of": "7:49 PM"
+     "detail": "0:32 2nd",
+     "as_of": "7:59 PM"
     }
    },
    {
@@ -30684,13 +30684,13 @@
      "seed": null,
      "rank": 6,
      "record": "10-2",
-     "live": 29
+     "live": 31
     },
     "time": "7:00 PM",
     "line": "DUKE -3.5",
     "live": {
-     "detail": "1:07 1st",
-     "as_of": "7:49 PM"
+     "detail": "Halftime",
+     "as_of": "7:59 PM"
     }
    },
    {
@@ -30792,13 +30792,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 31
+     "live": 33
     },
     "time": "7:00 PM",
     "line": "FGCU -4.5",
     "live": {
-     "detail": "0:26 1st",
-     "as_of": "7:49 PM"
+     "detail": "Halftime",
+     "as_of": "7:59 PM"
     }
    },
    {
@@ -31026,7 +31026,7 @@
      "final": null,
      "won": null,
      "record": "4-9",
-     "live": 28
+     "live": 34
     },
     "home": {
      "team": "West Virginia",
@@ -31046,13 +31046,13 @@
      "seed": null,
      "rank": 22,
      "record": "11-2",
-     "live": 35
+     "live": 41
     },
     "time": "7:00 PM",
     "line": "WVU -34.5",
     "live": {
-     "detail": "2:05 1st",
-     "as_of": "7:49 PM"
+     "detail": "Halftime",
+     "as_of": "7:59 PM"
     }
    },
    {
@@ -31084,7 +31084,7 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 15
+     "live": 24
     },
     "home": {
      "team": "East Texas A&M",
@@ -31097,13 +31097,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 12
+     "live": 23
     },
     "time": "7:30 PM",
     "line": "MCN -11.5",
     "live": {
-     "detail": "10:06 1st",
-     "as_of": "7:49 PM"
+     "detail": "5:04 1st",
+     "as_of": "7:59 PM"
     }
    },
    {
@@ -31952,5 +31952,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "7:49 PM"
+ "scores_updated": "7:59 PM"
 }
