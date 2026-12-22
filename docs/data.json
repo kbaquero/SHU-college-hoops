@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 17:15 EST",
+ "updated": "2026-12-22 17:26 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31105,7 +31105,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 45
+     "live": 47
     },
     "home": {
      "team": "Wake Forest",
@@ -31118,13 +31118,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 51
+     "live": 57
     },
     "time": "4:00 PM",
     "line": "WAKE -18.5",
     "live": {
-     "detail": "18:27 2nd",
-     "as_of": "5:15 PM"
+     "detail": "15:55 2nd",
+     "as_of": "5:26 PM"
     }
    },
    {
@@ -31149,7 +31149,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 19
+     "live": 27
     },
     "home": {
      "team": "UCLA",
@@ -31171,13 +31171,13 @@
      "seed": null,
      "rank": 10,
      "record": "11-1",
-     "live": 48
+     "live": 55
     },
     "time": "4:00 PM",
     "line": "UCLA -28.5",
     "live": {
-     "detail": "15:57 2nd",
-     "as_of": "5:15 PM"
+     "detail": "12:41 2nd",
+     "as_of": "5:26 PM"
     }
    },
    {
@@ -33091,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "5:15 PM"
+ "scores_updated": "5:26 PM"
 }
