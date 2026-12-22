@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 17:36 EST",
+ "updated": "2026-12-22 17:46 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31105,7 +31105,7 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 55
+     "live": 56
     },
     "home": {
      "team": "Wake Forest",
@@ -31118,13 +31118,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 61
+     "live": 68
     },
     "time": "4:00 PM",
     "line": "WAKE -18.5",
     "live": {
-     "detail": "12:43 2nd",
-     "as_of": "5:36 PM"
+     "detail": "10:35 2nd",
+     "as_of": "5:46 PM"
     }
    },
    {
@@ -31149,7 +31149,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 35
+     "live": 43
     },
     "home": {
      "team": "UCLA",
@@ -31171,13 +31171,13 @@
      "seed": null,
      "rank": 10,
      "record": "11-1",
-     "live": 64
+     "live": 74
     },
     "time": "4:00 PM",
     "line": "UCLA -28.5",
     "live": {
-     "detail": "8:40 2nd",
-     "as_of": "5:36 PM"
+     "detail": "4:17 2nd",
+     "as_of": "5:46 PM"
     }
    },
    {
@@ -31677,7 +31677,7 @@
      "record": "9-3"
     },
     "time": "7:00 PM",
-    "line": "VCU -34.5"
+    "line": "VCU -35.5"
    },
    {
     "id": "401911832",
@@ -33091,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "5:36 PM"
+ "scores_updated": "5:46 PM"
 }
