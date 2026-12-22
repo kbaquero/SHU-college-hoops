@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 14:15 EST",
+ "updated": "2026-12-22 14:25 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -30913,7 +30913,7 @@
      "final": null,
      "won": null,
      "record": "6-6",
-     "live": 23
+     "live": 28
     },
     "home": {
      "team": "N.C. State",
@@ -30932,13 +30932,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 44
+     "live": 59
     },
     "time": "1:00 PM",
     "line": "NCSU -28.5",
     "live": {
-     "detail": "16:00 2nd",
-     "as_of": "2:15 PM"
+     "detail": "13:20 2nd",
+     "as_of": "2:25 PM"
     }
    },
    {
@@ -30971,7 +30971,7 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 10
+     "live": 18
     },
     "home": {
      "team": "Clemson",
@@ -30990,13 +30990,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 8
+     "live": 11
     },
     "time": "2:00 PM",
     "line": "CLEM -14.5",
     "live": {
-     "detail": "11:57 1st",
-     "as_of": "2:15 PM"
+     "detail": "7:37 1st",
+     "as_of": "2:25 PM"
     }
    },
    {
@@ -31041,7 +31041,7 @@
      "record": "9-4"
     },
     "time": "3:00 PM",
-    "line": "JMU -19.5"
+    "line": "JMU -20.5"
    },
    {
     "id": "401925885",
@@ -31356,7 +31356,7 @@
      "record": "6-6"
     },
     "time": "6:00 PM",
-    "line": "DREX -6.5"
+    "line": "DREX -7.5"
    },
    {
     "id": "401912219",
@@ -33091,5 +33091,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "2:15 PM"
+ "scores_updated": "2:25 PM"
 }
