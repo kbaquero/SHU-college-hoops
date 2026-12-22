@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 18:55 EST",
+ "updated": "2026-12-21 19:05 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30570,7 +30570,7 @@
      "final": null,
      "won": null,
      "record": "2-11",
-     "live": 58
+     "live": 62
     },
     "home": {
      "team": "Vanderbilt",
@@ -30589,13 +30589,13 @@
      "seed": null,
      "rank": 8,
      "record": "12-0",
-     "live": 85
+     "live": 93
     },
     "time": "5:00 PM",
     "line": "VAN -32.5",
     "live": {
-     "detail": "2:26 2nd",
-     "as_of": "6:55 PM"
+     "detail": "End of 2nd",
+     "as_of": "7:05 PM"
     }
    },
    {
@@ -30669,7 +30669,8 @@
      "rank": 17,
      "final": null,
      "won": null,
-     "record": "9-2"
+     "record": "9-2",
+     "live": 0
     },
     "home": {
      "team": "Duke",
@@ -30688,10 +30689,15 @@
      "opp_id": "2641",
      "seed": null,
      "rank": 6,
-     "record": "10-2"
+     "record": "10-2",
+     "live": 0
     },
     "time": "7:00 PM",
-    "line": "DUKE -3.5"
+    "line": "DUKE -3.5",
+    "live": {
+     "detail": "19:39 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401906777",
@@ -30720,7 +30726,8 @@
      "opp_id": "57",
      "seed": null,
      "rank": null,
-     "record": "0-12"
+     "record": "0-12",
+     "live": 2
     },
     "home": {
      "team": "Florida",
@@ -30740,10 +30747,15 @@
      "opp_id": "50",
      "seed": null,
      "rank": 7,
-     "record": "10-2"
+     "record": "10-2",
+     "live": 9
     },
     "time": "7:00 PM",
-    "line": "FLA -48.5"
+    "line": "FLA -48.5",
+    "live": {
+     "detail": "18:06 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401917974",
@@ -30766,7 +30778,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-6"
+     "record": "7-6",
+     "live": 0
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -30784,10 +30797,15 @@
      "opp_id": "2000",
      "seed": null,
      "rank": null,
-     "record": "6-7"
+     "record": "6-7",
+     "live": 4
     },
     "time": "7:00 PM",
-    "line": "FGCU -4.5"
+    "line": "FGCU -4.5",
+    "live": {
+     "detail": "19:22 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401920420",
@@ -30810,7 +30828,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-8"
+     "record": "4-8",
+     "live": 0
     },
     "home": {
      "team": "High Point",
@@ -30829,10 +30848,15 @@
      "opp_id": "2352",
      "seed": null,
      "rank": null,
-     "record": "13-1"
+     "record": "13-1",
+     "live": 2
     },
     "time": "7:00 PM",
-    "line": "HPU -29.5"
+    "line": "HPU -29.5",
+    "live": {
+     "detail": "19:05 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401932058",
@@ -30863,7 +30887,8 @@
      "opp_id": "2437",
      "seed": null,
      "rank": null,
-     "record": "7-7"
+     "record": "7-7",
+     "live": 10
     },
     "home": {
      "team": "Nebraska Omaha",
@@ -30875,10 +30900,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-8"
+     "record": "6-8",
+     "live": 10
     },
     "time": "7:00 PM",
-    "line": "HOW -3.5"
+    "line": "HOW -3.5",
+    "live": {
+     "detail": "15:20 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401906767",
@@ -30901,7 +30931,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-4"
+     "record": "8-4",
+     "live": 3
     },
     "home": {
      "team": "Iowa",
@@ -30919,10 +30950,15 @@
      "opp_id": "333",
      "seed": null,
      "rank": null,
-     "record": "8-4"
+     "record": "8-4",
+     "live": 5
     },
     "time": "7:00 PM",
-    "line": "ALA -2.5"
+    "line": "ALA -2.5",
+    "live": {
+     "detail": "18:01 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401917910",
@@ -30951,7 +30987,8 @@
      "opp_id": "2698",
      "seed": null,
      "rank": null,
-     "record": "8-7"
+     "record": "8-7",
+     "live": 5
     },
     "home": {
      "team": "West Georgia",
@@ -30963,10 +31000,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-8"
+     "record": "5-8",
+     "live": 4
     },
     "time": "7:00 PM",
-    "line": "QUC -6.5"
+    "line": "QUC -6.5",
+    "live": {
+     "detail": "17:44 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401921771",
@@ -30989,7 +31031,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-9"
+     "record": "4-9",
+     "live": 4
     },
     "home": {
      "team": "West Virginia",
@@ -31008,10 +31051,15 @@
      "opp_id": "2569",
      "seed": null,
      "rank": 22,
-     "record": "11-2"
+     "record": "11-2",
+     "live": 2
     },
     "time": "7:00 PM",
-    "line": "WVU -34.5"
+    "line": "WVU -34.5",
+    "live": {
+     "detail": "18:31 1st",
+     "as_of": "7:05 PM"
+    }
    },
    {
     "id": "401920987",
@@ -31904,5 +31952,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "6:55 PM"
+ "scores_updated": "7:05 PM"
 }
