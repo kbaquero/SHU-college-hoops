@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 21:09 EST",
+ "updated": "2026-12-21 21:19 EST",
  "through": "Sun, Dec 20",
  "season": 2027,
  "standings": [
@@ -30739,7 +30739,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30752,10 +30752,9 @@
      "id": "2000",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-6",
-     "live": 73
+     "final": 74,
+     "won": true,
+     "record": "8-6"
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -30764,24 +30763,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Abilene Christian",
      "pts": 0,
-     "final": null,
+     "final": 66,
      "opp_final": null,
      "opp_id": "2000",
      "seed": null,
      "rank": null,
-     "record": "6-7",
-     "live": 66
+     "record": "6-8"
     },
     "time": "7:00 PM",
-    "line": "FGCU -4.5",
-    "live": {
-     "detail": "0:14 2nd",
-     "as_of": "9:09 PM"
-    }
+    "line": "FGCU -4.5"
    },
    {
     "id": "401920420",
@@ -30880,7 +30874,7 @@
     "tbd": false,
     "tv": "NBCSN",
     "neutral": true,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30893,10 +30887,9 @@
      "id": "333",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-4",
-     "live": 69
+     "final": 69,
+     "won": false,
+     "record": "8-5"
     },
     "home": {
      "team": "Iowa",
@@ -30905,24 +30898,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Alabama",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 76,
      "opp_final": null,
      "opp_id": "333",
      "seed": null,
      "rank": null,
-     "record": "8-4",
-     "live": 75
+     "record": "9-4"
     },
     "time": "7:00 PM",
-    "line": "ALA -2.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "9:09 PM"
-    }
+    "line": "ALA -2.5"
    },
    {
     "id": "401917910",
@@ -30974,7 +30962,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -30987,10 +30975,9 @@
      "id": "2569",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-9",
-     "live": 63
+     "final": 64,
+     "won": false,
+     "record": "4-10"
     },
     "home": {
      "team": "West Virginia",
@@ -31000,24 +30987,19 @@
       "Sean F.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "South Carolina St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "2569",
      "seed": null,
      "rank": 22,
-     "record": "11-2",
-     "live": 88
+     "record": "12-2"
     },
     "time": "7:00 PM",
-    "line": "WVU -34.5",
-    "live": {
-     "detail": "1:15 2nd",
-     "as_of": "9:09 PM"
-    }
+    "line": "WVU -34.5"
    },
    {
     "id": "401920987",
@@ -31048,7 +31030,7 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 64
+     "live": 70
     },
     "home": {
      "team": "East Texas A&M",
@@ -31061,13 +31043,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 60
+     "live": 66
     },
     "time": "7:30 PM",
     "line": "MCN -11.5",
     "live": {
-     "detail": "4:50 2nd",
-     "as_of": "9:09 PM"
+     "detail": "2:12 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -31092,7 +31074,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 37
+     "live": 41
     },
     "home": {
      "team": "Kansas St.",
@@ -31111,13 +31093,13 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 50
+     "live": 56
     },
     "time": "8:00 PM",
     "line": "KSU -18.5",
     "live": {
-     "detail": "16:21 2nd",
-     "as_of": "9:09 PM"
+     "detail": "14:16 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -31148,7 +31130,7 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 48
+     "live": 50
     },
     "home": {
      "team": "Austin Peay",
@@ -31161,13 +31143,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 46
+     "live": 52
     },
     "time": "8:00 PM",
     "line": "APSU -4.5",
     "live": {
-     "detail": "19:27 2nd",
-     "as_of": "9:09 PM"
+     "detail": "16:07 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -31192,7 +31174,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 22
+     "live": 27
     },
     "home": {
      "team": "North Carolina",
@@ -31211,13 +31193,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 45
+     "live": 47
     },
     "time": "8:00 PM",
     "line": "UNC -25.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:59 PM"
+     "detail": "16:40 2nd",
+     "as_of": "9:19 PM"
     }
    },
    {
@@ -31242,7 +31224,7 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 3
+     "live": 7
     },
     "home": {
      "team": "Arizona",
@@ -31261,13 +31243,13 @@
      "seed": null,
      "rank": 11,
      "record": "10-2",
-     "live": 4
+     "live": 15
     },
     "time": "9:00 PM",
     "line": "ARIZ -25.5",
     "live": {
-     "detail": "18:08 1st",
-     "as_of": "9:09 PM"
+     "detail": "13:24 1st",
+     "as_of": "9:19 PM"
     }
    }
   ]
@@ -31940,5 +31922,5 @@
   "date": "2026-12-21",
   "id": "401932058"
  },
- "scores_updated": "9:09 PM"
+ "scores_updated": "9:19 PM"
 }
