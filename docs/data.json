@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 14:23 EST",
+ "updated": "2026-12-23 14:33 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31673,7 +31673,7 @@
      "seed": null,
      "rank": null,
      "record": "3-11",
-     "live": 46
+     "live": 57
     },
     "home": {
      "team": "Wagner",
@@ -31692,13 +31692,13 @@
      "seed": null,
      "rank": null,
      "record": "3-9",
-     "live": 56
+     "live": 62
     },
     "time": "1:00 PM",
     "line": "WAG -2.5",
     "live": {
-     "detail": "11:34 2nd",
-     "as_of": "2:23 PM"
+     "detail": "7:46 2nd",
+     "as_of": "2:33 PM"
     }
    },
    {
@@ -31723,7 +31723,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 18
+     "live": 26
     },
     "home": {
      "team": "Robert Morris",
@@ -31742,13 +31742,13 @@
      "seed": null,
      "rank": null,
      "record": "3-10",
-     "live": 15
+     "live": 20
     },
     "time": "2:00 PM",
     "line": "OHIO -6.5",
     "live": {
-     "detail": "9:09 1st",
-     "as_of": "2:23 PM"
+     "detail": "5:08 1st",
+     "as_of": "2:33 PM"
     }
    },
    {
@@ -33190,5 +33190,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "2:23 PM"
+ "scores_updated": "2:33 PM"
 }
