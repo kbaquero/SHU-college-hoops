@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 18:23 EST",
+ "updated": "2026-12-23 18:33 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31822,7 +31822,7 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 22
+     "live": 31
     },
     "home": {
      "team": "Butler",
@@ -31835,13 +31835,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 12
+     "live": 24
     },
     "time": "6:00 PM",
     "line": "MARQ -7.5",
     "live": {
-     "detail": "11:23 1st",
-     "as_of": "6:23 PM"
+     "detail": "6:11 1st",
+     "as_of": "6:33 PM"
     }
    },
    {
@@ -33184,5 +33184,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "6:23 PM"
+ "scores_updated": "6:33 PM"
 }
