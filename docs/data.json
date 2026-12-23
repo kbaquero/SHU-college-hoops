@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 22:00 EST",
+ "updated": "2026-12-22 22:10 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31761,7 +31761,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31774,10 +31774,9 @@
      "id": "2870",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "7-6",
-     "live": 40
+     "final": 40,
+     "won": false,
+     "record": "7-7"
     },
     "home": {
      "team": "Wisconsin",
@@ -31786,24 +31785,19 @@
      "owners": [
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Purdue Fort Wayne",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 71,
      "opp_final": null,
      "opp_id": "2870",
      "seed": null,
      "rank": null,
-     "record": "7-5",
-     "live": 71
+     "record": "8-5"
     },
     "time": "8:00 PM",
-    "line": "WIS -25.5",
-    "live": {
-     "detail": "0:19 2nd",
-     "as_of": "10:00 PM"
-    }
+    "line": "WIS -25.5"
    },
    {
     "id": "401920804",
@@ -31833,7 +31827,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 46
+     "live": 50
     },
     "home": {
      "team": "Auburn",
@@ -31846,13 +31840,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 70
+     "live": 79
     },
     "time": "8:30 PM",
     "line": "AUB -28.5",
     "live": {
-     "detail": "7:58 2nd",
-     "as_of": "10:00 PM"
+     "detail": "4:11 2nd",
+     "as_of": "10:10 PM"
     }
    },
    {
@@ -31883,7 +31877,7 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 39
+     "live": 43
     },
     "home": {
      "team": "SMU",
@@ -31903,13 +31897,13 @@
      "seed": null,
      "rank": null,
      "record": "11-2",
-     "live": 50
+     "live": 57
     },
     "time": "8:30 PM",
     "line": "SMU -3.5",
     "live": {
-     "detail": "10:48 2nd",
-     "as_of": "10:00 PM"
+     "detail": "7:50 2nd",
+     "as_of": "10:10 PM"
     }
    },
    {
@@ -31986,7 +31980,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 35
+     "live": 40
     },
     "home": {
      "team": "Saint Mary's",
@@ -32006,13 +32000,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 53
+     "live": 57
     },
     "time": "9:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:50 PM"
+     "detail": "15:58 2nd",
+     "as_of": "10:10 PM"
     }
    },
    {
@@ -32042,7 +32036,8 @@
      "opp_id": "2463",
      "seed": null,
      "rank": null,
-     "record": "5-11"
+     "record": "5-11",
+     "live": 13
     },
     "home": {
      "team": "CSUN",
@@ -32054,10 +32049,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-5"
+     "record": "6-5",
+     "live": 16
     },
     "time": "10:00 PM",
-    "line": "CSUN -5.5"
+    "line": "CSUN -5.5",
+    "live": {
+     "detail": "14:29 1st",
+     "as_of": "10:10 PM"
+    }
    },
    {
     "id": "401925666",
@@ -33109,5 +33109,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "10:00 PM"
+ "scores_updated": "10:10 PM"
 }
