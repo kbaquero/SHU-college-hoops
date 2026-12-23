@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 19:00 EST",
+ "updated": "2026-12-22 19:10 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31196,7 +31196,7 @@
      "seed": null,
      "rank": null,
      "record": "5-7",
-     "live": 24
+     "live": 27
     },
     "home": {
      "team": "Rhode Island",
@@ -31209,13 +31209,13 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 25
+     "live": 30
     },
     "time": "6:00 PM",
     "line": "URI -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:50 PM"
+     "detail": "17:29 2nd",
+     "as_of": "7:10 PM"
     }
    },
    {
@@ -31261,13 +31261,13 @@
      "final": null,
      "won": null,
      "record": "9-2",
-     "live": 38
+     "live": 46
     },
     "time": "6:00 PM",
     "line": "SDSU -29.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:50 PM"
+     "detail": "17:21 2nd",
+     "as_of": "7:10 PM"
     }
    },
    {
@@ -31366,8 +31366,8 @@
     "time": "6:00 PM",
     "line": "DREX -6.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:00 PM"
+     "detail": "19:14 2nd",
+     "as_of": "7:10 PM"
     }
    },
    {
@@ -31498,7 +31498,7 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 12
+     "live": 19
     },
     "home": {
      "team": "Villanova",
@@ -31517,13 +31517,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 12
+     "live": 19
     },
     "time": "6:30 PM",
     "line": "VILL -1.5",
     "live": {
-     "detail": "8:38 1st",
-     "as_of": "7:00 PM"
+     "detail": "5:39 1st",
+     "as_of": "7:10 PM"
     }
    },
    {
@@ -31547,7 +31547,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 10
     },
     "home": {
      "team": "Arkansas",
@@ -31570,10 +31571,15 @@
      "opp_id": "2117",
      "seed": null,
      "rank": null,
-     "record": "8-4"
+     "record": "8-4",
+     "live": 5
     },
     "time": "7:00 PM",
-    "line": "ARK -29.5"
+    "line": "ARK -29.5",
+    "live": {
+     "detail": "15:44 1st",
+     "as_of": "7:10 PM"
+    }
    },
    {
     "id": "401916295",
@@ -31596,7 +31602,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-5"
+     "record": "8-5",
+     "live": 4
     },
     "home": {
      "team": "Indiana",
@@ -31614,10 +31621,15 @@
      "opp_id": "161",
      "seed": null,
      "rank": 13,
-     "record": "13-0"
+     "record": "13-0",
+     "live": 8
     },
     "time": "7:00 PM",
-    "line": "IU -35.5"
+    "line": "IU -35.5",
+    "live": {
+     "detail": "15:38 1st",
+     "as_of": "7:10 PM"
+    }
    },
    {
     "id": "401921751",
@@ -31648,7 +31660,8 @@
      "opp_id": "2132",
      "seed": null,
      "rank": null,
-     "record": "4-7"
+     "record": "4-7",
+     "live": 0
     },
     "home": {
      "team": "Cincinnati",
@@ -31660,10 +31673,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "11-1"
+     "record": "11-1",
+     "live": 7
     },
     "time": "7:00 PM",
-    "line": "CIN -29.5"
+    "line": "CIN -29.5",
+    "live": {
+     "detail": "16:27 1st",
+     "as_of": "7:10 PM"
+    }
    },
    {
     "id": "401920208",
@@ -31692,7 +31710,8 @@
      "opp_id": "2670",
      "seed": null,
      "rank": null,
-     "record": "4-9"
+     "record": "4-9",
+     "live": 0
     },
     "home": {
      "team": "VCU",
@@ -31704,10 +31723,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 6
     },
     "time": "7:00 PM",
-    "line": "VCU -35.5"
+    "line": "VCU -35.5",
+    "live": {
+     "detail": "17:43 1st",
+     "as_of": "7:10 PM"
+    }
    },
    {
     "id": "401911832",
@@ -31736,7 +31760,8 @@
      "opp_id": "236",
      "seed": null,
      "rank": null,
-     "record": "7-5"
+     "record": "7-5",
+     "live": 12
     },
     "home": {
      "team": "Chattanooga",
@@ -31748,10 +31773,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-5"
+     "record": "8-5",
+     "live": 10
     },
     "time": "7:00 PM",
-    "line": "UTC -3.5"
+    "line": "UTC -3.5",
+    "live": {
+     "detail": "15:17 1st",
+     "as_of": "7:10 PM"
+    }
    },
    {
     "id": "401911354",
@@ -33121,5 +33151,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "7:00 PM"
+ "scores_updated": "7:10 PM"
 }
