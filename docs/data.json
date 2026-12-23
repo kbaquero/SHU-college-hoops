@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 22:30 EST",
+ "updated": "2026-12-22 22:41 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31916,7 +31916,7 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 29
+     "live": 35
     },
     "home": {
      "team": "BYU",
@@ -31937,13 +31937,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 59
+     "live": 71
     },
     "time": "9:00 PM",
     "line": "BYU -28.5",
     "live": {
-     "detail": "11:54 2nd",
-     "as_of": "10:30 PM"
+     "detail": "8:19 2nd",
+     "as_of": "10:41 PM"
     }
    },
    {
@@ -31968,7 +31968,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 57
+     "live": 59
     },
     "home": {
      "team": "Saint Mary's",
@@ -31988,13 +31988,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 66
+     "live": 73
     },
     "time": "9:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "9:54 2nd",
-     "as_of": "10:30 PM"
+     "detail": "5:43 2nd",
+     "as_of": "10:41 PM"
     }
    },
    {
@@ -32025,7 +32025,7 @@
      "seed": null,
      "rank": null,
      "record": "5-11",
-     "live": 27
+     "live": 35
     },
     "home": {
      "team": "CSUN",
@@ -32038,13 +32038,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 36
+     "live": 51
     },
     "time": "10:00 PM",
     "line": "CSUN -5.5",
     "live": {
-     "detail": "6:23 1st",
-     "as_of": "10:30 PM"
+     "detail": "1:28 1st",
+     "as_of": "10:41 PM"
     }
    },
    {
@@ -33097,5 +33097,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "10:30 PM"
+ "scores_updated": "10:41 PM"
 }
