@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 21:00 EST",
+ "updated": "2026-12-22 21:10 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31490,7 +31490,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31503,10 +31503,9 @@
      "id": "2117",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-7",
-     "live": 57
+     "final": 57,
+     "won": false,
+     "record": "4-8"
     },
     "home": {
      "team": "Arkansas",
@@ -31520,24 +31519,19 @@
       "Ben D.",
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Central Michigan",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 88,
      "opp_final": null,
      "opp_id": "2117",
      "seed": null,
      "rank": null,
-     "record": "8-4",
-     "live": 88
+     "record": "9-4"
     },
     "time": "7:00 PM",
-    "line": "ARK -29.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "9:00 PM"
-    }
+    "line": "ARK -29.5"
    },
    {
     "id": "401916295",
@@ -31545,7 +31539,7 @@
     "tbd": false,
     "tv": "B1G+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31558,10 +31552,9 @@
      "id": "161",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-5",
-     "live": 58
+     "final": 61,
+     "won": false,
+     "record": "8-6"
     },
     "home": {
      "team": "Indiana",
@@ -31570,24 +31563,19 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Fairleigh Dickinson",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 92,
      "opp_final": null,
      "opp_id": "161",
      "seed": null,
      "rank": 13,
-     "record": "13-0",
-     "live": 92
+     "record": "14-0"
     },
     "time": "7:00 PM",
-    "line": "IU -35.5",
-    "live": {
-     "detail": "0:53 2nd",
-     "as_of": "9:00 PM"
-    }
+    "line": "IU -35.5"
    },
    {
     "id": "401921751",
@@ -31595,7 +31583,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31609,17 +31597,16 @@
       "Dan P.",
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Cincinnati",
      "pts": 0,
-     "final": null,
+     "final": 55,
      "opp_final": null,
      "opp_id": "2132",
      "seed": null,
      "rank": null,
-     "record": "4-7",
-     "live": 51
+     "record": "4-8"
     },
     "home": {
      "team": "Cincinnati",
@@ -31629,17 +31616,12 @@
      "id": "2132",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "11-1",
-     "live": 62
+     "final": 73,
+     "won": true,
+     "record": "12-1"
     },
     "time": "7:00 PM",
-    "line": "CIN -29.5",
-    "live": {
-     "detail": "3:36 2nd",
-     "as_of": "9:00 PM"
-    }
+    "line": "CIN -29.5"
    },
    {
     "id": "401920208",
@@ -31669,7 +31651,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 55
+     "live": 62
     },
     "home": {
      "team": "VCU",
@@ -31682,13 +31664,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 87
+     "live": 95
     },
     "time": "7:00 PM",
     "line": "VCU -35.5",
     "live": {
-     "detail": "6:42 2nd",
-     "as_of": "9:00 PM"
+     "detail": "3:40 2nd",
+     "as_of": "9:10 PM"
     }
    },
    {
@@ -31776,13 +31758,13 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 51
+     "live": 57
     },
     "time": "8:00 PM",
     "line": "GCU -28.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:50 PM"
+     "detail": "16:39 2nd",
+     "as_of": "9:10 PM"
     }
    },
    {
@@ -31863,7 +31845,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 17
+     "live": 21
     },
     "home": {
      "team": "Auburn",
@@ -31876,13 +31858,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 35
+     "live": 41
     },
     "time": "8:30 PM",
     "line": "AUB -28.5",
     "live": {
-     "detail": "5:49 1st",
-     "as_of": "9:00 PM"
+     "detail": "2:44 1st",
+     "as_of": "9:10 PM"
     }
    },
    {
@@ -31913,7 +31895,7 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 20
+     "live": 22
     },
     "home": {
      "team": "SMU",
@@ -31933,13 +31915,13 @@
      "seed": null,
      "rank": null,
      "record": "11-2",
-     "live": 20
+     "live": 25
     },
     "time": "8:30 PM",
     "line": "SMU -3.5",
     "live": {
-     "detail": "7:01 1st",
-     "as_of": "9:00 PM"
+     "detail": "3:45 1st",
+     "as_of": "9:10 PM"
     }
    },
    {
@@ -31963,7 +31945,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-5"
+     "record": "8-5",
+     "live": 2
     },
     "home": {
      "team": "BYU",
@@ -31983,10 +31966,15 @@
      "opp_id": "2325",
      "seed": null,
      "rank": null,
-     "record": "10-3"
+     "record": "10-3",
+     "live": 5
     },
     "time": "9:00 PM",
-    "line": "BYU -28.5"
+    "line": "BYU -28.5",
+    "live": {
+     "detail": "15:37 1st",
+     "as_of": "9:10 PM"
+    }
    },
    {
     "id": "401917585",
@@ -32009,7 +31997,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "3-9"
+     "record": "3-9",
+     "live": 14
     },
     "home": {
      "team": "Saint Mary's",
@@ -32028,10 +32017,15 @@
      "opp_id": "108",
      "seed": null,
      "rank": null,
-     "record": "10-4"
+     "record": "10-4",
+     "live": 17
     },
     "time": "9:00 PM",
-    "line": "SMC -17.5"
+    "line": "SMC -17.5",
+    "live": {
+     "detail": "13:42 1st",
+     "as_of": "9:10 PM"
+    }
    },
    {
     "id": "401920303",
@@ -33127,5 +33121,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "9:00 PM"
+ "scores_updated": "9:10 PM"
 }
