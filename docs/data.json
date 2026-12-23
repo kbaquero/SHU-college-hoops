@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 15:13 EST",
+ "updated": "2026-12-23 15:23 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31717,7 +31717,7 @@
      "final": null,
      "won": null,
      "record": "8-3",
-     "live": 49
+     "live": 60
     },
     "home": {
      "team": "Robert Morris",
@@ -31736,13 +31736,13 @@
      "seed": null,
      "rank": null,
      "record": "3-10",
-     "live": 37
+     "live": 45
     },
     "time": "2:00 PM",
     "line": "OHIO -6.5",
     "live": {
-     "detail": "15:55 2nd",
-     "as_of": "3:13 PM"
+     "detail": "12:34 2nd",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -31773,7 +31773,7 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 2
+     "live": 5
     },
     "home": {
      "team": "Connecticut",
@@ -31797,13 +31797,13 @@
      "seed": null,
      "rank": 21,
      "record": "8-4",
-     "live": 9
+     "live": 20
     },
     "time": "3:00 PM",
     "line": "CONN -13.5",
     "live": {
-     "detail": "15:42 1st",
-     "as_of": "3:13 PM"
+     "detail": "11:50 1st",
+     "as_of": "3:23 PM"
     }
    },
    {
@@ -33190,5 +33190,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "3:13 PM"
+ "scores_updated": "3:23 PM"
 }
