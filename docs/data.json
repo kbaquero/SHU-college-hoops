@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 17:10 EST",
+ "updated": "2026-12-23 17:21 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31745,7 +31745,7 @@
     "tbd": false,
     "tv": "NBCSN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -31757,17 +31757,16 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Connecticut",
      "pts": 0,
-     "final": null,
+     "final": 63,
      "opp_final": null,
      "opp_id": "41",
      "seed": null,
      "rank": null,
-     "record": "9-4",
-     "live": 57
+     "record": "9-5"
     },
     "home": {
      "team": "Connecticut",
@@ -31781,24 +31780,19 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Georgetown",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 87,
      "opp_final": null,
      "opp_id": "46",
      "seed": null,
      "rank": 21,
-     "record": "8-4",
-     "live": 85
+     "record": "9-4"
     },
     "time": "3:00 PM",
-    "line": "CONN -13.5",
-    "live": {
-     "detail": "2:25 2nd",
-     "as_of": "5:10 PM"
-    }
+    "line": "CONN -13.5"
    },
    {
     "id": "401920576",
@@ -33184,5 +33178,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "5:10 PM"
+ "scores_updated": "5:21 PM"
 }
