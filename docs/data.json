@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 22:20 EST",
+ "updated": "2026-12-22 22:30 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31805,7 +31805,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31817,17 +31817,16 @@
      "owners": [
       "Chris C."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Auburn",
      "pts": 0,
-     "final": null,
+     "final": 59,
      "opp_final": null,
      "opp_id": "2",
      "seed": null,
      "rank": null,
-     "record": "6-6",
-     "live": 59
+     "record": "6-7"
     },
     "home": {
      "team": "Auburn",
@@ -31837,17 +31836,12 @@
      "id": "2",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-4",
-     "live": 86
+     "final": 90,
+     "won": true,
+     "record": "9-4"
     },
     "time": "8:30 PM",
-    "line": "AUB -28.5",
-    "live": {
-     "detail": "0:37 2nd",
-     "as_of": "10:20 PM"
-    }
+    "line": "AUB -28.5"
    },
    {
     "id": "401906813",
@@ -31855,7 +31849,7 @@
     "tbd": false,
     "tv": "ESPNU",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31867,17 +31861,16 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "SMU",
      "pts": 0,
-     "final": null,
+     "final": 51,
      "opp_final": null,
      "opp_id": "2567",
      "seed": null,
      "rank": null,
-     "record": "8-4",
-     "live": 50
+     "record": "8-5"
     },
     "home": {
      "team": "SMU",
@@ -31887,24 +31880,19 @@
       "Mike C.",
       "Dennis S."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Oklahoma",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 73,
      "opp_final": null,
      "opp_id": "201",
      "seed": null,
      "rank": null,
-     "record": "11-2",
-     "live": 64
+     "record": "12-2"
     },
     "time": "8:30 PM",
-    "line": "SMU -3.5",
-    "live": {
-     "detail": "2:53 2nd",
-     "as_of": "10:20 PM"
-    }
+    "line": "SMU -3.5"
    },
    {
     "id": "401921745",
@@ -31928,7 +31916,7 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 25
+     "live": 29
     },
     "home": {
      "team": "BYU",
@@ -31949,13 +31937,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 49
+     "live": 59
     },
     "time": "9:00 PM",
     "line": "BYU -28.5",
     "live": {
-     "detail": "16:14 2nd",
-     "as_of": "10:20 PM"
+     "detail": "11:54 2nd",
+     "as_of": "10:30 PM"
     }
    },
    {
@@ -31980,7 +31968,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 49
+     "live": 57
     },
     "home": {
      "team": "Saint Mary's",
@@ -32000,13 +31988,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 62
+     "live": 66
     },
     "time": "9:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "12:35 2nd",
-     "as_of": "10:20 PM"
+     "detail": "9:54 2nd",
+     "as_of": "10:30 PM"
     }
    },
    {
@@ -32037,7 +32025,7 @@
      "seed": null,
      "rank": null,
      "record": "5-11",
-     "live": 21
+     "live": 27
     },
     "home": {
      "team": "CSUN",
@@ -32050,13 +32038,13 @@
      "final": null,
      "won": null,
      "record": "6-5",
-     "live": 34
+     "live": 36
     },
     "time": "10:00 PM",
     "line": "CSUN -5.5",
     "live": {
-     "detail": "9:21 1st",
-     "as_of": "10:20 PM"
+     "detail": "6:23 1st",
+     "as_of": "10:30 PM"
     }
    },
    {
@@ -33109,5 +33097,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "10:20 PM"
+ "scores_updated": "10:30 PM"
 }
