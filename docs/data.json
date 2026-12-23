@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 14:53 EST",
+ "updated": "2026-12-23 15:03 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31651,7 +31651,7 @@
     "tbd": false,
     "tv": "NEC Front Row",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31663,17 +31663,16 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Wagner",
      "pts": 0,
-     "final": null,
+     "final": 69,
      "opp_final": null,
      "opp_id": "2681",
      "seed": null,
      "rank": null,
-     "record": "3-11",
-     "live": 68
+     "record": "3-12"
     },
     "home": {
      "team": "Wagner",
@@ -31682,24 +31681,19 @@
      "owners": [
       "Mike C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "NJIT",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 71,
      "opp_final": null,
      "opp_id": "2885",
      "seed": null,
      "rank": null,
-     "record": "3-9",
-     "live": 71
+     "record": "4-9"
     },
     "time": "1:00 PM",
-    "line": "WAG -2.5",
-    "live": {
-     "detail": "0:30 2nd",
-     "as_of": "2:53 PM"
-    }
+    "line": "WAG -2.5"
    },
    {
     "id": "401928827",
@@ -33190,5 +33184,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "2:53 PM"
+ "scores_updated": "3:03 PM"
 }
