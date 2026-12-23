@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 21:10 EST",
+ "updated": "2026-12-22 21:20 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31651,7 +31651,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 62
+     "live": 71
     },
     "home": {
      "team": "VCU",
@@ -31664,13 +31664,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 95
+     "live": 100
     },
     "time": "7:00 PM",
     "line": "VCU -35.5",
     "live": {
-     "detail": "3:40 2nd",
-     "as_of": "9:10 PM"
+     "detail": "End of 2nd",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -31739,7 +31739,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 32
+     "live": 34
     },
     "home": {
      "team": "Grand Canyon",
@@ -31758,13 +31758,13 @@
      "seed": null,
      "rank": null,
      "record": "10-2",
-     "live": 57
+     "live": 65
     },
     "time": "8:00 PM",
     "line": "GCU -28.5",
     "live": {
-     "detail": "16:39 2nd",
-     "as_of": "9:10 PM"
+     "detail": "13:48 2nd",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -31808,13 +31808,13 @@
      "seed": null,
      "rank": null,
      "record": "7-5",
-     "live": 35
+     "live": 45
     },
     "time": "8:00 PM",
     "line": "WIS -25.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:00 PM"
+     "detail": "15:38 2nd",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -31845,7 +31845,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 21
+     "live": 27
     },
     "home": {
      "team": "Auburn",
@@ -31858,13 +31858,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 41
+     "live": 43
     },
     "time": "8:30 PM",
     "line": "AUB -28.5",
     "live": {
-     "detail": "2:44 1st",
-     "as_of": "9:10 PM"
+     "detail": "Halftime",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -31895,7 +31895,7 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 22
+     "live": 24
     },
     "home": {
      "team": "SMU",
@@ -31915,13 +31915,13 @@
      "seed": null,
      "rank": null,
      "record": "11-2",
-     "live": 25
+     "live": 28
     },
     "time": "8:30 PM",
     "line": "SMU -3.5",
     "live": {
-     "detail": "3:45 1st",
-     "as_of": "9:10 PM"
+     "detail": "Halftime",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -31946,7 +31946,7 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 2
+     "live": 7
     },
     "home": {
      "team": "BYU",
@@ -31967,13 +31967,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 5
+     "live": 18
     },
     "time": "9:00 PM",
     "line": "BYU -28.5",
     "live": {
-     "detail": "15:37 1st",
-     "as_of": "9:10 PM"
+     "detail": "12:01 1st",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -31998,7 +31998,7 @@
      "final": null,
      "won": null,
      "record": "3-9",
-     "live": 14
+     "live": 15
     },
     "home": {
      "team": "Saint Mary's",
@@ -32018,13 +32018,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 17
+     "live": 26
     },
     "time": "9:00 PM",
     "line": "SMC -17.5",
     "live": {
-     "detail": "13:42 1st",
-     "as_of": "9:10 PM"
+     "detail": "10:58 1st",
+     "as_of": "9:20 PM"
     }
    },
    {
@@ -33121,5 +33121,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "9:10 PM"
+ "scores_updated": "9:20 PM"
 }
