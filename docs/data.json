@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:50 EST",
+ "updated": "2026-12-22 21:00 EST",
  "through": "Mon, Dec 21",
  "season": 2027,
  "standings": [
@@ -31440,7 +31440,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -31452,17 +31452,16 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Villanova",
      "pts": 0,
-     "final": null,
+     "final": 64,
      "opp_final": null,
      "opp_id": "222",
      "seed": null,
      "rank": null,
-     "record": "8-5",
-     "live": 61
+     "record": "8-6"
     },
     "home": {
      "team": "Villanova",
@@ -31471,24 +31470,19 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Providence",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 73,
      "opp_final": null,
      "opp_id": "2507",
      "seed": null,
      "rank": null,
-     "record": "8-4",
-     "live": 69
+     "record": "9-4"
     },
     "time": "6:30 PM",
-    "line": "VILL -1.5",
-    "live": {
-     "detail": "1:14 2nd",
-     "as_of": "8:50 PM"
-    }
+    "line": "VILL -1.5"
    },
    {
     "id": "401911063",
@@ -31512,7 +31506,7 @@
      "final": null,
      "won": null,
      "record": "4-7",
-     "live": 53
+     "live": 57
     },
     "home": {
      "team": "Arkansas",
@@ -31536,13 +31530,13 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 85
+     "live": 88
     },
     "time": "7:00 PM",
     "line": "ARK -29.5",
     "live": {
-     "detail": "3:22 2nd",
-     "as_of": "8:50 PM"
+     "detail": "End of 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -31567,7 +31561,7 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 54
+     "live": 58
     },
     "home": {
      "team": "Indiana",
@@ -31586,13 +31580,13 @@
      "seed": null,
      "rank": 13,
      "record": "13-0",
-     "live": 88
+     "live": 92
     },
     "time": "7:00 PM",
     "line": "IU -35.5",
     "live": {
-     "detail": "4:23 2nd",
-     "as_of": "8:50 PM"
+     "detail": "0:53 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -31625,7 +31619,7 @@
      "seed": null,
      "rank": null,
      "record": "4-7",
-     "live": 47
+     "live": 51
     },
     "home": {
      "team": "Cincinnati",
@@ -31638,13 +31632,13 @@
      "final": null,
      "won": null,
      "record": "11-1",
-     "live": 56
+     "live": 62
     },
     "time": "7:00 PM",
     "line": "CIN -29.5",
     "live": {
-     "detail": "6:48 2nd",
-     "as_of": "8:50 PM"
+     "detail": "3:36 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -31675,7 +31669,7 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 53
+     "live": 55
     },
     "home": {
      "team": "VCU",
@@ -31688,13 +31682,13 @@
      "final": null,
      "won": null,
      "record": "9-3",
-     "live": 75
+     "live": 87
     },
     "time": "7:00 PM",
     "line": "VCU -35.5",
     "live": {
-     "detail": "9:08 2nd",
-     "as_of": "8:50 PM"
+     "detail": "6:42 2nd",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -31703,7 +31697,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -31715,17 +31709,16 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Chattanooga",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 78,
      "opp_final": null,
      "opp_id": "236",
      "seed": null,
      "rank": null,
-     "record": "7-5",
-     "live": 77
+     "record": "8-5"
     },
     "home": {
      "team": "Chattanooga",
@@ -31735,17 +31728,12 @@
      "id": "236",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-5",
-     "live": 74
+     "final": 74,
+     "won": false,
+     "record": "8-6"
     },
     "time": "7:00 PM",
-    "line": "UTC -3.5",
-    "live": {
-     "detail": "0:20 2nd",
-     "as_of": "8:50 PM"
-    }
+    "line": "UTC -3.5"
    },
    {
     "id": "401911354",
@@ -31819,7 +31807,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 16
+     "live": 19
     },
     "home": {
      "team": "Wisconsin",
@@ -31838,13 +31826,13 @@
      "seed": null,
      "rank": null,
      "record": "7-5",
-     "live": 30
+     "live": 35
     },
     "time": "8:00 PM",
     "line": "WIS -25.5",
     "live": {
-     "detail": "3:11 1st",
-     "as_of": "8:50 PM"
+     "detail": "Halftime",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -31875,7 +31863,7 @@
      "seed": null,
      "rank": null,
      "record": "6-6",
-     "live": 13
+     "live": 17
     },
     "home": {
      "team": "Auburn",
@@ -31888,13 +31876,13 @@
      "final": null,
      "won": null,
      "record": "8-4",
-     "live": 24
+     "live": 35
     },
     "time": "8:30 PM",
     "line": "AUB -28.5",
     "live": {
-     "detail": "10:36 1st",
-     "as_of": "8:50 PM"
+     "detail": "5:49 1st",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -31925,7 +31913,7 @@
      "seed": null,
      "rank": null,
      "record": "8-4",
-     "live": 14
+     "live": 20
     },
     "home": {
      "team": "SMU",
@@ -31945,13 +31933,13 @@
      "seed": null,
      "rank": null,
      "record": "11-2",
-     "live": 14
+     "live": 20
     },
     "time": "8:30 PM",
     "line": "SMU -3.5",
     "live": {
-     "detail": "11:57 1st",
-     "as_of": "8:50 PM"
+     "detail": "7:01 1st",
+     "as_of": "9:00 PM"
     }
    },
    {
@@ -33139,5 +33127,5 @@
   "date": "2026-12-22",
   "id": "401920575"
  },
- "scores_updated": "8:50 PM"
+ "scores_updated": "9:00 PM"
 }
