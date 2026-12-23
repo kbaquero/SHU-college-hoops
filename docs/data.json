@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 15:53 EST",
+ "updated": "2026-12-23 16:03 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31701,7 +31701,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31714,10 +31714,9 @@
      "id": "195",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-3",
-     "live": 82
+     "final": 92,
+     "won": true,
+     "record": "9-3"
     },
     "home": {
      "team": "Robert Morris",
@@ -31726,24 +31725,19 @@
      "owners": [
       "Ben D."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Ohio",
      "pts": 0,
-     "final": null,
+     "final": 74,
      "opp_final": null,
      "opp_id": "195",
      "seed": null,
      "rank": null,
-     "record": "3-10",
-     "live": 68
+     "record": "3-11"
     },
     "time": "2:00 PM",
-    "line": "OHIO -6.5",
-    "live": {
-     "detail": "3:03 2nd",
-     "as_of": "3:53 PM"
-    }
+    "line": "OHIO -6.5"
    },
    {
     "id": "401920578",
@@ -31773,7 +31767,7 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 19
+     "live": 20
     },
     "home": {
      "team": "Connecticut",
@@ -31797,13 +31791,13 @@
      "seed": null,
      "rank": 21,
      "record": "8-4",
-     "live": 39
+     "live": 41
     },
     "time": "3:00 PM",
     "line": "CONN -13.5",
     "live": {
-     "detail": "1:15 1st",
-     "as_of": "3:53 PM"
+     "detail": "Halftime",
+     "as_of": "4:03 PM"
     }
    },
    {
@@ -33190,5 +33184,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "3:53 PM"
+ "scores_updated": "4:03 PM"
 }
