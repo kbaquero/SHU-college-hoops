@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 20:53 EST",
+ "updated": "2026-12-23 21:03 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31922,7 +31922,7 @@
      "seed": null,
      "rank": 14,
      "record": "11-2",
-     "live": 37
+     "live": 47
     },
     "home": {
      "team": "Seton Hall",
@@ -31941,13 +31941,13 @@
      "seed": null,
      "rank": null,
      "record": "12-1",
-     "live": 25
+     "live": 32
     },
     "time": "8:00 PM",
     "line": "SJU -8.5",
     "live": {
-     "detail": "2:51 1st",
-     "as_of": "8:53 PM"
+     "detail": "Halftime",
+     "as_of": "9:03 PM"
     }
    }
   ]
@@ -33190,5 +33190,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "8:53 PM"
+ "scores_updated": "9:03 PM"
 }
