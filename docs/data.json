@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 20:03 EST",
+ "updated": "2026-12-23 20:13 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31800,7 +31800,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -31812,17 +31812,16 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Butler",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 80,
      "opp_final": null,
      "opp_id": "2086",
      "seed": null,
      "rank": null,
-     "record": "9-4",
-     "live": 76
+     "record": "10-4"
     },
     "home": {
      "team": "Butler",
@@ -31832,17 +31831,12 @@
      "id": "2086",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-5",
-     "live": 70
+     "final": 77,
+     "won": false,
+     "record": "8-6"
     },
     "time": "6:00 PM",
-    "line": "MARQ -7.5",
-    "live": {
-     "detail": "0:42 2nd",
-     "as_of": "8:03 PM"
-    }
+    "line": "MARQ -7.5"
    },
    {
     "id": "401921738",
@@ -31866,7 +31860,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 2
+     "live": 16
     },
     "home": {
      "team": "Arizona St.",
@@ -31889,13 +31883,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 2
+     "live": 10
     },
     "time": "8:00 PM",
     "line": "ASU -21.5",
     "live": {
-     "detail": "19:05 1st",
-     "as_of": "8:03 PM"
+     "detail": "14:12 1st",
+     "as_of": "8:13 PM"
     }
    },
    {
@@ -31927,7 +31921,8 @@
      "opp_id": "2550",
      "seed": null,
      "rank": 14,
-     "record": "11-2"
+     "record": "11-2",
+     "live": 4
     },
     "home": {
      "team": "Seton Hall",
@@ -31945,10 +31940,15 @@
      "opp_id": "2599",
      "seed": null,
      "rank": null,
-     "record": "12-1"
+     "record": "12-1",
+     "live": 2
     },
     "time": "8:00 PM",
-    "line": "SJU -8.5"
+    "line": "SJU -8.5",
+    "live": {
+     "detail": "18:07 1st",
+     "as_of": "8:13 PM"
+    }
    }
   ]
  },
@@ -33190,5 +33190,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "8:03 PM"
+ "scores_updated": "8:13 PM"
 }
