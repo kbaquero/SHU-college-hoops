@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 20:13 EST",
+ "updated": "2026-12-23 20:23 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31860,7 +31860,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 16
+     "live": 19
     },
     "home": {
      "team": "Arizona St.",
@@ -31883,13 +31883,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 10
+     "live": 11
     },
     "time": "8:00 PM",
     "line": "ASU -21.5",
     "live": {
-     "detail": "14:12 1st",
-     "as_of": "8:13 PM"
+     "detail": "11:11 1st",
+     "as_of": "8:23 PM"
     }
    },
    {
@@ -31922,7 +31922,7 @@
      "seed": null,
      "rank": 14,
      "record": "11-2",
-     "live": 4
+     "live": 14
     },
     "home": {
      "team": "Seton Hall",
@@ -31941,13 +31941,13 @@
      "seed": null,
      "rank": null,
      "record": "12-1",
-     "live": 2
+     "live": 6
     },
     "time": "8:00 PM",
     "line": "SJU -8.5",
     "live": {
-     "detail": "18:07 1st",
-     "as_of": "8:13 PM"
+     "detail": "14:44 1st",
+     "as_of": "8:23 PM"
     }
    }
   ]
@@ -33190,5 +33190,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "8:13 PM"
+ "scores_updated": "8:23 PM"
 }
