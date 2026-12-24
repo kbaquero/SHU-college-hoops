@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 22:03 EST",
+ "updated": "2026-12-23 22:13 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31844,7 +31844,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -31857,10 +31857,9 @@
      "id": "70",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-7",
-     "live": 60
+     "final": 60,
+     "won": false,
+     "record": "6-8"
     },
     "home": {
      "team": "Arizona St.",
@@ -31873,24 +31872,19 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Idaho",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 72,
      "opp_final": null,
      "opp_id": "70",
      "seed": null,
      "rank": null,
-     "record": "9-3",
-     "live": 72
+     "record": "10-3"
     },
     "time": "8:00 PM",
-    "line": "ASU -21.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "10:03 PM"
-    }
+    "line": "ASU -21.5"
    },
    {
     "id": "401920577",
@@ -31941,13 +31935,13 @@
      "seed": null,
      "rank": null,
      "record": "12-1",
-     "live": 55
+     "live": 61
     },
     "time": "8:00 PM",
     "line": "SJU -8.5",
     "live": {
-     "detail": "4:44 2nd",
-     "as_of": "10:03 PM"
+     "detail": "2:16 2nd",
+     "as_of": "10:13 PM"
     }
    }
   ]
@@ -33190,5 +33184,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "10:03 PM"
+ "scores_updated": "10:13 PM"
 }
