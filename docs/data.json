@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 19:53 EST",
+ "updated": "2026-12-23 20:03 EST",
  "through": "Tue, Dec 22",
  "season": 2027,
  "standings": [
@@ -31822,7 +31822,7 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 70
+     "live": 76
     },
     "home": {
      "team": "Butler",
@@ -31835,13 +31835,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 59
+     "live": 70
     },
     "time": "6:00 PM",
     "line": "MARQ -7.5",
     "live": {
-     "detail": "4:00 2nd",
-     "as_of": "7:53 PM"
+     "detail": "0:42 2nd",
+     "as_of": "8:03 PM"
     }
    },
    {
@@ -31865,7 +31865,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-7"
+     "record": "6-7",
+     "live": 2
     },
     "home": {
      "team": "Arizona St.",
@@ -31887,10 +31888,15 @@
      "opp_id": "70",
      "seed": null,
      "rank": null,
-     "record": "9-3"
+     "record": "9-3",
+     "live": 2
     },
     "time": "8:00 PM",
-    "line": "ASU -21.5"
+    "line": "ASU -21.5",
+    "live": {
+     "detail": "19:05 1st",
+     "as_of": "8:03 PM"
+    }
    },
    {
     "id": "401920577",
@@ -33184,5 +33190,5 @@
   "date": "2026-12-23",
   "id": "401920578"
  },
- "scores_updated": "7:53 PM"
+ "scores_updated": "8:03 PM"
 }
