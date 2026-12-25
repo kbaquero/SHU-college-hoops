@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 05:45 EST",
- "through": "Wed, Dec 23",
+ "updated": "2026-12-25 05:45 EST",
+ "through": "Thu, Dec 24",
  "season": 2027,
  "standings": [
   {
@@ -29,7 +29,7 @@
    "entry": "Mike L.",
    "full": "Mike LoMauro",
    "total": 96,
-   "change": 2,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -50,7 +50,7 @@
    "entry": "Drew & Bob D.",
    "full": "Drew & Bob Derda",
    "total": 95,
-   "change": 3,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -71,8 +71,8 @@
    "entry": "Kevin B.",
    "full": "Kevin Baquero",
    "total": 94,
-   "change": 2,
-   "move": -1,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "St. John's",
@@ -92,8 +92,8 @@
    "entry": "Sean P.",
    "full": "Sean Palamarik",
    "total": 94,
-   "change": 2,
-   "move": -1,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "McNeese",
@@ -113,7 +113,7 @@
    "entry": "Marty C.",
    "full": "Marty Costello",
    "total": 90,
-   "change": 2,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -134,8 +134,8 @@
    "entry": "Connor C. & Conor G.",
    "full": "Connor Coughlin & Conor Gleba",
    "total": 89,
-   "change": 1,
-   "move": -1,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "James Madison",
@@ -176,7 +176,7 @@
    "entry": "Ben D.",
    "full": "Ben Derda",
    "total": 82,
-   "change": 1,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -197,7 +197,7 @@
    "entry": "Mike C.",
    "full": "Mike Costello",
    "total": 81,
-   "change": 3,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -218,7 +218,7 @@
    "entry": "Joe H.",
    "full": "Joe Haines",
    "total": 78,
-   "change": 3,
+   "change": 0,
    "move": 0,
    "salary": 100,
    "teams": [
@@ -239,8 +239,8 @@
    "entry": "Chris C.",
    "full": "Chris Costello",
    "total": 77,
-   "change": 2,
-   "move": -1,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "UCLA",
@@ -260,8 +260,8 @@
    "entry": "Dan P.",
    "full": "Dan Paustian",
    "total": 77,
-   "change": 2,
-   "move": -1,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "Miami FL",
@@ -281,8 +281,8 @@
    "entry": "Jason H.",
    "full": "Jason Haines",
    "total": 77,
-   "change": 3,
-   "move": 2,
+   "change": 0,
+   "move": 0,
    "salary": 100,
    "teams": [
     "Miami FL",
@@ -24907,7 +24907,7 @@
      "opp_id": "2483",
      "opp_name": "Oregon",
      "opp_short": "Oregon",
-     "score": "85-100",
+     "score": "84-100",
      "headline": "",
      "conf_flag": null,
      "status_detail": "Final",
@@ -31892,311 +31892,36 @@
     "Mike L.": 96,
     "Kevin B.": 94
    }
+  },
+  {
+   "date": "2026-12-25",
+   "totals": {
+    "Chris C.": 77,
+    "Mike C.": 81,
+    "Dennis S.": 100,
+    "Joe H.": 78,
+    "Sean F.": 83,
+    "Connor C. & Conor G.": 89,
+    "Marty C.": 90,
+    "Ben D.": 82,
+    "Dan P.": 77,
+    "Jason H.": 77,
+    "Sean P.": 94,
+    "Drew & Bob D.": 95,
+    "Mike L.": 96,
+    "Kevin B.": 94
+   }
   }
  ],
  "today": {
-  "date": "2026-12-24",
-  "label": "Thu, Dec 24",
+  "date": "2026-12-25",
+  "label": "Fri, Dec 25",
   "games": []
  },
  "yesterday": {
-  "date": "2026-12-23",
-  "label": "Wed, Dec 23",
-  "games": [
-   {
-    "id": "401920874",
-    "start": "2026-12-23T13:00:00-05:00",
-    "tbd": false,
-    "tv": "NEC Front Row",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "NJIT",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Mike L."
-     ],
-     "won": false,
-     "score": "69-71",
-     "opp": "Wagner",
-     "pts": 0,
-     "final": 69,
-     "opp_final": 71,
-     "opp_id": "2681",
-     "seed": null,
-     "rank": null,
-     "record": "3-12"
-    },
-    "home": {
-     "team": "Wagner",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Mike C."
-     ],
-     "won": true,
-     "score": "71-69",
-     "opp": "NJIT",
-     "pts": 1,
-     "final": 71,
-     "opp_final": 69,
-     "opp_id": "2885",
-     "seed": null,
-     "rank": null,
-     "record": "4-9"
-    },
-    "time": "1:00 PM",
-    "line": "WAG -2.5"
-   },
-   {
-    "id": "401928827",
-    "start": "2026-12-23T14:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Ohio",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "195",
-     "seed": null,
-     "rank": null,
-     "final": 92,
-     "won": true,
-     "record": "9-3"
-    },
-    "home": {
-     "team": "Robert Morris",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Ben D."
-     ],
-     "won": false,
-     "score": "74-92",
-     "opp": "Ohio",
-     "pts": 0,
-     "final": 74,
-     "opp_final": 92,
-     "opp_id": "195",
-     "seed": null,
-     "rank": null,
-     "record": "3-11"
-    },
-    "time": "2:00 PM",
-    "line": "OHIO -6.5"
-   },
-   {
-    "id": "401920578",
-    "start": "2026-12-23T15:00:00-05:00",
-    "tbd": false,
-    "tv": "NBCSN",
-    "neutral": false,
-    "completed": true,
-    "kind": "conf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Georgetown",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Connor C. & Conor G."
-     ],
-     "won": false,
-     "score": "63-87",
-     "opp": "Connecticut",
-     "pts": 0,
-     "final": 63,
-     "opp_final": 87,
-     "opp_id": "41",
-     "seed": null,
-     "rank": null,
-     "record": "9-5"
-    },
-    "home": {
-     "team": "Connecticut",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Chris C.",
-      "Mike C.",
-      "Joe H.",
-      "Dan P.",
-      "Jason H.",
-      "Drew & Bob D."
-     ],
-     "won": true,
-     "score": "87-63",
-     "opp": "Georgetown",
-     "pts": 2,
-     "final": 87,
-     "opp_final": 63,
-     "opp_id": "46",
-     "seed": null,
-     "rank": 21,
-     "record": "9-4"
-    },
-    "time": "3:00 PM",
-    "line": "CONN -13.5"
-   },
-   {
-    "id": "401920576",
-    "start": "2026-12-23T18:00:00-05:00",
-    "tbd": false,
-    "tv": "FS1",
-    "neutral": false,
-    "completed": true,
-    "kind": "conf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Marquette",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Sean P."
-     ],
-     "won": true,
-     "score": "80-77",
-     "opp": "Butler",
-     "pts": 2,
-     "final": 80,
-     "opp_final": 77,
-     "opp_id": "2086",
-     "seed": null,
-     "rank": null,
-     "record": "10-4"
-    },
-    "home": {
-     "team": "Butler",
-     "pool": false,
-     "home": true,
-     "owners": [],
-     "id": "2086",
-     "seed": null,
-     "rank": null,
-     "final": 77,
-     "won": false,
-     "record": "8-6"
-    },
-    "time": "6:00 PM",
-    "line": "MARQ -7.5"
-   },
-   {
-    "id": "401921738",
-    "start": "2026-12-23T20:00:00-05:00",
-    "tbd": false,
-    "tv": "ESPN+",
-    "neutral": false,
-    "completed": true,
-    "kind": "nonconf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "Idaho",
-     "pool": false,
-     "home": false,
-     "owners": [],
-     "id": "70",
-     "seed": null,
-     "rank": null,
-     "final": 60,
-     "won": false,
-     "record": "6-8"
-    },
-    "home": {
-     "team": "Arizona St.",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Joe H.",
-      "Connor C. & Conor G.",
-      "Ben D.",
-      "Jason H.",
-      "Drew & Bob D."
-     ],
-     "won": true,
-     "score": "72-60",
-     "opp": "Idaho",
-     "pts": 1,
-     "final": 72,
-     "opp_final": 60,
-     "opp_id": "70",
-     "seed": null,
-     "rank": null,
-     "record": "10-3"
-    },
-    "time": "8:00 PM",
-    "line": "ASU -21.5"
-   },
-   {
-    "id": "401920577",
-    "start": "2026-12-23T20:00:00-05:00",
-    "tbd": false,
-    "tv": "FS1",
-    "neutral": false,
-    "completed": true,
-    "kind": "conf",
-    "round": null,
-    "final_label": "Final",
-    "event": "",
-    "away": {
-     "team": "St. John's",
-     "pool": true,
-     "home": false,
-     "owners": [
-      "Marty C.",
-      "Mike L.",
-      "Kevin B."
-     ],
-     "won": true,
-     "score": "75-68",
-     "opp": "Seton Hall",
-     "pts": 2,
-     "final": 75,
-     "opp_final": 68,
-     "opp_id": "2550",
-     "seed": null,
-     "rank": 14,
-     "record": "12-2"
-    },
-    "home": {
-     "team": "Seton Hall",
-     "pool": true,
-     "home": true,
-     "owners": [
-      "Dennis S."
-     ],
-     "won": false,
-     "score": "68-75",
-     "opp": "St. John's",
-     "pts": 0,
-     "final": 68,
-     "opp_final": 75,
-     "opp_id": "2599",
-     "seed": null,
-     "rank": null,
-     "record": "12-2"
-    },
-    "time": "8:00 PM",
-    "line": "SJU -8.5"
-   }
-  ]
+  "date": "2026-12-24",
+  "label": "Thu, Dec 24",
+  "games": []
  },
  "warnings": [],
  "gotd": null
