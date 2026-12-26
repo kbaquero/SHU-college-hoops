@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 05:45 EST",
- "through": "Thu, Dec 24",
+ "updated": "2026-12-26 05:45 EST",
+ "through": "Fri, Dec 25",
  "season": 2027,
  "standings": [
   {
@@ -31911,16 +31911,35 @@
     "Mike L.": 96,
     "Kevin B.": 94
    }
+  },
+  {
+   "date": "2026-12-26",
+   "totals": {
+    "Chris C.": 77,
+    "Mike C.": 81,
+    "Dennis S.": 100,
+    "Joe H.": 78,
+    "Sean F.": 83,
+    "Connor C. & Conor G.": 89,
+    "Marty C.": 90,
+    "Ben D.": 82,
+    "Dan P.": 77,
+    "Jason H.": 77,
+    "Sean P.": 94,
+    "Drew & Bob D.": 95,
+    "Mike L.": 96,
+    "Kevin B.": 94
+   }
   }
  ],
  "today": {
-  "date": "2026-12-25",
-  "label": "Fri, Dec 25",
+  "date": "2026-12-26",
+  "label": "Sat, Dec 26",
   "games": []
  },
  "yesterday": {
-  "date": "2026-12-24",
-  "label": "Thu, Dec 24",
+  "date": "2026-12-25",
+  "label": "Fri, Dec 25",
   "games": []
  },
  "warnings": [],
