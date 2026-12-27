@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 15:43 EST",
+ "updated": "2026-12-27 15:53 EST",
  "through": "Sat, Dec 26",
  "season": 2027,
  "standings": [
@@ -31978,7 +31978,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 27
+     "live": 29
     },
     "home": {
      "team": "Saint Louis",
@@ -31997,13 +31997,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 38
+     "live": 46
     },
     "time": "3:00 PM",
     "line": "",
     "live": {
-     "detail": "3:22 1st",
-     "as_of": "3:43 PM"
+     "detail": "0:29 1st",
+     "as_of": "3:53 PM"
     }
    }
   ]
@@ -32015,5 +32015,5 @@
  },
  "warnings": [],
  "gotd": null,
- "scores_updated": "3:43 PM"
+ "scores_updated": "3:53 PM"
 }
