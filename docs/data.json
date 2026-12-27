@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 05:45 EST",
- "through": "Fri, Dec 25",
+ "updated": "2026-12-27 05:45 EST",
+ "through": "Sat, Dec 26",
  "season": 2027,
  "standings": [
   {
@@ -31930,16 +31930,81 @@
     "Mike L.": 96,
     "Kevin B.": 94
    }
+  },
+  {
+   "date": "2026-12-27",
+   "totals": {
+    "Chris C.": 77,
+    "Mike C.": 81,
+    "Dennis S.": 100,
+    "Joe H.": 78,
+    "Sean F.": 83,
+    "Connor C. & Conor G.": 89,
+    "Marty C.": 90,
+    "Ben D.": 82,
+    "Dan P.": 77,
+    "Jason H.": 77,
+    "Sean P.": 94,
+    "Drew & Bob D.": 95,
+    "Mike L.": 96,
+    "Kevin B.": 94
+   }
   }
  ],
  "today": {
-  "date": "2026-12-26",
-  "label": "Sat, Dec 26",
-  "games": []
+  "date": "2026-12-27",
+  "label": "Sun, Dec 27",
+  "games": [
+   {
+    "id": "401911260",
+    "start": "2026-12-27T15:00:00-05:00",
+    "tbd": false,
+    "tv": "ESPN+",
+    "neutral": false,
+    "completed": false,
+    "kind": "nonconf",
+    "round": null,
+    "final_label": "Final",
+    "event": "",
+    "away": {
+     "team": "Missouri Baptist",
+     "pool": false,
+     "home": false,
+     "owners": [],
+     "id": "2880",
+     "seed": null,
+     "rank": null,
+     "final": null,
+     "won": null,
+     "d1": false,
+     "record": ""
+    },
+    "home": {
+     "team": "Saint Louis",
+     "pool": true,
+     "home": true,
+     "owners": [
+      "Dennis S."
+     ],
+     "won": null,
+     "score": "",
+     "opp": "Missouri Baptist",
+     "pts": 0,
+     "final": null,
+     "opp_final": null,
+     "opp_id": "2880",
+     "seed": null,
+     "rank": null,
+     "record": "9-4"
+    },
+    "time": "3:00 PM",
+    "line": ""
+   }
+  ]
  },
  "yesterday": {
-  "date": "2026-12-25",
-  "label": "Fri, Dec 25",
+  "date": "2026-12-26",
+  "label": "Sat, Dec 26",
   "games": []
  },
  "warnings": [],
