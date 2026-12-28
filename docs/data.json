@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 05:45 EST",
+ "updated": "2026-12-28 14:03 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32067,7 +32067,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 0
     },
     "home": {
      "team": "Jacksonville",
@@ -32085,10 +32086,15 @@
      "opp_id": "123362",
      "seed": null,
      "rank": null,
-     "record": "4-10"
+     "record": "4-10",
+     "live": 0
     },
     "time": "2:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401928363",
@@ -32405,7 +32411,7 @@
      "record": "13-0"
     },
     "time": "8:00 PM",
-    "line": "LSU -20.5"
+    "line": "LSU -19.5"
    },
    {
     "id": "401906814",
@@ -32557,5 +32563,6 @@
  "gotd": {
   "date": "2026-12-28",
   "id": "401928363"
- }
+ },
+ "scores_updated": "2:03 PM"
 }
