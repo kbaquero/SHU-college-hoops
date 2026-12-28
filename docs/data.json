@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 15:53 EST",
+ "updated": "2026-12-28 16:03 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32113,7 +32113,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 37
+     "live": 39
     },
     "home": {
      "team": "Southern",
@@ -32139,8 +32139,8 @@
     "time": "3:00 PM",
     "line": "",
     "live": {
-     "detail": "0:40 1st",
-     "as_of": "3:53 PM"
+     "detail": "Halftime",
+     "as_of": "4:03 PM"
     }
    },
    {
@@ -32564,5 +32564,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "3:53 PM"
+ "scores_updated": "4:03 PM"
 }
