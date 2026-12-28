@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 15:03 EST",
+ "updated": "2026-12-28 15:13 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32023,7 +32023,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 25
+     "live": 33
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -32042,13 +32042,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 34
+     "live": 42
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "19:32 2nd",
-     "as_of": "3:03 PM"
+     "detail": "15:41 2nd",
+     "as_of": "3:13 PM"
     }
    },
    {
@@ -32074,7 +32074,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 27
+     "live": 31
     },
     "home": {
      "team": "Jacksonville",
@@ -32093,13 +32093,13 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 56
+     "live": 68
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "18:11 2nd",
-     "as_of": "3:03 PM"
+     "detail": "14:54 2nd",
+     "as_of": "3:13 PM"
     }
    },
    {
@@ -32124,7 +32124,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 8
     },
     "home": {
      "team": "Southern",
@@ -32144,10 +32145,15 @@
      "opp_id": "2573",
      "seed": null,
      "rank": null,
-     "record": "2-11"
+     "record": "2-11",
+     "live": 6
     },
     "time": "3:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "15:57 1st",
+     "as_of": "3:13 PM"
+    }
    },
    {
     "id": "401926866",
@@ -32570,5 +32576,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "3:03 PM"
+ "scores_updated": "3:13 PM"
 }
