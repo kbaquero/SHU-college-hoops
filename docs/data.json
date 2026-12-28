@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 14:43 EST",
+ "updated": "2026-12-28 14:53 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32023,7 +32023,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 23
+     "live": 25
     },
     "home": {
      "team": "Florida Gulf Coast",
@@ -32042,13 +32042,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 32
+     "live": 34
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "2:20 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -32098,8 +32098,8 @@
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "0:32 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -32570,5 +32570,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "2:43 PM"
+ "scores_updated": "2:53 PM"
 }
