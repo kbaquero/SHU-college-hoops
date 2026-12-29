@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 21:22 EST",
+ "updated": "2026-12-28 21:32 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32325,7 +32325,7 @@
     "tbd": false,
     "tv": "SECN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -32338,10 +32338,9 @@
      "id": "2097",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-7",
-     "live": 62
+     "final": 67,
+     "won": false,
+     "record": "6-8"
     },
     "home": {
      "team": "Mississippi St.",
@@ -32350,24 +32349,19 @@
      "owners": [
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Campbell",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 89,
      "opp_final": null,
      "opp_id": "2097",
      "seed": null,
      "rank": null,
-     "record": "9-4",
-     "live": 79
+     "record": "10-4"
     },
     "time": "7:30 PM",
-    "line": "MSST -18.5",
-    "live": {
-     "detail": "3:59 2nd",
-     "as_of": "9:22 PM"
-    }
+    "line": "MSST -18.5"
    },
    {
     "id": "401921814",
@@ -32391,7 +32385,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 47
+     "live": 50
     },
     "home": {
      "team": "LSU",
@@ -32410,13 +32404,13 @@
      "seed": null,
      "rank": 4,
      "record": "13-0",
-     "live": 66
+     "live": 69
     },
     "time": "8:00 PM",
     "line": "LSU -19.5",
     "live": {
-     "detail": "10:52 2nd",
-     "as_of": "9:22 PM"
+     "detail": "8:14 2nd",
+     "as_of": "9:32 PM"
     }
    },
    {
@@ -32441,7 +32435,7 @@
      "final": null,
      "won": null,
      "record": "3-11",
-     "live": 35
+     "live": 38
     },
     "home": {
      "team": "Oklahoma",
@@ -32460,13 +32454,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 49
+     "live": 57
     },
     "time": "8:00 PM",
     "line": "OU -27.5",
     "live": {
-     "detail": "14:29 2nd",
-     "as_of": "9:22 PM"
+     "detail": "11:25 2nd",
+     "as_of": "9:32 PM"
     }
    },
    {
@@ -32497,7 +32491,7 @@
      "seed": null,
      "rank": null,
      "record": "2-12",
-     "live": 6
+     "live": 8
     },
     "home": {
      "team": "Arizona",
@@ -32516,13 +32510,13 @@
      "seed": null,
      "rank": 11,
      "record": "11-2",
-     "live": 34
+     "live": 37
     },
     "time": "9:00 PM",
     "line": "ARIZ -36.5",
     "live": {
-     "detail": "10:42 1st",
-     "as_of": "9:22 PM"
+     "detail": "7:58 1st",
+     "as_of": "9:32 PM"
     }
    }
   ]
@@ -32582,5 +32576,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "9:22 PM"
+ "scores_updated": "9:32 PM"
 }
