@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:14 EST",
+ "updated": "2026-12-29 18:02 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32449,7 +32449,8 @@
      "opp_id": "57",
      "seed": null,
      "rank": null,
-     "record": "2-12"
+     "record": "2-12",
+     "live": 0
     },
     "home": {
      "team": "Florida",
@@ -32469,10 +32470,15 @@
      "opp_id": "112358",
      "seed": null,
      "rank": 8,
-     "record": "11-2"
+     "record": "11-2",
+     "live": 0
     },
     "time": "6:00 PM",
-    "line": "FLA -40.5"
+    "line": "FLA -40.5",
+    "live": {
+     "detail": "19:39 1st",
+     "as_of": "6:02 PM"
+    }
    },
    {
     "id": "401916302",
@@ -32649,7 +32655,7 @@
      "record": "11-1"
     },
     "time": "7:00 PM",
-    "line": "ILL -28.5"
+    "line": "ILL -27.5"
    },
    {
     "id": "401921196",
@@ -32694,7 +32700,7 @@
      "record": "5-8"
     },
     "time": "7:00 PM",
-    "line": "MRMK -4.5"
+    "line": "MRMK -3.5"
    },
    {
     "id": "401919792",
@@ -32835,7 +32841,7 @@
      "record": "10-3"
     },
     "time": "7:00 PM",
-    "line": "TENN -30.5"
+    "line": "TENN -29.5"
    },
    {
     "id": "401924767",
@@ -32974,7 +32980,7 @@
      "record": "9-4"
     },
     "time": "7:00 PM",
-    "line": "VILL -28.5"
+    "line": "VILL -27.5"
    },
    {
     "id": "401925111",
@@ -33023,7 +33029,7 @@
      "record": "9-4"
     },
     "time": "8:00 PM",
-    "line": "ARK -23.5"
+    "line": "ARK -22.5"
    },
    {
     "id": "401911355",
@@ -33341,7 +33347,7 @@
      "record": "9-4"
     },
     "time": "8:30 PM",
-    "line": "AUB -39.5"
+    "line": "AUB -40.5"
    },
    {
     "id": "401920958",
@@ -34078,5 +34084,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "4:14 PM"
+ "scores_updated": "6:02 PM"
 }
