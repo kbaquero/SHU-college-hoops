@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 19:31 EST",
+ "updated": "2026-12-28 19:41 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32205,7 +32205,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 21
+     "live": 31
     },
     "home": {
      "team": "High Point",
@@ -32225,13 +32225,13 @@
      "seed": null,
      "rank": null,
      "record": "14-1",
-     "live": 40
+     "live": 53
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "8:26 1st",
-     "as_of": "7:31 PM"
+     "detail": "3:27 1st",
+     "as_of": "7:41 PM"
     }
    },
    {
@@ -32257,7 +32257,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 11
+     "live": 16
     },
     "home": {
      "team": "James Madison",
@@ -32276,13 +32276,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 53
+     "live": 58
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "5:47 1st",
-     "as_of": "7:31 PM"
+     "detail": "0:49 1st",
+     "as_of": "7:41 PM"
     }
    },
    {
@@ -32308,7 +32308,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 22
+     "live": 24
     },
     "home": {
      "team": "Presbyterian",
@@ -32328,13 +32328,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 24
+     "live": 32
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "5:50 1st",
-     "as_of": "7:31 PM"
+     "detail": "2:11 1st",
+     "as_of": "7:41 PM"
     }
    },
    {
@@ -32358,7 +32358,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-7"
+     "record": "6-7",
+     "live": 7
     },
     "home": {
      "team": "Mississippi St.",
@@ -32376,10 +32377,15 @@
      "opp_id": "2097",
      "seed": null,
      "rank": null,
-     "record": "9-4"
+     "record": "9-4",
+     "live": 10
     },
     "time": "7:30 PM",
-    "line": "MSST -18.5"
+    "line": "MSST -18.5",
+    "live": {
+     "detail": "15:34 1st",
+     "as_of": "7:41 PM"
+    }
    },
    {
     "id": "401921814",
@@ -32576,5 +32582,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "7:31 PM"
+ "scores_updated": "7:41 PM"
 }
