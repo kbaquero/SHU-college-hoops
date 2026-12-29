@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 14:03 EST",
+ "updated": "2026-12-29 14:13 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32337,7 +32337,7 @@
     "tbd": false,
     "tv": "ESPN2",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -32350,10 +32350,9 @@
      "id": "258",
      "seed": null,
      "rank": 7,
-     "final": null,
-     "won": null,
-     "record": "12-1",
-     "live": 74
+     "final": 74,
+     "won": true,
+     "record": "13-1"
     },
     "home": {
      "team": "Clemson",
@@ -32362,24 +32361,19 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Virginia",
      "pts": 0,
-     "final": null,
+     "final": 65,
      "opp_final": null,
      "opp_id": "258",
      "seed": null,
      "rank": null,
-     "record": "7-7",
-     "live": 65
+     "record": "7-8"
     },
     "time": "12:00 PM",
-    "line": "UVA -10.5",
-    "live": {
-     "detail": "0:09 2nd",
-     "as_of": "2:03 PM"
-    }
+    "line": "UVA -10.5"
    },
    {
     "id": "401920875",
@@ -32403,7 +32397,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 9
     },
     "home": {
      "team": "NJIT",
@@ -32421,10 +32416,15 @@
      "opp_id": "66786",
      "seed": null,
      "rank": null,
-     "record": "3-12"
+     "record": "3-12",
+     "live": 14
     },
     "time": "2:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "15:30 1st",
+     "as_of": "2:13 PM"
+    }
    },
    {
     "id": "401906778",
@@ -34084,5 +34084,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "2:03 PM"
+ "scores_updated": "2:13 PM"
 }
