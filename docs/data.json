@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 14:43 EST",
+ "updated": "2026-12-29 14:53 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32398,7 +32398,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 36
+     "live": 42
     },
     "home": {
      "team": "NJIT",
@@ -32417,13 +32417,13 @@
      "seed": null,
      "rank": null,
      "record": "3-12",
-     "live": 48
+     "live": 52
     },
     "time": "2:00 PM",
     "line": "",
     "live": {
-     "detail": "3:28 1st",
-     "as_of": "2:43 PM"
+     "detail": "Halftime",
+     "as_of": "2:53 PM"
     }
    },
    {
@@ -34084,5 +34084,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "2:43 PM"
+ "scores_updated": "2:53 PM"
 }
