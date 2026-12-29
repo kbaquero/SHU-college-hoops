@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 20:41 EST",
+ "updated": "2026-12-28 20:51 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32188,7 +32188,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -32201,11 +32201,10 @@
      "id": "2945",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 58,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 51
+     "record": ""
     },
     "home": {
      "team": "High Point",
@@ -32215,24 +32214,19 @@
       "Drew & Bob D.",
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Pfeiffer",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 121,
      "opp_final": null,
      "opp_id": "2945",
      "seed": null,
      "rank": null,
-     "record": "14-1",
-     "live": 112
+     "record": "15-1"
     },
     "time": "7:00 PM",
-    "line": "",
-    "live": {
-     "detail": "3:57 2nd",
-     "as_of": "8:41 PM"
-    }
+    "line": ""
    },
    {
     "id": "401929454",
@@ -32240,7 +32234,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -32253,11 +32247,10 @@
      "id": "128342",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 47,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 43
+     "record": ""
     },
     "home": {
      "team": "James Madison",
@@ -32266,24 +32259,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Notre Dame (MD)",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 111,
      "opp_final": null,
      "opp_id": "128342",
      "seed": null,
      "rank": null,
-     "record": "10-4",
-     "live": 109
+     "record": "11-4"
     },
     "time": "7:00 PM",
-    "line": "",
-    "live": {
-     "detail": "1:53 2nd",
-     "as_of": "8:41 PM"
-    }
+    "line": ""
    },
    {
     "id": "401928350",
@@ -32308,7 +32296,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 46
+     "live": 51
     },
     "home": {
      "team": "Presbyterian",
@@ -32328,13 +32316,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 72
+     "live": 79
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "6:11 2nd",
-     "as_of": "8:41 PM"
+     "detail": "1:43 2nd",
+     "as_of": "8:51 PM"
     }
    },
    {
@@ -32359,7 +32347,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 41
+     "live": 43
     },
     "home": {
      "team": "Mississippi St.",
@@ -32378,13 +32366,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 51
+     "live": 53
     },
     "time": "7:30 PM",
     "line": "MSST -18.5",
     "live": {
-     "detail": "16:36 2nd",
-     "as_of": "8:41 PM"
+     "detail": "13:01 2nd",
+     "as_of": "8:51 PM"
     }
    },
    {
@@ -32409,7 +32397,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 24
+     "live": 29
     },
     "home": {
      "team": "LSU",
@@ -32428,13 +32416,13 @@
      "seed": null,
      "rank": 4,
      "record": "13-0",
-     "live": 38
+     "live": 44
     },
     "time": "8:00 PM",
     "line": "LSU -19.5",
     "live": {
-     "detail": "2:18 1st",
-     "as_of": "8:41 PM"
+     "detail": "Halftime",
+     "as_of": "8:51 PM"
     }
    },
    {
@@ -32459,7 +32447,7 @@
      "final": null,
      "won": null,
      "record": "3-11",
-     "live": 24
+     "live": 27
     },
     "home": {
      "team": "Oklahoma",
@@ -32478,13 +32466,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 33
+     "live": 35
     },
     "time": "8:00 PM",
     "line": "OU -27.5",
     "live": {
-     "detail": "1:34 1st",
-     "as_of": "8:41 PM"
+     "detail": "Halftime",
+     "as_of": "8:51 PM"
     }
    },
    {
@@ -32594,5 +32582,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "8:41 PM"
+ "scores_updated": "8:51 PM"
 }
