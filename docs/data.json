@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 18:42 EST",
+ "updated": "2026-12-29 18:52 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32476,8 +32476,8 @@
     "time": "6:00 PM",
     "line": "FLA -40.5",
     "live": {
-     "detail": "0:31 1st",
-     "as_of": "6:42 PM"
+     "detail": "Halftime",
+     "as_of": "6:52 PM"
     }
    },
    {
@@ -32502,7 +32502,7 @@
      "final": null,
      "won": null,
      "record": "7-8",
-     "live": 5
+     "live": 10
     },
     "home": {
      "team": "Maryland",
@@ -32521,13 +32521,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 15
+     "live": 19
     },
     "time": "6:30 PM",
     "line": "MD -21.5",
     "live": {
-     "detail": "14:56 1st",
-     "as_of": "6:42 PM"
+     "detail": "10:52 1st",
+     "as_of": "6:52 PM"
     }
    },
    {
@@ -34090,5 +34090,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "6:42 PM"
+ "scores_updated": "6:52 PM"
 }
