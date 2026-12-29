@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 21:32 EST",
+ "updated": "2026-12-28 21:42 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32385,7 +32385,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 50
+     "live": 54
     },
     "home": {
      "team": "LSU",
@@ -32404,13 +32404,13 @@
      "seed": null,
      "rank": 4,
      "record": "13-0",
-     "live": 69
+     "live": 79
     },
     "time": "8:00 PM",
     "line": "LSU -19.5",
     "live": {
-     "detail": "8:14 2nd",
-     "as_of": "9:32 PM"
+     "detail": "4:20 2nd",
+     "as_of": "9:42 PM"
     }
    },
    {
@@ -32435,7 +32435,7 @@
      "final": null,
      "won": null,
      "record": "3-11",
-     "live": 38
+     "live": 45
     },
     "home": {
      "team": "Oklahoma",
@@ -32454,13 +32454,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 57
+     "live": 62
     },
     "time": "8:00 PM",
     "line": "OU -27.5",
     "live": {
-     "detail": "11:25 2nd",
-     "as_of": "9:32 PM"
+     "detail": "7:23 2nd",
+     "as_of": "9:42 PM"
     }
    },
    {
@@ -32491,7 +32491,7 @@
      "seed": null,
      "rank": null,
      "record": "2-12",
-     "live": 8
+     "live": 20
     },
     "home": {
      "team": "Arizona",
@@ -32510,13 +32510,13 @@
      "seed": null,
      "rank": 11,
      "record": "11-2",
-     "live": 37
+     "live": 43
     },
     "time": "9:00 PM",
     "line": "ARIZ -36.5",
     "live": {
-     "detail": "7:58 1st",
-     "as_of": "9:32 PM"
+     "detail": "3:33 1st",
+     "as_of": "9:42 PM"
     }
    }
   ]
@@ -32576,5 +32576,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "9:32 PM"
+ "scores_updated": "9:42 PM"
 }
