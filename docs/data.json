@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 18:32 EST",
+ "updated": "2026-12-29 18:42 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32450,7 +32450,7 @@
      "seed": null,
      "rank": null,
      "record": "2-12",
-     "live": 13
+     "live": 17
     },
     "home": {
      "team": "Florida",
@@ -32471,13 +32471,13 @@
      "seed": null,
      "rank": 8,
      "record": "11-2",
-     "live": 26
+     "live": 37
     },
     "time": "6:00 PM",
     "line": "FLA -40.5",
     "live": {
-     "detail": "5:08 1st",
-     "as_of": "6:32 PM"
+     "detail": "0:31 1st",
+     "as_of": "6:42 PM"
     }
    },
    {
@@ -32502,7 +32502,7 @@
      "final": null,
      "won": null,
      "record": "7-8",
-     "live": 0
+     "live": 5
     },
     "home": {
      "team": "Maryland",
@@ -32521,13 +32521,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 2
+     "live": 15
     },
     "time": "6:30 PM",
     "line": "MD -21.5",
     "live": {
-     "detail": "19:27 1st",
-     "as_of": "6:32 PM"
+     "detail": "14:56 1st",
+     "as_of": "6:42 PM"
     }
    },
    {
@@ -32573,7 +32573,7 @@
      "record": "9-3"
     },
     "time": "7:00 PM",
-    "line": "BAY -36.5"
+    "line": "BAY -35.5"
    },
    {
     "id": "401906790",
@@ -33221,7 +33221,7 @@
      "record": "12-1"
     },
     "time": "8:00 PM",
-    "line": "MSU -24.5"
+    "line": "MSU -25.5"
    },
    {
     "id": "401921830",
@@ -34090,5 +34090,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "6:32 PM"
+ "scores_updated": "6:42 PM"
 }
