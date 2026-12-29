@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:04 EST",
+ "updated": "2026-12-29 16:14 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32381,7 +32381,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -32394,11 +32394,10 @@
      "id": "66786",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 70,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 70
+     "record": ""
     },
     "home": {
      "team": "NJIT",
@@ -32407,24 +32406,19 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Saint Elizabeth",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 102,
      "opp_final": null,
      "opp_id": "66786",
      "seed": null,
      "rank": null,
-     "record": "3-12",
-     "live": 102
+     "record": "4-12"
     },
     "time": "2:00 PM",
-    "line": "",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "4:04 PM"
-    }
+    "line": ""
    },
    {
     "id": "401906778",
@@ -32980,7 +32974,7 @@
      "record": "9-4"
     },
     "time": "7:00 PM",
-    "line": "VILL -27.5"
+    "line": "VILL -28.5"
    },
    {
     "id": "401925111",
@@ -34084,5 +34078,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "4:04 PM"
+ "scores_updated": "4:14 PM"
 }
