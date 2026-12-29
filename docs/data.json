@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 18:12 EST",
+ "updated": "2026-12-29 18:22 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32450,7 +32450,7 @@
      "seed": null,
      "rank": null,
      "record": "2-12",
-     "live": 8
+     "live": 13
     },
     "home": {
      "team": "Florida",
@@ -32471,13 +32471,13 @@
      "seed": null,
      "rank": 8,
      "record": "11-2",
-     "live": 17
+     "live": 22
     },
     "time": "6:00 PM",
     "line": "FLA -40.5",
     "live": {
-     "detail": "14:11 1st",
-     "as_of": "6:12 PM"
+     "detail": "9:38 1st",
+     "as_of": "6:22 PM"
     }
    },
    {
@@ -34084,5 +34084,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "6:12 PM"
+ "scores_updated": "6:22 PM"
 }
