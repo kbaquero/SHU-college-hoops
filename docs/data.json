@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 19:11 EST",
+ "updated": "2026-12-28 19:21 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32205,7 +32205,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 4
+     "live": 10
     },
     "home": {
      "team": "High Point",
@@ -32225,13 +32225,13 @@
      "seed": null,
      "rank": null,
      "record": "14-1",
-     "live": 7
+     "live": 27
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "16:52 1st",
-     "as_of": "7:11 PM"
+     "detail": "12:32 1st",
+     "as_of": "7:21 PM"
     }
    },
    {
@@ -32257,7 +32257,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 6
+     "live": 11
     },
     "home": {
      "team": "James Madison",
@@ -32276,13 +32276,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 14
+     "live": 31
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "15:07 1st",
-     "as_of": "7:11 PM"
+     "detail": "9:57 1st",
+     "as_of": "7:21 PM"
     }
    },
    {
@@ -32308,7 +32308,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 10
+     "live": 14
     },
     "home": {
      "team": "Presbyterian",
@@ -32328,13 +32328,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 9
+     "live": 20
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "14:59 1st",
-     "as_of": "7:11 PM"
+     "detail": "10:27 1st",
+     "as_of": "7:21 PM"
     }
    },
    {
@@ -32576,5 +32576,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "7:11 PM"
+ "scores_updated": "7:21 PM"
 }
