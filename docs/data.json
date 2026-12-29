@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 21:12 EST",
+ "updated": "2026-12-28 21:22 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32341,7 +32341,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 55
+     "live": 62
     },
     "home": {
      "team": "Mississippi St.",
@@ -32360,13 +32360,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 69
+     "live": 79
     },
     "time": "7:30 PM",
     "line": "MSST -18.5",
     "live": {
-     "detail": "6:57 2nd",
-     "as_of": "9:12 PM"
+     "detail": "3:59 2nd",
+     "as_of": "9:22 PM"
     }
    },
    {
@@ -32391,7 +32391,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 36
+     "live": 47
     },
     "home": {
      "team": "LSU",
@@ -32410,13 +32410,13 @@
      "seed": null,
      "rank": 4,
      "record": "13-0",
-     "live": 53
+     "live": 66
     },
     "time": "8:00 PM",
     "line": "LSU -19.5",
     "live": {
-     "detail": "15:08 2nd",
-     "as_of": "9:12 PM"
+     "detail": "10:52 2nd",
+     "as_of": "9:22 PM"
     }
    },
    {
@@ -32441,7 +32441,7 @@
      "final": null,
      "won": null,
      "record": "3-11",
-     "live": 30
+     "live": 35
     },
     "home": {
      "team": "Oklahoma",
@@ -32460,13 +32460,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 45
+     "live": 49
     },
     "time": "8:00 PM",
     "line": "OU -27.5",
     "live": {
-     "detail": "16:50 2nd",
-     "as_of": "9:12 PM"
+     "detail": "14:29 2nd",
+     "as_of": "9:22 PM"
     }
    },
    {
@@ -32516,13 +32516,13 @@
      "seed": null,
      "rank": 11,
      "record": "11-2",
-     "live": 23
+     "live": 34
     },
     "time": "9:00 PM",
     "line": "ARIZ -36.5",
     "live": {
-     "detail": "14:25 1st",
-     "as_of": "9:12 PM"
+     "detail": "10:42 1st",
+     "as_of": "9:22 PM"
     }
    }
   ]
@@ -32582,5 +32582,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "9:12 PM"
+ "scores_updated": "9:22 PM"
 }
