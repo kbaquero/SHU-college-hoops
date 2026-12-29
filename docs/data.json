@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 19:51 EST",
+ "updated": "2026-12-28 20:01 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32257,7 +32257,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 16
+     "live": 18
     },
     "home": {
      "team": "James Madison",
@@ -32276,13 +32276,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 63
+     "live": 68
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "7:51 PM"
+     "detail": "17:58 2nd",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -32359,7 +32359,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 16
+     "live": 26
     },
     "home": {
      "team": "Mississippi St.",
@@ -32378,13 +32378,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 18
+     "live": 28
     },
     "time": "7:30 PM",
     "line": "MSST -18.5",
     "live": {
-     "detail": "11:27 1st",
-     "as_of": "7:51 PM"
+     "detail": "6:48 1st",
+     "as_of": "8:01 PM"
     }
    },
    {
@@ -32408,7 +32408,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-9"
+     "record": "6-9",
+     "live": 0
     },
     "home": {
      "team": "LSU",
@@ -32426,10 +32427,15 @@
      "opp_id": "265",
      "seed": null,
      "rank": 4,
-     "record": "13-0"
+     "record": "13-0",
+     "live": 0
     },
     "time": "8:00 PM",
-    "line": "LSU -19.5"
+    "line": "LSU -19.5",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "8:01 PM"
+    }
    },
    {
     "id": "401906814",
@@ -32452,7 +32458,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "3-11"
+     "record": "3-11",
+     "live": 0
     },
     "home": {
      "team": "Oklahoma",
@@ -32470,10 +32477,15 @@
      "opp_id": "2433",
      "seed": null,
      "rank": null,
-     "record": "8-5"
+     "record": "8-5",
+     "live": 0
     },
     "time": "8:00 PM",
-    "line": "OU -27.5"
+    "line": "OU -27.5",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "8:01 PM"
+    }
    },
    {
     "id": "401909749",
@@ -32523,7 +32535,7 @@
      "record": "11-2"
     },
     "time": "9:00 PM",
-    "line": "ARIZ -36.5"
+    "line": "ARIZ -37.5"
    }
   ]
  },
@@ -32582,5 +32594,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "7:51 PM"
+ "scores_updated": "8:01 PM"
 }
