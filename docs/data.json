@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 22:32 EST",
+ "updated": "2026-12-28 22:42 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32479,7 +32479,7 @@
      "seed": null,
      "rank": null,
      "record": "2-12",
-     "live": 38
+     "live": 47
     },
     "home": {
      "team": "Arizona",
@@ -32498,13 +32498,13 @@
      "seed": null,
      "rank": 11,
      "record": "11-2",
-     "live": 74
+     "live": 79
     },
     "time": "9:00 PM",
     "line": "ARIZ -36.5",
     "live": {
-     "detail": "10:22 2nd",
-     "as_of": "10:32 PM"
+     "detail": "5:48 2nd",
+     "as_of": "10:42 PM"
     }
    }
   ]
@@ -32564,5 +32564,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "10:32 PM"
+ "scores_updated": "10:42 PM"
 }
