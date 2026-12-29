@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 19:41 EST",
+ "updated": "2026-12-28 19:51 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32225,13 +32225,13 @@
      "seed": null,
      "rank": null,
      "record": "14-1",
-     "live": 53
+     "live": 62
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "3:27 1st",
-     "as_of": "7:41 PM"
+     "detail": "Halftime",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -32276,13 +32276,13 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 58
+     "live": 63
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "0:49 1st",
-     "as_of": "7:41 PM"
+     "detail": "Halftime",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -32308,7 +32308,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 24
+     "live": 27
     },
     "home": {
      "team": "Presbyterian",
@@ -32328,13 +32328,13 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 32
+     "live": 38
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "2:11 1st",
-     "as_of": "7:41 PM"
+     "detail": "Halftime",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -32359,7 +32359,7 @@
      "final": null,
      "won": null,
      "record": "6-7",
-     "live": 7
+     "live": 16
     },
     "home": {
      "team": "Mississippi St.",
@@ -32378,13 +32378,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 10
+     "live": 18
     },
     "time": "7:30 PM",
     "line": "MSST -18.5",
     "live": {
-     "detail": "15:34 1st",
-     "as_of": "7:41 PM"
+     "detail": "11:27 1st",
+     "as_of": "7:51 PM"
     }
    },
    {
@@ -32582,5 +32582,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "7:41 PM"
+ "scores_updated": "7:51 PM"
 }
