@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:23 EST",
+ "updated": "2026-12-29 13:33 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32353,7 +32353,7 @@
      "final": null,
      "won": null,
      "record": "12-1",
-     "live": 48
+     "live": 51
     },
     "home": {
      "team": "Clemson",
@@ -32372,13 +32372,13 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 46
+     "live": 53
     },
     "time": "12:00 PM",
     "line": "UVA -10.5",
     "live": {
-     "detail": "13:25 2nd",
-     "as_of": "1:23 PM"
+     "detail": "10:21 2nd",
+     "as_of": "1:33 PM"
     }
    },
    {
@@ -34084,5 +34084,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "1:23 PM"
+ "scores_updated": "1:33 PM"
 }
