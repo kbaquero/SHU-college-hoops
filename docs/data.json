@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 18:51 EST",
+ "updated": "2026-12-28 19:01 EST",
  "through": "Sun, Dec 27",
  "season": 2027,
  "standings": [
@@ -32143,7 +32143,7 @@
     "tbd": false,
     "tv": "FloSports",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -32156,11 +32156,10 @@
      "id": "130401",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 54,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 54
+     "record": ""
     },
     "home": {
      "team": "UNC Wilmington",
@@ -32169,24 +32168,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Columbia (SC)",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 101,
      "opp_final": null,
      "opp_id": "130401",
      "seed": null,
      "rank": null,
-     "record": "12-1",
-     "live": 101
+     "record": "13-1"
     },
     "time": "5:00 PM",
-    "line": "",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "6:51 PM"
-    }
+    "line": ""
    },
    {
     "id": "401920421",
@@ -32564,5 +32558,5 @@
   "date": "2026-12-28",
   "id": "401928363"
  },
- "scores_updated": "6:51 PM"
+ "scores_updated": "7:01 PM"
 }
