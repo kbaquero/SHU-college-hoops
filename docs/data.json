@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 16:33 EST",
+ "updated": "2026-12-30 16:43 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33200,7 +33200,7 @@
      "final": null,
      "won": null,
      "record": "5-9",
-     "live": 25
+     "live": 30
     },
     "home": {
      "team": "Navy",
@@ -33219,13 +33219,13 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 25
+     "live": 31
     },
     "time": "4:00 PM",
     "line": "LAF -1.5",
     "live": {
-     "detail": "5:55 1st",
-     "as_of": "4:33 PM"
+     "detail": "1:14 1st",
+     "as_of": "4:43 PM"
     }
    },
    {
@@ -33250,7 +33250,7 @@
      "final": null,
      "won": null,
      "record": "11-3",
-     "live": 20
+     "live": 25
     },
     "home": {
      "team": "North Carolina",
@@ -33269,13 +33269,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 28
+     "live": 33
     },
     "time": "4:00 PM",
     "line": "UNC -4.5",
     "live": {
-     "detail": "6:53 1st",
-     "as_of": "4:33 PM"
+     "detail": "3:58 1st",
+     "as_of": "4:43 PM"
     }
    },
    {
@@ -33319,13 +33319,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 17
+     "live": 25
     },
     "time": "4:00 PM",
     "line": "DEP -5.5",
     "live": {
-     "detail": "6:12 1st",
-     "as_of": "4:33 PM"
+     "detail": "2:12 1st",
+     "as_of": "4:43 PM"
     }
    },
    {
@@ -33349,7 +33349,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "7-7"
+     "record": "7-7",
+     "live": 5
     },
     "home": {
      "team": "Lehigh",
@@ -33367,10 +33368,15 @@
      "opp_id": "44",
      "seed": null,
      "rank": null,
-     "record": "6-7"
+     "record": "6-7",
+     "live": 7
     },
     "time": "4:30 PM",
-    "line": "AMER -2.5"
+    "line": "AMER -2.5",
+    "live": {
+     "detail": "14:22 1st",
+     "as_of": "4:43 PM"
+    }
    },
    {
     "id": "401920581",
@@ -35261,5 +35267,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "4:33 PM"
+ "scores_updated": "4:43 PM"
 }
