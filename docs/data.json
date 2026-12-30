@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 22:23 EST",
+ "updated": "2026-12-29 22:33 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -33261,7 +33261,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33274,10 +33274,9 @@
      "id": "233",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-8",
-     "live": 45
+     "final": 45,
+     "won": false,
+     "record": "8-9"
     },
     "home": {
      "team": "Iowa",
@@ -33286,24 +33285,19 @@
      "owners": [
       "Dan P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "South Dakota",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 72,
      "opp_final": null,
      "opp_id": "233",
      "seed": null,
      "rank": null,
-     "record": "9-4",
-     "live": 72
+     "record": "10-4"
     },
     "time": "8:30 PM",
-    "line": "IOWA -21.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "10:23 PM"
-    }
+    "line": "IOWA -21.5"
    },
    {
     "id": "401920805",
@@ -33371,7 +33365,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 53
+     "live": 57
     },
     "home": {
      "team": "Arizona St.",
@@ -33394,13 +33388,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 65
+     "live": 71
     },
     "time": "9:00 PM",
     "line": "ASU -18.5",
     "live": {
-     "detail": "11:29 2nd",
-     "as_of": "10:23 PM"
+     "detail": "8:56 2nd",
+     "as_of": "10:33 PM"
     }
    },
    {
@@ -33425,7 +33419,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 28
+     "live": 35
     },
     "home": {
      "team": "UC Irvine",
@@ -33444,13 +33438,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 62
+     "live": 69
     },
     "time": "9:00 PM",
     "line": "UCI -12.5",
     "live": {
-     "detail": "14:42 2nd",
-     "as_of": "10:23 PM"
+     "detail": "10:51 2nd",
+     "as_of": "10:33 PM"
     }
    },
    {
@@ -33475,7 +33469,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 16
+     "live": 25
     },
     "home": {
      "team": "Saint Mary's",
@@ -33495,13 +33489,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 25
+     "live": 32
     },
     "time": "10:00 PM",
     "line": "SMC -13.5",
     "live": {
-     "detail": "9:43 1st",
-     "as_of": "10:23 PM"
+     "detail": "5:22 1st",
+     "as_of": "10:33 PM"
     }
    },
    {
@@ -33532,7 +33526,7 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 13
+     "live": 23
     },
     "home": {
      "team": "Alabama",
@@ -33545,13 +33539,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 23
+     "live": 37
     },
     "time": "10:00 PM",
     "line": "ALA -24.5",
     "live": {
-     "detail": "10:02 1st",
-     "as_of": "10:23 PM"
+     "detail": "4:17 1st",
+     "as_of": "10:33 PM"
     }
    },
    {
@@ -33576,7 +33570,7 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 9
+     "live": 11
     },
     "home": {
      "team": "UCLA",
@@ -33598,13 +33592,13 @@
      "seed": null,
      "rank": 10,
      "record": "12-1",
-     "live": 7
+     "live": 17
     },
     "time": "10:00 PM",
     "line": "UCLA -8.5",
     "live": {
-     "detail": "15:50 1st",
-     "as_of": "10:23 PM"
+     "detail": "11:55 1st",
+     "as_of": "10:33 PM"
     }
    }
   ]
@@ -34114,5 +34108,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "10:23 PM"
+ "scores_updated": "10:33 PM"
 }
