@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 13:53 EST",
+ "updated": "2026-12-30 14:03 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33136,7 +33136,7 @@
     "tbd": false,
     "tv": "BTN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33149,10 +33149,9 @@
      "id": "2649",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-6",
-     "live": 59
+     "final": 61,
+     "won": false,
+     "record": "6-7"
     },
     "home": {
      "team": "Michigan",
@@ -33165,24 +33164,19 @@
       "Jason H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Toledo",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "2649",
      "seed": null,
      "rank": null,
-     "record": "8-5",
-     "live": 84
+     "record": "9-5"
     },
     "time": "12:00 PM",
-    "line": "MICH -24.5",
-    "live": {
-     "detail": "0:31 2nd",
-     "as_of": "1:53 PM"
-    }
+    "line": "MICH -24.5"
    },
    {
     "id": "401921248",
@@ -35249,5 +35243,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "1:53 PM"
+ "scores_updated": "2:03 PM"
 }
