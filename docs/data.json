@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 23:27 EST",
+ "updated": "2026-12-29 23:37 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -33457,7 +33457,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 66
+     "live": 76
     },
     "home": {
      "team": "Saint Mary's",
@@ -33477,13 +33477,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 74
+     "live": 86
     },
     "time": "10:00 PM",
     "line": "SMC -13.5",
     "live": {
-     "detail": "8:48 2nd",
-     "as_of": "11:27 PM"
+     "detail": "4:38 2nd",
+     "as_of": "11:37 PM"
     }
    },
    {
@@ -33514,7 +33514,7 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 50
+     "live": 57
     },
     "home": {
      "team": "Alabama",
@@ -33527,13 +33527,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 69
+     "live": 73
     },
     "time": "10:00 PM",
     "line": "ALA -24.5",
     "live": {
-     "detail": "7:44 2nd",
-     "as_of": "11:27 PM"
+     "detail": "5:26 2nd",
+     "as_of": "11:37 PM"
     }
    },
    {
@@ -33558,7 +33558,7 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 39
+     "live": 54
     },
     "home": {
      "team": "UCLA",
@@ -33580,13 +33580,13 @@
      "seed": null,
      "rank": 10,
      "record": "12-1",
-     "live": 41
+     "live": 52
     },
     "time": "10:00 PM",
     "line": "UCLA -8.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "11:17 PM"
+     "detail": "16:18 2nd",
+     "as_of": "11:37 PM"
     }
    }
   ]
@@ -34096,5 +34096,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "11:27 PM"
+ "scores_updated": "11:37 PM"
 }
