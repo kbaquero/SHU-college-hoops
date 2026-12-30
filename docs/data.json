@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 23:07 EST",
+ "updated": "2026-12-29 23:17 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -33397,7 +33397,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33410,10 +33410,9 @@
      "id": "278",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "9-5",
-     "live": 48
+     "final": 48,
+     "won": false,
+     "record": "9-6"
     },
     "home": {
      "team": "UC Irvine",
@@ -33422,24 +33421,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Fresno St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 94,
      "opp_final": null,
      "opp_id": "278",
      "seed": null,
      "rank": null,
-     "record": "9-3",
-     "live": 94
+     "record": "10-3"
     },
     "time": "9:00 PM",
-    "line": "UCI -12.5",
-    "live": {
-     "detail": "0:00 2nd",
-     "as_of": "11:07 PM"
-    }
+    "line": "UCI -12.5"
    },
    {
     "id": "401917591",
@@ -33463,7 +33457,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 36
+     "live": 50
     },
     "home": {
      "team": "Saint Mary's",
@@ -33483,13 +33477,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 51
+     "live": 62
     },
     "time": "10:00 PM",
     "line": "SMC -13.5",
     "live": {
-     "detail": "17:17 2nd",
-     "as_of": "11:07 PM"
+     "detail": "12:38 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -33520,7 +33514,7 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 36
+     "live": 42
     },
     "home": {
      "team": "Alabama",
@@ -33533,13 +33527,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 56
+     "live": 64
     },
     "time": "10:00 PM",
     "line": "ALA -24.5",
     "live": {
-     "detail": "15:50 2nd",
-     "as_of": "11:07 PM"
+     "detail": "12:15 2nd",
+     "as_of": "11:17 PM"
     }
    },
    {
@@ -33564,7 +33558,7 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 29
+     "live": 39
     },
     "home": {
      "team": "UCLA",
@@ -33586,13 +33580,13 @@
      "seed": null,
      "rank": 10,
      "record": "12-1",
-     "live": 36
+     "live": 41
     },
     "time": "10:00 PM",
     "line": "UCLA -8.5",
     "live": {
-     "detail": "2:22 1st",
-     "as_of": "11:07 PM"
+     "detail": "Halftime",
+     "as_of": "11:17 PM"
     }
    }
   ]
@@ -34102,5 +34096,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "11:07 PM"
+ "scores_updated": "11:17 PM"
 }
