@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 23:17 EST",
+ "updated": "2026-12-29 23:27 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -33457,7 +33457,7 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 50
+     "live": 66
     },
     "home": {
      "team": "Saint Mary's",
@@ -33477,13 +33477,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 62
+     "live": 74
     },
     "time": "10:00 PM",
     "line": "SMC -13.5",
     "live": {
-     "detail": "12:38 2nd",
-     "as_of": "11:17 PM"
+     "detail": "8:48 2nd",
+     "as_of": "11:27 PM"
     }
    },
    {
@@ -33514,7 +33514,7 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 42
+     "live": 50
     },
     "home": {
      "team": "Alabama",
@@ -33527,13 +33527,13 @@
      "final": null,
      "won": null,
      "record": "8-5",
-     "live": 64
+     "live": 69
     },
     "time": "10:00 PM",
     "line": "ALA -24.5",
     "live": {
-     "detail": "12:15 2nd",
-     "as_of": "11:17 PM"
+     "detail": "7:44 2nd",
+     "as_of": "11:27 PM"
     }
    },
    {
@@ -34096,5 +34096,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "11:17 PM"
+ "scores_updated": "11:27 PM"
 }
