@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 14:03 EST",
+ "updated": "2026-12-30 16:03 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33199,7 +33199,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "5-9"
+     "record": "5-9",
+     "live": 0
     },
     "home": {
      "team": "Navy",
@@ -33217,10 +33218,15 @@
      "opp_id": "322",
      "seed": null,
      "rank": null,
-     "record": "7-7"
+     "record": "7-7",
+     "live": 0
     },
     "time": "4:00 PM",
-    "line": "LAF -1.5"
+    "line": "LAF -1.5",
+    "live": {
+     "detail": "19:57 1st",
+     "as_of": "4:03 PM"
+    }
    },
    {
     "id": "401918096",
@@ -33352,7 +33358,7 @@
      "record": "6-7"
     },
     "time": "4:30 PM",
-    "line": "AMER -1.5"
+    "line": "AMER -2.5"
    },
    {
     "id": "401920581",
@@ -35243,5 +35249,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "2:03 PM"
+ "scores_updated": "4:03 PM"
 }
