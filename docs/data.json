@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 13:13 EST",
+ "updated": "2026-12-30 13:23 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33152,7 +33152,7 @@
      "final": null,
      "won": null,
      "record": "6-6",
-     "live": 30
+     "live": 40
     },
     "home": {
      "team": "Michigan",
@@ -33175,13 +33175,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 53
+     "live": 61
     },
     "time": "12:00 PM",
     "line": "MICH -24.5",
     "live": {
-     "detail": "16:26 2nd",
-     "as_of": "1:13 PM"
+     "detail": "12:37 2nd",
+     "as_of": "1:23 PM"
     }
    },
    {
@@ -35249,5 +35249,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "1:13 PM"
+ "scores_updated": "1:23 PM"
 }
