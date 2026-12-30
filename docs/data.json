@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 20:12 EST",
+ "updated": "2026-12-29 20:22 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32496,7 +32496,7 @@
      "final": null,
      "won": null,
      "record": "7-8",
-     "live": 37
+     "live": 44
     },
     "home": {
      "team": "Maryland",
@@ -32515,13 +32515,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 58
+     "live": 60
     },
     "time": "6:30 PM",
     "line": "MD -21.5",
     "live": {
-     "detail": "8:03 2nd",
-     "as_of": "8:12 PM"
+     "detail": "4:33 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32546,7 +32546,7 @@
      "final": null,
      "won": null,
      "record": "0-13",
-     "live": 18
+     "live": 25
     },
     "home": {
      "team": "Baylor",
@@ -32566,13 +32566,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 60
+     "live": 72
     },
     "time": "7:00 PM",
     "line": "BAY -35.5",
     "live": {
-     "detail": "18:16 2nd",
-     "as_of": "8:12 PM"
+     "detail": "13:57 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32597,7 +32597,7 @@
      "final": null,
      "won": null,
      "record": "9-6",
-     "live": 41
+     "live": 46
     },
     "home": {
      "team": "Georgia",
@@ -32616,13 +32616,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 61
+     "live": 76
     },
     "time": "7:00 PM",
     "line": "UGA -25.5",
     "live": {
-     "detail": "15:48 2nd",
-     "as_of": "8:12 PM"
+     "detail": "11:51 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32647,7 +32647,7 @@
      "final": null,
      "won": null,
      "record": "11-3",
-     "live": 30
+     "live": 42
     },
     "home": {
      "team": "Illinois",
@@ -32666,13 +32666,13 @@
      "seed": null,
      "rank": 1,
      "record": "11-1",
-     "live": 52
+     "live": 59
     },
     "time": "7:00 PM",
     "line": "ILL -27.5",
     "live": {
-     "detail": "18:20 2nd",
-     "as_of": "8:12 PM"
+     "detail": "15:49 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32704,7 +32704,7 @@
      "seed": null,
      "rank": null,
      "record": "6-8",
-     "live": 23
+     "live": 24
     },
     "home": {
      "team": "Merrimack",
@@ -32717,13 +32717,13 @@
      "final": null,
      "won": null,
      "record": "5-8",
-     "live": 30
+     "live": 32
     },
     "time": "7:00 PM",
     "line": "MRMK -3.5",
     "live": {
-     "detail": "2:58 1st",
-     "as_of": "8:12 PM"
+     "detail": "0:02 1st",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32749,7 +32749,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 35
+     "live": 47
     },
     "home": {
      "team": "Le Moyne",
@@ -32768,13 +32768,13 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 106
+     "live": 118
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "11:26 2nd",
-     "as_of": "8:12 PM"
+     "detail": "5:01 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32807,7 +32807,7 @@
      "seed": null,
      "rank": null,
      "record": "4-8",
-     "live": 39
+     "live": 43
     },
     "home": {
      "team": "Mount St. Mary's",
@@ -32820,13 +32820,13 @@
      "final": null,
      "won": null,
      "record": "4-9",
-     "live": 29
+     "live": 39
     },
     "time": "7:00 PM",
     "line": "MRST -2.5",
     "live": {
-     "detail": "18:59 2nd",
-     "as_of": "8:12 PM"
+     "detail": "15:07 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32876,13 +32876,13 @@
      "seed": null,
      "rank": 24,
      "record": "10-3",
-     "live": 45
+     "live": 52
     },
     "time": "7:00 PM",
     "line": "TENN -29.5",
     "live": {
-     "detail": "16:13 2nd",
-     "as_of": "8:12 PM"
+     "detail": "13:34 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32914,7 +32914,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 50
+     "live": 55
     },
     "home": {
      "team": "Fairfield",
@@ -32927,13 +32927,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 49
+     "live": 55
     },
     "time": "7:00 PM",
     "line": "SIE -3.5",
     "live": {
-     "detail": "16:03 2nd",
-     "as_of": "8:12 PM"
+     "detail": "12:33 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -32959,7 +32959,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 30
+     "live": 35
     },
     "home": {
      "team": "Vermont",
@@ -32983,13 +32983,13 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 58
+     "live": 69
     },
     "time": "7:00 PM",
     "line": "",
     "live": {
-     "detail": "15:34 2nd",
-     "as_of": "8:12 PM"
+     "detail": "11:10 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -33014,7 +33014,7 @@
      "final": null,
      "won": null,
      "record": "9-6",
-     "live": 33
+     "live": 36
     },
     "home": {
      "team": "Villanova",
@@ -33033,13 +33033,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 41
+     "live": 51
     },
     "time": "7:00 PM",
     "line": "VILL -27.5",
     "live": {
-     "detail": "15:25 2nd",
-     "as_of": "8:12 PM"
+     "detail": "11:34 2nd",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -33064,7 +33064,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 15
+     "live": 24
     },
     "home": {
      "team": "Arkansas",
@@ -33088,13 +33088,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 10
+     "live": 20
     },
     "time": "8:00 PM",
     "line": "ARK -24.5",
     "live": {
-     "detail": "12:53 1st",
-     "as_of": "8:12 PM"
+     "detail": "8:47 1st",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -33120,7 +33120,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 7
+     "live": 16
     },
     "home": {
      "team": "Grand Canyon",
@@ -33139,13 +33139,13 @@
      "seed": null,
      "rank": null,
      "record": "11-2",
-     "live": 10
+     "live": 22
     },
     "time": "8:00 PM",
     "line": "",
     "live": {
-     "detail": "15:44 1st",
-     "as_of": "8:12 PM"
+     "detail": "11:47 1st",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -33170,7 +33170,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 11
+     "live": 13
     },
     "home": {
      "team": "Kansas St.",
@@ -33189,13 +33189,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 14
+     "live": 18
     },
     "time": "8:00 PM",
     "line": "KSU -19.5",
     "live": {
-     "detail": "13:34 1st",
-     "as_of": "8:12 PM"
+     "detail": "9:41 1st",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -33226,7 +33226,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 7
+     "live": 10
     },
     "home": {
      "team": "Miami FL",
@@ -33248,13 +33248,13 @@
      "seed": null,
      "rank": 18,
      "record": "11-3",
-     "live": 7
+     "live": 12
     },
     "time": "8:00 PM",
     "line": "MIA -8.5",
     "live": {
-     "detail": "15:40 1st",
-     "as_of": "8:12 PM"
+     "detail": "11:32 1st",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -33285,7 +33285,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 6
+     "live": 11
     },
     "home": {
      "team": "Michigan St.",
@@ -33298,13 +33298,13 @@
      "final": null,
      "won": null,
      "record": "12-1",
-     "live": 9
+     "live": 20
     },
     "time": "8:00 PM",
     "line": "MSU -24.5",
     "live": {
-     "detail": "16:21 1st",
-     "as_of": "8:12 PM"
+     "detail": "11:31 1st",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -33329,7 +33329,7 @@
      "final": null,
      "won": null,
      "record": "0-13",
-     "live": 5
+     "live": 12
     },
     "home": {
      "team": "Vanderbilt",
@@ -33348,13 +33348,13 @@
      "seed": null,
      "rank": 8,
      "record": "13-0",
-     "live": 16
+     "live": 26
     },
     "time": "8:00 PM",
     "line": "VAN -48.5",
     "live": {
-     "detail": "16:02 1st",
-     "as_of": "8:12 PM"
+     "detail": "11:40 1st",
+     "as_of": "8:22 PM"
     }
    },
    {
@@ -34180,5 +34180,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "8:12 PM"
+ "scores_updated": "8:22 PM"
 }
