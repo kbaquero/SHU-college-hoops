@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 21:33 EST",
+ "updated": "2026-12-29 21:43 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -32657,7 +32657,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -32670,17 +32670,16 @@
       "Dennis S.",
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Merrimack",
      "pts": 0,
-     "final": null,
+     "final": 61,
      "opp_final": null,
      "opp_id": "2771",
      "seed": null,
      "rank": null,
-     "record": "6-8",
-     "live": 58
+     "record": "6-9"
     },
     "home": {
      "team": "Merrimack",
@@ -32690,17 +32689,12 @@
      "id": "2771",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "5-8",
-     "live": 64
+     "final": 64,
+     "won": true,
+     "record": "6-8"
     },
     "time": "7:00 PM",
-    "line": "MRMK -3.5",
-    "live": {
-     "detail": "0:17 2nd",
-     "as_of": "9:33 PM"
-    }
+    "line": "MRMK -3.5"
    },
    {
     "id": "401919792",
@@ -33004,7 +32998,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 44
+     "live": 51
     },
     "home": {
      "team": "Arkansas",
@@ -33028,13 +33022,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 65
+     "live": 71
     },
     "time": "8:00 PM",
     "line": "ARK -24.5",
     "live": {
-     "detail": "9:59 2nd",
-     "as_of": "9:33 PM"
+     "detail": "6:14 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33060,7 +33054,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 52
+     "live": 63
     },
     "home": {
      "team": "Grand Canyon",
@@ -33079,13 +33073,13 @@
      "seed": null,
      "rank": null,
      "record": "11-2",
-     "live": 78
+     "live": 85
     },
     "time": "8:00 PM",
     "line": "",
     "live": {
-     "detail": "11:44 2nd",
-     "as_of": "9:33 PM"
+     "detail": "8:04 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33129,13 +33123,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 58
+     "live": 64
     },
     "time": "8:00 PM",
     "line": "KSU -19.5",
     "live": {
-     "detail": "10:43 2nd",
-     "as_of": "9:33 PM"
+     "detail": "7:50 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33166,7 +33160,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 50
+     "live": 56
     },
     "home": {
      "team": "Miami FL",
@@ -33188,13 +33182,13 @@
      "seed": null,
      "rank": 18,
      "record": "11-3",
-     "live": 55
+     "live": 65
     },
     "time": "8:00 PM",
     "line": "MIA -8.5",
     "live": {
-     "detail": "11:45 2nd",
-     "as_of": "9:33 PM"
+     "detail": "8:03 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33225,7 +33219,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 40
+     "live": 47
     },
     "home": {
      "team": "Michigan St.",
@@ -33238,13 +33232,13 @@
      "final": null,
      "won": null,
      "record": "12-1",
-     "live": 84
+     "live": 94
     },
     "time": "8:00 PM",
     "line": "MSU -24.5",
     "live": {
-     "detail": "11:25 2nd",
-     "as_of": "9:33 PM"
+     "detail": "7:40 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33269,7 +33263,7 @@
      "final": null,
      "won": null,
      "record": "0-13",
-     "live": 43
+     "live": 48
     },
     "home": {
      "team": "Vanderbilt",
@@ -33288,13 +33282,13 @@
      "seed": null,
      "rank": 8,
      "record": "13-0",
-     "live": 79
+     "live": 95
     },
     "time": "8:00 PM",
     "line": "VAN -48.5",
     "live": {
-     "detail": "10:00 2nd",
-     "as_of": "9:33 PM"
+     "detail": "6:30 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33319,7 +33313,7 @@
      "final": null,
      "won": null,
      "record": "8-8",
-     "live": 21
+     "live": 24
     },
     "home": {
      "team": "Iowa",
@@ -33338,13 +33332,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 36
+     "live": 42
     },
     "time": "8:30 PM",
     "line": "IOWA -21.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:23 PM"
+     "detail": "17:48 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33375,7 +33369,7 @@
      "seed": null,
      "rank": null,
      "record": "4-10",
-     "live": 21
+     "live": 32
     },
     "home": {
      "team": "Auburn",
@@ -33388,13 +33382,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 55
+     "live": 72
     },
     "time": "8:30 PM",
     "line": "AUB -40.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:23 PM"
+     "detail": "15:06 2nd",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33419,7 +33413,7 @@
      "final": null,
      "won": null,
      "record": "7-6",
-     "live": 22
+     "live": 27
     },
     "home": {
      "team": "Arizona St.",
@@ -33442,13 +33436,13 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 33
+     "live": 47
     },
     "time": "9:00 PM",
     "line": "ASU -18.5",
     "live": {
-     "detail": "6:59 1st",
-     "as_of": "9:33 PM"
+     "detail": "2:58 1st",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33473,7 +33467,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 12
+     "live": 20
     },
     "home": {
      "team": "UC Irvine",
@@ -33492,13 +33486,13 @@
      "seed": null,
      "rank": null,
      "record": "9-3",
-     "live": 30
+     "live": 43
     },
     "time": "9:00 PM",
     "line": "UCI -12.5",
     "live": {
-     "detail": "7:39 1st",
-     "as_of": "9:33 PM"
+     "detail": "3:40 1st",
+     "as_of": "9:43 PM"
     }
    },
    {
@@ -33544,7 +33538,7 @@
      "record": "11-4"
     },
     "time": "10:00 PM",
-    "line": "SMC -14.5"
+    "line": "SMC -13.5"
    },
    {
     "id": "401906768",
@@ -34144,5 +34138,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "9:33 PM"
+ "scores_updated": "9:43 PM"
 }
