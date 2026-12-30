@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 17:23 EST",
+ "updated": "2026-12-30 17:33 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33200,7 +33200,7 @@
      "final": null,
      "won": null,
      "record": "5-9",
-     "live": 43
+     "live": 53
     },
     "home": {
      "team": "Navy",
@@ -33219,13 +33219,13 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 44
+     "live": 53
     },
     "time": "4:00 PM",
     "line": "LAF -1.5",
     "live": {
-     "detail": "10:42 2nd",
-     "as_of": "5:23 PM"
+     "detail": "7:22 2nd",
+     "as_of": "5:33 PM"
     }
    },
    {
@@ -33250,7 +33250,7 @@
      "final": null,
      "won": null,
      "record": "11-3",
-     "live": 35
+     "live": 37
     },
     "home": {
      "team": "North Carolina",
@@ -33269,13 +33269,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 53
+     "live": 59
     },
     "time": "4:00 PM",
     "line": "UNC -4.5",
     "live": {
-     "detail": "14:18 2nd",
-     "as_of": "5:23 PM"
+     "detail": "12:02 2nd",
+     "as_of": "5:33 PM"
     }
    },
    {
@@ -33306,7 +33306,7 @@
      "seed": null,
      "rank": null,
      "record": "12-2",
-     "live": 36
+     "live": 46
     },
     "home": {
      "team": "DePaul",
@@ -33319,13 +33319,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 38
+     "live": 49
     },
     "time": "4:00 PM",
     "line": "DEP -5.5",
     "live": {
-     "detail": "12:45 2nd",
-     "as_of": "5:23 PM"
+     "detail": "8:56 2nd",
+     "as_of": "5:33 PM"
     }
    },
    {
@@ -35267,5 +35267,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "5:23 PM"
+ "scores_updated": "5:33 PM"
 }
