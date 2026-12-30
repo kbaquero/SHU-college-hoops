@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 18:13 EST",
+ "updated": "2026-12-30 18:23 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33332,7 +33332,7 @@
      "final": null,
      "won": null,
      "record": "7-7",
-     "live": 68
+     "live": 74
     },
     "home": {
      "team": "Lehigh",
@@ -33351,13 +33351,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 59
+     "live": 66
     },
     "time": "4:30 PM",
     "line": "AMER -2.5",
     "live": {
-     "detail": "3:25 2nd",
-     "as_of": "6:13 PM"
+     "detail": "0:46 2nd",
+     "as_of": "6:23 PM"
     }
    },
    {
@@ -33390,7 +33390,7 @@
      "seed": null,
      "rank": 14,
      "record": "12-2",
-     "live": 10
+     "live": 14
     },
     "home": {
      "team": "Providence",
@@ -33409,13 +33409,13 @@
      "seed": null,
      "rank": null,
      "record": "8-6",
-     "live": 8
+     "live": 16
     },
     "time": "6:00 PM",
     "line": "SJU -2.5",
     "live": {
-     "detail": "14:49 1st",
-     "as_of": "6:13 PM"
+     "detail": "11:01 1st",
+     "as_of": "6:23 PM"
     }
    },
    {
@@ -33440,7 +33440,7 @@
      "final": null,
      "won": null,
      "record": "12-3",
-     "live": 7
+     "live": 14
     },
     "home": {
      "team": "Wofford",
@@ -33459,13 +33459,13 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 8
+     "live": 17
     },
     "time": "6:00 PM",
     "line": "TNTC -10.5",
     "live": {
-     "detail": "15:05 1st",
-     "as_of": "6:13 PM"
+     "detail": "11:06 1st",
+     "as_of": "6:23 PM"
     }
    },
    {
@@ -33965,7 +33965,7 @@
      "record": "9-7"
     },
     "time": "9:00 PM",
-    "line": "UTM -10.5"
+    "line": "UTM -9.5"
    },
    {
     "id": "401911563",
@@ -35261,5 +35261,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "6:13 PM"
+ "scores_updated": "6:23 PM"
 }
