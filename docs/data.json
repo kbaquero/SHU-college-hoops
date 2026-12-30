@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 00:17 EST",
+ "updated": "2026-12-30 00:27 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -33546,7 +33546,7 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 72
+     "live": 75
     },
     "home": {
      "team": "UCLA",
@@ -33568,13 +33568,13 @@
      "seed": null,
      "rank": 10,
      "record": "12-1",
-     "live": 77
+     "live": 78
     },
     "time": "10:00 PM",
     "line": "UCLA -8.5",
     "live": {
-     "detail": "3:50 2nd",
-     "as_of": "12:17 AM"
+     "detail": "2:39 2nd",
+     "as_of": "12:27 AM"
     }
    }
   ]
@@ -34084,5 +34084,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "12:17 AM"
+ "scores_updated": "12:27 AM"
 }
