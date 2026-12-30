@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 17:53 EST",
+ "updated": "2026-12-30 18:03 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33200,7 +33200,7 @@
      "final": null,
      "won": null,
      "record": "5-9",
-     "live": 59
+     "live": 67
     },
     "home": {
      "team": "Navy",
@@ -33219,13 +33219,13 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 63
+     "live": 69
     },
     "time": "4:00 PM",
     "line": "LAF -1.5",
     "live": {
-     "detail": "0:40 2nd",
-     "as_of": "5:53 PM"
+     "detail": "0:00 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -33250,7 +33250,7 @@
      "final": null,
      "won": null,
      "record": "11-3",
-     "live": 52
+     "live": 59
     },
     "home": {
      "team": "North Carolina",
@@ -33269,13 +33269,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 70
+     "live": 77
     },
     "time": "4:00 PM",
     "line": "UNC -4.5",
     "live": {
-     "detail": "4:55 2nd",
-     "as_of": "5:53 PM"
+     "detail": "1:24 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -33306,7 +33306,7 @@
      "seed": null,
      "rank": null,
      "record": "12-2",
-     "live": 51
+     "live": 60
     },
     "home": {
      "team": "DePaul",
@@ -33319,13 +33319,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 61
+     "live": 71
     },
     "time": "4:00 PM",
     "line": "DEP -5.5",
     "live": {
-     "detail": "4:02 2nd",
-     "as_of": "5:53 PM"
+     "detail": "0:49 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -33350,7 +33350,7 @@
      "final": null,
      "won": null,
      "record": "7-7",
-     "live": 52
+     "live": 63
     },
     "home": {
      "team": "Lehigh",
@@ -33374,8 +33374,8 @@
     "time": "4:30 PM",
     "line": "AMER -2.5",
     "live": {
-     "detail": "11:43 2nd",
-     "as_of": "5:53 PM"
+     "detail": "7:46 2nd",
+     "as_of": "6:03 PM"
     }
    },
    {
@@ -33407,7 +33407,8 @@
      "opp_id": "2507",
      "seed": null,
      "rank": 14,
-     "record": "12-2"
+     "record": "12-2",
+     "live": 2
     },
     "home": {
      "team": "Providence",
@@ -33425,10 +33426,15 @@
      "opp_id": "2599",
      "seed": null,
      "rank": null,
-     "record": "8-6"
+     "record": "8-6",
+     "live": 2
     },
     "time": "6:00 PM",
-    "line": "SJU -2.5"
+    "line": "SJU -2.5",
+    "live": {
+     "detail": "18:45 1st",
+     "as_of": "6:03 PM"
+    }
    },
    {
     "id": "401911838",
@@ -33451,7 +33457,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "12-3"
+     "record": "12-3",
+     "live": 2
     },
     "home": {
      "team": "Wofford",
@@ -33469,10 +33476,15 @@
      "opp_id": "2635",
      "seed": null,
      "rank": null,
-     "record": "7-8"
+     "record": "7-8",
+     "live": 0
     },
     "time": "6:00 PM",
-    "line": "TNTC -10.5"
+    "line": "TNTC -10.5",
+    "live": {
+     "detail": "19:17 1st",
+     "as_of": "6:03 PM"
+    }
    },
    {
     "id": "401925667",
@@ -35267,5 +35279,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "5:53 PM"
+ "scores_updated": "6:03 PM"
 }
