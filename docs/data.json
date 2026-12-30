@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 17:13 EST",
+ "updated": "2026-12-30 17:23 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33200,7 +33200,7 @@
      "final": null,
      "won": null,
      "record": "5-9",
-     "live": 40
+     "live": 43
     },
     "home": {
      "team": "Navy",
@@ -33219,13 +33219,13 @@
      "seed": null,
      "rank": null,
      "record": "7-7",
-     "live": 41
+     "live": 44
     },
     "time": "4:00 PM",
     "line": "LAF -1.5",
     "live": {
-     "detail": "13:52 2nd",
-     "as_of": "5:13 PM"
+     "detail": "10:42 2nd",
+     "as_of": "5:23 PM"
     }
    },
    {
@@ -33250,7 +33250,7 @@
      "final": null,
      "won": null,
      "record": "11-3",
-     "live": 28
+     "live": 35
     },
     "home": {
      "team": "North Carolina",
@@ -33269,13 +33269,13 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 46
+     "live": 53
     },
     "time": "4:00 PM",
     "line": "UNC -4.5",
     "live": {
-     "detail": "19:16 2nd",
-     "as_of": "5:13 PM"
+     "detail": "14:18 2nd",
+     "as_of": "5:23 PM"
     }
    },
    {
@@ -33306,7 +33306,7 @@
      "seed": null,
      "rank": null,
      "record": "12-2",
-     "live": 30
+     "live": 36
     },
     "home": {
      "team": "DePaul",
@@ -33319,13 +33319,13 @@
      "final": null,
      "won": null,
      "record": "9-4",
-     "live": 27
+     "live": 38
     },
     "time": "4:00 PM",
     "line": "DEP -5.5",
     "live": {
-     "detail": "18:06 2nd",
-     "as_of": "5:13 PM"
+     "detail": "12:45 2nd",
+     "as_of": "5:23 PM"
     }
    },
    {
@@ -33369,13 +33369,13 @@
      "seed": null,
      "rank": null,
      "record": "6-7",
-     "live": 32
+     "live": 33
     },
     "time": "4:30 PM",
     "line": "AMER -2.5",
     "live": {
-     "detail": "2:35 1st",
-     "as_of": "5:13 PM"
+     "detail": "Halftime",
+     "as_of": "5:23 PM"
     }
    },
    {
@@ -33927,7 +33927,7 @@
      "record": "8-5"
     },
     "time": "8:00 PM",
-    "line": "WIS -10.5"
+    "line": "WIS -11.5"
    },
    {
     "id": "401911577",
@@ -35267,5 +35267,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "5:13 PM"
+ "scores_updated": "5:23 PM"
 }
