@@ -33224,7 +33224,7 @@
     "time": "4:00 PM",
     "line": "LAF -1.5",
     "live": {
-     "detail": "19:57 1st",
+     "detail": "19:38 1st",
      "as_of": "4:03 PM"
     }
    },
@@ -33270,7 +33270,7 @@
      "record": "9-4"
     },
     "time": "4:00 PM",
-    "line": "UNC -5.5"
+    "line": "UNC -4.5"
    },
    {
     "id": "401920580",
@@ -33299,7 +33299,8 @@
      "opp_id": "305",
      "seed": null,
      "rank": null,
-     "record": "12-2"
+     "record": "12-2",
+     "live": 0
     },
     "home": {
      "team": "DePaul",
@@ -33311,10 +33312,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-4"
+     "record": "9-4",
+     "live": 0
     },
     "time": "4:00 PM",
-    "line": "DEP -5.5"
+    "line": "DEP -5.5",
+    "live": {
+     "detail": "19:59 1st",
+     "as_of": "4:03 PM"
+    }
    },
    {
     "id": "401924926",
@@ -33358,7 +33364,7 @@
      "record": "6-7"
     },
     "time": "4:30 PM",
-    "line": "AMER -2.5"
+    "line": "AMER -1.5"
    },
    {
     "id": "401920581",
