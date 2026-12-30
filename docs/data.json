@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 23:47 EST",
+ "updated": "2026-12-29 23:57 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -33441,7 +33441,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33454,10 +33454,9 @@
      "id": "163",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-6",
-     "live": 79
+     "final": 87,
+     "won": false,
+     "record": "8-7"
     },
     "home": {
      "team": "Saint Mary's",
@@ -33467,24 +33466,19 @@
       "Dennis S.",
       "Ben D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Princeton",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 97,
      "opp_final": null,
      "opp_id": "163",
      "seed": null,
      "rank": null,
-     "record": "11-4",
-     "live": 93
+     "record": "12-4"
     },
     "time": "10:00 PM",
-    "line": "SMC -13.5",
-    "live": {
-     "detail": "2:16 2nd",
-     "as_of": "11:47 PM"
-    }
+    "line": "SMC -13.5"
    },
    {
     "id": "401906768",
@@ -33492,7 +33486,7 @@
     "tbd": false,
     "tv": "SEC Network",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33504,17 +33498,16 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Alabama",
      "pts": 0,
-     "final": null,
+     "final": 64,
      "opp_final": null,
      "opp_id": "333",
      "seed": null,
      "rank": null,
-     "record": "8-5",
-     "live": 60
+     "record": "8-6"
     },
     "home": {
      "team": "Alabama",
@@ -33524,17 +33517,12 @@
      "id": "333",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-5",
-     "live": 78
+     "final": 82,
+     "won": true,
+     "record": "9-5"
     },
     "time": "10:00 PM",
-    "line": "ALA -24.5",
-    "live": {
-     "detail": "3:02 2nd",
-     "as_of": "11:47 PM"
-    }
+    "line": "ALA -24.5"
    },
    {
     "id": "401926140",
@@ -33558,7 +33546,7 @@
      "final": null,
      "won": null,
      "record": "10-2",
-     "live": 58
+     "live": 61
     },
     "home": {
      "team": "UCLA",
@@ -33580,13 +33568,13 @@
      "seed": null,
      "rank": 10,
      "record": "12-1",
-     "live": 59
+     "live": 62
     },
     "time": "10:00 PM",
     "line": "UCLA -8.5",
     "live": {
-     "detail": "12:44 2nd",
-     "as_of": "11:47 PM"
+     "detail": "9:26 2nd",
+     "as_of": "11:57 PM"
     }
    }
   ]
@@ -34096,5 +34084,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "11:47 PM"
+ "scores_updated": "11:57 PM"
 }
