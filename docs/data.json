@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 05:45 EST",
+ "updated": "2026-12-30 12:03 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33151,7 +33151,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-6"
+     "record": "6-6",
+     "live": 0
     },
     "home": {
      "team": "Michigan",
@@ -33173,10 +33174,15 @@
      "opp_id": "2649",
      "seed": null,
      "rank": null,
-     "record": "8-5"
+     "record": "8-5",
+     "live": 0
     },
     "time": "12:00 PM",
-    "line": "MICH -24.5"
+    "line": "MICH -24.5",
+    "live": {
+     "detail": "18:37 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401921248",
@@ -33352,7 +33358,7 @@
      "record": "6-7"
     },
     "time": "4:30 PM",
-    "line": "AMER -2.5"
+    "line": "AMER -1.5"
    },
    {
     "id": "401920581",
@@ -33448,7 +33454,7 @@
      "record": "7-8"
     },
     "time": "6:00 PM",
-    "line": "TNTC -10.5"
+    "line": "TNTC -11.5"
    },
    {
     "id": "401925667",
@@ -33541,7 +33547,7 @@
      "record": "5-9"
     },
     "time": "7:00 PM",
-    "line": "COLG -3.5"
+    "line": "COLG -2.5"
    },
    {
     "id": "401929422",
@@ -33674,7 +33680,7 @@
      "record": "12-2"
     },
     "time": "7:00 PM",
-    "line": "SLU -5.5"
+    "line": "SLU -4.5"
    },
    {
     "id": "401918098",
@@ -33808,7 +33814,7 @@
      "record": "9-5"
     },
     "time": "8:00 PM",
-    "line": "XAV -2.5"
+    "line": "XAV -1.5"
    },
    {
     "id": "401918099",
@@ -33992,7 +33998,7 @@
      "record": "7-8"
     },
     "time": "9:00 PM",
-    "line": "SIUE -6.5"
+    "line": "SIUE -5.5"
    }
   ]
  },
@@ -35242,5 +35248,6 @@
  "gotd": {
   "date": "2026-12-30",
   "id": "401920581"
- }
+ },
+ "scores_updated": "12:03 PM"
 }
