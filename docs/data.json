@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 00:47 EST",
+ "updated": "2026-12-30 00:57 EST",
  "through": "Mon, Dec 28",
  "season": 2027,
  "standings": [
@@ -33530,7 +33530,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33543,10 +33543,9 @@
      "id": "21",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "10-2",
-     "live": 84
+     "final": 84,
+     "won": false,
+     "record": "10-3"
     },
     "home": {
      "team": "UCLA",
@@ -33558,24 +33557,19 @@
       "Drew & Bob D.",
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "San Diego St.",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 85,
      "opp_final": null,
      "opp_id": "21",
      "seed": null,
      "rank": 10,
-     "record": "12-1",
-     "live": 85
+     "record": "13-1"
     },
     "time": "10:00 PM",
-    "line": "UCLA -8.5",
-    "live": {
-     "detail": "0:02 2nd",
-     "as_of": "12:47 AM"
-    }
+    "line": "UCLA -8.5"
    }
   ]
  },
@@ -34084,5 +34078,5 @@
   "date": "2026-12-29",
   "id": "401918094"
  },
- "scores_updated": "12:47 AM"
+ "scores_updated": "12:57 AM"
 }
