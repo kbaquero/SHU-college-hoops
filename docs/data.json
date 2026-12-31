@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 23:08 EST",
+ "updated": "2026-12-30 23:18 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33955,7 +33955,7 @@
     "tbd": false,
     "tv": "ESPNU",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -33968,10 +33968,9 @@
      "id": "2815",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-9",
-     "live": 62
+     "final": 62,
+     "won": false,
+     "record": "6-10"
     },
     "home": {
      "team": "SIUE",
@@ -33981,24 +33980,19 @@
       "Mike L.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Lindenwood",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 74,
      "opp_final": null,
      "opp_id": "2815",
      "seed": null,
      "rank": null,
-     "record": "7-8",
-     "live": 74
+     "record": "8-8"
     },
     "time": "9:00 PM",
-    "line": "SIUE -5.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "11:08 PM"
-    }
+    "line": "SIUE -5.5"
    }
   ]
  },
@@ -35249,5 +35243,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "11:08 PM"
+ "scores_updated": "11:18 PM"
 }
