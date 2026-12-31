@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 14:03 EST",
+ "updated": "2026-12-31 14:13 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -33718,7 +33718,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 40
+     "live": 44
     },
     "home": {
      "team": "Howard",
@@ -33739,13 +33739,13 @@
      "seed": null,
      "rank": null,
      "record": "8-7",
-     "live": 53
+     "live": 57
     },
     "time": "1:00 PM",
     "line": "",
     "live": {
-     "detail": "Halftime",
-     "as_of": "2:03 PM"
+     "detail": "18:24 2nd",
+     "as_of": "2:13 PM"
     }
    },
    {
@@ -33775,7 +33775,8 @@
      "opp_id": "2110",
      "seed": null,
      "rank": null,
-     "record": "7-8"
+     "record": "7-8",
+     "live": 17
     },
     "home": {
      "team": "Central Arkansas",
@@ -33787,10 +33788,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "11-4"
+     "record": "11-4",
+     "live": 8
     },
     "time": "2:00 PM",
-    "line": "CARK -7.5"
+    "line": "CARK -7.5",
+    "live": {
+     "detail": "14:48 1st",
+     "as_of": "2:13 PM"
+    }
    },
    {
     "id": "401911961",
@@ -33813,7 +33819,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "12-3"
+     "record": "12-3",
+     "live": 7
     },
     "home": {
      "team": "James Madison",
@@ -33831,10 +33838,15 @@
      "opp_id": "2032",
      "seed": null,
      "rank": null,
-     "record": "11-4"
+     "record": "11-4",
+     "live": 10
     },
     "time": "2:00 PM",
-    "line": "JMU -2.5"
+    "line": "JMU -2.5",
+    "live": {
+     "detail": "15:42 1st",
+     "as_of": "2:13 PM"
+    }
    },
    {
     "id": "401929393",
@@ -33858,7 +33870,8 @@
      "final": null,
      "won": null,
      "d1": false,
-     "record": ""
+     "record": "",
+     "live": 10
     },
     "home": {
      "team": "North Dakota St.",
@@ -33876,10 +33889,15 @@
      "opp_id": "507",
      "seed": null,
      "rank": null,
-     "record": "5-12"
+     "record": "5-12",
+     "live": 12
     },
     "time": "2:00 PM",
-    "line": ""
+    "line": "",
+    "live": {
+     "detail": "14:42 1st",
+     "as_of": "2:13 PM"
+    }
    },
    {
     "id": "401917960",
@@ -33902,7 +33920,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-8"
+     "record": "6-8",
+     "live": 17
     },
     "home": {
      "team": "Queens",
@@ -33920,10 +33939,15 @@
      "opp_id": "2046",
      "seed": null,
      "rank": null,
-     "record": "8-8"
+     "record": "8-8",
+     "live": 8
     },
     "time": "2:00 PM",
-    "line": "QUC -7.5"
+    "line": "QUC -7.5",
+    "live": {
+     "detail": "15:35 1st",
+     "as_of": "2:13 PM"
+    }
    },
    {
     "id": "401905215",
@@ -33946,7 +33970,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-8"
+     "record": "6-8",
+     "live": 12
     },
     "home": {
      "team": "UNC Wilmington",
@@ -33964,10 +33989,15 @@
      "opp_id": "2097",
      "seed": null,
      "rank": null,
-     "record": "13-1"
+     "record": "13-1",
+     "live": 5
     },
     "time": "2:00 PM",
-    "line": "UNCW -6.5"
+    "line": "UNCW -6.5",
+    "live": {
+     "detail": "16:29 1st",
+     "as_of": "2:13 PM"
+    }
    },
    {
     "id": "401920885",
@@ -35200,5 +35230,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "2:03 PM"
+ "scores_updated": "2:13 PM"
 }
