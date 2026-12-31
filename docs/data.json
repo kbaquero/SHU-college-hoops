@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 18:15 EST",
+ "updated": "2026-12-31 18:25 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34167,7 +34167,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 80
+     "live": 84
     },
     "home": {
      "team": "Eastern Illinois",
@@ -34180,13 +34180,13 @@
      "final": null,
      "won": null,
      "record": "4-11",
-     "live": 49
+     "live": 62
     },
     "time": "4:30 PM",
     "line": "SEMO -4.5",
     "live": {
-     "detail": "4:41 2nd",
-     "as_of": "6:15 PM"
+     "detail": "1:20 2nd",
+     "as_of": "6:25 PM"
     }
    },
    {
@@ -34217,7 +34217,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 41
+     "live": 47
     },
     "home": {
      "team": "Creighton",
@@ -34230,13 +34230,13 @@
      "final": null,
      "won": null,
      "record": "10-4",
-     "live": 54
+     "live": 66
     },
     "time": "5:00 PM",
     "line": "CREI -1.5",
     "live": {
-     "detail": "19:12 2nd",
-     "as_of": "6:15 PM"
+     "detail": "15:03 2nd",
+     "as_of": "6:25 PM"
     }
    },
    {
@@ -34267,7 +34267,7 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 7
+     "live": 16
     },
     "home": {
      "team": "Long Beach St.",
@@ -34280,13 +34280,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 8
+     "live": 12
     },
     "time": "6:00 PM",
     "line": "UCI -9.5",
     "live": {
-     "detail": "12:23 1st",
-     "as_of": "6:15 PM"
+     "detail": "7:50 1st",
+     "as_of": "6:25 PM"
     }
    },
    {
@@ -35212,5 +35212,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "6:15 PM"
+ "scores_updated": "6:25 PM"
 }
