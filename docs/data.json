@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 18:05 EST",
+ "updated": "2026-12-31 18:15 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34057,7 +34057,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -34070,10 +34070,9 @@
      "id": "2502",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "9-5",
-     "live": 71
+     "final": 74,
+     "won": false,
+     "record": "9-6"
     },
     "home": {
      "team": "Montana St.",
@@ -34082,24 +34081,19 @@
      "owners": [
       "Marty C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Portland St.",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 79,
      "opp_final": null,
      "opp_id": "2502",
      "seed": null,
      "rank": null,
-     "record": "7-6",
-     "live": 75
+     "record": "8-6"
     },
     "time": "4:00 PM",
-    "line": "MTST -7.5",
-    "live": {
-     "detail": "0:16 2nd",
-     "as_of": "6:05 PM"
-    }
+    "line": "MTST -7.5"
    },
    {
     "id": "401913430",
@@ -34173,7 +34167,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 70
+     "live": 80
     },
     "home": {
      "team": "Eastern Illinois",
@@ -34186,13 +34180,13 @@
      "final": null,
      "won": null,
      "record": "4-11",
-     "live": 41
+     "live": 49
     },
     "time": "4:30 PM",
     "line": "SEMO -4.5",
     "live": {
-     "detail": "9:09 2nd",
-     "as_of": "6:05 PM"
+     "detail": "4:41 2nd",
+     "as_of": "6:15 PM"
     }
    },
    {
@@ -34223,7 +34217,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 36
+     "live": 41
     },
     "home": {
      "team": "Creighton",
@@ -34241,8 +34235,8 @@
     "time": "5:00 PM",
     "line": "CREI -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "6:05 PM"
+     "detail": "19:12 2nd",
+     "as_of": "6:15 PM"
     }
    },
    {
@@ -34273,7 +34267,7 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 3
+     "live": 7
     },
     "home": {
      "team": "Long Beach St.",
@@ -34286,13 +34280,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 0
+     "live": 8
     },
     "time": "6:00 PM",
     "line": "UCI -9.5",
     "live": {
-     "detail": "17:36 1st",
-     "as_of": "6:05 PM"
+     "detail": "12:23 1st",
+     "as_of": "6:15 PM"
     }
    },
    {
@@ -35218,5 +35212,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "6:05 PM"
+ "scores_updated": "6:15 PM"
 }
