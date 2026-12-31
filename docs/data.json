@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 21:34 EST",
+ "updated": "2026-12-30 21:44 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33682,7 +33682,7 @@
     "tbd": false,
     "tv": "ESPN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -33695,17 +33695,16 @@
       "Joe H.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Georgia Tech",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 80,
      "opp_final": null,
      "opp_id": "59",
      "seed": null,
      "rank": 6,
-     "record": "11-2",
-     "live": 73
+     "record": "12-2"
     },
     "home": {
      "team": "Georgia Tech",
@@ -33715,17 +33714,12 @@
      "id": "59",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-6",
-     "live": 54
+     "final": 60,
+     "won": false,
+     "record": "8-7"
     },
     "time": "7:30 PM",
-    "line": "DUKE -21.5",
-    "live": {
-     "detail": "3:23 2nd",
-     "as_of": "9:34 PM"
-    }
+    "line": "DUKE -21.5"
    },
    {
     "id": "401926160",
@@ -33794,7 +33788,7 @@
      "final": null,
      "won": null,
      "record": "10-4",
-     "live": 45
+     "live": 51
     },
     "home": {
      "team": "Georgetown",
@@ -33813,13 +33807,13 @@
      "seed": null,
      "rank": null,
      "record": "9-5",
-     "live": 60
+     "live": 65
     },
     "time": "8:00 PM",
     "line": "XAV -1.5",
     "live": {
-     "detail": "12:23 2nd",
-     "as_of": "9:34 PM"
+     "detail": "10:28 2nd",
+     "as_of": "9:44 PM"
     }
    },
    {
@@ -33851,7 +33845,7 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 54
+     "live": 63
     },
     "home": {
      "team": "Virginia Tech",
@@ -33875,8 +33869,8 @@
     "time": "8:00 PM",
     "line": "LOU -1.5",
     "live": {
-     "detail": "11:49 2nd",
-     "as_of": "9:34 PM"
+     "detail": "9:17 2nd",
+     "as_of": "9:44 PM"
     }
    },
    {
@@ -33901,7 +33895,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 41
+     "live": 48
     },
     "home": {
      "team": "Wisconsin",
@@ -33920,13 +33914,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 48
+     "live": 52
     },
     "time": "8:00 PM",
     "line": "WIS -11.5",
     "live": {
-     "detail": "10:15 2nd",
-     "as_of": "9:34 PM"
+     "detail": "7:06 2nd",
+     "as_of": "9:44 PM"
     }
    },
    {
@@ -33957,7 +33951,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 17
+     "live": 28
     },
     "home": {
      "team": "Tennessee Martin",
@@ -33970,13 +33964,13 @@
      "final": null,
      "won": null,
      "record": "9-7",
-     "live": 27
+     "live": 35
     },
     "time": "9:00 PM",
     "line": "UTM -10.5",
     "live": {
-     "detail": "6:52 1st",
-     "as_of": "9:34 PM"
+     "detail": "2:25 1st",
+     "as_of": "9:44 PM"
     }
    },
    {
@@ -34001,7 +33995,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 18
+     "live": 25
     },
     "home": {
      "team": "SIUE",
@@ -34021,13 +34015,13 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 29
+     "live": 38
     },
     "time": "9:00 PM",
     "line": "SIUE -5.5",
     "live": {
-     "detail": "6:02 1st",
-     "as_of": "9:34 PM"
+     "detail": "3:14 1st",
+     "as_of": "9:44 PM"
     }
    }
   ]
@@ -35279,5 +35273,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "9:34 PM"
+ "scores_updated": "9:44 PM"
 }
