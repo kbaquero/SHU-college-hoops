@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 13:53 EST",
+ "updated": "2026-12-31 14:03 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -33744,8 +33744,8 @@
     "time": "1:00 PM",
     "line": "",
     "live": {
-     "detail": "0:35 1st",
-     "as_of": "1:53 PM"
+     "detail": "Halftime",
+     "as_of": "2:03 PM"
     }
    },
    {
@@ -35200,5 +35200,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "1:53 PM"
+ "scores_updated": "2:03 PM"
 }
