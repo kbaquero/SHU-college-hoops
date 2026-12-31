@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 16:54 EST",
+ "updated": "2026-12-31 17:04 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -33969,7 +33969,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33981,17 +33981,16 @@
      "owners": [
       "Chris C."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "UT Arlington",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 76,
      "opp_final": null,
      "opp_id": "250",
      "seed": null,
      "rank": null,
-     "record": "5-10",
-     "live": 69
+     "record": "6-10"
     },
     "home": {
      "team": "UT Arlington",
@@ -34001,17 +34000,12 @@
      "id": "250",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-6",
-     "live": 62
+     "final": 65,
+     "won": false,
+     "record": "8-7"
     },
     "time": "3:00 PM",
-    "line": "UTA -3.5",
-    "live": {
-     "detail": "1:29 2nd",
-     "as_of": "4:54 PM"
-    }
+    "line": "UTA -3.5"
    },
    {
     "id": "401917911",
@@ -34035,7 +34029,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 64
+     "live": 69
     },
     "home": {
      "team": "Lipscomb",
@@ -34054,13 +34048,13 @@
      "seed": null,
      "rank": null,
      "record": "5-11",
-     "live": 71
+     "live": 79
     },
     "time": "3:00 PM",
     "line": "LIP -5.5",
     "live": {
-     "detail": "4:14 2nd",
-     "as_of": "4:54 PM"
+     "detail": "1:09 2nd",
+     "as_of": "5:04 PM"
     }
    },
    {
@@ -34135,7 +34129,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 37
+     "live": 39
     },
     "home": {
      "team": "Weber St.",
@@ -34154,13 +34148,13 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 33
+     "live": 36
     },
     "time": "4:00 PM",
     "line": "NAU -4.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "4:54 PM"
+     "detail": "19:29 2nd",
+     "as_of": "5:04 PM"
     }
    },
    {
@@ -34191,7 +34185,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 21
+     "live": 32
     },
     "home": {
      "team": "Eastern Illinois",
@@ -34204,13 +34198,13 @@
      "final": null,
      "won": null,
      "record": "4-11",
-     "live": 4
+     "live": 8
     },
     "time": "4:30 PM",
     "line": "SEMO -4.5",
     "live": {
-     "detail": "11:53 1st",
-     "as_of": "4:54 PM"
+     "detail": "7:34 1st",
+     "as_of": "5:04 PM"
     }
    },
    {
@@ -34240,7 +34234,8 @@
      "opp_id": "156",
      "seed": null,
      "rank": null,
-     "record": "10-4"
+     "record": "10-4",
+     "live": 2
     },
     "home": {
      "team": "Creighton",
@@ -34252,10 +34247,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "10-4"
+     "record": "10-4",
+     "live": 2
     },
     "time": "5:00 PM",
-    "line": "CREI -1.5"
+    "line": "CREI -1.5",
+    "live": {
+     "detail": "18:31 1st",
+     "as_of": "5:04 PM"
+    }
    },
    {
     "id": "401917388",
@@ -34348,7 +34348,7 @@
      "record": "8-6"
     },
     "time": "7:00 PM",
-    "line": "CONN -8.5"
+    "line": "CONN -9.5"
    }
   ]
  },
@@ -35224,5 +35224,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "4:54 PM"
+ "scores_updated": "5:04 PM"
 }
