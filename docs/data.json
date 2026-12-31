@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 18:25 EST",
+ "updated": "2026-12-31 18:35 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34145,7 +34145,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -34157,17 +34157,16 @@
      "owners": [
       "Joe H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Eastern Illinois",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 88,
      "opp_final": null,
      "opp_id": "2197",
      "seed": null,
      "rank": null,
-     "record": "7-8",
-     "live": 84
+     "record": "8-8"
     },
     "home": {
      "team": "Eastern Illinois",
@@ -34177,17 +34176,12 @@
      "id": "2197",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "4-11",
-     "live": 62
+     "final": 64,
+     "won": false,
+     "record": "4-12"
     },
     "time": "4:30 PM",
-    "line": "SEMO -4.5",
-    "live": {
-     "detail": "1:20 2nd",
-     "as_of": "6:25 PM"
-    }
+    "line": "SEMO -4.5"
    },
    {
     "id": "401920582",
@@ -34217,7 +34211,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 47
+     "live": 53
     },
     "home": {
      "team": "Creighton",
@@ -34230,13 +34224,13 @@
      "final": null,
      "won": null,
      "record": "10-4",
-     "live": 66
+     "live": 71
     },
     "time": "5:00 PM",
     "line": "CREI -1.5",
     "live": {
-     "detail": "15:03 2nd",
-     "as_of": "6:25 PM"
+     "detail": "11:17 2nd",
+     "as_of": "6:35 PM"
     }
    },
    {
@@ -34267,7 +34261,7 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 16
+     "live": 26
     },
     "home": {
      "team": "Long Beach St.",
@@ -34280,13 +34274,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 12
+     "live": 14
     },
     "time": "6:00 PM",
     "line": "UCI -9.5",
     "live": {
-     "detail": "7:50 1st",
-     "as_of": "6:25 PM"
+     "detail": "4:04 1st",
+     "as_of": "6:35 PM"
     }
    },
    {
@@ -35212,5 +35206,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "6:25 PM"
+ "scores_updated": "6:35 PM"
 }
