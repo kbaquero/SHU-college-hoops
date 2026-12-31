@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 16:44 EST",
+ "updated": "2026-12-31 16:54 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -33991,7 +33991,7 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 62
+     "live": 69
     },
     "home": {
      "team": "UT Arlington",
@@ -34004,13 +34004,13 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 56
+     "live": 62
     },
     "time": "3:00 PM",
     "line": "UTA -3.5",
     "live": {
-     "detail": "4:35 2nd",
-     "as_of": "4:44 PM"
+     "detail": "1:29 2nd",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -34035,7 +34035,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 57
+     "live": 64
     },
     "home": {
      "team": "Lipscomb",
@@ -34054,13 +34054,13 @@
      "seed": null,
      "rank": null,
      "record": "5-11",
-     "live": 69
+     "live": 71
     },
     "time": "3:00 PM",
     "line": "LIP -5.5",
     "live": {
-     "detail": "7:27 2nd",
-     "as_of": "4:44 PM"
+     "detail": "4:14 2nd",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -34085,7 +34085,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 32
+     "live": 34
     },
     "home": {
      "team": "Montana St.",
@@ -34104,13 +34104,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 40
+     "live": 49
     },
     "time": "4:00 PM",
     "line": "MTST -7.5",
     "live": {
-     "detail": "3:25 1st",
-     "as_of": "4:44 PM"
+     "detail": "Halftime",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -34154,13 +34154,13 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 31
+     "live": 33
     },
     "time": "4:00 PM",
     "line": "NAU -4.5",
     "live": {
-     "detail": "1:46 1st",
-     "as_of": "4:44 PM"
+     "detail": "Halftime",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -34191,7 +34191,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 8
+     "live": 21
     },
     "home": {
      "team": "Eastern Illinois",
@@ -34204,13 +34204,13 @@
      "final": null,
      "won": null,
      "record": "4-11",
-     "live": 2
+     "live": 4
     },
     "time": "4:30 PM",
     "line": "SEMO -4.5",
     "live": {
-     "detail": "15:58 1st",
-     "as_of": "4:44 PM"
+     "detail": "11:53 1st",
+     "as_of": "4:54 PM"
     }
    },
    {
@@ -35224,5 +35224,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "4:44 PM"
+ "scores_updated": "4:54 PM"
 }
