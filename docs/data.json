@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 15:54 EST",
+ "updated": "2026-12-31 16:04 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -33770,7 +33770,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 64
+     "live": 66
     },
     "home": {
      "team": "Central Arkansas",
@@ -33783,13 +33783,13 @@
      "final": null,
      "won": null,
      "record": "11-4",
-     "live": 59
+     "live": 64
     },
     "time": "2:00 PM",
     "line": "CARK -7.5",
     "live": {
-     "detail": "2:56 2nd",
-     "as_of": "3:54 PM"
+     "detail": "0:32 2nd",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -33814,7 +33814,7 @@
      "final": null,
      "won": null,
      "record": "12-3",
-     "live": 76
+     "live": 81
     },
     "home": {
      "team": "James Madison",
@@ -33833,13 +33833,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 81
+     "live": 86
     },
     "time": "2:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "5:35 2nd",
-     "as_of": "3:54 PM"
+     "detail": "3:00 2nd",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -33893,7 +33893,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33906,10 +33906,9 @@
      "id": "2046",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-8",
-     "live": 68
+     "final": 70,
+     "won": false,
+     "record": "6-9"
     },
     "home": {
      "team": "Queens",
@@ -33918,24 +33917,19 @@
      "owners": [
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Austin Peay",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 86,
      "opp_final": null,
      "opp_id": "2046",
      "seed": null,
      "rank": null,
-     "record": "8-8",
-     "live": 86
+     "record": "9-8"
     },
     "time": "2:00 PM",
-    "line": "QUC -7.5",
-    "live": {
-     "detail": "1:18 2nd",
-     "as_of": "3:54 PM"
-    }
+    "line": "QUC -7.5"
    },
    {
     "id": "401905215",
@@ -33959,7 +33953,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 71
+     "live": 74
     },
     "home": {
      "team": "UNC Wilmington",
@@ -33978,13 +33972,13 @@
      "seed": null,
      "rank": null,
      "record": "13-1",
-     "live": 76
+     "live": 80
     },
     "time": "2:00 PM",
     "line": "UNCW -6.5",
     "live": {
-     "detail": "2:57 2nd",
-     "as_of": "3:54 PM"
+     "detail": "0:37 2nd",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -34015,7 +34009,7 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 33
+     "live": 35
     },
     "home": {
      "team": "UT Arlington",
@@ -34028,13 +34022,13 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 27
+     "live": 31
     },
     "time": "3:00 PM",
     "line": "UTA -3.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "3:54 PM"
+     "detail": "17:56 2nd",
+     "as_of": "4:04 PM"
     }
    },
    {
@@ -34108,7 +34102,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-5"
+     "record": "9-5",
+     "live": 2
     },
     "home": {
      "team": "Montana St.",
@@ -34126,10 +34121,15 @@
      "opp_id": "2502",
      "seed": null,
      "rank": null,
-     "record": "7-6"
+     "record": "7-6",
+     "live": 0
     },
     "time": "4:00 PM",
-    "line": "MTST -7.5"
+    "line": "MTST -7.5",
+    "live": {
+     "detail": "19:01 1st",
+     "as_of": "4:04 PM"
+    }
    },
    {
     "id": "401913430",
@@ -34152,7 +34152,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "6-8"
+     "record": "6-8",
+     "live": 0
     },
     "home": {
      "team": "Weber St.",
@@ -34170,10 +34171,15 @@
      "opp_id": "2464",
      "seed": null,
      "rank": null,
-     "record": "4-9"
+     "record": "4-9",
+     "live": 3
     },
     "time": "4:00 PM",
-    "line": "NAU -4.5"
+    "line": "NAU -4.5",
+    "live": {
+     "detail": "18:18 1st",
+     "as_of": "4:04 PM"
+    }
    },
    {
     "id": "401911547",
@@ -35230,5 +35236,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "3:54 PM"
+ "scores_updated": "4:04 PM"
 }
