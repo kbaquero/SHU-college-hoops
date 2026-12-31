@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 18:45 EST",
+ "updated": "2026-12-31 18:55 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34211,7 +34211,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 61
+     "live": 66
     },
     "home": {
      "team": "Creighton",
@@ -34224,13 +34224,13 @@
      "final": null,
      "won": null,
      "record": "10-4",
-     "live": 75
+     "live": 78
     },
     "time": "5:00 PM",
     "line": "CREI -1.5",
     "live": {
-     "detail": "9:45 2nd",
-     "as_of": "6:45 PM"
+     "detail": "7:24 2nd",
+     "as_of": "6:55 PM"
     }
    },
    {
@@ -34279,8 +34279,8 @@
     "time": "6:00 PM",
     "line": "UCI -9.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "6:45 PM"
+     "detail": "Halftime",
+     "as_of": "6:55 PM"
     }
    },
    {
@@ -35206,5 +35206,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "6:45 PM"
+ "scores_updated": "6:55 PM"
 }
