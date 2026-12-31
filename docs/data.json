@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 22:38 EST",
+ "updated": "2026-12-30 22:48 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33933,7 +33933,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 50
+     "live": 57
     },
     "home": {
      "team": "Tennessee Martin",
@@ -33946,13 +33946,13 @@
      "final": null,
      "won": null,
      "record": "9-7",
-     "live": 66
+     "live": 73
     },
     "time": "9:00 PM",
     "line": "UTM -10.5",
     "live": {
-     "detail": "6:29 2nd",
-     "as_of": "10:38 PM"
+     "detail": "3:59 2nd",
+     "as_of": "10:48 PM"
     }
    },
    {
@@ -33977,7 +33977,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 45
+     "live": 52
     },
     "home": {
      "team": "SIUE",
@@ -33997,13 +33997,13 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 60
+     "live": 67
     },
     "time": "9:00 PM",
     "line": "SIUE -5.5",
     "live": {
-     "detail": "9:21 2nd",
-     "as_of": "10:38 PM"
+     "detail": "5:42 2nd",
+     "as_of": "10:48 PM"
     }
    }
   ]
@@ -35255,5 +35255,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "10:38 PM"
+ "scores_updated": "10:48 PM"
 }
