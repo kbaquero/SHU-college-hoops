@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 17:24 EST",
+ "updated": "2026-12-31 17:34 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34073,7 +34073,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 51
+     "live": 55
     },
     "home": {
      "team": "Montana St.",
@@ -34092,13 +34092,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 61
+     "live": 65
     },
     "time": "4:00 PM",
     "line": "MTST -7.5",
     "live": {
-     "detail": "11:45 2nd",
-     "as_of": "5:24 PM"
+     "detail": "9:00 2nd",
+     "as_of": "5:34 PM"
     }
    },
    {
@@ -34123,7 +34123,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 56
+     "live": 62
     },
     "home": {
      "team": "Weber St.",
@@ -34142,13 +34142,13 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 48
+     "live": 57
     },
     "time": "4:00 PM",
     "line": "NAU -4.5",
     "live": {
-     "detail": "11:51 2nd",
-     "as_of": "5:24 PM"
+     "detail": "7:55 2nd",
+     "as_of": "5:34 PM"
     }
    },
    {
@@ -34229,7 +34229,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 14
+     "live": 24
     },
     "home": {
      "team": "Creighton",
@@ -34242,13 +34242,13 @@
      "final": null,
      "won": null,
      "record": "10-4",
-     "live": 20
+     "live": 31
     },
     "time": "5:00 PM",
     "line": "CREI -1.5",
     "live": {
-     "detail": "11:18 1st",
-     "as_of": "5:24 PM"
+     "detail": "7:38 1st",
+     "as_of": "5:34 PM"
     }
    },
    {
@@ -35218,5 +35218,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "5:24 PM"
+ "scores_updated": "5:34 PM"
 }
