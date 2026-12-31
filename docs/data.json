@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 21:14 EST",
+ "updated": "2026-12-30 21:24 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33660,7 +33660,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 73
+     "live": 80
     },
     "home": {
      "team": "Fordham",
@@ -33673,13 +33673,13 @@
      "final": null,
      "won": null,
      "record": "12-2",
-     "live": 83
+     "live": 88
     },
     "time": "7:00 PM",
     "line": "SLU -4.5",
     "live": {
-     "detail": "1:35 2nd",
-     "as_of": "9:14 PM"
+     "detail": "0:41 2nd",
+     "as_of": "9:24 PM"
     }
    },
    {
@@ -33711,7 +33711,7 @@
      "seed": null,
      "rank": 6,
      "record": "11-2",
-     "live": 63
+     "live": 69
     },
     "home": {
      "team": "Georgia Tech",
@@ -33724,13 +33724,13 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 46
+     "live": 52
     },
     "time": "7:30 PM",
     "line": "DUKE -21.5",
     "live": {
-     "detail": "7:50 2nd",
-     "as_of": "9:14 PM"
+     "detail": "4:32 2nd",
+     "as_of": "9:24 PM"
     }
    },
    {
@@ -33739,7 +33739,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33752,11 +33752,10 @@
      "id": "2157",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 79,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 65
+     "record": ""
     },
     "home": {
      "team": "Samford",
@@ -33765,24 +33764,19 @@
      "owners": [
       "Mike L."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Covenant",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 108,
      "opp_final": null,
      "opp_id": "2157",
      "seed": null,
      "rank": null,
-     "record": "8-6",
-     "live": 100
+     "record": "9-6"
     },
     "time": "7:30 PM",
-    "line": "",
-    "live": {
-     "detail": "3:10 2nd",
-     "as_of": "9:14 PM"
-    }
+    "line": ""
    },
    {
     "id": "401920579",
@@ -33806,7 +33800,7 @@
      "final": null,
      "won": null,
      "record": "10-4",
-     "live": 31
+     "live": 38
     },
     "home": {
      "team": "Georgetown",
@@ -33825,13 +33819,13 @@
      "seed": null,
      "rank": null,
      "record": "9-5",
-     "live": 44
+     "live": 56
     },
     "time": "8:00 PM",
     "line": "XAV -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:04 PM"
+     "detail": "15:05 2nd",
+     "as_of": "9:24 PM"
     }
    },
    {
@@ -33863,7 +33857,7 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 35
+     "live": 47
     },
     "home": {
      "team": "Virginia Tech",
@@ -33882,13 +33876,13 @@
      "seed": null,
      "rank": null,
      "record": "11-3",
-     "live": 40
+     "live": 50
     },
     "time": "8:00 PM",
     "line": "LOU -1.5",
     "live": {
-     "detail": "18:46 2nd",
-     "as_of": "9:14 PM"
+     "detail": "15:17 2nd",
+     "as_of": "9:24 PM"
     }
    },
    {
@@ -33913,7 +33907,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 36
+     "live": 38
     },
     "home": {
      "team": "Wisconsin",
@@ -33932,13 +33926,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 40
+     "live": 45
     },
     "time": "8:00 PM",
     "line": "WIS -11.5",
     "live": {
-     "detail": "16:13 2nd",
-     "as_of": "9:14 PM"
+     "detail": "12:38 2nd",
+     "as_of": "9:24 PM"
     }
    },
    {
@@ -33969,7 +33963,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 9
+     "live": 13
     },
     "home": {
      "team": "Tennessee Martin",
@@ -33982,13 +33976,13 @@
      "final": null,
      "won": null,
      "record": "9-7",
-     "live": 7
+     "live": 17
     },
     "time": "9:00 PM",
     "line": "UTM -10.5",
     "live": {
-     "detail": "14:50 1st",
-     "as_of": "9:14 PM"
+     "detail": "11:21 1st",
+     "as_of": "9:24 PM"
     }
    },
    {
@@ -34013,7 +34007,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 9
+     "live": 16
     },
     "home": {
      "team": "SIUE",
@@ -34033,13 +34027,13 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 10
+     "live": 19
     },
     "time": "9:00 PM",
     "line": "SIUE -5.5",
     "live": {
-     "detail": "14:37 1st",
-     "as_of": "9:14 PM"
+     "detail": "10:23 1st",
+     "as_of": "9:24 PM"
     }
    }
   ]
@@ -35291,5 +35285,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "9:14 PM"
+ "scores_updated": "9:24 PM"
 }
