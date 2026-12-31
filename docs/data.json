@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 15:34 EST",
+ "updated": "2026-12-31 15:44 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -33770,7 +33770,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 59
+     "live": 64
     },
     "home": {
      "team": "Central Arkansas",
@@ -33783,13 +33783,13 @@
      "final": null,
      "won": null,
      "record": "11-4",
-     "live": 47
+     "live": 53
     },
     "time": "2:00 PM",
     "line": "CARK -7.5",
     "live": {
-     "detail": "9:44 2nd",
-     "as_of": "3:34 PM"
+     "detail": "5:49 2nd",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -33814,7 +33814,7 @@
      "final": null,
      "won": null,
      "record": "12-3",
-     "live": 64
+     "live": 73
     },
     "home": {
      "team": "James Madison",
@@ -33833,13 +33833,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 70
+     "live": 74
     },
     "time": "2:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "10:29 2nd",
-     "as_of": "3:34 PM"
+     "detail": "8:31 2nd",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -33848,7 +33848,7 @@
     "tbd": false,
     "tv": "WDAY, Summit League Network, Midco Sports Plus",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33861,11 +33861,10 @@
      "id": "507",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 65,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 60
+     "record": ""
     },
     "home": {
      "team": "North Dakota St.",
@@ -33874,24 +33873,19 @@
      "owners": [
       "Jason H."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Concordia (NE)",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 83,
      "opp_final": null,
      "opp_id": "507",
      "seed": null,
      "rank": null,
-     "record": "5-12",
-     "live": 76
+     "record": "6-12"
     },
     "time": "2:00 PM",
-    "line": "",
-    "live": {
-     "detail": "3:04 2nd",
-     "as_of": "3:34 PM"
-    }
+    "line": ""
    },
    {
     "id": "401917960",
@@ -33915,7 +33909,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 61
+     "live": 63
     },
     "home": {
      "team": "Queens",
@@ -33934,13 +33928,13 @@
      "seed": null,
      "rank": null,
      "record": "8-8",
-     "live": 75
+     "live": 85
     },
     "time": "2:00 PM",
     "line": "QUC -7.5",
     "live": {
-     "detail": "7:46 2nd",
-     "as_of": "3:34 PM"
+     "detail": "4:23 2nd",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -33965,7 +33959,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 62
+     "live": 65
     },
     "home": {
      "team": "UNC Wilmington",
@@ -33984,13 +33978,13 @@
      "seed": null,
      "rank": null,
      "record": "13-1",
-     "live": 59
+     "live": 67
     },
     "time": "2:00 PM",
     "line": "UNCW -6.5",
     "live": {
-     "detail": "11:02 2nd",
-     "as_of": "3:34 PM"
+     "detail": "7:12 2nd",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -34021,7 +34015,7 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 26
+     "live": 33
     },
     "home": {
      "team": "UT Arlington",
@@ -34034,13 +34028,13 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 23
+     "live": 27
     },
     "time": "3:00 PM",
     "line": "UTA -3.5",
     "live": {
-     "detail": "2:39 1st",
-     "as_of": "3:34 PM"
+     "detail": "0:03 1st",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -34065,7 +34059,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 25
+     "live": 29
     },
     "home": {
      "team": "Lipscomb",
@@ -34084,13 +34078,13 @@
      "seed": null,
      "rank": null,
      "record": "5-11",
-     "live": 29
+     "live": 36
     },
     "time": "3:00 PM",
     "line": "LIP -5.5",
     "live": {
-     "detail": "5:50 1st",
-     "as_of": "3:34 PM"
+     "detail": "4:12 1st",
+     "as_of": "3:44 PM"
     }
    },
    {
@@ -35236,5 +35230,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "3:34 PM"
+ "scores_updated": "3:44 PM"
 }
