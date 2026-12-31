@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 21:04 EST",
+ "updated": "2026-12-30 21:14 EST",
  "through": "Tue, Dec 29",
  "season": 2027,
  "standings": [
@@ -33456,7 +33456,7 @@
     "tbd": false,
     "tv": "SWAC TV",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33469,11 +33469,10 @@
      "id": "2625",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 70,
+     "won": false,
      "d1": false,
-     "record": "",
-     "live": 70
+     "record": ""
     },
     "home": {
      "team": "Alabama St.",
@@ -33484,24 +33483,19 @@
       "Jason H.",
       "Sean P."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Talladega",
-     "pts": 0,
-     "final": null,
+     "pts": 1,
+     "final": 72,
      "opp_final": null,
      "opp_id": "2625",
      "seed": null,
      "rank": null,
-     "record": "4-10",
-     "live": 70
+     "record": "5-10"
     },
     "time": "7:00 PM",
-    "line": "",
-    "live": {
-     "detail": "0:06 2nd",
-     "as_of": "9:04 PM"
-    }
+    "line": ""
    },
    {
     "id": "401920780",
@@ -33555,7 +33549,7 @@
     "tbd": false,
     "tv": "SWAC TV",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "nonconf",
     "round": null,
     "final_label": "Final",
@@ -33568,11 +33562,10 @@
      "id": "7639",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
+     "final": 84,
+     "won": true,
      "d1": false,
-     "record": "",
-     "live": 83
+     "record": ""
     },
     "home": {
      "team": "Florida A&M",
@@ -33581,24 +33574,19 @@
      "owners": [
       "Sean F."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Thomas",
      "pts": 0,
-     "final": null,
+     "final": 74,
      "opp_final": null,
      "opp_id": "7639",
      "seed": null,
      "rank": null,
-     "record": "0-13",
-     "live": 74
+     "record": "0-14"
     },
     "time": "7:00 PM",
-    "line": "",
-    "live": {
-     "detail": "0:29 2nd",
-     "as_of": "9:04 PM"
-    }
+    "line": ""
    },
    {
     "id": "401919219",
@@ -33672,7 +33660,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 64
+     "live": 73
     },
     "home": {
      "team": "Fordham",
@@ -33685,13 +33673,13 @@
      "final": null,
      "won": null,
      "record": "12-2",
-     "live": 75
+     "live": 83
     },
     "time": "7:00 PM",
     "line": "SLU -4.5",
     "live": {
-     "detail": "5:00 2nd",
-     "as_of": "9:04 PM"
+     "detail": "1:35 2nd",
+     "as_of": "9:14 PM"
     }
    },
    {
@@ -33736,13 +33724,13 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 44
+     "live": 46
     },
     "time": "7:30 PM",
     "line": "DUKE -21.5",
     "live": {
-     "detail": "10:20 2nd",
-     "as_of": "9:04 PM"
+     "detail": "7:50 2nd",
+     "as_of": "9:14 PM"
     }
    },
    {
@@ -33768,7 +33756,7 @@
      "won": null,
      "d1": false,
      "record": "",
-     "live": 56
+     "live": 65
     },
     "home": {
      "team": "Samford",
@@ -33787,13 +33775,13 @@
      "seed": null,
      "rank": null,
      "record": "8-6",
-     "live": 84
+     "live": 100
     },
     "time": "7:30 PM",
     "line": "",
     "live": {
-     "detail": "7:55 2nd",
-     "as_of": "9:04 PM"
+     "detail": "3:10 2nd",
+     "as_of": "9:14 PM"
     }
    },
    {
@@ -33875,7 +33863,7 @@
      "seed": null,
      "rank": null,
      "record": "9-4",
-     "live": 32
+     "live": 35
     },
     "home": {
      "team": "Virginia Tech",
@@ -33894,13 +33882,13 @@
      "seed": null,
      "rank": null,
      "record": "11-3",
-     "live": 39
+     "live": 40
     },
     "time": "8:00 PM",
     "line": "LOU -1.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "9:04 PM"
+     "detail": "18:46 2nd",
+     "as_of": "9:14 PM"
     }
    },
    {
@@ -33925,7 +33913,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 26
+     "live": 36
     },
     "home": {
      "team": "Wisconsin",
@@ -33944,13 +33932,13 @@
      "seed": null,
      "rank": null,
      "record": "8-5",
-     "live": 35
+     "live": 40
     },
     "time": "8:00 PM",
     "line": "WIS -11.5",
     "live": {
-     "detail": "Halftime",
-     "as_of": "8:54 PM"
+     "detail": "16:13 2nd",
+     "as_of": "9:14 PM"
     }
    },
    {
@@ -33981,7 +33969,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 0
+     "live": 9
     },
     "home": {
      "team": "Tennessee Martin",
@@ -33994,13 +33982,13 @@
      "final": null,
      "won": null,
      "record": "9-7",
-     "live": 0
+     "live": 7
     },
     "time": "9:00 PM",
     "line": "UTM -10.5",
     "live": {
-     "detail": "19:58 1st",
-     "as_of": "9:04 PM"
+     "detail": "14:50 1st",
+     "as_of": "9:14 PM"
     }
    },
    {
@@ -34025,7 +34013,7 @@
      "final": null,
      "won": null,
      "record": "6-9",
-     "live": 2
+     "live": 9
     },
     "home": {
      "team": "SIUE",
@@ -34045,13 +34033,13 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 2
+     "live": 10
     },
     "time": "9:00 PM",
     "line": "SIUE -5.5",
     "live": {
-     "detail": "18:12 1st",
-     "as_of": "9:04 PM"
+     "detail": "14:37 1st",
+     "as_of": "9:14 PM"
     }
    }
   ]
@@ -35303,5 +35291,5 @@
   "date": "2026-12-30",
   "id": "401920581"
  },
- "scores_updated": "9:04 PM"
+ "scores_updated": "9:14 PM"
 }
