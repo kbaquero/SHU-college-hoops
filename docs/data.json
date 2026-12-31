@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 16:14 EST",
+ "updated": "2026-12-31 16:24 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -33808,7 +33808,7 @@
      "final": null,
      "won": null,
      "record": "12-3",
-     "live": 87
+     "live": 93
     },
     "home": {
      "team": "James Madison",
@@ -33827,13 +33827,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 92
+     "live": 96
     },
     "time": "2:00 PM",
     "line": "JMU -2.5",
     "live": {
-     "detail": "0:52 2nd",
-     "as_of": "4:14 PM"
+     "detail": "0:01 2nd",
+     "as_of": "4:24 PM"
     }
    },
    {
@@ -33931,7 +33931,7 @@
     "tbd": false,
     "tv": "FloSports",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -33944,10 +33944,9 @@
      "id": "2097",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "6-8",
-     "live": 78
+     "final": 78,
+     "won": false,
+     "record": "6-9"
     },
     "home": {
      "team": "UNC Wilmington",
@@ -33956,24 +33955,19 @@
      "owners": [
       "Connor C. & Conor G."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Campbell",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 85,
      "opp_final": null,
      "opp_id": "2097",
      "seed": null,
      "rank": null,
-     "record": "13-1",
-     "live": 85
+     "record": "14-1"
     },
     "time": "2:00 PM",
-    "line": "UNCW -6.5",
-    "live": {
-     "detail": "End of 2nd",
-     "as_of": "4:14 PM"
-    }
+    "line": "UNCW -6.5"
    },
    {
     "id": "401920885",
@@ -34003,7 +33997,7 @@
      "seed": null,
      "rank": null,
      "record": "5-10",
-     "live": 43
+     "live": 53
     },
     "home": {
      "team": "UT Arlington",
@@ -34016,13 +34010,13 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 35
+     "live": 43
     },
     "time": "3:00 PM",
     "line": "UTA -3.5",
     "live": {
-     "detail": "15:29 2nd",
-     "as_of": "4:14 PM"
+     "detail": "11:05 2nd",
+     "as_of": "4:24 PM"
     }
    },
    {
@@ -34047,7 +34041,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 40
+     "live": 43
     },
     "home": {
      "team": "Lipscomb",
@@ -34066,13 +34060,13 @@
      "seed": null,
      "rank": null,
      "record": "5-11",
-     "live": 49
+     "live": 54
     },
     "time": "3:00 PM",
     "line": "LIP -5.5",
     "live": {
-     "detail": "17:12 2nd",
-     "as_of": "4:14 PM"
+     "detail": "14:26 2nd",
+     "as_of": "4:24 PM"
     }
    },
    {
@@ -34097,7 +34091,7 @@
      "final": null,
      "won": null,
      "record": "9-5",
-     "live": 15
+     "live": 21
     },
     "home": {
      "team": "Montana St.",
@@ -34116,13 +34110,13 @@
      "seed": null,
      "rank": null,
      "record": "7-6",
-     "live": 13
+     "live": 22
     },
     "time": "4:00 PM",
     "line": "MTST -7.5",
     "live": {
-     "detail": "12:57 1st",
-     "as_of": "4:14 PM"
+     "detail": "9:44 1st",
+     "as_of": "4:24 PM"
     }
    },
    {
@@ -34147,7 +34141,7 @@
      "final": null,
      "won": null,
      "record": "6-8",
-     "live": 12
+     "live": 19
     },
     "home": {
      "team": "Weber St.",
@@ -34166,13 +34160,13 @@
      "seed": null,
      "rank": null,
      "record": "4-9",
-     "live": 10
+     "live": 19
     },
     "time": "4:00 PM",
     "line": "NAU -4.5",
     "live": {
-     "detail": "14:07 1st",
-     "as_of": "4:14 PM"
+     "detail": "9:39 1st",
+     "as_of": "4:24 PM"
     }
    },
    {
@@ -35230,5 +35224,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "4:14 PM"
+ "scores_updated": "4:24 PM"
 }
