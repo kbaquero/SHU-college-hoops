@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 05:45 EST",
+ "updated": "2027-01-01 14:03 EST",
  "through": "Thu, Dec 31",
  "season": 2027,
  "standings": [
@@ -34099,7 +34099,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "4-10"
+     "record": "4-10",
+     "live": 0
     },
     "home": {
      "team": "Marist",
@@ -34119,10 +34120,15 @@
      "opp_id": "2099",
      "seed": null,
      "rank": null,
-     "record": "4-9"
+     "record": "4-9",
+     "live": 0
     },
     "time": "2:00 PM",
-    "line": "MRST -12.5"
+    "line": "MRST -12.5",
+    "live": {
+     "detail": "19:55 1st",
+     "as_of": "2:03 PM"
+    }
    },
    {
     "id": "401921197",
@@ -34174,7 +34180,7 @@
      "record": "11-4"
     },
     "time": "3:00 PM",
-    "line": "SIE -8.5"
+    "line": "SIE -7.5"
    },
    {
     "id": "401924033",
@@ -34856,5 +34862,6 @@
  "gotd": {
   "date": "2027-01-01",
   "id": "401921197"
- }
+ },
+ "scores_updated": "2:03 PM"
 }
