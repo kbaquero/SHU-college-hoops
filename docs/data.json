@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 14:45 EST",
+ "updated": "2027-01-01 14:55 EST",
  "through": "Thu, Dec 31",
  "season": 2027,
  "standings": [
@@ -34126,8 +34126,8 @@
     "time": "2:00 PM",
     "line": "MRST -12.5",
     "live": {
-     "detail": "0:00 1st",
-     "as_of": "2:45 PM"
+     "detail": "Halftime",
+     "as_of": "2:55 PM"
     }
    },
    {
@@ -34863,5 +34863,5 @@
   "date": "2027-01-01",
   "id": "401921197"
  },
- "scores_updated": "2:45 PM"
+ "scores_updated": "2:55 PM"
 }
