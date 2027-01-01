@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 17:16 EST",
+ "updated": "2027-01-01 17:26 EST",
  "through": "Thu, Dec 31",
  "season": 2027,
  "standings": [
@@ -34205,7 +34205,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 38
+     "live": 43
     },
     "home": {
      "team": "Radford",
@@ -34218,13 +34218,13 @@
      "final": null,
      "won": null,
      "record": "7-9",
-     "live": 50
+     "live": 56
     },
     "time": "4:00 PM",
     "line": "RAD -1.5",
     "live": {
-     "detail": "13:57 2nd",
-     "as_of": "5:16 PM"
+     "detail": "9:46 2nd",
+     "as_of": "5:26 PM"
     }
    }
   ]
@@ -34863,5 +34863,5 @@
   "date": "2027-01-01",
   "id": "401921197"
  },
- "scores_updated": "5:16 PM"
+ "scores_updated": "5:26 PM"
 }
