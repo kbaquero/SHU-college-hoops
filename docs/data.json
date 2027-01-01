@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 21:09 EST",
+ "updated": "2026-12-31 21:19 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34277,7 +34277,7 @@
     "tbd": false,
     "tv": "FS1",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -34294,17 +34294,16 @@
       "Jason H.",
       "Drew & Bob D."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Butler",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 72,
      "opp_final": null,
      "opp_id": "2086",
      "seed": null,
      "rank": 21,
-     "record": "9-4",
-     "live": 69
+     "record": "10-4"
     },
     "home": {
      "team": "Butler",
@@ -34314,17 +34313,12 @@
      "id": "2086",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "8-6",
-     "live": 48
+     "final": 60,
+     "won": false,
+     "record": "8-7"
     },
     "time": "7:00 PM",
-    "line": "CONN -10.5",
-    "live": {
-     "detail": "3:52 2nd",
-     "as_of": "9:09 PM"
-    }
+    "line": "CONN -10.5"
    }
   ]
  },
@@ -35200,5 +35194,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "9:09 PM"
+ "scores_updated": "9:19 PM"
 }
