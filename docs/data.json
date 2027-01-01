@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 19:05 EST",
+ "updated": "2026-12-31 19:15 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34211,7 +34211,7 @@
      "seed": null,
      "rank": null,
      "record": "10-4",
-     "live": 79
+     "live": 81
     },
     "home": {
      "team": "Creighton",
@@ -34224,13 +34224,13 @@
      "final": null,
      "won": null,
      "record": "10-4",
-     "live": 85
+     "live": 91
     },
     "time": "5:00 PM",
     "line": "CREI -1.5",
     "live": {
-     "detail": "3:25 2nd",
-     "as_of": "7:05 PM"
+     "detail": "0:25 2nd",
+     "as_of": "7:15 PM"
     }
    },
    {
@@ -34261,7 +34261,7 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 35
+     "live": 41
     },
     "home": {
      "team": "Long Beach St.",
@@ -34274,13 +34274,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 28
+     "live": 31
     },
     "time": "6:00 PM",
     "line": "UCI -9.5",
     "live": {
-     "detail": "17:20 2nd",
-     "as_of": "7:05 PM"
+     "detail": "14:10 2nd",
+     "as_of": "7:15 PM"
     }
    },
    {
@@ -34315,7 +34315,8 @@
      "opp_id": "2086",
      "seed": null,
      "rank": 21,
-     "record": "9-4"
+     "record": "9-4",
+     "live": 2
     },
     "home": {
      "team": "Butler",
@@ -34327,10 +34328,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "8-6"
+     "record": "8-6",
+     "live": 4
     },
     "time": "7:00 PM",
-    "line": "CONN -10.5"
+    "line": "CONN -10.5",
+    "live": {
+     "detail": "16:53 1st",
+     "as_of": "7:15 PM"
+    }
    }
   ]
  },
@@ -35206,5 +35212,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "7:05 PM"
+ "scores_updated": "7:15 PM"
 }
