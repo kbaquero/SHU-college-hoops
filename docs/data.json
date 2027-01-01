@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 19:15 EST",
+ "updated": "2026-12-31 19:25 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34189,7 +34189,7 @@
     "tbd": false,
     "tv": "NBCSN",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -34201,17 +34201,16 @@
      "owners": [
       "Sean P."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Creighton",
      "pts": 0,
-     "final": null,
+     "final": 81,
      "opp_final": null,
      "opp_id": "156",
      "seed": null,
      "rank": null,
-     "record": "10-4",
-     "live": 81
+     "record": "10-5"
     },
     "home": {
      "team": "Creighton",
@@ -34221,17 +34220,12 @@
      "id": "156",
      "seed": null,
      "rank": null,
-     "final": null,
-     "won": null,
-     "record": "10-4",
-     "live": 91
+     "final": 91,
+     "won": true,
+     "record": "11-4"
     },
     "time": "5:00 PM",
-    "line": "CREI -1.5",
-    "live": {
-     "detail": "0:25 2nd",
-     "as_of": "7:15 PM"
-    }
+    "line": "CREI -1.5"
    },
    {
     "id": "401917388",
@@ -34261,7 +34255,7 @@
      "seed": null,
      "rank": null,
      "record": "10-3",
-     "live": 41
+     "live": 49
     },
     "home": {
      "team": "Long Beach St.",
@@ -34274,13 +34268,13 @@
      "final": null,
      "won": null,
      "record": "4-8",
-     "live": 31
+     "live": 32
     },
     "time": "6:00 PM",
     "line": "UCI -9.5",
     "live": {
-     "detail": "14:10 2nd",
-     "as_of": "7:15 PM"
+     "detail": "11:09 2nd",
+     "as_of": "7:25 PM"
     }
    },
    {
@@ -34316,7 +34310,7 @@
      "seed": null,
      "rank": 21,
      "record": "9-4",
-     "live": 2
+     "live": 10
     },
     "home": {
      "team": "Butler",
@@ -34329,13 +34323,13 @@
      "final": null,
      "won": null,
      "record": "8-6",
-     "live": 4
+     "live": 9
     },
     "time": "7:00 PM",
     "line": "CONN -10.5",
     "live": {
-     "detail": "16:53 1st",
-     "as_of": "7:15 PM"
+     "detail": "13:56 1st",
+     "as_of": "7:25 PM"
     }
    }
   ]
@@ -35212,5 +35206,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "7:15 PM"
+ "scores_updated": "7:25 PM"
 }
