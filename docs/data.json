@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 19:55 EST",
+ "updated": "2026-12-31 20:05 EST",
  "through": "Wed, Dec 30",
  "season": 2027,
  "standings": [
@@ -34304,7 +34304,7 @@
      "seed": null,
      "rank": 21,
      "record": "9-4",
-     "live": 33
+     "live": 35
     },
     "home": {
      "team": "Butler",
@@ -34322,8 +34322,8 @@
     "time": "7:00 PM",
     "line": "CONN -10.5",
     "live": {
-     "detail": "1:35 1st",
-     "as_of": "7:55 PM"
+     "detail": "Halftime",
+     "as_of": "8:05 PM"
     }
    }
   ]
@@ -35200,5 +35200,5 @@
   "date": "2026-12-31",
   "id": "401920583"
  },
- "scores_updated": "7:55 PM"
+ "scores_updated": "8:05 PM"
 }
