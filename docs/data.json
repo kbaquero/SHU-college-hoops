@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 16:25 EST",
+ "updated": "2027-01-01 16:36 EST",
  "through": "Thu, Dec 31",
  "season": 2027,
  "standings": [
@@ -34153,7 +34153,7 @@
      "seed": null,
      "rank": null,
      "record": "6-9",
-     "live": 54
+     "live": 61
     },
     "home": {
      "team": "Siena",
@@ -34173,13 +34173,13 @@
      "seed": null,
      "rank": null,
      "record": "11-4",
-     "live": 67
+     "live": 72
     },
     "time": "3:00 PM",
     "line": "SIE -7.5",
     "live": {
-     "detail": "10:12 2nd",
-     "as_of": "4:25 PM"
+     "detail": "6:09 2nd",
+     "as_of": "4:36 PM"
     }
    },
    {
@@ -34211,7 +34211,7 @@
      "seed": null,
      "rank": null,
      "record": "7-8",
-     "live": 20
+     "live": 25
     },
     "home": {
      "team": "Radford",
@@ -34224,13 +34224,13 @@
      "final": null,
      "won": null,
      "record": "7-9",
-     "live": 17
+     "live": 27
     },
     "time": "4:00 PM",
     "line": "RAD -1.5",
     "live": {
-     "detail": "8:56 1st",
-     "as_of": "4:25 PM"
+     "detail": "3:58 1st",
+     "as_of": "4:36 PM"
     }
    }
   ]
@@ -34869,5 +34869,5 @@
   "date": "2027-01-01",
   "id": "401921197"
  },
- "scores_updated": "4:25 PM"
+ "scores_updated": "4:36 PM"
 }
