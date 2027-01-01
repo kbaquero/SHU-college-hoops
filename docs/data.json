@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 16:46 EST",
+ "updated": "2027-01-01 16:56 EST",
  "through": "Thu, Dec 31",
  "season": 2027,
  "standings": [
@@ -34130,7 +34130,7 @@
     "tbd": false,
     "tv": "ESPN+",
     "neutral": false,
-    "completed": false,
+    "completed": true,
     "kind": "conf",
     "round": null,
     "final_label": "Final",
@@ -34143,17 +34143,16 @@
       "Dennis S.",
       "Jason H."
      ],
-     "won": null,
+     "won": false,
      "score": "",
      "opp": "Siena",
      "pts": 0,
-     "final": null,
+     "final": 71,
      "opp_final": null,
      "opp_id": "2561",
      "seed": null,
      "rank": null,
-     "record": "6-9",
-     "live": 67
+     "record": "6-10"
     },
     "home": {
      "team": "Siena",
@@ -34163,24 +34162,19 @@
       "Drew & Bob D.",
       "Kevin B."
      ],
-     "won": null,
+     "won": true,
      "score": "",
      "opp": "Iona",
-     "pts": 0,
-     "final": null,
+     "pts": 2,
+     "final": 84,
      "opp_final": null,
      "opp_id": "314",
      "seed": null,
      "rank": null,
-     "record": "11-4",
-     "live": 79
+     "record": "12-4"
     },
     "time": "3:00 PM",
-    "line": "SIE -7.5",
-    "live": {
-     "detail": "1:27 2nd",
-     "as_of": "4:46 PM"
-    }
+    "line": "SIE -7.5"
    },
    {
     "id": "401924033",
@@ -34869,5 +34863,5 @@
   "date": "2027-01-01",
   "id": "401921197"
  },
- "scores_updated": "4:46 PM"
+ "scores_updated": "4:56 PM"
 }
