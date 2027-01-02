@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 05:45 EST",
+ "updated": "2027-01-02 12:03 EST",
  "through": "Fri, Jan 1",
  "season": 2027,
  "standings": [
@@ -34228,7 +34228,8 @@
      "opp_id": "66",
      "seed": null,
      "rank": 11,
-     "record": "12-2"
+     "record": "12-2",
+     "live": 0
     },
     "home": {
      "team": "Iowa St.",
@@ -34240,10 +34241,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "11-3"
+     "record": "11-3",
+     "live": 2
     },
     "time": "12:00 PM",
-    "line": "ISU -3.5"
+    "line": "ISU -3.5",
+    "live": {
+     "detail": "19:44 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401922772",
@@ -34272,7 +34278,8 @@
      "opp_id": "239",
      "seed": null,
      "rank": null,
-     "record": "8-6"
+     "record": "8-6",
+     "live": 2
     },
     "home": {
      "team": "Baylor",
@@ -34291,10 +34298,15 @@
      "opp_id": "2306",
      "seed": null,
      "rank": null,
-     "record": "10-3"
+     "record": "10-3",
+     "live": 4
     },
     "time": "12:00 PM",
-    "line": "BAY -14.5"
+    "line": "BAY -14.5",
+    "live": {
+     "detail": "18:51 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401921893",
@@ -34317,7 +34329,8 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "9-6"
+     "record": "9-6",
+     "live": 0
     },
     "home": {
      "team": "Iowa",
@@ -34335,10 +34348,15 @@
      "opp_id": "194",
      "seed": null,
      "rank": null,
-     "record": "10-4"
+     "record": "10-4",
+     "live": 0
     },
     "time": "12:00 PM",
-    "line": "IOWA -3.5"
+    "line": "IOWA -3.5",
+    "live": {
+     "detail": "19:58 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401920585",
@@ -34367,7 +34385,8 @@
      "opp_id": "2752",
      "seed": null,
      "rank": null,
-     "record": "12-3"
+     "record": "12-3",
+     "live": 3
     },
     "home": {
      "team": "Xavier",
@@ -34379,10 +34398,15 @@
      "rank": null,
      "final": null,
      "won": null,
-     "record": "10-5"
+     "record": "10-5",
+     "live": 2
     },
     "time": "12:00 PM",
-    "line": "XAV -7.5"
+    "line": "XAV -7.5",
+    "live": {
+     "detail": "19:15 1st",
+     "as_of": "12:03 PM"
+    }
    },
    {
     "id": "401918104",
@@ -34478,7 +34502,7 @@
      "record": "5-10"
     },
     "time": "1:00 PM",
-    "line": "COLG -3.5"
+    "line": "COLG -4.5"
    },
    {
     "id": "401902308",
@@ -34522,7 +34546,7 @@
      "record": "13-1"
     },
     "time": "1:00 PM",
-    "line": "MISS -9.5"
+    "line": "MISS -8.5"
    },
    {
     "id": "401919793",
@@ -34574,7 +34598,7 @@
      "record": "2-13"
     },
     "time": "1:00 PM",
-    "line": "LIU -1.5"
+    "line": "LIU -2.5"
    },
    {
     "id": "401919835",
@@ -34620,7 +34644,7 @@
      "record": "6-9"
     },
     "time": "1:00 PM",
-    "line": "MERC -4.5"
+    "line": "MERC -3.5"
    },
    {
     "id": "401913274",
@@ -34753,7 +34777,7 @@
      "record": "10-3"
     },
     "time": "2:00 PM",
-    "line": "KENT -7.5"
+    "line": "KENT -6.5"
    },
    {
     "id": "401921782",
@@ -34980,7 +35004,7 @@
      "record": "9-5"
     },
     "time": "2:00 PM",
-    "line": "MICH -12.5"
+    "line": "MICH -14.5"
    },
    {
     "id": "401921249",
@@ -35293,7 +35317,7 @@
      "record": "6-9"
     },
     "time": "2:00 PM",
-    "line": "UNCG -1.5"
+    "line": "WOF -1.5"
    },
    {
     "id": "401918100",
@@ -35338,7 +35362,7 @@
      "record": "12-2"
     },
     "time": "2:15 PM",
-    "line": "DUKE -16.5"
+    "line": "DUKE -17.5"
    },
    {
     "id": "401925719",
@@ -35426,7 +35450,7 @@
      "record": "14-0"
     },
     "time": "3:30 PM",
-    "line": "LSU -12.5"
+    "line": "LSU -11.5"
    },
    {
     "id": "401920971",
@@ -35517,7 +35541,7 @@
      "record": "5-10"
     },
     "time": "4:00 PM",
-    "line": "ALST -3.5"
+    "line": "ALST -2.5"
    },
    {
     "id": "401902303",
@@ -35788,7 +35812,7 @@
      "record": "9-7"
     },
     "time": "4:30 PM",
-    "line": "HOW -12.5"
+    "line": "HOW -11.5"
    },
    {
     "id": "401924959",
@@ -35832,7 +35856,7 @@
      "record": "9-5"
     },
     "time": "4:30 PM",
-    "line": "HCU -7.5"
+    "line": "HCU -8.5"
    },
    {
     "id": "401911689",
@@ -35877,7 +35901,7 @@
      "record": "5-11"
     },
     "time": "4:30 PM",
-    "line": "SIUE -5.5"
+    "line": "SIUE -4.5"
    },
    {
     "id": "401911699",
@@ -35921,7 +35945,7 @@
      "record": "8-8"
     },
     "time": "4:30 PM",
-    "line": "SEMO -8.5"
+    "line": "SEMO -7.5"
    },
    {
     "id": "401920715",
@@ -35965,7 +35989,7 @@
      "record": "6-11"
     },
     "time": "5:00 PM",
-    "line": "LIP -5.5"
+    "line": "LIP -4.5"
    },
    {
     "id": "401911840",
@@ -36376,7 +36400,7 @@
      "record": "8-5"
     },
     "time": "7:00 PM",
-    "line": "UCI -2.5"
+    "line": "UCI -3.5"
    },
    {
     "id": "401905216",
@@ -36842,7 +36866,7 @@
      "record": "12-4"
     },
     "time": "10:00 PM",
-    "line": "SMC -13.5"
+    "line": "SMC -12.5"
    }
   ]
  },
@@ -36999,5 +37023,6 @@
  "gotd": {
   "date": "2027-01-02",
   "id": "401922770"
- }
+ },
+ "scores_updated": "12:03 PM"
 }
